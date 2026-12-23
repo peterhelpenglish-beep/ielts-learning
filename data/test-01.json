@@ -111,11 +111,11 @@
           ],
           "questions": [
             { "n": 14, "q": "Paragraph A", "a": "vi", "ev": "Memory was treated as something personal, which could be described but not counted", "why": "Ý chính: trước đây trí nhớ là chuyện riêng tư, không đo đếm được; Ebbinghaus đem nó ra đo. “Private” = “personal”, “figures” = “counted”." },
-            { "n": 15, "q": "Paragraph B", "a": "i", "ev": "His first problem was what to learn", "why": "Cả đoạn kể chuyện đi tìm thứ để học mà không món nào dễ hơn món nào (“neutral”). Bẫy là ix: thơ có xuất hiện, nhưng là thứ bị loại." },
+            { "n": 15, "q": "Paragraph B", "a": "i", "ev": "His first problem was what to learn", "why": "Cả đoạn kể chuyện đi tìm thứ để học sao cho các mục đều khó như nhau (“neutral”). Dễ nhầm với ix: thơ có xuất hiện, nhưng là thứ bị loại." },
             { "n": 16, "q": "Paragraph C", "a": "iii", "ev": "The second problem was how to find knowledge that seems to have disappeared", "why": "“Detect” = “find”, “seems to be lost” = “seems to have disappeared”. Câu đầu đoạn nói luôn ý chính." },
             { "n": 17, "q": "Paragraph D", "a": "vii", "ev": "Others therefore repeated the work, with changes of their own", "why": "“Checks” = làm lại để kiểm tra. “Did not always follow the original method” = “with changes of their own” (chỉ nhóm 1991 làm sát bản gốc)." },
             { "n": 18, "q": "Paragraph E", "a": "viii", "ev": "Over a period of 75 days he devoted about 70 hours to learning and relearning 70 lists", "why": "Một người duy nhất (“sole subject”) và lịch học rất nặng: 75 ngày, 70 giờ, 70 danh sách." },
-            { "n": 19, "q": "Paragraph F", "a": "v", "ev": "The new curve looked remarkably like the old one", "why": "Nửa đầu đoạn: kết quả giống bản cũ (“confirmed”). Nửa sau: “produced a surprise” = “an unexpected detail”. Bẫy là iv: giấc ngủ chỉ được nhắc thoáng qua, và không hề có chuyện tuổi tác." }
+            { "n": 19, "q": "Paragraph F", "a": "v", "ev": "The new curve looked remarkably like the old one", "why": "Nửa đầu đoạn: kết quả giống bản cũ (“confirmed”). Nửa sau: “produced a surprise” = “an unexpected detail”. Dễ nhầm với iv: giấc ngủ chỉ được nhắc thoáng qua, và không hề có chuyện tuổi tác." }
           ]
         },
         {
@@ -194,7 +194,7 @@
               { "k": "B", "t": "About half of the answers they gave were wrong." },
               { "k": "C", "t": "They had taken part in campaigns to protect animals." },
               { "k": "D", "t": "They could not name a single threatened species." } ],
-              "a": "B", "ev": "roughly one answer in two about whether a species was threatened proved to be incorrect", "why": "“One answer in two” = một nửa, “incorrect” = “wrong”. C dùng lại từ “campaigns” để nhử; D sai vì họ nhận ra gấu trúc, hổ và gấu trắng." },
+              "a": "B", "ev": "roughly one answer in two about whether a species was threatened proved to be incorrect", "why": "“One answer in two” = một nửa, “incorrect” = “wrong”. C dùng lại từ “campaigns” để gây nhiễu; D sai vì họ nhận ra gấu trúc, hổ và gấu trắng." },
             { "n": 35, "q": "The writer mentions baby toys in order to", "opts": [
               { "k": "A", "t": "suggest that toys can teach children about wildlife." },
               { "k": "B", "t": "criticise one company for misusing an animal." },

@@ -1,534 +1,1625 @@
 {
-  "basics": {
-    "title": "Nền tảng trước khi học từng dạng",
-    "blocks": [
-      { "h": "Bài thi trông như thế nào", "list": [
-        "3 bài đọc, tổng khoảng 2.150–2.750 từ, 40 câu hỏi, 60 phút. Mỗi câu đúng được 1 điểm, sai không bị trừ.",
-        "Không có thêm giờ chép đáp án như phần Listening bản giấy. Làm đến đâu phải ghi đáp án đến đó.",
-        "Chia giờ gợi ý: bài 1 khoảng 17 phút, bài 2 khoảng 20 phút, bài 3 khoảng 23 phút, vì bài sau thường khó hơn bài trước."
-      ] },
-      { "h": "Đọc lướt và đọc dò", "eli5": "Đọc lướt (skimming) giống như nhìn bìa và lật nhanh cuốn truyện để biết truyện kể về ai. Đọc dò (scanning) giống như tìm chiếc tất đỏ trong ngăn kéo: bạn không ngắm từng chiếc, mắt chỉ đi tìm màu đỏ.", "list": [
-        "**Đọc lướt** 2 phút đầu: tiêu đề, câu đầu và câu cuối mỗi đoạn. Mục tiêu là biết đoạn nào nói về chuyện gì.",
-        "**Đọc dò** khi đã có câu hỏi: tìm tên riêng, con số, năm, từ khó thay thế.",
-        "**Đọc kỹ** chỉ dành cho 1–3 câu quanh chỗ vừa dò được. Không ai đủ giờ đọc kỹ cả bài."
-      ] },
-      { "h": "Đề luôn đổi cách nói", "eli5": "Mẹ bảo “con dọn đồ chơi đi”, bà bảo “cháu cất mấy món đồ chơi vào hộp nhé”. Hai câu khác chữ nhưng cùng một việc. IELTS Reading gần như chỉ kiểm tra đúng chuyện này.", "list": [
-        "Từ đồng nghĩa: *principal factor* → *main factor*.",
-        "Đổi từ loại: *they were successful* → *their success*.",
-        "Đổi chủ động, bị động: *the team measured the wind* → *the wind was measured*.",
-        "Phủ định của từ trái nghĩa: *easy* → *not difficult*.",
-        "Thấy chữ giống hệt bài đọc thì hãy cẩn thận: đó thường là mồi nhử."
-      ] },
-      { "h": "Đếm từ cho đúng", "list": [
-        "ONE WORD ONLY: đúng một từ. NO MORE THAN TWO WORDS: một hoặc hai từ.",
-        "Viết quá số từ là mất điểm, dù ý đúng.",
-        "Từ có gạch nối (*well-known*) tính là một từ. Số viết bằng chữ số hay chữ cái đều được.",
-        "Chép đúng chính tả, đúng số ít hay số nhiều như trong bài."
-      ] }
-    ]
-  },
-  "lessons": [
-    {
-      "id": "tfng", "group": "Đúng, sai hay không có", "vi": "Đúng / Sai / Không có thông tin", "en": "True / False / Not Given",
-      "eli5": "Bạn Nam kể: “Hôm qua tớ ăn hai cái kẹo.” Cô hỏi “Nam ăn kẹo à?”: đúng. “Nam ăn năm cái à?”: sai, vì Nam nói hai. “Nam ăn kẹo dâu à?”: chịu, Nam không hề nói vị gì. Bạn chỉ được dựa vào lời Nam kể, không được đoán.",
-      "skill": "Phân biệt thông tin được xác nhận, bị nói ngược lại và không được nhắc tới. Dùng với bài nói về sự kiện, số liệu.",
-      "order": "Câu hỏi theo đúng thứ tự trong bài.",
-      "steps": [
-        "Đọc câu hỏi, gạch chân **phần có thể sai**: con số, thời gian, so sánh, *all, only, always*.",
-        "Dò trong bài tới đúng câu nói về chuyện đó. Nhớ câu 2 luôn nằm sau câu 1.",
-        "Hỏi: bài có nói về **đúng chi tiết này** không? Không nói → NOT GIVEN.",
-        "Có nói thì so hai ý: khớp → TRUE, ngược nhau → FALSE.",
-        "Tìm quá một phút không thấy thì chọn NOT GIVEN và đi tiếp."
+ "basics": {
+  "title": "Nền tảng trước khi học từng dạng",
+  "blocks": [
+   {
+    "h": "Cấu trúc bài thi",
+    "table": {
+     "head": [
+      "Phần",
+      "Nội dung"
+     ],
+     "rows": [
+      [
+       "Thời gian",
+       "60 phút, tính cả thời gian ghi đáp án"
       ],
-      "traps": [
-        ["Lẫn FALSE với NOT GIVEN", "FALSE cần bằng chứng nói ngược. Nếu bạn không chỉ được câu nào trong bài cãi lại câu hỏi, đó là NOT GIVEN."],
-        ["Dùng hiểu biết ngoài đời", "Điều bạn biết là đúng nhưng bài không nói thì vẫn là NOT GIVEN."],
-        ["Bỏ qua từ nhỏ", "*Some* trong bài thành *all* trong câu hỏi là đủ để thành FALSE."]
+      [
+       "Bài đọc",
+       "3 bài, tổng khoảng 2.150–2.750 từ, bài sau thường khó hơn bài trước"
       ],
-      "example": {
-        "text": "The library opens at nine on weekdays. At weekends it opens an hour later.",
-        "q": "The library opens at the same time every day.",
-        "think": ["Phần có thể sai: “the same time every day”.", "Bài nói ngày thường 9 giờ, cuối tuần muộn hơn một giờ.", "Có nói về giờ mở cửa, và ý ngược với câu hỏi."],
-        "a": "FALSE",
-        "extra": "Nếu câu hỏi là “The library is busier at weekends” thì đáp án là NOT GIVEN: bài không nhắc gì đến chuyện đông hay vắng."
-      },
-      "drill": {
-        "title": "The Shoe in the Cave",
-        "src": { "cite": "Pinhasi R et al. (2010). First Direct Evidence of Chalcolithic Footwear from the Near Eastern Highlands. PLOS ONE 5(6): e10984.", "url": "https://doi.org/10.1371/journal.pone.0010984", "lic": "CC BY" },
-        "paras": [
-          { "t": "In 2008 archaeologists working in Areni-1, a cave in Armenia, uncovered a complete leather shoe at the bottom of a shallow pit. Radiocarbon dating showed that it was made roughly 5,500 years ago. The shoe had been cut from a single piece of hide, probably cowhide, which was wrapped around the foot and tied with leather laces passed through rows of small holes. It had no separate sole. Wear was greatest at the heel and under the big toe, the points that take most pressure in normal walking." },
-          { "t": "At 24.5 centimetres, the shoe matches a modern European size 37. It would fit an average woman in present-day Turkey, but the researchers refused to conclude that its owner was female, because too little is known about the size of people's feet in that period. It had also been stuffed with loose grass, either to keep it in shape or to prepare it for storage." }
-        ],
-        "groups": [ {
-          "type": "tfng",
-          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
-          "questions": [
-            { "n": 1, "q": "The shoe was put together from several pieces of leather.", "a": "FALSE", "ev": "The shoe had been cut from a single piece of hide", "why": "“Several pieces” ngược với “a single piece”. Bài nói rõ điều trái lại nên là FALSE." },
-            { "n": 2, "q": "There are signs that somebody had walked in the shoe.", "a": "TRUE", "ev": "Wear was greatest at the heel and under the big toe, the points that take most pressure in normal walking", "why": "“Wear” ở đây là vết mòn. Mòn đúng chỗ chịu lực khi đi bộ = dấu hiệu đã có người mang." },
-            { "n": 3, "q": "The researchers decided that the shoe had belonged to a woman.", "a": "FALSE", "ev": "the researchers refused to conclude that its owner was female", "why": "“Refused to conclude” = không chịu kết luận. Câu hỏi nói họ đã kết luận, tức là ngược." },
-            { "n": 4, "q": "The grass inside the shoe was gathered near the cave.", "a": "NOT GIVEN", "ev": "It had also been stuffed with loose grass", "why": "Bài có nói tới cỏ và mục đích dùng cỏ, nhưng không nói cỏ lấy ở đâu." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "ynng", "group": "Đúng, sai hay không có", "vi": "Tác giả nghĩ gì: Có / Không / Không nói", "en": "Yes / No / Not Given",
-      "eli5": "Dạng trước hỏi “chuyện gì đã xảy ra?”. Dạng này hỏi “người kể nghĩ gì về chuyện đó?”. Bạn Lan nói: “Phim đó dài hai tiếng. Tớ thấy chán.” Phim dài hai tiếng là sự thật, chán là ý của Lan. Câu hỏi sẽ nhắm vào chỗ chán.",
-      "skill": "Nhận ra ý kiến, lập luận của người viết. Hay gặp ở bài đọc số 3, bài mang tính tranh luận.",
-      "order": "Câu hỏi theo đúng thứ tự trong bài.",
-      "steps": [
-        "Tìm **từ báo ý kiến**: *in my view, I believe, surely, unfortunately, it is a mistake to…, goes too far, sensible*.",
-        "Phân biệt **ai đang nói**: tác giả, hay người khác được tác giả nhắc lại (*critics say, it has been claimed*).",
-        "So ý của tác giả với câu hỏi: cùng ý → YES, trái ý → NO.",
-        "Tác giả có nhắc chủ đề nhưng không bày tỏ quan điểm đó → NOT GIVEN."
+      [
+       "Câu hỏi",
+       "40 câu, mỗi câu 1 điểm, trả lời sai không bị trừ"
       ],
-      "traps": [
-        ["Lấy ý người khác làm ý tác giả", "*Some people argue that…* thường là để tác giả phản bác ở câu sau. Đọc tiếp tới *but, however, yet*."],
-        ["Chọn theo điều nghe hợp lý", "Câu hỏi kiểu “chính phủ nên…” nghe rất phải, nhưng tác giả không nói thì là NOT GIVEN."],
-        ["Viết nhầm TRUE thay cho YES", "Đề hỏi YES/NO/NOT GIVEN thì phải trả lời bằng đúng các từ đó."]
-      ],
-      "example": {
-        "text": "Many people say that homework is useless for young children. I am not convinced: ten quiet minutes with a book do no harm and may do some good.",
-        "q": "The writer agrees that homework has no value for young children.",
-        "think": ["“Useless” là lời của “many people”, không phải tác giả.", "Tác giả nói “I am not convinced” (tôi không tin vậy).", "Ý tác giả trái với câu hỏi."],
-        "a": "NO"
-      },
-      "drill": {
-        "title": "Four Days Without a Phone",
-        "src": { "cite": "Atchley RA, Strayer DL, Atchley P (2012). Creativity in the Wild. PLOS ONE 7(12): e51474.", "url": "https://doi.org/10.1371/journal.pone.0051474", "lic": "CC BY" },
-        "paras": [
-          { "t": "Fifty-six people on wilderness trips took part in a study in which they had to find the word that links three others. Those tested on the fourth day of a hike, after living without electronic devices, scored about 50 per cent higher than those tested before setting out. It is an attractive result, and it is tempting to announce that nature makes us creative. In my view, that claim goes too far." },
-          { "t": "The hikers had not only gained forests and mountains; they had also lost their telephones, and the study cannot tell us which of these changes mattered. The researchers themselves recognise this, and their suggestion that future experiments should test the two factors separately is a sensible one. Until that is done, the honest conclusion is a modest one: several days in a natural place, away from screens, seem to help people solve problems of this kind. That alone is worth knowing." }
-        ],
-        "groups": [ {
-          "type": "ynng",
-          "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
-          "questions": [
-            { "n": 1, "q": "It is an exaggeration to say that this study proves nature makes people creative.", "a": "YES", "ev": "In my view, that claim goes too far", "why": "“Goes too far” = nói quá = “an exaggeration”. Có “in my view” nên đây chắc chắn là ý tác giả." },
-            { "n": 2, "q": "Giving up telephones was clearly the more important of the two changes.", "a": "NO", "ev": "the study cannot tell us which of these changes mattered", "why": "Tác giả nói không thể biết thay đổi nào quan trọng, nên không thể “clearly” được." },
-            { "n": 3, "q": "The researchers have proposed a reasonable way to continue the work.", "a": "YES", "ev": "their suggestion that future experiments should test the two factors separately is a sensible one", "why": "“Sensible” = “reasonable”, “suggestion that future experiments should…” = “proposed a way to continue”." },
-            { "n": 4, "q": "Schools should take their students on trips of this kind.", "a": "NOT GIVEN", "ev": "That alone is worth knowing", "why": "Bài không nhắc tới trường học. Câu này nghe hợp lý nhưng là suy diễn của người đọc." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "mcq", "group": "Chọn và nối", "vi": "Trắc nghiệm", "en": "Multiple choice",
-      "eli5": "Có bốn chiếc hộp, chỉ một hộp có bánh. Ba hộp kia cũng được xịt mùi bánh cho thơm. Đừng chọn theo mùi (chữ quen), hãy mở hộp ra xem (đọc nghĩa).",
-      "skill": "Hiểu chi tiết, ý chính hoặc mục đích của tác giả.",
-      "order": "Câu hỏi theo đúng thứ tự trong bài. Các lựa chọn A–D thì không.",
-      "steps": [
-        "Che các lựa chọn, chỉ đọc **câu hỏi** và gạch từ khoá.",
-        "Dò tới chỗ đó trong bài, đọc kỹ 2–3 câu và **tự trả lời bằng lời của mình**.",
-        "Mở lựa chọn, tìm câu gần nhất với câu trả lời vừa nghĩ.",
-        "Với ba câu còn lại, chỉ ra vì sao sai: *trái ý, không nhắc, đúng nhưng không trả lời câu hỏi*."
-      ],
-      "traps": [
-        ["Chọn câu có chữ giống hệt bài", "Câu sai rất hay chép nguyên chữ. Câu đúng thường đã được diễn đạt lại."],
-        ["Chọn câu đúng nhưng lạc đề", "Lựa chọn có thể đúng với bài nhưng không trả lời câu hỏi đang hỏi."],
-        ["Bỏ qua đuôi câu", "Một chữ *only, never, all* ở cuối đủ làm cả lựa chọn thành sai."]
-      ],
-      "example": {
-        "text": "The café closed in May, not because customers stayed away, but because the owner wanted to travel.",
-        "q": "Why did the café close?  A  It had too few customers.  B  The owner had other plans.  C  It could not pay its staff.",
-        "think": ["Tự trả lời trước: chủ quán muốn đi du lịch.", "A có chữ “customers” nhưng bài nói “not because”.", "C không được nhắc. B: “other plans” = “wanted to travel”."],
-        "a": "B"
-      },
-      "drill": {
-        "title": "The Missing Insects",
-        "src": { "cite": "Hallmann CA et al. (2017). More than 75 percent decline over 27 years in total flying insect biomass in protected areas. PLOS ONE 12(10): e0185809.", "url": "https://doi.org/10.1371/journal.pone.0185809", "lic": "CC BY 4.0" },
-        "paras": [
-          { "t": "Between 1989 and 2016, members of an insect society in Krefeld, Germany, trapped flying insects at 63 protected sites. When the catches were weighed, the result was alarming: over 27 years the total weight of insects had fallen by more than three quarters. The obvious explanations did not fit. Average temperatures had risen by about half a degree, but warmer weather would be expected to increase the number of insects, not reduce it. Changes in the plants growing at the sites, and in the use of the land around them, could not account for the loss either." },
-          { "t": "The researchers suspect intensive farming. Almost all the reserves are surrounded by fields, where pesticides and fertilisers may be used, and insects that wander out of a reserve may not survive. The team is careful, however, to describe this as a plausible cause rather than a proven one, since farming methods were not measured directly." }
-        ],
-        "groups": [ {
-          "type": "mcq",
-          "instruction": "Choose the correct letter, A, B, C or D.",
-          "questions": [
-            { "n": 1, "q": "What does the writer say about the rise in temperature?", "opts": [
-              { "k": "A", "t": "It was the main reason for the loss of insects." },
-              { "k": "B", "t": "It should have had the opposite effect." },
-              { "k": "C", "t": "It was too small to be measured properly." },
-              { "k": "D", "t": "It damaged the plants growing at the sites." } ],
-              "a": "B", "ev": "warmer weather would be expected to increase the number of insects, not reduce it", "why": "Ấm lên đáng lẽ làm côn trùng nhiều hơn, nhưng thực tế lại giảm → tác động ngược. D ghép hai chi tiết có thật thành một ý không có trong bài." },
-            { "n": 2, "q": "Why might the reserves fail to protect insects?", "opts": [
-              { "k": "A", "t": "They contain too few kinds of plant." },
-              { "k": "B", "t": "Too many insects are caught in traps." },
-              { "k": "C", "t": "They receive too many visitors." },
-              { "k": "D", "t": "They have farmland on all sides." } ],
-              "a": "D", "ev": "Almost all the reserves are surrounded by fields", "why": "“Surrounded by fields” = “have farmland on all sides”. C không hề được nhắc." },
-            { "n": 3, "q": "How do the researchers regard intensive farming?", "opts": [
-              { "k": "A", "t": "as a likely cause that has not been confirmed" },
-              { "k": "B", "t": "as a cause that their figures have proved" },
-              { "k": "C", "t": "as less important than the weather" },
-              { "k": "D", "t": "as something they studied in great detail" } ],
-              "a": "A", "ev": "describe this as a plausible cause rather than a proven one", "why": "“Plausible … rather than proven” = “likely … not confirmed”. B nói ngược; D sai vì “not measured directly”." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "info", "group": "Chọn và nối", "vi": "Tìm thông tin nằm ở đoạn nào", "en": "Matching information",
-      "eli5": "Nhà có bốn phòng. Mẹ hỏi: “Phòng nào có cái đồng hồ?” Bạn không cần biết phòng đó dùng để làm gì, chỉ cần tìm đúng cái đồng hồ.",
-      "skill": "Dò tìm một chi tiết cụ thể: ví dụ, lý do, so sánh, mô tả.",
-      "order": "Không theo thứ tự. Có đoạn không dùng tới, có đoạn dùng nhiều lần.",
-      "steps": [
-        "Để dạng này **làm sau cùng** trong một bài đọc, khi bạn đã quen nội dung.",
-        "Gạch chân **loại thông tin** đề cần: *a reason, an example, a comparison, a description*.",
-        "Đoán trước cách bài có thể diễn đạt: *a reason* → tìm *because, so, since*; *a comparison* → tìm *than, whereas, only … of*.",
-        "Đi từng đoạn, mỗi đoạn hỏi: có câu nào trong số này không?"
-      ],
-      "traps": [
-        ["Nhầm với dạng Matching headings", "Headings hỏi ý chính cả đoạn. Dạng này chỉ cần một câu nhỏ nằm trong đoạn."],
-        ["Thấy đúng chủ đề là chọn", "Đề hỏi *a reason why* mà đoạn chỉ kể sự việc, không nêu lý do, thì chưa đúng."],
-        ["Quên câu dặn dò", "Đọc kỹ xem đề có ghi *You may use any letter more than once* hay không."]
-      ],
-      "example": {
-        "text": "A  Tea came to the town in 1890, when a merchant opened a small shop by the river.\nB  Coffee arrived much later. Prices were high at first, because every bag had to be brought in by boat.",
-        "q": "Which paragraph contains a reason for the cost of a product?",
-        "think": ["Loại thông tin: “a reason”, nên tìm “because”.", "Đoạn B có “prices were high … because …”.", "“Cost” = “prices”."],
-        "a": "B"
-      },
-      "drill": {
-        "title": "Counting the Plastic",
-        "src": { "cite": "Eriksen M et al. (2014). Plastic Pollution in the World's Oceans. PLOS ONE 9(12): e111913.", "url": "https://doi.org/10.1371/journal.pone.0111913", "lic": "CC0" },
-        "paras": [
-          { "k": "A", "t": "Plastic floats, lasts for a long time and travels with the currents, so it turns up in every ocean. For years, though, nobody could say how much of it there was, because so few measurements had been made, especially in the Southern Hemisphere." },
-          { "k": "B", "t": "To fill the gap, a team led by Marcus Eriksen combined the results of 24 voyages made between 2007 and 2013. Fine nets were pulled along the surface for 15 to 60 minutes, and the pieces they caught were sorted and weighed. Larger objects were counted by observers who watched the water from one side of the ship." },
-          { "k": "C", "t": "The total came to at least 5.25 trillion pieces, weighing almost 269,000 tons. Huge as this sounds, it is only about 0.1 per cent of the plastic produced in the world in a single year." },
-          { "k": "D", "t": "Even so, the true amount is certainly larger. The estimate covers only what was floating at the surface, and leaves out plastic that is lying on beaches, resting on the seabed or inside the bodies of animals." }
-        ],
-        "groups": [ {
-          "type": "info",
-          "instruction": "The passage has four paragraphs, A–D. Which paragraph contains the following information?",
-          "questions": [
-            { "n": 1, "q": "a comparison between two quantities of plastic", "a": "C", "ev": "it is only about 0.1 per cent of the plastic produced in the world in a single year", "why": "So lượng nhựa trôi trên biển với lượng nhựa làm ra trong một năm. “Only about … per cent of” là dấu hiệu so sánh." },
-            { "n": 2, "q": "a list of places where plastic was not counted", "a": "D", "ev": "leaves out plastic that is lying on beaches, resting on the seabed or inside the bodies of animals", "why": "“Not counted” = “leaves out”, theo sau là ba nơi." },
-            { "n": 3, "q": "an account of how objects of different sizes were recorded", "a": "B", "ev": "Larger objects were counted by observers who watched the water from one side of the ship", "why": "Mảnh nhỏ thì vớt bằng lưới rồi cân, vật lớn thì đếm bằng mắt." },
-            { "n": 4, "q": "a reason why reliable figures were once unavailable", "a": "A", "ev": "nobody could say how much of it there was, because so few measurements had been made", "why": "“A reason why” → tìm “because”. “Once unavailable” = “for years … nobody could say”." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "headings", "group": "Chọn và nối", "vi": "Chọn tiêu đề cho đoạn", "en": "Matching headings",
-      "eli5": "Mỗi đoạn là một bức tranh, tiêu đề là tên tranh. Tranh vẽ cả gia đình đi biển thì tên là “Ngày đi biển”, không phải “Con cua”, dù ở góc tranh có một con cua.",
-      "skill": "Phân biệt ý chính với chi tiết phụ.",
-      "order": "Luôn có nhiều tiêu đề hơn số đoạn. Một số tiêu đề sẽ thừa.",
-      "steps": [
-        "Làm dạng này **đầu tiên**: xong nó là bạn đã hiểu bố cục cả bài.",
-        "Đọc câu đầu, câu cuối của đoạn, rồi lướt phần giữa.",
-        "**Tự đặt tên đoạn bằng 3–5 chữ tiếng Việt** trước khi nhìn danh sách.",
-        "Chọn tiêu đề gần nhất với tên bạn vừa đặt. Phân vân giữa hai cái thì ghi cả hai, làm đoạn khác trước.",
-        "Thử lại: tiêu đề có bao được **cả đoạn** không, hay chỉ một câu?"
-      ],
-      "traps": [
-        ["Tiêu đề chứa một chi tiết có thật", "Chi tiết chỉ xuất hiện trong một câu thì không phải ý chính. Đó là “con cua”."],
-        ["Bám vào từ trùng", "Từ giống hệt trong bài thường là mồi. Tiêu đề đúng dùng từ khái quát hơn."],
-        ["Tin tuyệt đối câu đầu", "Nếu câu hai bắt đầu bằng *but* hay *however*, ý chính nằm sau đó."]
-      ],
-      "example": {
-        "text": "Bicycles are cheap to buy and cost almost nothing to run. They need little space, make no noise and keep their owners fit. One shop in Hanoi even sells them in twelve colours.",
-        "q": "i  A colourful shop   ii  The benefits of cycling   iii  How to stay fit",
-        "think": ["Tự đặt tên: “lợi ích của xe đạp”.", "i chỉ là chi tiết ở câu cuối (con cua).", "iii chỉ là một trong nhiều lợi ích. ii bao được cả đoạn."],
-        "a": "ii"
-      },
-      "drill": {
-        "title": "Insects on the Scales",
-        "src": { "cite": "Hallmann CA et al. (2017). More than 75 percent decline over 27 years in total flying insect biomass in protected areas. PLOS ONE 12(10): e0185809.", "url": "https://doi.org/10.1371/journal.pone.0185809", "lic": "CC BY 4.0" },
-        "paras": [
-          { "k": "A", "t": "Many studies of insects follow a single species, often a butterfly or a bee. Such work is useful, but it says little about insects as a whole. One species may disappear while another, less well known, takes its place." },
-          { "k": "B", "t": "Weighing everything that is caught avoids this difficulty. A bird hunting for food does not care about the names of the flies it eats; what matters is how much food there is. Total weight, or biomass, may therefore tell us more about how an ecosystem is working than a list of species can." },
-          { "k": "C", "t": "The method has a price. A jar of mixed insects on a scale cannot show which groups have declined and which have held steady. The traps, moreover, catch mainly insects that fly within about a metre of the ground, so those that travel higher are largely missed." },
-          { "k": "D", "t": "The stakes are high nonetheless. Around 80 per cent of wild plants are thought to depend on insects to pollinate them, and some 60 per cent of birds rely on them for food. When insects vanish, the effects do not stop with insects." }
-        ],
-        "groups": [ {
-          "type": "headings",
-          "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
-          "options": [
-            { "k": "i", "t": "What this approach fails to reveal" },
-            { "k": "ii", "t": "The limits of studying one kind at a time" },
-            { "k": "iii", "t": "How to identify a rare butterfly" },
-            { "k": "iv", "t": "Why other living things would be affected" },
-            { "k": "v", "t": "The argument for measuring total weight" },
-            { "k": "vi", "t": "The feeding habits of birds" }
-          ],
-          "questions": [
-            { "n": 1, "q": "Paragraph A", "a": "ii", "ev": "it says little about insects as a whole", "why": "Tên tự đặt: “chỉ theo dõi một loài thì chưa đủ”. Bẫy iii: bướm chỉ là ví dụ." },
-            { "n": 2, "q": "Paragraph B", "a": "v", "ev": "Weighing everything that is caught avoids this difficulty", "why": "Cả đoạn biện hộ cho việc cân tổng khối lượng. Bẫy vi: chim chỉ xuất hiện để minh hoạ." },
-            { "n": 3, "q": "Paragraph C", "a": "i", "ev": "The method has a price", "why": "“Has a price” = có nhược điểm; sau đó là hai điều phương pháp không cho biết." },
-            { "n": 4, "q": "Paragraph D", "a": "iv", "ev": "When insects vanish, the effects do not stop with insects", "why": "Câu cuối tóm ý: cây và chim cũng bị ảnh hưởng = “other living things”." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "features", "group": "Chọn và nối", "vi": "Nối ý với người, nơi, thời kỳ", "en": "Matching features",
-      "eli5": "Trên bàn có mấy cái mũ: mũ của ông, của bố, của em. Đề đưa từng chiếc mũ và hỏi “mũ này của ai?”. Có người được hai mũ, có người không có mũ nào.",
-      "skill": "Gắn đúng thông tin với đúng đối tượng trong bài có nhiều cái tên.",
-      "order": "Các ý không theo thứ tự. Danh sách tên thường theo thứ tự xuất hiện trong bài.",
-      "steps": [
-        "Dò **tên** trước, không dò ý: tên riêng viết hoa, rất dễ thấy. Đánh dấu mọi chỗ mỗi tên xuất hiện.",
-        "Đọc kỹ 1–2 câu quanh mỗi tên và tóm lại: người này *làm gì, nói gì*.",
-        "Đọc từng ý trong đề và so với các tóm tắt đó.",
-        "Tên xuất hiện nhiều lần thì phải kiểm tra **tất cả** các chỗ."
-      ],
-      "traps": [
-        ["Tên đứng gần không có nghĩa là chủ của ý", "Một câu có thể nhắc hai người. Xem ai là chủ ngữ của động từ *found, argued, suggested*."],
-        ["Tên bị thay bằng đại từ", "Câu sau hay gọi lại bằng *he, the team, the latter*. Đọc lùi một câu để biết là ai."],
-        ["Tin rằng mỗi tên dùng một lần", "Chỉ đúng khi đề nói vậy."]
-      ],
-      "example": {
-        "text": "Mai measured the river every morning. Her brother Tuan preferred to draw it, and later sold his pictures at the market.",
-        "q": "Who made money from the work?   A  Mai   B  Tuan",
-        "think": ["Mai: đo sông. Tuan: vẽ, rồi bán tranh.", "“Made money” = “sold his pictures”.", "“His” quay lại Tuan."],
-        "a": "B"
-      },
-      "drill": {
-        "title": "Shoes from Long Ago",
-        "src": { "cite": "Pinhasi R et al. (2010). First Direct Evidence of Chalcolithic Footwear from the Near Eastern Highlands. PLOS ONE 5(6): e10984.", "url": "https://doi.org/10.1371/journal.pone.0010984", "lic": "CC BY" },
-        "paras": [
-          { "t": "Shoes rarely survive, so each discovery matters. The oldest mentioned here come from Arnold Research Cave in Missouri, where some of the sandals are more than 7,000 years old. The shoe from Areni-1 in Armenia is about 5,500 years old and owes its survival to the dry air of the cave. Slightly later is the footwear of Ötzi, the man found frozen in the Alps, who wore an inner sock of grass inside an outer layer of deer and bear leather. A design very similar to the Armenian one was still in use in recent times on the Aran Islands, off the west coast of Ireland. These one-piece shoes, called pampooties, were said to last for only about a month." }
-        ],
-        "groups": [ {
-          "type": "features",
-          "instruction": "Match each description with the correct footwear, A–D.",
-          "options": [
-            { "k": "A", "t": "the footwear from Arnold Research Cave" },
-            { "k": "B", "t": "the shoe from Areni-1" },
-            { "k": "C", "t": "the footwear of Ötzi" },
-            { "k": "D", "t": "the shoes of the Aran Islands" }
-          ],
-          "questions": [
-            { "n": 1, "q": "It was made from the skins of more than one kind of animal.", "a": "C", "ev": "an outer layer of deer and bear leather", "why": "“Deer and bear” là hai loài. Chủ của chi tiết này là Ötzi (“who wore…”)." },
-            { "n": 2, "q": "It wore out quickly.", "a": "D", "ev": "were said to last for only about a month", "why": "“Wore out quickly” = “last for only about a month”. “These one-piece shoes” chỉ giày ở quần đảo Aran." },
-            { "n": 3, "q": "It was preserved by the conditions in the place where it lay.", "a": "B", "ev": "owes its survival to the dry air of the cave", "why": "“Owes its survival to” = nhờ đó mà còn. Bẫy: Arnold cũng là hang, nhưng bài không nói vì sao dép ở đó còn." },
-            { "n": 4, "q": "It includes the earliest examples in the passage.", "a": "A", "ev": "The oldest mentioned here come from Arnold Research Cave in Missouri", "why": "“Earliest” = “oldest”." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "endings", "group": "Chọn và nối", "vi": "Nối nửa câu còn lại", "en": "Matching sentence endings",
-      "eli5": "Giống trò ghép tranh hai mảnh. Mảnh ghép phải vừa khít hai lần: vừa về hình (ngữ pháp) và vừa về tranh (nghĩa trong bài).",
-      "skill": "Hiểu ý chính trong một câu và quan hệ nguyên nhân, mục đích.",
-      "order": "Các nửa đầu theo đúng thứ tự trong bài. Luôn thừa vài nửa cuối.",
-      "steps": [
-        "Đọc các **nửa đầu** trước, gạch từ khoá. Khoan đọc danh sách nửa cuối.",
-        "Dò tới chỗ đó trong bài và hiểu trọn ý.",
-        "**Loại bằng ngữ pháp**: sau *by* cần V-ing, sau *to* cần động từ nguyên mẫu, sau *because* cần cả một mệnh đề.",
-        "Trong số còn lại, chọn câu khớp nghĩa. Đọc lại cả câu hoàn chỉnh một lần."
-      ],
-      "traps": [
-        ["Câu ghép nghe hay nhưng bài không nói", "Phải chỉ được câu tương ứng trong bài, không chọn vì “có lý”."],
-        ["Nửa cuối nhặt đúng chữ trong bài", "Từ trùng nhưng gắn với chuyện khác là mồi nhử."]
-      ],
-      "example": {
-        "text": "The guide told us to whisper, since loud voices can wake the bats.",
-        "q": "The visitors were asked to be quiet because   A  noise might disturb the animals.   B  the guide had a sore throat.   C  to protect the cave.",
-        "think": ["Sau “because” cần mệnh đề nên C bị loại.", "Bài: tiếng to làm dơi thức giấc.", "“Disturb the animals” = “wake the bats”."],
-        "a": "A"
-      },
-      "drill": {
-        "title": "Three Words in Search of a Fourth",
-        "src": { "cite": "Atchley RA, Strayer DL, Atchley P (2012). Creativity in the Wild. PLOS ONE 7(12): e51474.", "url": "https://doi.org/10.1371/journal.pone.0051474", "lic": "CC BY" },
-        "paras": [
-          { "t": "The test used in the hiking study is simple to describe. People are shown three words, such as same, tennis and head, and must find a fourth that goes with all of them: in this case, match. There were ten of these puzzles, and people could take as long as they liked, so speed did not affect the score. The hikers were divided into two groups. One was tested on the morning before the trip began, and the other on the morning of the fourth day. Because the groups contained different people, nobody could do better simply through having seen the puzzles before. The groups did differ in age, however: the average was 34 in the first and 24 in the second. The researchers therefore took age into account when they compared the scores." }
-        ],
-        "groups": [ {
-          "type": "endings",
-          "instruction": "Complete each sentence with the correct ending, A–E, below.",
-          "options": [
-            { "k": "A", "t": "no limit was placed on the time allowed." },
-            { "k": "B", "t": "one group was older than the other." },
-            { "k": "C", "t": "each person was tested only once." },
-            { "k": "D", "t": "to make the puzzles easier for beginners." },
-            { "k": "E", "t": "the puzzles were changed every morning." }
-          ],
-          "questions": [
-            { "n": 1, "q": "Slow workers were not at a disadvantage because", "a": "A", "ev": "people could take as long as they liked, so speed did not affect the score", "why": "“As long as they liked” = “no limit”. D bị loại ngay vì sau “because” cần mệnh đề." },
-            { "n": 2, "q": "Earlier practice could not explain the results because", "a": "C", "ev": "Because the groups contained different people, nobody could do better simply through having seen the puzzles before", "why": "Hai nhóm là hai nhóm người khác nhau, nghĩa là mỗi người chỉ làm một lần." },
-            { "n": 3, "q": "The researchers adjusted their comparison because", "a": "B", "ev": "the average was 34 in the first and 24 in the second", "why": "“Took age into account” = “adjusted”. Lý do: hai nhóm chênh nhau khoảng mười tuổi." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "sentence", "group": "Điền từ", "vi": "Hoàn thành câu", "en": "Sentence completion",
-      "eli5": "Câu bị chuột gặm mất một miếng. Miếng đó vẫn nằm nguyên trong bài đọc. Việc của bạn là tìm đúng miếng và dán vào, không tự nặn miếng mới.",
-      "skill": "Tìm chi tiết và chép lại chính xác.",
-      "order": "Câu hỏi theo đúng thứ tự trong bài.",
-      "steps": [
-        "Đọc giới hạn số từ và khoanh lại: *ONE WORD ONLY*, *NO MORE THAN TWO WORDS*…",
-        "Nhìn hai bên chỗ trống, **đoán từ loại**: danh từ, động từ, tính từ, số ít hay số nhiều.",
-        "Dò theo từ khoá, đọc câu tương ứng trong bài.",
-        "Chép **nguyên dạng** từ trong bài. Đọc lại cả câu xem đúng ngữ pháp chưa.",
-        "Đếm lại số từ."
-      ],
-      "traps": [
-        ["Đổi dạng từ", "Bài viết *sunlight* thì điền *sunlight*, không đổi thành *sun* hay *sunny*."],
-        ["Chép thừa", "Đề cho một từ mà chép cả cụm hai từ là mất điểm."],
-        ["Lặp từ đã có sẵn", "Câu đã in *the waves of* thì không chép lại các chữ đó."]
-      ],
-      "example": {
-        "text": "The old bridge was replaced after heavy floods had weakened its wooden legs.",
-        "q": "The bridge was damaged by ______. (ONE WORD ONLY)",
-        "think": ["Sau “by” cần danh từ chỉ nguyên nhân.", "“Damaged” = “weakened”; thứ làm yếu là “heavy floods”.", "Chỉ được một từ, nên bỏ “heavy”."],
-        "a": "floods"
-      },
-      "drill": {
-        "title": "Where Does the Small Plastic Go?",
-        "src": { "cite": "Eriksen M et al. (2014). Plastic Pollution in the World's Oceans. PLOS ONE 9(12): e111913.", "url": "https://doi.org/10.1371/journal.pone.0111913", "lic": "CC0" },
-        "paras": [
-          { "t": "Sunlight and waves break floating plastic into ever smaller fragments, so the surface of the sea ought to be full of tiny pieces. When researchers compared what they found with what they expected, however, there were far fewer small particles than predicted. Something is removing them. Some are probably swallowed by marine animals. Others become covered with living organisms, which make them heavier and cause them to sink. Some are washed onto beaches, and some break down until they are so small that they pass straight through the nets used to collect them. The fate of this missing plastic matters, because particles that have left the surface have not necessarily left the ocean." }
-        ],
-        "groups": [ {
-          "type": "sentence",
-          "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
-          "limit": 1,
-          "questions": [
-            { "n": 1, "q": "Floating plastic is broken up by the action of waves and {}.", "a": ["sunlight"], "ev": "Sunlight and waves break floating plastic into ever smaller fragments", "why": "Câu hỏi đổi sang bị động và đảo thứ tự hai danh từ. Còn lại “sunlight”." },
-            { "n": 2, "q": "Some particles sink after living {} grow on them.", "a": ["organisms"], "ev": "Others become covered with living organisms, which make them heavier and cause them to sink", "why": "Sau tính từ “living” cần danh từ. Động từ “grow” không có s nên danh từ phải ở số nhiều." },
-            { "n": 3, "q": "The very smallest fragments are missed because they slip through the {}.", "a": ["nets"], "ev": "they pass straight through the nets used to collect them", "why": "“Slip through” = “pass straight through”. Chép đúng số nhiều: “nets”." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "summary", "group": "Điền từ", "vi": "Tóm tắt, ghi chú, bảng, sơ đồ quy trình", "en": "Summary, note, table, flow-chart completion",
-      "eli5": "Bạn xem một bộ phim dài rồi kể lại cho bà trong năm câu. Đề đã kể sẵn, chỉ bỏ trống vài chữ. Tìm đúng cảnh phim đó là điền được.",
-      "skill": "Hiểu ý chính và chi tiết của một phần bài, trong hình thức tóm tắt, bảng hoặc các bước.",
-      "order": "Thường lấy từ một phần của bài chứ không phải cả bài. Trong phần đó, đáp án có thể không theo thứ tự.",
-      "steps": [
-        "Đọc **tiêu đề** và khung của tóm tắt, bảng hoặc sơ đồ để biết nó nói về phần nào của bài.",
-        "Với bảng: đọc tên **hàng và cột**, chúng cho biết cần tìm gì. Với sơ đồ quy trình: bám các từ chỉ trình tự *first, then, until*.",
-        "Đoán từ loại cho từng chỗ trống.",
-        "Dò, chép nguyên dạng, đếm số từ.",
-        "Nếu đề cho sẵn **danh sách từ** để chọn: chọn theo nghĩa, vì từ trong danh sách thường là từ đồng nghĩa chứ không có sẵn trong bài."
-      ],
-      "traps": [
-        ["Dò cả bài", "Xác định phần liên quan trước. Tiết kiệm được vài phút."],
-        ["Quên đơn vị hoặc chép thừa đơn vị", "Bảng đã in *per cent* thì chỉ điền con số."],
-        ["Điền xong không đọc lại", "Đọc trọn câu tóm tắt: sai ngữ pháp là dấu hiệu chọn nhầm từ."]
-      ],
-      "example": {
-        "text": "First the clay is washed. It is then left in the sun for two days before being shaped by hand.",
-        "q": "Clay is washed → dried in the ______ for two days → shaped by hand (ONE WORD ONLY)",
-        "think": ["Đây là bước giữa “washed” và “shaped”.", "“Dried” = “left in the sun”.", "Sau “the” cần danh từ: “sun”."],
-        "a": "sun"
-      },
-      "drill": {
-        "title": "Small Pieces, Big Weight",
-        "src": { "cite": "Eriksen M et al. (2014). Plastic Pollution in the World's Oceans. PLOS ONE 9(12): e111913.", "url": "https://doi.org/10.1371/journal.pone.0111913", "lic": "CC0" },
-        "paras": [
-          { "t": "The plastic floating in the sea can be divided by size. Pieces smaller than about five millimetres are known as microplastics. They make up some 92 per cent of all the pieces, but only 13 per cent or so of the total weight. Items larger than 20 centimetres are the opposite: there are very few of them, yet they account for about three quarters of the weight. Among these larger items, lost fishing buoys were by far the heaviest group, while the objects that observers saw most often were made of polystyrene foam." }
-        ],
-        "groups": [ {
-          "type": "summary",
-          "instruction": "Complete the table below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
-          "limit": 1,
-          "layout": {
-            "kind": "table",
-            "title": "Plastic at the surface of the sea",
-            "head": ["", "Microplastics", "Items over 20 cm"],
-            "rows": [
-              ["Share of all pieces", "about {1} per cent", "very small"],
-              ["Share of total weight", "about 13 per cent", "about three {2}"],
-              ["Examples", "tiny fragments", "heaviest: lost fishing {3}; most often seen: polystyrene {4}"]
-            ]
-          },
-          "questions": [
-            { "n": 1, "a": ["92", "ninety-two"], "ev": "They make up some 92 per cent of all the pieces", "why": "Hàng “share of all pieces”, cột “microplastics”. “Per cent” đã in sẵn nên chỉ điền số." },
-            { "n": 2, "a": ["quarters"], "ev": "they account for about three quarters of the weight", "why": "“Share” = “account for”. Sau “three” cần danh từ số nhiều." },
-            { "n": 3, "a": ["buoys"], "ev": "lost fishing buoys were by far the heaviest group", "why": "“Buoys” là phao. Từ lạ cũng không sao: chép đúng chính tả là được." },
-            { "n": 4, "a": ["foam"], "ev": "the objects that observers saw most often were made of polystyrene foam", "why": "“Most often seen” = “saw most often”." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "diagram", "group": "Điền từ", "vi": "Điền nhãn vào hình", "en": "Diagram label completion",
-      "eli5": "Đề đưa bức tranh cái xe đạp và chỉ vào cái yên: “Đây là gì?”. Bài đọc đã tả cả chiếc xe. Bạn dò xem đoạn nào tả phần nằm ở chỗ mũi tên chỉ.",
-      "skill": "Chuyển lời mô tả thành hình: vị trí, hình dạng, bộ phận, quy trình.",
-      "order": "Đáp án thường nằm gọn trong một phần của bài, có thể không theo thứ tự.",
-      "steps": [
-        "Nhìn hình trước: vật gì, các nhãn có sẵn, mũi tên chỉ vào **đâu**.",
-        "Tìm đoạn tả vật đó: nhiều từ chỉ vị trí *above, beneath, at the end of, attached to*.",
-        "Vừa đọc vừa đặt ngón tay lên hình, đi từng bộ phận.",
-        "Chép nguyên dạng, đếm số từ."
-      ],
-      "traps": [
-        ["Sợ từ kỹ thuật", "Không cần hiểu hết. Chỉ cần biết nó nằm ở đâu và chép đúng chính tả."],
-        ["Lẫn hai bộ phận cạnh nhau", "Đọc kỹ giới từ: *inside* khác *beside*."],
-        ["Bỏ qua chữ in sẵn trên nhãn", "Chữ quanh chỗ trống cho biết từ loại và số ít, số nhiều."]
-      ],
-      "example": {
-        "text": "A metal lid sits on top of the pot, and a short pipe near the base lets the water out.",
-        "q": "Hình cái nồi, mũi tên chỉ vào phần trên cùng: “metal ______” (ONE WORD ONLY)",
-        "think": ["Mũi tên ở trên cùng, nên tìm “on top of”.", "Thứ nằm trên cùng là “a metal lid”.", "“Metal” đã có sẵn."],
-        "a": "lid"
-      },
-      "drill": {
-        "title": "How a Malaise Trap Works",
-        "src": { "cite": "Hallmann CA et al. (2017). More than 75 percent decline over 27 years in total flying insect biomass in protected areas. PLOS ONE 12(10): e0185809.", "url": "https://doi.org/10.1371/journal.pone.0185809", "lic": "CC BY 4.0" },
-        "paras": [
-          { "t": "A Malaise trap looks like a small tent with open sides. It has no bait and no moving parts. Flying insects do not notice the dark net wall that hangs down the middle, and collide with it. Many insects that meet an obstacle climb upwards, towards the light, and they are guided by the pale roof, which slopes up towards one end. At the highest point there is a small opening that leads into a collecting bottle. The bottle holds alcohol, which kills the insects and preserves them until the trap is emptied, in this study about every 11 days." }
-        ],
-        "groups": [ {
-          "type": "diagram",
-          "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
-          "limit": 1,
-          "img": "data/img/malaise.svg",
-          "alt": "Sơ đồ bẫy Malaise trông như cái lều: số 1 chỉ vào tấm lưới tối màu treo ở giữa, số 2 chỉ vào phần sáng màu dốc lên phía trên, số 3 chỉ vào vật đựng gắn ở điểm cao nhất, số 4 chỉ vào chất lỏng bên trong.",
-          "questions": [
-            { "n": 1, "q": "dark net {} in the centre", "a": ["wall"], "ev": "the dark net wall that hangs down the middle", "why": "“In the centre” = “down the middle”." },
-            { "n": 2, "q": "pale, sloping {}", "a": ["roof"], "ev": "the pale roof, which slopes up towards one end", "why": "“Sloping” = “slopes up”. Bài đổi động từ thành tính từ." },
-            { "n": 3, "q": "collecting {}", "a": ["bottle"], "ev": "At the highest point there is a small opening that leads into a collecting bottle", "why": "Mũi tên chỉ vào điểm cao nhất → tìm “at the highest point”." },
-            { "n": 4, "q": "{}, which preserves the insects", "a": ["alcohol"], "ev": "The bottle holds alcohol, which kills the insects and preserves them", "why": "Chất nằm trong chai và có tác dụng bảo quản." }
-          ]
-        } ]
-      }
-    },
-    {
-      "id": "short", "group": "Điền từ", "vi": "Trả lời ngắn", "en": "Short-answer questions",
-      "eli5": "Cô hỏi “Con mèo màu gì?”. Trả lời “vàng” là đủ, không cần kể cả câu chuyện về con mèo.",
-      "skill": "Tìm đúng một mẩu thông tin và trả lời gọn.",
-      "order": "Câu hỏi theo đúng thứ tự trong bài.",
-      "steps": [
-        "Nhìn **từ để hỏi**: *who* → người, *where* → nơi, *how many* → số, *what kind of* → loại.",
-        "Gạch từ khoá còn lại và dò trong bài.",
-        "Chép đúng phần trả lời, bỏ mạo từ và từ thừa nếu sắp quá số từ.",
-        "Không viết câu hoàn chỉnh. Không cần đúng ngữ pháp thành câu."
-      ],
-      "traps": [
-        ["Trả lời đúng ý nhưng quá số từ", "Cắt bớt *a, the* và tính từ không cần thiết."],
-        ["Tự dịch sang từ khác", "Phải dùng từ có trong bài, không dùng từ đồng nghĩa của bạn."],
-        ["Không để ý loại câu hỏi", "Hỏi *which animal* mà trả lời một con số là chắc chắn sai."]
-      ],
-      "example": {
-        "text": "The museum's oldest clock was made by a blacksmith and still needs winding twice a day.",
-        "q": "What was the job of the person who made the clock? (ONE WORD ONLY)",
-        "think": ["Hỏi nghề nghiệp nên tìm danh từ chỉ nghề.", "“Was made by a blacksmith”.", "Bỏ “a”, còn một từ."],
-        "a": "blacksmith"
-      },
-      "drill": {
-        "title": "What Else Was in the Pit?",
-        "src": { "cite": "Pinhasi R et al. (2010). First Direct Evidence of Chalcolithic Footwear from the Near Eastern Highlands. PLOS ONE 5(6): e10984.", "url": "https://doi.org/10.1371/journal.pone.0010984", "lic": "CC BY" },
-        "paras": [
-          { "t": "The Armenian shoe did not lie alone. It had been placed upside down at the bottom of a pit about 45 centimetres deep, which had been lined with plaster. A broken pot, turned over, covered the top. Near the shoe lay the shoulder blade of a red deer with dried meat still on it, two horns from a wild goat, a single bone from a fish, and some reeds. Plants, rope and cloth have also survived in other parts of the cave, thanks to its dry conditions." }
-        ],
-        "groups": [ {
-          "type": "short",
-          "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
-          "limit": 2,
-          "questions": [
-            { "n": 1, "q": "What material had been used to line the pit?", "a": ["plaster"], "ev": "a pit about 45 centimetres deep, which had been lined with plaster", "why": "Hỏi “what material” → danh từ chỉ chất liệu." },
-            { "n": 2, "q": "What object was used to close the pit?", "a": ["broken pot", "pot"], "ev": "A broken pot, turned over, covered the top", "why": "“Close” = “covered the top”. “A broken pot” là ba từ nên phải bỏ “a”." },
-            { "n": 3, "q": "Which animal did the horns come from?", "a": ["wild goat", "goat"], "ev": "two horns from a wild goat", "why": "Ba con vật đứng cạnh nhau trong một câu, đọc kỹ xem sừng đi với con nào." },
-            { "n": 4, "q": "What kind of conditions have kept rope and cloth from decaying?", "a": ["dry", "dry conditions"], "ev": "thanks to its dry conditions", "why": "“Kept … from decaying” = “survived … thanks to”. “What kind of” → tính từ “dry”." }
-          ]
-        } ]
-      }
+      [
+       "Chia giờ gợi ý",
+       "17 phút cho bài 1, 20 phút cho bài 2, 23 phút cho bài 3"
+      ]
+     ]
     }
+   },
+   {
+    "h": "Ba cách đọc và lúc nào dùng",
+    "p": "Bạn không đủ giờ đọc kỹ cả ba bài. Mỗi giai đoạn dùng một cách đọc khác nhau.",
+    "table": {
+     "head": [
+      "Cách đọc",
+      "Dùng khi nào",
+      "Làm gì"
+     ],
+     "rows": [
+      [
+       "Đọc lướt",
+       "2 phút đầu, trước khi xem câu hỏi",
+       "Đọc tiêu đề, câu đầu và câu cuối mỗi đoạn để biết đoạn nào nói về chuyện gì"
+      ],
+      [
+       "Đọc dò",
+       "Khi đã có câu hỏi",
+       "Chỉ tìm từ khoá: tên riêng, con số, năm, thuật ngữ"
+      ],
+      [
+       "Đọc kỹ",
+       "Khi đã tìm ra chỗ chứa đáp án",
+       "Đọc 1–3 câu quanh từ khoá, hiểu từng chữ"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Câu hỏi luôn được viết lại bằng từ khác",
+    "p": "Câu hỏi hiếm khi lặp lại nguyên văn bài đọc. Bạn cần nhận ra hai câu khác chữ nhưng cùng ý. Có bốn kiểu viết lại thường gặp:",
+    "table": {
+     "head": [
+      "Kiểu viết lại",
+      "Trong bài đọc",
+      "Trong câu hỏi"
+     ],
+     "rows": [
+      [
+       "Từ đồng nghĩa",
+       "*the principal factor*",
+       "*the main factor*"
+      ],
+      [
+       "Đổi từ loại",
+       "*the plan **succeeded***",
+       "*the **success** of the plan*"
+      ],
+      [
+       "Chủ động sang bị động",
+       "*the team measured the wind*",
+       "*the wind was measured*"
+      ],
+      [
+       "Phủ định từ trái nghĩa",
+       "*easy*",
+       "*not difficult*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Quy tắc đếm từ",
+    "p": "Áp dụng cho các dạng điền từ và trả lời ngắn. Viết quá số từ cho phép thì mất điểm, dù đúng ý.",
+    "table": {
+     "head": [
+      "Đề ghi",
+      "Được viết"
+     ],
+     "rows": [
+      [
+       "ONE WORD ONLY",
+       "Đúng một từ"
+      ],
+      [
+       "NO MORE THAN TWO WORDS",
+       "Một hoặc hai từ"
+      ],
+      [
+       "ONE WORD AND/OR A NUMBER",
+       "Một từ, một số, hoặc một từ kèm một số"
+      ]
+     ]
+    },
+    "list": [
+     "Từ có gạch nối như *well-known* tính là một từ.",
+     "Số viết bằng chữ số hay chữ cái đều được.",
+     "Chép đúng chính tả và đúng số ít, số nhiều như trong bài."
+    ]
+   },
+   {
+    "h": "Quy trình làm một bài đọc",
+    "steps": [
+     "Đọc lướt cả bài trong khoảng 2 phút.",
+     "Xem có những dạng câu hỏi nào. Nếu có dạng chọn tiêu đề, làm trước, vì nó giúp bạn nắm bố cục.",
+     "Làm các dạng có đáp án theo thứ tự trong bài: đúng sai, hoàn thành câu, trả lời ngắn, trắc nghiệm.",
+     "Để dạng tìm thông tin ở đoạn nào làm sau cùng, vì lúc đó bạn đã quen nội dung.",
+     "Câu nào quá 90 giây chưa ra thì đoán, đánh dấu rồi đi tiếp."
+    ]
+   }
   ]
+ },
+ "lessons": [
+  {
+   "id": "tfng",
+   "group": "Đúng, sai hay không có",
+   "vi": "Đúng / Sai / Không có thông tin",
+   "en": "True / False / Not Given",
+   "what": "Đề đưa ra một câu nhận định về sự việc hoặc số liệu. Bạn so câu đó với bài đọc rồi cho biết bài xác nhận, nói ngược lại, hay không nói tới.",
+   "cases": {
+    "head": [
+     "Bài đọc",
+     "Đáp án"
+    ],
+    "rows": [
+     [
+      "nói cùng ý với nhận định",
+      "TRUE"
+     ],
+     [
+      "nói điều trái với nhận định",
+      "FALSE"
+     ],
+     [
+      "không nói tới điều mà nhận định nêu",
+      "NOT GIVEN"
+     ]
+    ]
+   },
+   "rule": "TRUE và FALSE đều cần một câu trong bài làm bằng chứng. Không chỉ ra được câu nào thì chọn NOT GIVEN.",
+   "order": "Các câu hỏi đi theo thứ tự thông tin trong bài.",
+   "example": {
+    "text": "The library opens at nine on weekdays. At weekends it opens an hour later.",
+    "q": "The library opens at the same time every day.",
+    "a": "FALSE"
+   },
+   "steps": [
+    [
+     "Tìm chi tiết quyết định đúng sai: con số, thời gian, so sánh, *all, only, always*.",
+     "Chi tiết quyết định là *the same time every day*."
+    ],
+    [
+     "Tìm câu trong bài nói về chi tiết đó.",
+     "*At weekends it opens an hour later.*"
+    ],
+    [
+     "So sánh hai ý.",
+     "Cuối tuần mở muộn hơn một giờ, vậy giờ mở cửa không giống nhau."
+    ],
+    [
+     "Chọn đáp án theo bảng trên.",
+     "Bài nói điều trái với nhận định, nên chọn FALSE."
+    ]
+   ],
+   "errors": [
+    [
+     "Chọn FALSE vì tìm không thấy thông tin.",
+     "Không có thông tin là NOT GIVEN. Với nhận định *The library is busy at weekends*, bài không nói đông hay vắng, nên là NOT GIVEN."
+    ],
+    [
+     "Trả lời theo hiểu biết của mình.",
+     "Chỉ xét bài đọc. Điều đúng ngoài đời mà bài không nói vẫn là NOT GIVEN."
+    ],
+    [
+     "Bỏ qua từ chỉ mức độ.",
+     "Bài viết *some visitors*, nhận định viết *all visitors*: hai ý khác nhau, không thể là TRUE."
+    ]
+   ],
+   "drill": {
+    "title": "The Shoe in the Cave",
+    "src": {
+     "cite": "Pinhasi R et al. (2010). First Direct Evidence of Chalcolithic Footwear from the Near Eastern Highlands. PLOS ONE 5(6): e10984.",
+     "url": "https://doi.org/10.1371/journal.pone.0010984",
+     "lic": "CC BY"
+    },
+    "paras": [
+     {
+      "t": "In 2008 archaeologists working in Areni-1, a cave in Armenia, uncovered a complete leather shoe at the bottom of a shallow pit. Radiocarbon dating showed that it was made roughly 5,500 years ago. The shoe had been cut from a single piece of hide, probably cowhide, which was wrapped around the foot and tied with leather laces passed through rows of small holes. It had no separate sole. Wear was greatest at the heel and under the big toe, the points that take most pressure in normal walking."
+     },
+     {
+      "t": "At 24.5 centimetres, the shoe matches a modern European size 37. It would fit an average woman in present-day Turkey, but the researchers refused to conclude that its owner was female, because too little is known about the size of people's feet in that period. It had also been stuffed with loose grass, either to keep it in shape or to prepare it for storage."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "questions": [
+       {
+        "n": 1,
+        "q": "The shoe was put together from several pieces of leather.",
+        "a": "FALSE",
+        "ev": "The shoe had been cut from a single piece of hide",
+        "why": "“Several pieces” ngược với “a single piece”. Bài nói rõ điều trái lại nên là FALSE."
+       },
+       {
+        "n": 2,
+        "q": "There are signs that somebody had walked in the shoe.",
+        "a": "TRUE",
+        "ev": "Wear was greatest at the heel and under the big toe, the points that take most pressure in normal walking",
+        "why": "“Wear” ở đây là vết mòn. Mòn đúng chỗ chịu lực khi đi bộ = dấu hiệu đã có người mang."
+       },
+       {
+        "n": 3,
+        "q": "The researchers decided that the shoe had belonged to a woman.",
+        "a": "FALSE",
+        "ev": "the researchers refused to conclude that its owner was female",
+        "why": "“Refused to conclude” = không chịu kết luận. Câu hỏi nói họ đã kết luận, tức là ngược."
+       },
+       {
+        "n": 4,
+        "q": "The grass inside the shoe was gathered near the cave.",
+        "a": "NOT GIVEN",
+        "ev": "It had also been stuffed with loose grass",
+        "why": "Bài có nói tới cỏ và mục đích dùng cỏ, nhưng không nói cỏ lấy ở đâu."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ynng",
+   "group": "Đúng, sai hay không có",
+   "vi": "Tác giả nghĩ gì: Có / Không / Không nói",
+   "en": "Yes / No / Not Given",
+   "what": "Đề đưa ra một ý kiến. Bạn cho biết ý kiến đó có giống quan điểm của tác giả hay không. Dạng này hay gặp ở bài đọc số 3, loại bài có tranh luận.",
+   "cases": {
+    "head": [
+     "Tác giả",
+     "Đáp án"
+    ],
+    "rows": [
+     [
+      "có cùng quan điểm với câu hỏi",
+      "YES"
+     ],
+     [
+      "có quan điểm trái ngược",
+      "NO"
+     ],
+     [
+      "không bày tỏ quan điểm về điều đó",
+      "NOT GIVEN"
+     ]
+    ]
+   },
+   "rule": "Khác với True / False, dạng này hỏi tác giả nghĩ gì, không hỏi sự việc có thật hay không. Vì vậy phải xác định ai là người nêu ý kiến trong bài.",
+   "order": "Các câu hỏi đi theo thứ tự thông tin trong bài.",
+   "example": {
+    "text": "Many people say that homework is useless for young children. I am not convinced: ten quiet minutes with a book do no harm and may do some good.",
+    "q": "Homework has no value for young children.",
+    "a": "NO"
+   },
+   "steps": [
+    [
+     "Xác định ý kiến trong câu hỏi.",
+     "Bài tập về nhà không có ích cho trẻ nhỏ."
+    ],
+    [
+     "Tìm chỗ bài nói về ý đó và xem ai đang nói.",
+     "*Useless* là lời của *many people*, chưa phải của tác giả."
+    ],
+    [
+     "Tìm câu thể hiện thái độ của tác giả: *I believe, in my view, surely, it is a mistake to*.",
+     "*I am not convinced*: tác giả không đồng ý với số đông."
+    ],
+    [
+     "So quan điểm của tác giả với câu hỏi.",
+     "Tác giả nghĩ bài tập có thể có ích, trái với câu hỏi, nên chọn NO."
+    ]
+   ],
+   "errors": [
+    [
+     "Lấy ý kiến của người khác làm ý kiến tác giả.",
+     "Sau *some people argue that*, đọc tiếp tới *but, however, yet*. Ý của tác giả thường nằm sau các từ này."
+    ],
+    [
+     "Chọn YES vì ý kiến nghe hợp lý.",
+     "Phải có câu cho thấy tác giả nghĩ như vậy. Không có thì chọn NOT GIVEN."
+    ],
+    [
+     "Ghi TRUE thay cho YES.",
+     "Dùng đúng từ đề yêu cầu: YES, NO, NOT GIVEN."
+    ]
+   ],
+   "drill": {
+    "title": "Four Days Without a Phone",
+    "src": {
+     "cite": "Atchley RA, Strayer DL, Atchley P (2012). Creativity in the Wild. PLOS ONE 7(12): e51474.",
+     "url": "https://doi.org/10.1371/journal.pone.0051474",
+     "lic": "CC BY"
+    },
+    "paras": [
+     {
+      "t": "Fifty-six people on wilderness trips took part in a study in which they had to find the word that links three others. Those tested on the fourth day of a hike, after living without electronic devices, scored about 50 per cent higher than those tested before setting out. It is an attractive result, and it is tempting to announce that nature makes us creative. In my view, that claim goes too far."
+     },
+     {
+      "t": "The hikers had not only gained forests and mountains; they had also lost their telephones, and the study cannot tell us which of these changes mattered. The researchers themselves recognise this, and their suggestion that future experiments should test the two factors separately is a sensible one. Until that is done, the honest conclusion is a modest one: several days in a natural place, away from screens, seem to help people solve problems of this kind. That alone is worth knowing."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "questions": [
+       {
+        "n": 1,
+        "q": "It is an exaggeration to say that this study proves nature makes people creative.",
+        "a": "YES",
+        "ev": "In my view, that claim goes too far",
+        "why": "“Goes too far” = nói quá = “an exaggeration”. Có “in my view” nên đây chắc chắn là ý tác giả."
+       },
+       {
+        "n": 2,
+        "q": "Giving up telephones was clearly the more important of the two changes.",
+        "a": "NO",
+        "ev": "the study cannot tell us which of these changes mattered",
+        "why": "Tác giả nói không thể biết thay đổi nào quan trọng, nên không thể “clearly” được."
+       },
+       {
+        "n": 3,
+        "q": "The researchers have proposed a reasonable way to continue the work.",
+        "a": "YES",
+        "ev": "their suggestion that future experiments should test the two factors separately is a sensible one",
+        "why": "“Sensible” = “reasonable”, “suggestion that future experiments should…” = “proposed a way to continue”."
+       },
+       {
+        "n": 4,
+        "q": "Schools should take their students on trips of this kind.",
+        "a": "NOT GIVEN",
+        "ev": "That alone is worth knowing",
+        "why": "Bài không nhắc tới trường học. Câu này nghe hợp lý nhưng là suy diễn của người đọc."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "mcq",
+   "group": "Chọn và nối",
+   "vi": "Trắc nghiệm",
+   "en": "Multiple choice",
+   "what": "Đề có một câu hỏi và bốn lựa chọn. Bạn chọn một đáp án đúng. Câu hỏi có thể về chi tiết, ý chính, hoặc mục đích của tác giả.",
+   "cases": {
+    "head": [
+     "Lựa chọn sai thường",
+     "Cách nhận ra"
+    ],
+    "rows": [
+     [
+      "nói trái với bài",
+      "Có câu trong bài phủ nhận nó"
+     ],
+     [
+      "không được bài nhắc tới",
+      "Không tìm được câu nào làm bằng chứng"
+     ],
+     [
+      "đúng với bài nhưng trả lời câu hỏi khác",
+      "Đọc lại câu hỏi: nó hỏi lý do, kết quả hay mục đích?"
+     ]
+    ]
+   },
+   "rule": "Tìm câu trả lời trong bài trước, xem các lựa chọn sau. Làm ngược lại, bạn dễ bị các lựa chọn sai dẫn hướng.",
+   "order": "Các câu hỏi đi theo thứ tự trong bài. Bốn lựa chọn A–D thì không.",
+   "example": {
+    "text": "The café closed in May, not because customers stayed away, but because the owner wanted to travel.",
+    "q": "Why did the café close?\nA  It had too few customers.\nB  The owner had other plans.\nC  It could not pay its staff.",
+    "a": "B"
+   },
+   "steps": [
+    [
+     "Đọc câu hỏi, chưa đọc lựa chọn. Xác định đề hỏi gì.",
+     "Đề hỏi lý do quán đóng cửa."
+    ],
+    [
+     "Tìm đoạn liên quan và tự trả lời bằng lời của mình.",
+     "Vì chủ quán muốn đi du lịch."
+    ],
+    [
+     "Chọn phương án gần nhất với câu trả lời đó.",
+     "*Other plans* ứng với *wanted to travel*, nên chọn B."
+    ],
+    [
+     "Kiểm tra vì sao các phương án còn lại sai.",
+     "A trái với bài (*not because customers stayed away*). C không được nhắc tới."
+    ]
+   ],
+   "errors": [
+    [
+     "Chọn phương án có từ giống hệt bài đọc.",
+     "A có chữ *customers* như trong bài nhưng sai nghĩa. Phương án đúng thường dùng từ khác."
+    ],
+    [
+     "Chọn phương án đúng một nửa.",
+     "Cả câu phải đúng. Chú ý các từ *only, never, all* ở cuối câu."
+    ],
+    [
+     "Đọc lựa chọn trước rồi đi tìm từng cái trong bài.",
+     "Cách này tốn thời gian hơn và dễ nhầm. Tìm câu trả lời trước."
+    ]
+   ],
+   "drill": {
+    "title": "The Missing Insects",
+    "src": {
+     "cite": "Hallmann CA et al. (2017). More than 75 percent decline over 27 years in total flying insect biomass in protected areas. PLOS ONE 12(10): e0185809.",
+     "url": "https://doi.org/10.1371/journal.pone.0185809",
+     "lic": "CC BY 4.0"
+    },
+    "paras": [
+     {
+      "t": "Between 1989 and 2016, members of an insect society in Krefeld, Germany, trapped flying insects at 63 protected sites. When the catches were weighed, the result was alarming: over 27 years the total weight of insects had fallen by more than three quarters. The obvious explanations did not fit. Average temperatures had risen by about half a degree, but warmer weather would be expected to increase the number of insects, not reduce it. Changes in the plants growing at the sites, and in the use of the land around them, could not account for the loss either."
+     },
+     {
+      "t": "The researchers suspect intensive farming. Almost all the reserves are surrounded by fields, where pesticides and fertilisers may be used, and insects that wander out of a reserve may not survive. The team is careful, however, to describe this as a plausible cause rather than a proven one, since farming methods were not measured directly."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instruction": "Choose the correct letter, A, B, C or D.",
+      "questions": [
+       {
+        "n": 1,
+        "q": "What does the writer say about the rise in temperature?",
+        "opts": [
+         {
+          "k": "A",
+          "t": "It was the main reason for the loss of insects."
+         },
+         {
+          "k": "B",
+          "t": "It should have had the opposite effect."
+         },
+         {
+          "k": "C",
+          "t": "It was too small to be measured properly."
+         },
+         {
+          "k": "D",
+          "t": "It damaged the plants growing at the sites."
+         }
+        ],
+        "a": "B",
+        "ev": "warmer weather would be expected to increase the number of insects, not reduce it",
+        "why": "Ấm lên đáng lẽ làm côn trùng nhiều hơn, nhưng thực tế lại giảm → tác động ngược. D ghép hai chi tiết có thật thành một ý không có trong bài."
+       },
+       {
+        "n": 2,
+        "q": "Why might the reserves fail to protect insects?",
+        "opts": [
+         {
+          "k": "A",
+          "t": "They contain too few kinds of plant."
+         },
+         {
+          "k": "B",
+          "t": "Too many insects are caught in traps."
+         },
+         {
+          "k": "C",
+          "t": "They receive too many visitors."
+         },
+         {
+          "k": "D",
+          "t": "They have farmland on all sides."
+         }
+        ],
+        "a": "D",
+        "ev": "Almost all the reserves are surrounded by fields",
+        "why": "“Surrounded by fields” = “have farmland on all sides”. C không hề được nhắc."
+       },
+       {
+        "n": 3,
+        "q": "How do the researchers regard intensive farming?",
+        "opts": [
+         {
+          "k": "A",
+          "t": "as a likely cause that has not been confirmed"
+         },
+         {
+          "k": "B",
+          "t": "as a cause that their figures have proved"
+         },
+         {
+          "k": "C",
+          "t": "as less important than the weather"
+         },
+         {
+          "k": "D",
+          "t": "as something they studied in great detail"
+         }
+        ],
+        "a": "A",
+        "ev": "describe this as a plausible cause rather than a proven one",
+        "why": "“Plausible … rather than proven” = “likely … not confirmed”. B nói ngược; D sai vì “not measured directly”."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "info",
+   "group": "Chọn và nối",
+   "vi": "Tìm thông tin nằm ở đoạn nào",
+   "en": "Matching information",
+   "what": "Bài đọc có các đoạn đánh chữ A, B, C. Đề mô tả một mẩu thông tin, bạn cho biết nó nằm ở đoạn nào.",
+   "cases": {
+    "head": [
+     "Đề yêu cầu tìm",
+     "Dấu hiệu trong bài"
+    ],
+    "rows": [
+     [
+      "*a reason*: lý do",
+      "*because, since, so, as a result*"
+     ],
+     [
+      "*a comparison*: so sánh",
+      "*than, while, compared with, only … of*"
+     ],
+     [
+      "*an example*: ví dụ",
+      "*such as, for instance*, tên riêng cụ thể"
+     ],
+     [
+      "*a description, an account*: mô tả",
+      "nhiều chi tiết về cách làm hoặc các bước"
+     ]
+    ]
+   },
+   "rule": "Đề luôn nói rõ loại thông tin cần tìm. Tìm đúng loại đó, không chỉ tìm đúng chủ đề.",
+   "order": "Không theo thứ tự. Có đoạn không dùng tới. Một đoạn được dùng nhiều lần nếu đề ghi *You may use any letter more than once*.",
+   "example": {
+    "text": "A  Tea came to the town in 1890, when a merchant opened a small shop by the river.\nB  Coffee arrived much later. Prices were high at first, because every bag had to be brought in by boat.",
+    "q": "Which paragraph contains a reason for the cost of a product?",
+    "a": "B"
+   },
+   "steps": [
+    [
+     "Tách yêu cầu thành hai phần: loại thông tin và chủ đề.",
+     "Loại thông tin: lý do. Chủ đề: giá của một món hàng."
+    ],
+    [
+     "Nghĩ trước bài có thể diễn đạt thế nào.",
+     "Lý do: *because*. Giá: *price, expensive, cost*."
+    ],
+    [
+     "Dò từng đoạn, tìm câu có cả hai phần.",
+     "Đoạn B: *Prices were high … because every bag had to be brought in by boat*."
+    ],
+    [
+     "Kiểm tra câu đó có đúng loại thông tin không.",
+     "Có *because* và có lý do cụ thể, nên chọn B."
+    ]
+   ],
+   "errors": [
+    [
+     "Chọn đoạn chỉ vì cùng chủ đề.",
+     "Đoạn kể rằng giá cao mà không nói vì sao thì không trả lời được yêu cầu *a reason*."
+    ],
+    [
+     "Nhầm với dạng chọn tiêu đề.",
+     "Tiêu đề phải bao quát cả đoạn. Ở đây chỉ cần một câu trong đoạn chứa thông tin."
+    ],
+    [
+     "Làm dạng này đầu tiên.",
+     "Nên làm sau cùng. Khi đã trả lời các câu khác, bạn nhớ thông tin nào nằm ở đâu."
+    ]
+   ],
+   "drill": {
+    "title": "Counting the Plastic",
+    "src": {
+     "cite": "Eriksen M et al. (2014). Plastic Pollution in the World's Oceans. PLOS ONE 9(12): e111913.",
+     "url": "https://doi.org/10.1371/journal.pone.0111913",
+     "lic": "CC0"
+    },
+    "paras": [
+     {
+      "k": "A",
+      "t": "Plastic floats, lasts for a long time and travels with the currents, so it turns up in every ocean. For years, though, nobody could say how much of it there was, because so few measurements had been made, especially in the Southern Hemisphere."
+     },
+     {
+      "k": "B",
+      "t": "To fill the gap, a team led by Marcus Eriksen combined the results of 24 voyages made between 2007 and 2013. Fine nets were pulled along the surface for 15 to 60 minutes, and the pieces they caught were sorted and weighed. Larger objects were counted by observers who watched the water from one side of the ship."
+     },
+     {
+      "k": "C",
+      "t": "The total came to at least 5.25 trillion pieces, weighing almost 269,000 tons. Huge as this sounds, it is only about 0.1 per cent of the plastic produced in the world in a single year."
+     },
+     {
+      "k": "D",
+      "t": "Even so, the true amount is certainly larger. The estimate covers only what was floating at the surface, and leaves out plastic that is lying on beaches, resting on the seabed or inside the bodies of animals."
+     }
+    ],
+    "groups": [
+     {
+      "type": "info",
+      "instruction": "The passage has four paragraphs, A–D. Which paragraph contains the following information?",
+      "questions": [
+       {
+        "n": 1,
+        "q": "a comparison between two quantities of plastic",
+        "a": "C",
+        "ev": "it is only about 0.1 per cent of the plastic produced in the world in a single year",
+        "why": "So lượng nhựa trôi trên biển với lượng nhựa làm ra trong một năm. “Only about … per cent of” là dấu hiệu so sánh."
+       },
+       {
+        "n": 2,
+        "q": "a list of places where plastic was not counted",
+        "a": "D",
+        "ev": "leaves out plastic that is lying on beaches, resting on the seabed or inside the bodies of animals",
+        "why": "“Not counted” = “leaves out”, theo sau là ba nơi."
+       },
+       {
+        "n": 3,
+        "q": "an account of how objects of different sizes were recorded",
+        "a": "B",
+        "ev": "Larger objects were counted by observers who watched the water from one side of the ship",
+        "why": "Mảnh nhỏ thì vớt bằng lưới rồi cân, vật lớn thì đếm bằng mắt."
+       },
+       {
+        "n": 4,
+        "q": "a reason why reliable figures were once unavailable",
+        "a": "A",
+        "ev": "nobody could say how much of it there was, because so few measurements had been made",
+        "why": "“A reason why” → tìm “because”. “Once unavailable” = “for years … nobody could say”."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "headings",
+   "group": "Chọn và nối",
+   "vi": "Chọn tiêu đề cho đoạn",
+   "en": "Matching headings",
+   "what": "Đề cho một danh sách tiêu đề. Bạn chọn tiêu đề nêu đúng ý chính của từng đoạn. Danh sách luôn có vài tiêu đề thừa.",
+   "cases": {
+    "head": [
+     "Tiêu đề",
+     "Kết luận"
+    ],
+    "rows": [
+     [
+      "bao quát được phần lớn các câu trong đoạn",
+      "Đúng"
+     ],
+     [
+      "chỉ nói về một câu hoặc một ví dụ trong đoạn",
+      "Sai, dù chi tiết đó có thật"
+     ],
+     [
+      "có từ giống trong đoạn nhưng nói ý khác",
+      "Sai"
+     ]
+    ]
+   },
+   "rule": "Tiêu đề đúng phải trả lời được câu hỏi: cả đoạn này được viết ra để nói điều gì?",
+   "order": "Bạn xét lần lượt từng đoạn. Danh sách tiêu đề thì không theo thứ tự nào.",
+   "example": {
+    "text": "Bicycles are cheap to buy and cost almost nothing to run. They need little space, make no noise and keep their owners fit. One shop in Hanoi even sells them in twelve colours.",
+    "q": "i  A colourful shop\nii  The benefits of cycling\niii  How to stay fit",
+    "a": "ii"
+   },
+   "steps": [
+    [
+     "Đọc câu đầu, câu cuối và lướt phần giữa.",
+     "Rẻ, ít tốn chỗ, không ồn, tốt cho sức khoẻ, nhiều màu."
+    ],
+    [
+     "Tóm ý cả đoạn trong vài chữ, chưa nhìn danh sách.",
+     "Xe đạp có nhiều lợi ích."
+    ],
+    [
+     "Chọn tiêu đề gần nhất với phần tóm ý.",
+     "ii: *The benefits of cycling*."
+    ],
+    [
+     "Thử lại: từng câu trong đoạn có phục vụ tiêu đề đó không?",
+     "i chỉ ứng với câu cuối. iii chỉ là một trong nhiều lợi ích. Vậy ii đúng."
+    ]
+   ],
+   "errors": [
+    [
+     "Chọn tiêu đề vì chi tiết của nó có trong đoạn.",
+     "Có trong đoạn chưa đủ. Chi tiết đó phải là ý chính."
+    ],
+    [
+     "Chỉ đọc câu đầu.",
+     "Nếu câu thứ hai bắt đầu bằng *but* hoặc *however*, ý chính thường nằm sau đó."
+    ],
+    [
+     "Mắc kẹt giữa hai tiêu đề.",
+     "Ghi lại cả hai rồi làm đoạn khác. Khi một tiêu đề được dùng ở đoạn sau, bạn loại được nó."
+    ]
+   ],
+   "drill": {
+    "title": "Insects on the Scales",
+    "src": {
+     "cite": "Hallmann CA et al. (2017). More than 75 percent decline over 27 years in total flying insect biomass in protected areas. PLOS ONE 12(10): e0185809.",
+     "url": "https://doi.org/10.1371/journal.pone.0185809",
+     "lic": "CC BY 4.0"
+    },
+    "paras": [
+     {
+      "k": "A",
+      "t": "Many studies of insects follow a single species, often a butterfly or a bee. Such work is useful, but it says little about insects as a whole. One species may disappear while another, less well known, takes its place."
+     },
+     {
+      "k": "B",
+      "t": "Weighing everything that is caught avoids this difficulty. A bird hunting for food does not care about the names of the flies it eats; what matters is how much food there is. Total weight, or biomass, may therefore tell us more about how an ecosystem is working than a list of species can."
+     },
+     {
+      "k": "C",
+      "t": "The method has a price. A jar of mixed insects on a scale cannot show which groups have declined and which have held steady. The traps, moreover, catch mainly insects that fly within about a metre of the ground, so those that travel higher are largely missed."
+     },
+     {
+      "k": "D",
+      "t": "The stakes are high nonetheless. Around 80 per cent of wild plants are thought to depend on insects to pollinate them, and some 60 per cent of birds rely on them for food. When insects vanish, the effects do not stop with insects."
+     }
+    ],
+    "groups": [
+     {
+      "type": "headings",
+      "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
+      "options": [
+       {
+        "k": "i",
+        "t": "What this approach fails to reveal"
+       },
+       {
+        "k": "ii",
+        "t": "The limits of studying one kind at a time"
+       },
+       {
+        "k": "iii",
+        "t": "How to identify a rare butterfly"
+       },
+       {
+        "k": "iv",
+        "t": "Why other living things would be affected"
+       },
+       {
+        "k": "v",
+        "t": "The argument for measuring total weight"
+       },
+       {
+        "k": "vi",
+        "t": "The feeding habits of birds"
+       }
+      ],
+      "questions": [
+       {
+        "n": 1,
+        "q": "Paragraph A",
+        "a": "ii",
+        "ev": "it says little about insects as a whole",
+        "why": "Ý chính: chỉ theo dõi một loài thì chưa đủ. Dễ nhầm với iii, nhưng bướm chỉ là ví dụ."
+       },
+       {
+        "n": 2,
+        "q": "Paragraph B",
+        "a": "v",
+        "ev": "Weighing everything that is caught avoids this difficulty",
+        "why": "Cả đoạn biện hộ cho việc cân tổng khối lượng. Dễ nhầm với vi, nhưng chim chỉ được nhắc để minh hoạ."
+       },
+       {
+        "n": 3,
+        "q": "Paragraph C",
+        "a": "i",
+        "ev": "The method has a price",
+        "why": "“Has a price” = có nhược điểm; sau đó là hai điều phương pháp không cho biết."
+       },
+       {
+        "n": 4,
+        "q": "Paragraph D",
+        "a": "iv",
+        "ev": "When insects vanish, the effects do not stop with insects",
+        "why": "Câu cuối tóm ý: cây và chim cũng bị ảnh hưởng = “other living things”."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "features",
+   "group": "Chọn và nối",
+   "vi": "Nối ý với người, nơi, thời kỳ",
+   "en": "Matching features",
+   "what": "Đề cho một danh sách tên (người, nơi, thời kỳ, nhóm) và một số nhận định. Bạn nối mỗi nhận định với đúng tên.",
+   "cases": {
+    "head": [
+     "Đề ghi",
+     "Nghĩa là"
+    ],
+    "rows": [
+     [
+      "*You may use any letter more than once*",
+      "Một tên có thể là đáp án của nhiều câu"
+     ],
+     [
+      "không ghi gì",
+      "Thường mỗi tên dùng một lần, và có thể có tên thừa"
+     ]
+    ]
+   },
+   "rule": "Tên riêng dễ tìm, còn nhận định đã bị viết lại bằng từ khác. Vì vậy tìm tên trước, so ý sau.",
+   "order": "Các nhận định không theo thứ tự trong bài.",
+   "example": {
+    "text": "Mai measured the river every morning. Her brother Tuan preferred to draw it, and later sold his pictures at the market.",
+    "q": "Who made money from the work?\nA  Mai\nB  Tuan",
+    "a": "B"
+   },
+   "steps": [
+    [
+     "Tìm mọi chỗ xuất hiện của từng tên.",
+     "Mai ở câu 1. Tuan ở câu 2, *his* cũng chỉ Tuan."
+    ],
+    [
+     "Ghi ngắn gọn mỗi người làm gì hoặc nói gì.",
+     "Mai: đo sông. Tuan: vẽ sông, bán tranh."
+    ],
+    [
+     "Đọc nhận định và diễn đạt lại cho dễ hiểu.",
+     "*Made money* nghĩa là thu được tiền."
+    ],
+    [
+     "Nối với người có hành động tương ứng.",
+     "*Sold his pictures* là thu được tiền, nên chọn Tuan (B)."
+    ]
+   ],
+   "errors": [
+    [
+     "Chọn tên đứng gần nhất.",
+     "Một câu có thể nhắc hai người. Xem ai là chủ ngữ của *found, argued, suggested*."
+    ],
+    [
+     "Bỏ qua đại từ.",
+     "*He, they, the team* thay cho tên đã nhắc trước đó. Đọc lùi một câu để biết là ai."
+    ],
+    [
+     "Chỉ đọc chỗ đầu tiên có tên.",
+     "Một tên có thể xuất hiện ở nhiều đoạn. Kiểm tra hết."
+    ]
+   ],
+   "drill": {
+    "title": "Shoes from Long Ago",
+    "src": {
+     "cite": "Pinhasi R et al. (2010). First Direct Evidence of Chalcolithic Footwear from the Near Eastern Highlands. PLOS ONE 5(6): e10984.",
+     "url": "https://doi.org/10.1371/journal.pone.0010984",
+     "lic": "CC BY"
+    },
+    "paras": [
+     {
+      "t": "Shoes rarely survive, so each discovery matters. The oldest mentioned here come from Arnold Research Cave in Missouri, where some of the sandals are more than 7,000 years old. The shoe from Areni-1 in Armenia is about 5,500 years old and owes its survival to the dry air of the cave. Slightly later is the footwear of Ötzi, the man found frozen in the Alps, who wore an inner sock of grass inside an outer layer of deer and bear leather. A design very similar to the Armenian one was still in use in recent times on the Aran Islands, off the west coast of Ireland. These one-piece shoes, called pampooties, were said to last for only about a month."
+     }
+    ],
+    "groups": [
+     {
+      "type": "features",
+      "instruction": "Match each description with the correct footwear, A–D.",
+      "options": [
+       {
+        "k": "A",
+        "t": "the footwear from Arnold Research Cave"
+       },
+       {
+        "k": "B",
+        "t": "the shoe from Areni-1"
+       },
+       {
+        "k": "C",
+        "t": "the footwear of Ötzi"
+       },
+       {
+        "k": "D",
+        "t": "the shoes of the Aran Islands"
+       }
+      ],
+      "questions": [
+       {
+        "n": 1,
+        "q": "It was made from the skins of more than one kind of animal.",
+        "a": "C",
+        "ev": "an outer layer of deer and bear leather",
+        "why": "“Deer and bear” là hai loài. Chủ của chi tiết này là Ötzi (“who wore…”)."
+       },
+       {
+        "n": 2,
+        "q": "It wore out quickly.",
+        "a": "D",
+        "ev": "were said to last for only about a month",
+        "why": "“Wore out quickly” = “last for only about a month”. “These one-piece shoes” chỉ giày ở quần đảo Aran."
+       },
+       {
+        "n": 3,
+        "q": "It was preserved by the conditions in the place where it lay.",
+        "a": "B",
+        "ev": "owes its survival to the dry air of the cave",
+        "why": "“Owes its survival to” = nhờ đó mà còn. Dễ nhầm với A: Arnold cũng là hang, nhưng bài không nói vì sao dép ở đó còn."
+       },
+       {
+        "n": 4,
+        "q": "It includes the earliest examples in the passage.",
+        "a": "A",
+        "ev": "The oldest mentioned here come from Arnold Research Cave in Missouri",
+        "why": "“Earliest” = “oldest”."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "endings",
+   "group": "Chọn và nối",
+   "vi": "Nối nửa câu còn lại",
+   "en": "Matching sentence endings",
+   "what": "Đề cho nửa đầu của câu và một danh sách nửa cuối. Bạn ghép để được câu đúng với nội dung bài. Luôn có vài nửa cuối thừa.",
+   "cases": {
+    "head": [
+     "Nửa đầu kết thúc bằng",
+     "Nửa cuối phải là"
+    ],
+    "rows": [
+     [
+      "*by, without, after*",
+      "V-ing hoặc danh từ"
+     ],
+     [
+      "*to*",
+      "động từ nguyên mẫu"
+     ],
+     [
+      "*because, although*",
+      "một mệnh đề có chủ ngữ và động từ"
+     ],
+     [
+      "*did not, can, may*",
+      "động từ nguyên mẫu không có *to*"
+     ]
+    ]
+   },
+   "rule": "Đáp án phải qua hai lần kiểm tra: đúng ngữ pháp và đúng ý trong bài. Kiểm tra ngữ pháp trước, vì nhanh hơn.",
+   "order": "Các nửa đầu đi theo thứ tự thông tin trong bài.",
+   "example": {
+    "text": "The guide told us to whisper, since loud voices can wake the bats.",
+    "q": "The visitors were asked to be quiet because\nA  noise might disturb the animals.\nB  the guide had a sore throat.\nC  to protect the cave.",
+    "a": "A"
+   },
+   "steps": [
+    [
+     "Đọc nửa đầu, xác định loại từ cần ở sau.",
+     "Sau *because* phải là một mệnh đề."
+    ],
+    [
+     "Loại các nửa cuối sai ngữ pháp.",
+     "C bắt đầu bằng *to protect*, không phải mệnh đề, nên loại."
+    ],
+    [
+     "Tìm ý tương ứng trong bài.",
+     "*Loud voices can wake the bats.*"
+    ],
+    [
+     "Chọn nửa cuối cùng ý với bài.",
+     "*Disturb the animals* ứng với *wake the bats*, nên chọn A."
+    ]
+   ],
+   "errors": [
+    [
+     "Chọn câu ghép nghe hợp lý.",
+     "B nghe được nhưng bài không nói tới. Phải có câu làm bằng chứng."
+    ],
+    [
+     "Chọn vì thấy từ giống trong bài.",
+     "Từ giống nhưng gắn với chuyện khác là phương án gây nhiễu."
+    ],
+    [
+     "Đọc hết danh sách nửa cuối trước.",
+     "Danh sách dài và có nhiều ý sai. Bắt đầu từ nửa đầu."
+    ]
+   ],
+   "drill": {
+    "title": "Three Words in Search of a Fourth",
+    "src": {
+     "cite": "Atchley RA, Strayer DL, Atchley P (2012). Creativity in the Wild. PLOS ONE 7(12): e51474.",
+     "url": "https://doi.org/10.1371/journal.pone.0051474",
+     "lic": "CC BY"
+    },
+    "paras": [
+     {
+      "t": "The test used in the hiking study is simple to describe. People are shown three words, such as same, tennis and head, and must find a fourth that goes with all of them: in this case, match. There were ten of these puzzles, and people could take as long as they liked, so speed did not affect the score. The hikers were divided into two groups. One was tested on the morning before the trip began, and the other on the morning of the fourth day. Because the groups contained different people, nobody could do better simply through having seen the puzzles before. The groups did differ in age, however: the average was 34 in the first and 24 in the second. The researchers therefore took age into account when they compared the scores."
+     }
+    ],
+    "groups": [
+     {
+      "type": "endings",
+      "instruction": "Complete each sentence with the correct ending, A–E, below.",
+      "options": [
+       {
+        "k": "A",
+        "t": "no limit was placed on the time allowed."
+       },
+       {
+        "k": "B",
+        "t": "one group was older than the other."
+       },
+       {
+        "k": "C",
+        "t": "each person was tested only once."
+       },
+       {
+        "k": "D",
+        "t": "to make the puzzles easier for beginners."
+       },
+       {
+        "k": "E",
+        "t": "the puzzles were changed every morning."
+       }
+      ],
+      "questions": [
+       {
+        "n": 1,
+        "q": "Slow workers were not at a disadvantage because",
+        "a": "A",
+        "ev": "people could take as long as they liked, so speed did not affect the score",
+        "why": "“As long as they liked” = “no limit”. D bị loại ngay vì sau “because” cần mệnh đề."
+       },
+       {
+        "n": 2,
+        "q": "Earlier practice could not explain the results because",
+        "a": "C",
+        "ev": "Because the groups contained different people, nobody could do better simply through having seen the puzzles before",
+        "why": "Hai nhóm là hai nhóm người khác nhau, nghĩa là mỗi người chỉ làm một lần."
+       },
+       {
+        "n": 3,
+        "q": "The researchers adjusted their comparison because",
+        "a": "B",
+        "ev": "the average was 34 in the first and 24 in the second",
+        "why": "“Took age into account” = “adjusted”. Lý do: hai nhóm chênh nhau khoảng mười tuổi."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sentence",
+   "group": "Điền từ",
+   "vi": "Hoàn thành câu",
+   "en": "Sentence completion",
+   "what": "Đề cho một câu có chỗ trống. Bạn điền từ lấy nguyên văn trong bài, không vượt quá số từ cho phép.",
+   "cases": {
+    "head": [
+     "Quanh chỗ trống có",
+     "Cần điền"
+    ],
+    "rows": [
+     [
+      "*a, an* đứng trước",
+      "danh từ số ít"
+     ],
+     [
+      "*the, of, by* đứng trước",
+      "danh từ"
+     ],
+     [
+      "động từ không có -s đứng sau",
+      "danh từ số nhiều"
+     ],
+     [
+      "*than* đứng sau",
+      "so sánh hơn"
+     ],
+     [
+      "*to, can, will* đứng trước",
+      "động từ nguyên mẫu"
+     ]
+    ]
+   },
+   "rule": "Câu hỏi được viết lại, còn đáp án thì chép nguyên văn. Không đổi dạng từ, không thay bằng từ đồng nghĩa.",
+   "order": "Các câu hỏi đi theo thứ tự thông tin trong bài.",
+   "example": {
+    "text": "The old bridge was replaced after heavy floods had weakened its wooden legs.",
+    "q": "The bridge was damaged by ______. (ONE WORD ONLY)",
+    "a": "floods"
+   },
+   "steps": [
+    [
+     "Đọc giới hạn số từ.",
+     "Chỉ được viết một từ."
+    ],
+    [
+     "Nhìn quanh chỗ trống để đoán từ loại.",
+     "Sau *by* cần danh từ, chỉ thứ gây hư hại."
+    ],
+    [
+     "Tìm câu trong bài có cùng ý.",
+     "*Damaged* ứng với *weakened*; thứ gây ra là *heavy floods*."
+    ],
+    [
+     "Chép từ, đếm số từ, đọc lại cả câu.",
+     "*Heavy floods* là hai từ. Bỏ *heavy*, còn *floods*."
+    ]
+   ],
+   "errors": [
+    [
+     "Đổi dạng từ.",
+     "Bài viết *sunlight* thì điền *sunlight*, không điền *sun* hay *sunny*."
+    ],
+    [
+     "Chép thừa từ đã có trong câu.",
+     "Câu đã in *living ___* thì không viết lại *living*."
+    ],
+    [
+     "Quên -s của danh từ số nhiều.",
+     "Đọc lại câu sau khi điền. Sai ngữ pháp là dấu hiệu chép thiếu."
+    ]
+   ],
+   "drill": {
+    "title": "Where Does the Small Plastic Go?",
+    "src": {
+     "cite": "Eriksen M et al. (2014). Plastic Pollution in the World's Oceans. PLOS ONE 9(12): e111913.",
+     "url": "https://doi.org/10.1371/journal.pone.0111913",
+     "lic": "CC0"
+    },
+    "paras": [
+     {
+      "t": "Sunlight and waves break floating plastic into ever smaller fragments, so the surface of the sea ought to be full of tiny pieces. When researchers compared what they found with what they expected, however, there were far fewer small particles than predicted. Something is removing them. Some are probably swallowed by marine animals. Others become covered with living organisms, which make them heavier and cause them to sink. Some are washed onto beaches, and some break down until they are so small that they pass straight through the nets used to collect them. The fate of this missing plastic matters, because particles that have left the surface have not necessarily left the ocean."
+     }
+    ],
+    "groups": [
+     {
+      "type": "sentence",
+      "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "limit": 1,
+      "questions": [
+       {
+        "n": 1,
+        "q": "Floating plastic is broken up by the action of waves and {}.",
+        "a": [
+         "sunlight"
+        ],
+        "ev": "Sunlight and waves break floating plastic into ever smaller fragments",
+        "why": "Câu hỏi đổi sang bị động và đảo thứ tự hai danh từ. Còn lại “sunlight”."
+       },
+       {
+        "n": 2,
+        "q": "Some particles sink after living {} grow on them.",
+        "a": [
+         "organisms"
+        ],
+        "ev": "Others become covered with living organisms, which make them heavier and cause them to sink",
+        "why": "Sau tính từ “living” cần danh từ. Động từ “grow” không có s nên danh từ phải ở số nhiều."
+       },
+       {
+        "n": 3,
+        "q": "The very smallest fragments are missed because they slip through the {}.",
+        "a": [
+         "nets"
+        ],
+        "ev": "they pass straight through the nets used to collect them",
+        "why": "“Slip through” = “pass straight through”. Chép đúng số nhiều: “nets”."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "summary",
+   "group": "Điền từ",
+   "vi": "Tóm tắt, ghi chú, bảng, sơ đồ quy trình",
+   "en": "Summary, note, table, flow-chart completion",
+   "what": "Đề tóm tắt một phần của bài đọc dưới dạng đoạn văn, ghi chú, bảng hoặc sơ đồ các bước, rồi bỏ trống vài chỗ để bạn điền.",
+   "cases": {
+    "head": [
+     "Hình thức",
+     "Nhìn vào đâu để biết cần tìm gì"
+    ],
+    "rows": [
+     [
+      "Đoạn văn",
+      "Tiêu đề và câu đầu tiên"
+     ],
+     [
+      "Ghi chú",
+      "Tiêu đề từng mục"
+     ],
+     [
+      "Bảng",
+      "Tên hàng và tên cột"
+     ],
+     [
+      "Sơ đồ các bước",
+      "Bước ngay trước và ngay sau chỗ trống"
+     ]
+    ]
+   },
+   "rule": "Bản tóm tắt thường chỉ lấy từ một phần của bài. Xác định đúng phần đó trước khi tìm từng đáp án.",
+   "order": "Đáp án thường theo thứ tự, nhưng không phải lúc nào cũng vậy.",
+   "example": {
+    "text": "First the clay is washed. It is then left in the sun for two days before being shaped by hand.",
+    "q": "Clay is washed.\nIt dries in the ______ for two days.\nIt is shaped by hand. (ONE WORD ONLY)",
+    "a": "sun"
+   },
+   "steps": [
+    [
+     "Đọc tiêu đề và các phần đã điền sẵn để tìm đúng phần của bài.",
+     "Sơ đồ nói về các bước xử lý đất sét."
+    ],
+    [
+     "Đoán loại từ và nội dung cần điền.",
+     "Sau *the* cần danh từ, chỉ nơi làm khô."
+    ],
+    [
+     "Tìm bước tương ứng trong bài.",
+     "Giữa *washed* và *shaped* là *left in the sun for two days*."
+    ],
+    [
+     "Chép từ và kiểm tra số từ.",
+     "*Sun*: một từ, đúng yêu cầu."
+    ]
+   ],
+   "errors": [
+    [
+     "Tìm từng đáp án trong cả bài.",
+     "Giới hạn vào một hoặc hai đoạn trước, sau đó mới tìm."
+    ],
+    [
+     "Viết lại đơn vị đã in sẵn.",
+     "Bảng đã ghi *per cent* thì chỉ điền con số."
+    ],
+    [
+     "Tìm nguyên văn khi đề cho danh sách từ để chọn.",
+     "Khi có danh sách A, B, C, các từ đó thường là từ đồng nghĩa. Hãy chọn theo nghĩa và ghi chữ cái."
+    ]
+   ],
+   "drill": {
+    "title": "Small Pieces, Big Weight",
+    "src": {
+     "cite": "Eriksen M et al. (2014). Plastic Pollution in the World's Oceans. PLOS ONE 9(12): e111913.",
+     "url": "https://doi.org/10.1371/journal.pone.0111913",
+     "lic": "CC0"
+    },
+    "paras": [
+     {
+      "t": "The plastic floating in the sea can be divided by size. Pieces smaller than about five millimetres are known as microplastics. They make up some 92 per cent of all the pieces, but only 13 per cent or so of the total weight. Items larger than 20 centimetres are the opposite: there are very few of them, yet they account for about three quarters of the weight. Among these larger items, lost fishing buoys were by far the heaviest group, while the objects that observers saw most often were made of polystyrene foam."
+     }
+    ],
+    "groups": [
+     {
+      "type": "summary",
+      "instruction": "Complete the table below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+      "limit": 1,
+      "layout": {
+       "kind": "table",
+       "title": "Plastic at the surface of the sea",
+       "head": [
+        "",
+        "Microplastics",
+        "Items over 20 cm"
+       ],
+       "rows": [
+        [
+         "Share of all pieces",
+         "about {1} per cent",
+         "very small"
+        ],
+        [
+         "Share of total weight",
+         "about 13 per cent",
+         "about three {2}"
+        ],
+        [
+         "Examples",
+         "tiny fragments",
+         "heaviest: lost fishing {3}; most often seen: polystyrene {4}"
+        ]
+       ]
+      },
+      "questions": [
+       {
+        "n": 1,
+        "a": [
+         "92",
+         "ninety-two"
+        ],
+        "ev": "They make up some 92 per cent of all the pieces",
+        "why": "Hàng “share of all pieces”, cột “microplastics”. “Per cent” đã in sẵn nên chỉ điền số."
+       },
+       {
+        "n": 2,
+        "a": [
+         "quarters"
+        ],
+        "ev": "they account for about three quarters of the weight",
+        "why": "“Share” = “account for”. Sau “three” cần danh từ số nhiều."
+       },
+       {
+        "n": 3,
+        "a": [
+         "buoys"
+        ],
+        "ev": "lost fishing buoys were by far the heaviest group",
+        "why": "“Buoys” là phao. Từ lạ cũng không sao: chép đúng chính tả là được."
+       },
+       {
+        "n": 4,
+        "a": [
+         "foam"
+        ],
+        "ev": "the objects that observers saw most often were made of polystyrene foam",
+        "why": "“Most often seen” = “saw most often”."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "diagram",
+   "group": "Điền từ",
+   "vi": "Điền nhãn vào hình",
+   "en": "Diagram label completion",
+   "what": "Đề cho một hình vẽ có các nhãn bỏ trống: một vật, một bộ phận hoặc một quy trình. Bạn điền nhãn bằng từ lấy trong bài.",
+   "cases": {
+    "head": [
+     "Vị trí trên hình",
+     "Từ thường gặp trong bài"
+    ],
+    "rows": [
+     [
+      "ở trên cùng",
+      "*on top, at the highest point, upper*"
+     ],
+     [
+      "ở dưới",
+      "*beneath, below, at the base*"
+     ],
+     [
+      "bên trong",
+      "*inside, within, holds, contains*"
+     ],
+     [
+      "nối với nhau",
+      "*attached to, joined to, leads into*"
+     ]
+    ]
+   },
+   "rule": "Mũi tên cho biết vị trí. Đổi vị trí đó thành từ tiếng Anh, rồi tìm từ ấy trong bài.",
+   "order": "Đáp án thường nằm gọn trong một hoặc hai đoạn, có thể không theo thứ tự.",
+   "example": {
+    "text": "A metal lid sits on top of the pot, and a short pipe near the base lets the water out.",
+    "q": "Hình cái nồi, mũi tên chỉ vào phần trên cùng: metal ______ (ONE WORD ONLY)",
+    "a": "lid"
+   },
+   "steps": [
+    [
+     "Xem hình vẽ vật gì, mũi tên chỉ vào đâu.",
+     "Cái nồi. Mũi tên chỉ phần trên cùng."
+    ],
+    [
+     "Đổi vị trí thành từ khoá tiếng Anh.",
+     "*On top, upper*."
+    ],
+    [
+     "Tìm câu mô tả vị trí đó trong bài.",
+     "*A metal lid sits on top of the pot.*"
+    ],
+    [
+     "Chép phần còn thiếu của nhãn.",
+     "Nhãn đã có *metal*, nên chỉ điền *lid*."
+    ]
+   ],
+   "errors": [
+    [
+     "Dừng lại vì gặp từ kỹ thuật lạ.",
+     "Không cần biết nghĩa. Chỉ cần biết từ đó đặt tên cho bộ phận nào."
+    ],
+    [
+     "Lẫn hai bộ phận nằm cạnh nhau.",
+     "Đọc kỹ giới từ. *Inside the tube* khác *beside the tube*."
+    ],
+    [
+     "Bỏ qua chữ in sẵn trên nhãn.",
+     "Chữ có sẵn cho biết từ loại cần điền."
+    ]
+   ],
+   "drill": {
+    "title": "How a Malaise Trap Works",
+    "src": {
+     "cite": "Hallmann CA et al. (2017). More than 75 percent decline over 27 years in total flying insect biomass in protected areas. PLOS ONE 12(10): e0185809.",
+     "url": "https://doi.org/10.1371/journal.pone.0185809",
+     "lic": "CC BY 4.0"
+    },
+    "paras": [
+     {
+      "t": "A Malaise trap looks like a small tent with open sides. It has no bait and no moving parts. Flying insects do not notice the dark net wall that hangs down the middle, and collide with it. Many insects that meet an obstacle climb upwards, towards the light, and they are guided by the pale roof, which slopes up towards one end. At the highest point there is a small opening that leads into a collecting bottle. The bottle holds alcohol, which kills the insects and preserves them until the trap is emptied, in this study about every 11 days."
+     }
+    ],
+    "groups": [
+     {
+      "type": "diagram",
+      "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+      "limit": 1,
+      "img": "data/img/malaise.svg",
+      "alt": "Sơ đồ bẫy Malaise trông như cái lều: số 1 chỉ vào tấm lưới tối màu treo ở giữa, số 2 chỉ vào phần sáng màu dốc lên phía trên, số 3 chỉ vào vật đựng gắn ở điểm cao nhất, số 4 chỉ vào chất lỏng bên trong.",
+      "questions": [
+       {
+        "n": 1,
+        "q": "dark net {} in the centre",
+        "a": [
+         "wall"
+        ],
+        "ev": "the dark net wall that hangs down the middle",
+        "why": "“In the centre” = “down the middle”."
+       },
+       {
+        "n": 2,
+        "q": "pale, sloping {}",
+        "a": [
+         "roof"
+        ],
+        "ev": "the pale roof, which slopes up towards one end",
+        "why": "“Sloping” = “slopes up”. Bài đổi động từ thành tính từ."
+       },
+       {
+        "n": 3,
+        "q": "collecting {}",
+        "a": [
+         "bottle"
+        ],
+        "ev": "At the highest point there is a small opening that leads into a collecting bottle",
+        "why": "Mũi tên chỉ vào điểm cao nhất → tìm “at the highest point”."
+       },
+       {
+        "n": 4,
+        "q": "{}, which preserves the insects",
+        "a": [
+         "alcohol"
+        ],
+        "ev": "The bottle holds alcohol, which kills the insects and preserves them",
+        "why": "Chất nằm trong chai và có tác dụng bảo quản."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "short",
+   "group": "Điền từ",
+   "vi": "Trả lời ngắn",
+   "en": "Short-answer questions",
+   "what": "Đề đặt câu hỏi trực tiếp. Bạn trả lời bằng vài từ lấy trong bài, không vượt quá số từ cho phép.",
+   "cases": {
+    "head": [
+     "Từ để hỏi",
+     "Cần tìm"
+    ],
+    "rows": [
+     [
+      "*Who*",
+      "người, nhóm người"
+     ],
+     [
+      "*Where, In which country*",
+      "địa điểm"
+     ],
+     [
+      "*When*",
+      "năm, thời kỳ"
+     ],
+     [
+      "*How many, How much*",
+      "con số"
+     ],
+     [
+      "*What, Which* + danh từ",
+      "một thứ thuộc loại danh từ đó"
+     ]
+    ]
+   },
+   "rule": "Từ để hỏi cho biết đáp án thuộc loại nào. Xác định loại đó trước thì dò bài nhanh hơn nhiều.",
+   "order": "Các câu hỏi đi theo thứ tự thông tin trong bài.",
+   "example": {
+    "text": "The museum's oldest clock was made by a blacksmith and still needs winding twice a day.",
+    "q": "What was the job of the person who made the clock? (ONE WORD ONLY)",
+    "a": "blacksmith"
+   },
+   "steps": [
+    [
+     "Xác định loại thông tin cần tìm.",
+     "*What was the job*: cần tên một nghề."
+    ],
+    [
+     "Chọn từ khoá và dò trong bài.",
+     "Từ khoá *made the clock*, bài có *clock was made by*."
+    ],
+    [
+     "Lấy đúng phần trả lời.",
+     "*A blacksmith*."
+    ],
+    [
+     "Bỏ từ thừa cho đúng số từ.",
+     "Chỉ được một từ, nên bỏ *a*."
+    ]
+   ],
+   "errors": [
+    [
+     "Viết cả câu.",
+     "Không cần câu hoàn chỉnh. Chỉ viết phần trả lời."
+    ],
+    [
+     "Thay bằng từ của mình.",
+     "Phải dùng từ có trong bài, kể cả khi bạn biết từ đồng nghĩa."
+    ],
+    [
+     "Trả lời sai loại thông tin.",
+     "Hỏi *which animal* thì đáp án phải là con vật, không phải con số hay địa điểm."
+    ]
+   ],
+   "drill": {
+    "title": "What Else Was in the Pit?",
+    "src": {
+     "cite": "Pinhasi R et al. (2010). First Direct Evidence of Chalcolithic Footwear from the Near Eastern Highlands. PLOS ONE 5(6): e10984.",
+     "url": "https://doi.org/10.1371/journal.pone.0010984",
+     "lic": "CC BY"
+    },
+    "paras": [
+     {
+      "t": "The Armenian shoe did not lie alone. It had been placed upside down at the bottom of a pit about 45 centimetres deep, which had been lined with plaster. A broken pot, turned over, covered the top. Near the shoe lay the shoulder blade of a red deer with dried meat still on it, two horns from a wild goat, a single bone from a fish, and some reeds. Plants, rope and cloth have also survived in other parts of the cave, thanks to its dry conditions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "short",
+      "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "limit": 2,
+      "questions": [
+       {
+        "n": 1,
+        "q": "What material had been used to line the pit?",
+        "a": [
+         "plaster"
+        ],
+        "ev": "a pit about 45 centimetres deep, which had been lined with plaster",
+        "why": "Hỏi “what material” → danh từ chỉ chất liệu."
+       },
+       {
+        "n": 2,
+        "q": "What object was used to close the pit?",
+        "a": [
+         "broken pot",
+         "pot"
+        ],
+        "ev": "A broken pot, turned over, covered the top",
+        "why": "“Close” = “covered the top”. “A broken pot” là ba từ nên phải bỏ “a”."
+       },
+       {
+        "n": 3,
+        "q": "Which animal did the horns come from?",
+        "a": [
+         "wild goat",
+         "goat"
+        ],
+        "ev": "two horns from a wild goat",
+        "why": "Ba con vật đứng cạnh nhau trong một câu, đọc kỹ xem sừng đi với con nào."
+       },
+       {
+        "n": 4,
+        "q": "What kind of conditions have kept rope and cloth from decaying?",
+        "a": [
+         "dry",
+         "dry conditions"
+        ],
+        "ev": "thanks to its dry conditions",
+        "why": "“Kept … from decaying” = “survived … thanks to”. “What kind of” → tính từ “dry”."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
 }

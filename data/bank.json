@@ -1,0 +1,1212 @@
+[
+ {
+  "id": "huh",
+  "title": "A Word Everyone Knows",
+  "topic": "Ngôn ngữ học",
+  "src": {
+   "cite": "Dingemanse M, Torreira F, Enfield NJ (2013). Is “Huh?” a Universal Word? PLOS ONE 8(11): e78273.",
+   "url": "https://doi.org/10.1371/journal.pone.0078273",
+   "lic": "CC BY"
+  },
+  "paras": [
+   {
+    "k": "A",
+    "t": "Linguists generally agree that the link between the sound of a word and its meaning is a matter of chance. Nothing about the animal itself requires it to be called dog in English and perro in Spanish. Since every language makes its own choices from an enormous range of possible sounds, words that take the same form all over the world ought to be extremely rare. Mark Dingemanse and two colleagues, however, believe that they have found one."
+   },
+   {
+    "k": "B",
+    "t": "The word is huh?, the small question people ask when they have not caught what somebody said. The researchers studied video recordings of informal conversation in ten languages spoken on five continents, from Dutch and Mandarin to Siwu, a language of Ghana, and collected 196 examples. They then added information about other languages from earlier studies, which brought the total to 31. Everywhere the pattern was similar: a single short syllable, a simple vowel, sometimes an h or a catch in the throat at the start, and the tone of a question."
+   },
+   {
+    "k": "C",
+    "t": "The forms are alike, but they are not identical. In most of the languages the voice rises at the end. In Icelandic, and in Cha'palaa, which is spoken in Ecuador, it falls, just as it does when speakers of those languages ask a question such as what? The vowel shifts a little too: Spanish speakers say something close to e, while Cha'palaa speakers use an a. The word, in other words, has been fitted to the sound system of each language."
+   },
+   {
+    "k": "D",
+    "t": "Is it really a word, or merely a noise like a sneeze? The researchers offer several reasons for calling it a word. Laughs and cries are involuntary, whereas speakers choose huh? from among other options. Babies cry from birth, but children have to learn huh?; American children still use it unevenly at two and a half, and master it only by about five. Nor has anything similar been found in other animals, although some of them laugh and cry out in pain."
+   },
+   {
+    "k": "E",
+    "t": "Why, then, do unrelated languages agree? The authors point to a process familiar from biology. Sharks and dolphins are not closely related, but they have similar bodies because they live in the same kind of environment. Conversation is an environment too. The gap between one speaker and the next lasts only a fraction of a second, so a person in difficulty needs a signal that is quick, easy to produce and clearly a question. Under that pressure, the authors argue, languages have been pushed towards the same answer. Whether the word also has a single ancient origin is something the available records cannot show."
+   }
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
+    "options": [
+     {
+      "k": "i",
+      "t": "Local differences within a shared pattern"
+     },
+     {
+      "k": "ii",
+      "t": "How children learn to ask questions"
+     },
+     {
+      "k": "iii",
+      "t": "Why a shared word is unexpected"
+     },
+     {
+      "k": "iv",
+      "t": "An explanation borrowed from the natural world"
+     },
+     {
+      "k": "v",
+      "t": "Collecting evidence from everyday speech"
+     },
+     {
+      "k": "vi",
+      "t": "The spread of English words abroad"
+     },
+     {
+      "k": "vii",
+      "t": "Grounds for treating it as more than a noise"
+     }
+    ],
+    "questions": [
+     {
+      "n": 1,
+      "q": "Paragraph A",
+      "a": "iii",
+      "ev": "words that take the same form all over the world ought to be extremely rare",
+      "why": "Đoạn giải thích âm và nghĩa gắn với nhau một cách ngẫu nhiên, nên từ giống nhau ở mọi nơi phải rất hiếm. “Unexpected” ứng với “ought to be extremely rare”."
+     },
+     {
+      "n": 2,
+      "q": "Paragraph B",
+      "a": "v",
+      "ev": "The researchers studied video recordings of informal conversation in ten languages",
+      "why": "Phần lớn đoạn kể cách thu thập dữ liệu. “Everyday speech” ứng với “informal conversation”."
+     },
+     {
+      "n": 3,
+      "q": "Paragraph C",
+      "a": "i",
+      "ev": "The forms are alike, but they are not identical",
+      "why": "Câu đầu nêu ý chính: giống nhau nhưng có khác biệt nhỏ. Cả đoạn là ví dụ về các khác biệt đó."
+     },
+     {
+      "n": 4,
+      "q": "Paragraph D",
+      "a": "vii",
+      "ev": "The researchers offer several reasons for calling it a word",
+      "why": "“Grounds” nghĩa là lý do, ứng với “reasons”. Dễ nhầm với ii, nhưng chuyện trẻ em chỉ là một trong ba lý do."
+     },
+     {
+      "n": 5,
+      "q": "Paragraph E",
+      "a": "iv",
+      "ev": "The authors point to a process familiar from biology",
+      "why": "“Borrowed from the natural world” ứng với “familiar from biology”, kèm ví dụ cá mập và cá heo."
+     }
+    ]
+   },
+   {
+    "type": "features",
+    "instruction": "Match each description with the correct language, A–D.",
+    "options": [
+     {
+      "k": "A",
+      "t": "Cha'palaa"
+     },
+     {
+      "k": "B",
+      "t": "Icelandic"
+     },
+     {
+      "k": "C",
+      "t": "Siwu"
+     },
+     {
+      "k": "D",
+      "t": "Spanish"
+     }
+    ],
+    "questions": [
+     {
+      "n": 6,
+      "q": "Its form of the word has a vowel close to e.",
+      "a": "D",
+      "ev": "Spanish speakers say something close to e",
+      "why": "Câu này nói về hai ngôn ngữ. “Close to e” đi với Spanish, còn “an a” đi với Cha'palaa."
+     },
+     {
+      "n": 7,
+      "q": "It is spoken in Africa.",
+      "a": "C",
+      "ev": "Siwu, a language of Ghana",
+      "why": "Bài không viết “Africa” nhưng cho biết Siwu là ngôn ngữ của Ghana, một nước châu Phi."
+     },
+     {
+      "n": 8,
+      "q": "It is spoken in Ecuador, and the voice falls at the end of the word.",
+      "a": "A",
+      "ev": "in Cha'palaa, which is spoken in Ecuador, it falls",
+      "why": "Icelandic cũng xuống giọng, nhưng chi tiết Ecuador chỉ thuộc về Cha'palaa. Phải khớp cả hai chi tiết."
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+    "questions": [
+     {
+      "n": 9,
+      "q": "Information about more than thirty languages was considered in the study.",
+      "a": "TRUE",
+      "ev": "which brought the total to 31",
+      "why": "31 lớn hơn 30, nên bài xác nhận nhận định."
+     },
+     {
+      "n": 10,
+      "q": "Speakers of Icelandic raise their voices at the end of the word.",
+      "a": "FALSE",
+      "ev": "In Icelandic, and in Cha'palaa, which is spoken in Ecuador, it falls",
+      "why": "Bài nói giọng đi xuống (“falls”), nhận định nói đi lên (“raise”)."
+     },
+     {
+      "n": 11,
+      "q": "Adults who learn a foreign language find this word hard to pronounce.",
+      "a": "NOT GIVEN",
+      "ev": "children have to learn huh?",
+      "why": "Bài chỉ nói về trẻ em học tiếng mẹ đẻ, không nói gì về người lớn học ngoại ngữ."
+     },
+     {
+      "n": 12,
+      "q": "American children use the word perfectly by the age of two and a half.",
+      "a": "FALSE",
+      "ev": "American children still use it unevenly at two and a half, and master it only by about five",
+      "why": "Ở hai tuổi rưỡi, trẻ dùng còn chưa đều. Đến khoảng năm tuổi mới dùng thành thạo."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tooth",
+  "title": "An Ancient Visit to the Dentist?",
+  "topic": "Khảo cổ học",
+  "src": {
+   "cite": "Bernardini F et al. (2012). Beeswax as Dental Filling on a Neolithic Human Tooth. PLOS ONE 7(9): e44904.",
+   "url": "https://doi.org/10.1371/journal.pone.0044904",
+   "lic": "CC BY"
+  },
+  "paras": [
+   {
+    "k": "A",
+    "t": "The jaw is incomplete. It was found in the wall of a cave near the village of Lonche, in what is now Slovenia, held fast in a deposit of calcite, and was later given to the Natural History Museum in Trieste. Only the left part has survived, with five teeth still in place: a canine, two premolars and two molars. The wear on them suggests that their owner, probably a man, was between 24 and 30 years old when he died."
+   },
+   {
+    "k": "B",
+    "t": "In 2012 a team led by Federico Bernardini reported something unexpected about the canine. The top of the tooth was so worn that the hard outer layer had gone, and the softer dentine beneath it was exposed. A crack ran down from the worn surface towards the centre of the tooth. Over the exposed dentine, and in the upper part of the crack, lay a foreign substance. When it was examined with infrared light, it proved to match beeswax more closely than any other natural wax."
+   },
+   {
+    "k": "C",
+    "t": "Was the wax as old as the jaw? Radiocarbon dating gave almost the same result for both, about 6,500 years, which places them in the Neolithic period. That leaves a harder question: whether the wax was put there while the man was still alive. The team could not settle the matter, but several details favour treatment during life. The wax had sealed tiny chips along the edges of the crack, so the crack must already have been there. Moreover, other teeth in the jaw are worn down to the dentine too, but none of them carries any wax, which suggests that this one was giving particular trouble."
+   },
+   {
+    "k": "D",
+    "t": "If that is right, the purpose is easy to guess. Biting on a cracked tooth hurts, and exposed dentine is sensitive, so a covering would have brought some relief. It would also be the earliest direct evidence of a filling intended to reduce pain. Signs of dentistry from this period are scarce. Teeth with neatly shaped cavities are known from a graveyard in Pakistan, but before this discovery no study had reported a substance used to treat a prehistoric tooth. Beeswax itself was a sensible choice, because it is chemically so stable that it lasts for a very long time."
+   }
+  ],
+  "groups": [
+   {
+    "type": "tfng",
+    "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "The jaw was discovered by people who were searching for human remains.",
+      "a": "NOT GIVEN",
+      "ev": "It was found in the wall of a cave near the village of Lonche",
+      "why": "Bài cho biết nơi tìm thấy, không nói người tìm thấy đang làm gì ở đó."
+     },
+     {
+      "n": 2,
+      "q": "All the teeth that remain are on the same side of the jaw.",
+      "a": "TRUE",
+      "ev": "Only the left part has survived, with five teeth still in place",
+      "why": "Chỉ còn phần bên trái của hàm, nên năm chiếc răng còn lại đều nằm một bên."
+     },
+     {
+      "n": 3,
+      "q": "The wax is several centuries younger than the jaw.",
+      "a": "FALSE",
+      "ev": "Radiocarbon dating gave almost the same result for both",
+      "why": "Hai kết quả gần như bằng nhau, trái với “several centuries younger”."
+     },
+     {
+      "n": 4,
+      "q": "The team proved that the man was alive when the wax was applied.",
+      "a": "FALSE",
+      "ev": "The team could not settle the matter, but several details favour treatment during life",
+      "why": "“Could not settle the matter” nghĩa là chưa kết luận được. Có dấu hiệu ủng hộ nhưng chưa phải bằng chứng chắc chắn."
+     }
+    ]
+   },
+   {
+    "type": "info",
+    "instruction": "The passage has four paragraphs, A–D. Which paragraph contains the following information?",
+    "questions": [
+     {
+      "n": 5,
+      "q": "an estimate of a person's age",
+      "a": "A",
+      "ev": "was between 24 and 30 years old when he died",
+      "why": "Cần tìm con số chỉ tuổi người. Con số 6.500 năm ở đoạn C là tuổi của hiện vật, không phải tuổi người."
+     },
+     {
+      "n": 6,
+      "q": "an explanation of why a material was suitable",
+      "a": "D",
+      "ev": "Beeswax itself was a sensible choice, because it is chemically so stable that it lasts for a very long time",
+      "why": "“Suitable” ứng với “a sensible choice”, và có “because” để giải thích."
+     },
+     {
+      "n": 7,
+      "q": "a reference to the method used to identify a substance",
+      "a": "B",
+      "ev": "When it was examined with infrared light, it proved to match beeswax more closely than any other natural wax",
+      "why": "Phương pháp nhận biết chất là soi hồng ngoại. Đoạn C nói về phương pháp xác định tuổi, là việc khác."
+     }
+    ]
+   },
+   {
+    "type": "diagram",
+    "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+    "limit": 1,
+    "img": "data/img/tooth.svg",
+    "alt": "Hình cắt dọc chiếc răng nanh: số 8 chỉ vào lớp chất phủ trên mặt răng, số 9 chỉ vào phần bên dưới lớp ngoài cứng, số 10 chỉ vào đường chạy từ mặt răng xuống giữa răng.",
+    "questions": [
+     {
+      "n": 8,
+      "q": "covering made of {}",
+      "a": [
+       "beeswax",
+       "wax"
+      ],
+      "ev": "it proved to match beeswax more closely than any other natural wax",
+      "why": "Số 8 chỉ lớp phủ trên cùng, tức “a foreign substance” nằm trên mặt răng. Chất đó là “beeswax”."
+     },
+     {
+      "n": 9,
+      "q": "exposed {}",
+      "a": [
+       "dentine"
+      ],
+      "ev": "the softer dentine beneath it was exposed",
+      "why": "“Beneath” cho biết vị trí: ngay dưới lớp ngoài cứng."
+     },
+     {
+      "n": 10,
+      "q": "{} leading towards the centre",
+      "a": [
+       "crack"
+      ],
+      "ev": "A crack ran down from the worn surface towards the centre of the tooth",
+      "why": "“Leading towards” ứng với “ran down … towards”."
+     }
+    ]
+   },
+   {
+    "type": "short",
+    "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+    "limit": 2,
+    "questions": [
+     {
+      "n": 11,
+      "q": "What natural material held the jaw in the wall of the cave?",
+      "a": [
+       "calcite"
+      ],
+      "ev": "held fast in a deposit of calcite",
+      "why": "Hỏi “what natural material” nên cần tên một chất."
+     },
+     {
+      "n": 12,
+      "q": "To which period do the jaw and the wax belong?",
+      "a": [
+       "Neolithic",
+       "Neolithic period"
+      ],
+      "ev": "which places them in the Neolithic period",
+      "why": "Hỏi “which period” nên cần tên thời kỳ, không phải số năm."
+     },
+     {
+      "n": 13,
+      "q": "In which country have teeth with shaped cavities been found?",
+      "a": [
+       "Pakistan"
+      ],
+      "ev": "Teeth with neatly shaped cavities are known from a graveyard in Pakistan",
+      "why": "Bài nhắc hai nước. Slovenia là nơi tìm thấy xương hàm, Pakistan là nơi có răng được tạo hốc."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bees",
+  "title": "Bees That Pull Strings",
+  "topic": "Hành vi động vật",
+  "src": {
+   "cite": "Alem S, Perry CJ et al. (2016). Associative Mechanisms Allow for Social Learning and Cultural Transmission of String Pulling in an Insect. PLOS Biology 14(10): e1002564.",
+   "url": "https://doi.org/10.1371/journal.pbio.1002564",
+   "lic": "CC BY 4.0"
+  },
+  "paras": [
+   {
+    "k": "A",
+    "t": "Animals such as birds and monkeys are often given a simple puzzle: food is tied to a string, and the animal must pull the string to get it. Few people would have thought of trying this with an insect. In 2016, however, Sylvain Alem, Clint Perry and their colleagues in London described an experiment with bumblebees. Blue artificial flowers containing sugar solution were placed under a low transparent table, where the bees could see but not reach them. Each flower was attached to a string."
+   },
+   {
+    "k": "B",
+    "t": "Left to themselves, the bees did badly. None of the 291 that were given five minutes with the puzzle solved it. When 110 bees were later given a second chance, only two succeeded, and both were slow. Training produced better results. The flowers were at first only half covered by the table, and were then moved further underneath in stages. Of 40 bees taught in this way, 23 learned to pull the string."
+   },
+   {
+    "k": "C",
+    "t": "The most striking results came from bees that had merely watched. Twenty-five untrained bees observed a trained one pulling a string ten times. When their own turn came, 15 of them obtained the sugar. A further 15 bees saw a flower move although no bee was pulling it; the experimenter was doing so with a nylon thread. None of these learned the trick. What mattered, it seems, was seeing another bee at work."
+   },
+   {
+    "k": "D",
+    "t": "The team then placed one trained bee in each of three colonies. The skill spread, and in the end more than half of the foraging bees in every one of these colonies had learned it. In one of them the trained bee died early in the experiment, yet the skill went on spreading without it. In three colonies that had no trained bee, nobody learned."
+   },
+   {
+    "k": "E",
+    "t": "The authors do not claim that bees understand strings. When the string was coiled, so that pulling it did not immediately move the flower, none of the 27 bees that had learned by watching could manage. It appears that bees are drawn to places where others have been feeding, and discover the rest by trial and error. The lesson, according to the team, is that a new habit can pass through a group without any great intelligence."
+   }
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
+    "options": [
+     {
+      "k": "i",
+      "t": "A skill that outlives its teacher"
+     },
+     {
+      "k": "ii",
+      "t": "The danger of artificial flowers"
+     },
+     {
+      "k": "iii",
+      "t": "Success through gradual training"
+     },
+     {
+      "k": "iv",
+      "t": "A familiar test for an unfamiliar animal"
+     },
+     {
+      "k": "v",
+      "t": "Why birds learn faster than insects"
+     },
+     {
+      "k": "vi",
+      "t": "Simple abilities behind an impressive result"
+     },
+     {
+      "k": "vii",
+      "t": "The importance of watching another bee"
+     }
+    ],
+    "questions": [
+     {
+      "n": 1,
+      "q": "Paragraph A",
+      "a": "iv",
+      "ev": "Few people would have thought of trying this with an insect",
+      "why": "Bài kiểm tra quen thuộc (“often given”) nhưng dùng cho loài không ai nghĩ tới."
+     },
+     {
+      "n": 2,
+      "q": "Paragraph B",
+      "a": "iii",
+      "ev": "Training produced better results",
+      "why": "Nửa đầu nói tự làm thì thất bại, nửa sau nói dạy từng bước thì thành công. “Gradual” ứng với “in stages”."
+     },
+     {
+      "n": 3,
+      "q": "Paragraph C",
+      "a": "vii",
+      "ev": "What mattered, it seems, was seeing another bee at work",
+      "why": "Câu cuối đoạn nói thẳng ý chính."
+     },
+     {
+      "n": 4,
+      "q": "Paragraph D",
+      "a": "i",
+      "ev": "the trained bee died early in the experiment, yet the skill went on spreading without it",
+      "why": "Cả đoạn nói về kỹ năng lan trong đàn, kể cả khi con được dạy đã chết. “Outlives” nghĩa là tồn tại lâu hơn."
+     },
+     {
+      "n": 5,
+      "q": "Paragraph E",
+      "a": "vi",
+      "ev": "a new habit can pass through a group without any great intelligence",
+      "why": "“Simple abilities” ứng với “without any great intelligence”."
+     }
+    ]
+   },
+   {
+    "type": "features",
+    "instruction": "Match each description with the correct group of bees, A–E.",
+    "options": [
+     {
+      "k": "A",
+      "t": "the 291 bees tested for five minutes"
+     },
+     {
+      "k": "B",
+      "t": "the 40 bees that were trained"
+     },
+     {
+      "k": "C",
+      "t": "the 25 bees that watched a trained bee"
+     },
+     {
+      "k": "D",
+      "t": "the 15 bees that watched a flower move"
+     },
+     {
+      "k": "E",
+      "t": "the 27 bees tested with a coiled string"
+     }
+    ],
+    "questions": [
+     {
+      "n": 6,
+      "q": "They practised with flowers that became harder to reach step by step.",
+      "a": "B",
+      "ev": "were then moved further underneath in stages",
+      "why": "“Step by step” ứng với “in stages”. Đây là cách dạy nhóm 40 con."
+     },
+     {
+      "n": 7,
+      "q": "Pulling did not have an immediate effect in the test they were given.",
+      "a": "E",
+      "ev": "so that pulling it did not immediately move the flower",
+      "why": "Chi tiết này chỉ có ở thí nghiệm với dây cuộn."
+     },
+     {
+      "n": 8,
+      "q": "Most of them succeeded without having been trained themselves.",
+      "a": "C",
+      "ev": "When their own turn came, 15 of them obtained the sugar",
+      "why": "15 trên 25 là hơn một nửa. Nhóm này được gọi là “untrained bees”."
+     },
+     {
+      "n": 9,
+      "q": "They saw something happen but could not see a bee causing it.",
+      "a": "D",
+      "ev": "saw a flower move although no bee was pulling it",
+      "why": "“Although no bee was pulling it” đúng với nhóm 15 con xem hoa tự di chuyển."
+     }
+    ]
+   },
+   {
+    "type": "endings",
+    "instruction": "Complete each sentence with the correct ending, A–E, below.",
+    "options": [
+     {
+      "k": "A",
+      "t": "see the flowers without reaching them."
+     },
+     {
+      "k": "B",
+      "t": "stop the skill from spreading."
+     },
+     {
+      "k": "C",
+      "t": "in groups that lack great intelligence."
+     },
+     {
+      "k": "D",
+      "t": "remember the colour of each flower."
+     },
+     {
+      "k": "E",
+      "t": "only where a leader is present."
+     }
+    ],
+    "questions": [
+     {
+      "n": 10,
+      "q": "The transparent table allowed the bees to",
+      "a": "A",
+      "ev": "where the bees could see but not reach them",
+      "why": "Sau “to” cần động từ nguyên mẫu: A, B, D đều đúng ngữ pháp. Bài nói thấy được nhưng không tới được, nên chọn A."
+     },
+     {
+      "n": 11,
+      "q": "The death of one trained bee did not",
+      "a": "B",
+      "ev": "yet the skill went on spreading without it",
+      "why": "Sau “did not” cần động từ nguyên mẫu. “Went on spreading” nghĩa là không dừng lại."
+     },
+     {
+      "n": 12,
+      "q": "The authors believe that new habits can spread",
+      "a": "C",
+      "ev": "a new habit can pass through a group without any great intelligence",
+      "why": "“Lack” nghĩa là thiếu, ứng với “without”. E trái với đoạn D: đàn mất con dẫn đầu vẫn học được."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "penguins",
+  "title": "How Penguins Share the Warmth",
+  "topic": "Động vật học",
+  "src": {
+   "cite": "Zitterbart DP, Wienecke B, Butler JP, Fabry B (2011). Coordinated Movements Prevent Jamming in an Emperor Penguin Huddle. PLOS ONE 6(6): e20260.",
+   "url": "https://doi.org/10.1371/journal.pone.0020260",
+   "lic": "CC BY"
+  },
+  "paras": [
+   {
+    "k": "A",
+    "t": "Emperor penguins breed during the Antarctic winter, when temperatures can fall below minus 45 degrees. The males keep the eggs warm, and for almost four months they do so without eating. The key to their survival is the huddle, a crowd so dense that there are about 21 birds in each square metre. Where they stand packed together, the temperature of the air may climb to 37 degrees."
+   },
+   {
+    "k": "B",
+    "t": "This solution creates a problem of its own. Such a crowd is jammed: no individual can push its way through. Birds at the edge would stay cold while those in the middle stayed warm, unless the group had some means of rearranging itself. Daniel Zitterbart and his colleagues set out to discover how this is done. They placed cameras 115 metres from a colony of about 2,000 birds, and took a picture every 1.3 seconds for four hours."
+   },
+   {
+    "k": "C",
+    "t": "The pictures showed that a huddle stands still most of the time. Every 30 to 60 seconds, however, the birds take small steps of between five and ten centimetres. They do not all step at the same moment. The movement passes through the crowd as a wave, travelling at about 12 centimetres per second, and then the huddle becomes still again. Each bird keeps the same neighbours, and none tries to force its way in or out."
+   },
+   {
+    "k": "D",
+    "t": "The steps are tiny, but they appear to do three things. They pack the birds more tightly, much as tapping a jar of rice makes the contents settle. They carry the whole huddle slowly forward, which allows small huddles to meet and join. And over a longer time they change the position of the birds. Newcomers join at the back, facing the same way as the others, while birds at the front leave. In this way, birds from the outside gradually reach the warmer centre. One question is still open: nobody knows whether one bird, or a few, give the signal for each wave to begin."
+   }
+  ],
+  "groups": [
+   {
+    "type": "info",
+    "instruction": "The passage has four paragraphs, A–D. Which paragraph contains the following information?",
+    "questions": [
+     {
+      "n": 1,
+      "q": "a comparison with a simple everyday action",
+      "a": "D",
+      "ev": "much as tapping a jar of rice makes the contents settle",
+      "why": "“Much as” báo hiệu so sánh. Gõ vào hũ gạo là việc hằng ngày."
+     },
+     {
+      "n": 2,
+      "q": "details of how the observations were made",
+      "a": "B",
+      "ev": "They placed cameras 115 metres from a colony of about 2,000 birds, and took a picture every 1.3 seconds for four hours",
+      "why": "Đoạn này nêu thiết bị, khoảng cách, tần suất và thời gian quan sát."
+     },
+     {
+      "n": 3,
+      "q": "a measurement of how fast something travels",
+      "a": "C",
+      "ev": "travelling at about 12 centimetres per second",
+      "why": "“How fast” ứng với đơn vị “centimetres per second”."
+     }
+    ]
+   },
+   {
+    "type": "diagram",
+    "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+    "limit": 1,
+    "img": "data/img/penguins.svg",
+    "alt": "Sơ đồ nhìn từ trên xuống một đám chim cánh cụt di chuyển sang phải: số 4 chỉ vào con chim đang nhập vào phía sau bên trái, số 5 chỉ vào dải chuyển động chạy ngang qua đám, số 6 chỉ vào con chim đang rời đi phía bên phải.",
+    "questions": [
+     {
+      "n": 4,
+      "q": "new birds join at the {}",
+      "a": [
+       "back"
+      ],
+      "ev": "Newcomers join at the back",
+      "why": "“New birds” ứng với “newcomers”. Mũi tên lớn cho biết đám chim đi sang phải, nên bên trái là phía sau."
+     },
+     {
+      "n": 5,
+      "q": "movement passes through as a {}",
+      "a": [
+       "wave"
+      ],
+      "ev": "The movement passes through the crowd as a wave",
+      "why": "Sau “a” cần danh từ số ít."
+     },
+     {
+      "n": 6,
+      "q": "birds leave from the {}",
+      "a": [
+       "front"
+      ],
+      "ev": "birds at the front leave",
+      "why": "Bên phải là phía trước theo hướng di chuyển."
+     }
+    ]
+   },
+   {
+    "type": "summary",
+    "instruction": "Complete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+    "limit": 1,
+    "layout": {
+     "kind": "notes",
+     "title": "Movement inside a huddle",
+     "items": [
+      "Time between one set of steps and the next: 30 to {7} seconds",
+      "Length of each step: between five and {8} centimetres",
+      "Effect 1: birds are packed more {9}",
+      "Effect 2: small huddles meet and join",
+      "Effect 3: outer birds slowly reach the warmer {10}"
+     ]
+    },
+    "questions": [
+     {
+      "n": 7,
+      "a": [
+       "60",
+       "sixty"
+      ],
+      "ev": "Every 30 to 60 seconds, however, the birds take small steps",
+      "why": "Mục này hỏi khoảng thời gian giữa hai lần bước. “Seconds” đã in sẵn."
+     },
+     {
+      "n": 8,
+      "a": [
+       "ten",
+       "10"
+      ],
+      "ev": "small steps of between five and ten centimetres",
+      "why": "“Between … and …” cho biết cần con số thứ hai."
+     },
+     {
+      "n": 9,
+      "a": [
+       "tightly"
+      ],
+      "ev": "They pack the birds more tightly",
+      "why": "Chỗ trống bổ nghĩa cho “packed” nên cần trạng từ."
+     },
+     {
+      "n": 10,
+      "a": [
+       "centre",
+       "center"
+      ],
+      "ev": "birds from the outside gradually reach the warmer centre",
+      "why": "“Outer birds” ứng với “birds from the outside”, “slowly” ứng với “gradually”."
+     }
+    ]
+   },
+   {
+    "type": "sentence",
+    "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "limit": 1,
+    "questions": [
+     {
+      "n": 11,
+      "q": "The males go without food while they look after the {}.",
+      "a": [
+       "eggs"
+      ],
+      "ev": "The males keep the eggs warm, and for almost four months they do so without eating",
+      "why": "“Go without food” ứng với “without eating”, “look after” ứng với “keep … warm”."
+     },
+     {
+      "n": 12,
+      "q": "The crowd is described as {}, because no bird can push through it.",
+      "a": [
+       "jammed"
+      ],
+      "ev": "Such a crowd is jammed: no individual can push its way through",
+      "why": "Sau “described as” cần tính từ. Dấu hai chấm trong bài đóng vai trò như “because”."
+     },
+     {
+      "n": 13,
+      "q": "When the birds step forward, each one keeps the same {}.",
+      "a": [
+       "neighbours",
+       "neighbors"
+      ],
+      "ev": "Each bird keeps the same neighbours",
+      "why": "Sau “the same” cần danh từ. Chép đúng số nhiều."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coffee",
+  "title": "The Wild Relatives of Your Coffee",
+  "topic": "Môi trường",
+  "src": {
+   "cite": "Davis AP, Gole TW, Baena S, Moat J (2012). The Impact of Climate Change on Indigenous Arabica Coffee. PLOS ONE 7(11): e47981.",
+   "url": "https://doi.org/10.1371/journal.pone.0047981",
+   "lic": "CC BY"
+  },
+  "paras": [
+   {
+    "t": "Few of the people who drink Arabica coffee know that the plant still grows wild. Its home is the highland forest of south-western Ethiopia, with a smaller population in South Sudan. These wild trees matter far more than most of us realise. Arabica supplies about 70 per cent of the world's commercial coffee, yet the plants grown on farms are genetically very alike. The wild populations contain much greater variety. If farmers are ever to have coffee that resists heat, drought or new diseases, this is where breeders will have to look."
+   },
+   {
+    "t": "That is why a study published in 2012 by Aaron Davis and his colleagues deserves more attention than it has received. Using records from 349 places where wild Arabica grows, they estimated how many of them would still have a suitable climate in 2080. In the most hopeful case, about 65 per cent of the places would be lost. In the worst, hardly any would remain. Coffee is a sensitive plant. It does best where the average temperature is between 18 and 21 degrees; when it is much warmer, the fruit ripens too fast and the quality of the drink falls."
+   },
+   {
+    "t": "It is tempting to dismiss such forecasts as guesswork, and the authors openly admit that they relied on a single climate model. To my mind, however, the figures are more likely to be too cheerful than too gloomy. They take no account of the clearing of forests, of the spread of an insect pest called the coffee berry borer, or of the decline of the birds that carry the seeds. Every one of these is likely to make matters worse."
+   },
+   {
+    "t": "What should be done? The trees could be moved to cooler ground, but this would be expensive, and there is little suitable land. I would put the money elsewhere. The study identifies a number of 'core' sites that should remain suitable until at least 2080, and some of these have no legal protection. Protecting them now is surely the most sensible first step. At the same time, plants from the sites in greatest danger should be collected and grown elsewhere. Neither measure is glamorous, but the cost would be small beside an industry whose exports are worth more than 15 billion dollars a year."
+   }
+  ],
+  "groups": [
+   {
+    "type": "ynng",
+    "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "Too little notice has been taken of the study by Davis and his colleagues.",
+      "a": "YES",
+      "ev": "deserves more attention than it has received",
+      "why": "“Deserves more attention than it has received” nghĩa là chưa được chú ý đúng mức, cùng ý với câu hỏi."
+     },
+     {
+      "n": 2,
+      "q": "The predictions in the study are probably too pessimistic.",
+      "a": "NO",
+      "ev": "the figures are more likely to be too cheerful than too gloomy",
+      "why": "“Gloomy” ứng với “pessimistic”. Tác giả nghĩ ngược lại: số liệu có thể còn quá lạc quan."
+     },
+     {
+      "n": 3,
+      "q": "Coffee drinkers should pay more in order to protect wild trees.",
+      "a": "NOT GIVEN",
+      "ev": "the cost would be small beside an industry whose exports are worth more than 15 billion dollars a year",
+      "why": "Tác giả nói chi phí nhỏ so với cả ngành, không nói người uống cà phê nên trả thêm."
+     },
+     {
+      "n": 4,
+      "q": "Moving trees to cooler areas is the best way to use the available money.",
+      "a": "NO",
+      "ev": "I would put the money elsewhere",
+      "why": "“Elsewhere” nghĩa là vào việc khác, tức là không đồng ý với cách này."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "instruction": "Choose the correct letter, A, B, C or D.",
+    "questions": [
+     {
+      "n": 5,
+      "q": "According to the writer, why are wild Arabica trees important?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "They supply most of the world's coffee."
+       },
+       {
+        "k": "B",
+        "t": "They produce coffee of a higher quality."
+       },
+       {
+        "k": "C",
+        "t": "They have a genetic variety that farmed plants lack."
+       },
+       {
+        "k": "D",
+        "t": "They are able to grow in any climate."
+       }
+      ],
+      "a": "C",
+      "ev": "The wild populations contain much greater variety",
+      "why": "“Genetic variety that farmed plants lack” gộp hai ý: cây trồng giống nhau, cây dại đa dạng hơn. A sai: 70% là của cả loài Arabica, không phải cây dại."
+     },
+     {
+      "n": 6,
+      "q": "What does the writer say about the way the study was carried out?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "It used records that were out of date."
+       },
+       {
+        "k": "B",
+        "t": "It depended on only one climate model."
+       },
+       {
+        "k": "C",
+        "t": "It left out most of the known sites."
+       },
+       {
+        "k": "D",
+        "t": "It was based largely on guesswork."
+       }
+      ],
+      "a": "B",
+      "ev": "the authors openly admit that they relied on a single climate model",
+      "why": "“Depended on” ứng với “relied on”, “only one” ứng với “a single”."
+     },
+     {
+      "n": 7,
+      "q": "What does the writer think should be done first?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "Collect plants from the sites in greatest danger."
+       },
+       {
+        "k": "B",
+        "t": "Move the trees to cooler ground."
+       },
+       {
+        "k": "C",
+        "t": "Reduce the amount of coffee that is exported."
+       },
+       {
+        "k": "D",
+        "t": "Give protection to sites that will stay suitable."
+       }
+      ],
+      "a": "D",
+      "ev": "Protecting them now is surely the most sensible first step",
+      "why": "Câu trả lời nằm ở cụm “first step”. A cũng được đề xuất nhưng “at the same time”, không phải việc đầu tiên."
+     }
+    ]
+   },
+   {
+    "type": "sentence",
+    "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "limit": 1,
+    "questions": [
+     {
+      "n": 8,
+      "q": "From a genetic point of view, the plants on farms are very {}.",
+      "a": [
+       "alike"
+      ],
+      "ev": "the plants grown on farms are genetically very alike",
+      "why": "“From a genetic point of view” ứng với “genetically”. Sau “are very” cần tính từ."
+     },
+     {
+      "n": 9,
+      "q": "If the temperature is too high, the {} becomes ripe too quickly.",
+      "a": [
+       "fruit"
+      ],
+      "ev": "the fruit ripens too fast and the quality of the drink falls",
+      "why": "“Becomes ripe too quickly” ứng với “ripens too fast”."
+     },
+     {
+      "n": 10,
+      "q": "The seeds of wild coffee are spread by {}.",
+      "a": [
+       "birds"
+      ],
+      "ev": "the decline of the birds that carry the seeds",
+      "why": "Câu hỏi chuyển sang bị động: “birds that carry the seeds” thành “seeds are spread by birds”."
+     }
+    ]
+   },
+   {
+    "type": "short",
+    "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+    "limit": 2,
+    "questions": [
+     {
+      "n": 11,
+      "q": "In which part of Ethiopia is the plant's main home?",
+      "a": [
+       "south-western"
+      ],
+      "ev": "Its home is the highland forest of south-western Ethiopia",
+      "why": "Hỏi “which part” nên cần từ chỉ vùng. “South-western” có gạch nối, tính là một từ."
+     },
+     {
+      "n": 12,
+      "q": "How many places were studied?",
+      "a": [
+       "349"
+      ],
+      "ev": "Using records from 349 places where wild Arabica grows",
+      "why": "Hỏi “how many” nên cần con số."
+     },
+     {
+      "n": 13,
+      "q": "What kind of creature is the coffee berry borer?",
+      "a": [
+       "insect pest",
+       "insect"
+      ],
+      "ev": "the spread of an insect pest called the coffee berry borer",
+      "why": "“Called” nối tên riêng với loại của nó: côn trùng gây hại."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "readability",
+  "title": "Why Is Science So Hard to Read?",
+  "topic": "Khoa học và xã hội",
+  "src": {
+   "cite": "Plavén-Sigray P, Matheson GJ, Schiffler BC, Thompson WH (2017). The readability of scientific texts is decreasing over time. eLife 6: e27725.",
+   "url": "https://doi.org/10.7554/eLife.27725",
+   "lic": "CC BY 4.0"
+  },
+  "paras": [
+   {
+    "t": "Scientists often complain that the public does not listen to them. Perhaps they should first ask whether the public can understand them. In 2017 four researchers based in Stockholm measured the language of 709,577 summaries of scientific papers, published between 1881 and 2015 in 123 journals. They used two standard formulas. One considers the length of words and sentences. The other takes account of how many words are missing from a list of common ones."
+   },
+   {
+    "t": "The result was depressingly clear: over the years, scientific writing has become harder and harder to read. In 1960, 14 per cent of the texts were so difficult that even a university graduate would struggle with them; by 2015 the figure had risen to 22 per cent. Only two of the 123 journals clearly moved in the opposite direction. Other kinds of writing have not followed the same path. Earlier studies found that novels, news articles and the speeches of American presidents have all become simpler."
+   },
+   {
+    "t": "Two explanations were examined. One was that papers now have more authors, and that a text written by many people is harder to follow. Papers with many authors were indeed less readable, but the decline appeared whatever the number of authors. The second explanation survived the test. Scientists increasingly use a general jargon of their own. It does not consist of technical terms, which are often unavoidable, but of words such as furthermore and novel, which could usually be replaced."
+   },
+   {
+    "t": "Does it matter? I believe it does. Journalists and politicians need to follow research, and so do scientists in neighbouring fields. A method that is described badly cannot easily be checked, and checking is what science depends on. It is sometimes said that complicated ideas require complicated language. There is some truth in this, but it is no excuse for writing 'utilise' when 'use' would do."
+   },
+   {
+    "t": "The researchers make several suggestions. Journals could publish a short version of each paper in everyday language, and universities could teach their students to communicate. They also propose a score that would show how readable each scientist's work is. I have doubts about this last idea. A formula counts words and syllables; it cannot tell whether an argument makes sense, as the authors themselves recognise. A writer who aims only at a good score may produce short sentences and no clarity at all. Training is slower, but it deals with the cause."
+   }
+  ],
+  "groups": [
+   {
+    "type": "ynng",
+    "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "Scientists should consider how clearly they write before they blame the public.",
+      "a": "YES",
+      "ev": "Perhaps they should first ask whether the public can understand them",
+      "why": "“First ask” ứng với “before they blame”. Tác giả khuyên nhà khoa học tự xem lại trước."
+     },
+     {
+      "n": 2,
+      "q": "The results of the study are encouraging.",
+      "a": "NO",
+      "ev": "The result was depressingly clear",
+      "why": "“Depressingly” thể hiện thái độ thất vọng, trái với “encouraging”."
+     },
+     {
+      "n": 3,
+      "q": "Journalists ought to receive training in science.",
+      "a": "NOT GIVEN",
+      "ev": "Journalists and politicians need to follow research",
+      "why": "Nhà báo được nhắc tới, nhưng tác giả không nói họ nên được đào tạo."
+     },
+     {
+      "n": 4,
+      "q": "A piece of writing may score well and still be unclear.",
+      "a": "YES",
+      "ev": "A writer who aims only at a good score may produce short sentences and no clarity at all",
+      "why": "“No clarity at all” ứng với “unclear”. Tác giả đồng ý rằng điểm cao chưa chắc rõ ràng."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "instruction": "Choose the correct letter, A, B, C or D.",
+    "questions": [
+     {
+      "n": 5,
+      "q": "What does the writer say about novels and news articles?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "They have become harder to follow."
+       },
+       {
+        "k": "B",
+        "t": "They have become easier to read."
+       },
+       {
+        "k": "C",
+        "t": "They have been influenced by scientific writing."
+       },
+       {
+        "k": "D",
+        "t": "They were measured in the Stockholm study."
+       }
+      ],
+      "a": "B",
+      "ev": "novels, news articles and the speeches of American presidents have all become simpler",
+      "why": "“Easier to read” ứng với “simpler”. A nói điều xảy ra với bài khoa học, không phải với tiểu thuyết."
+     },
+     {
+      "n": 6,
+      "q": "What was found about papers with many authors?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "They contain more technical terms."
+       },
+       {
+        "k": "B",
+        "t": "They are as readable as papers with one author."
+       },
+       {
+        "k": "C",
+        "t": "They are harder to read but do not explain the overall trend."
+       },
+       {
+        "k": "D",
+        "t": "They have become less common since 1960."
+       }
+      ],
+      "a": "C",
+      "ev": "Papers with many authors were indeed less readable, but the decline appeared whatever the number of authors",
+      "why": "Câu trong bài có hai vế: khó đọc hơn, nhưng không giải thích được xu hướng chung. Chỉ C có đủ hai vế."
+     },
+     {
+      "n": 7,
+      "q": "The writer mentions 'utilise' and 'use' in order to show that",
+      "opts": [
+       {
+        "k": "A",
+        "t": "some difficult words are unnecessary."
+       },
+       {
+        "k": "B",
+        "t": "complicated ideas need complicated words."
+       },
+       {
+        "k": "C",
+        "t": "scientists do not know the meaning of common words."
+       },
+       {
+        "k": "D",
+        "t": "short words are harder to check."
+       }
+      ],
+      "a": "A",
+      "ev": "it is no excuse for writing 'utilise' when 'use' would do",
+      "why": "“'Use' would do” nghĩa là dùng “use” là đủ. Ví dụ này minh hoạ từ khó không cần thiết."
+     }
+    ]
+   },
+   {
+    "type": "endings",
+    "instruction": "Complete each sentence with the correct ending, A–E, below.",
+    "options": [
+     {
+      "k": "A",
+      "t": "the number of words that are not on a list of common ones."
+     },
+     {
+      "k": "B",
+      "t": "the number of authors of each paper."
+     },
+     {
+      "k": "C",
+      "t": "it could usually be avoided."
+     },
+     {
+      "k": "D",
+      "t": "it addresses the origin of the problem."
+     },
+     {
+      "k": "E",
+      "t": "it produces results more quickly."
+     }
+    ],
+    "questions": [
+     {
+      "n": 8,
+      "q": "The second formula takes into account",
+      "a": "A",
+      "ev": "The other takes account of how many words are missing from a list of common ones",
+      "why": "Sau “takes into account” cần danh từ: A hoặc B. “Missing from a list” ứng với “not on a list”."
+     },
+     {
+      "n": 9,
+      "q": "General jargon differs from technical terms because",
+      "a": "C",
+      "ev": "words such as furthermore and novel, which could usually be replaced",
+      "why": "Thuật ngữ thì “often unavoidable”, còn từ sáo thì thay được, tức là tránh được."
+     },
+     {
+      "n": 10,
+      "q": "The writer prefers training to a score because",
+      "a": "D",
+      "ev": "Training is slower, but it deals with the cause",
+      "why": "“Addresses the origin” ứng với “deals with the cause”. E trái với bài: đào tạo chậm hơn."
+     }
+    ]
+   },
+   {
+    "type": "summary",
+    "instruction": "Complete the summary using the list of words, A–H, below.",
+    "options": [
+     {
+      "k": "A",
+      "t": "fall"
+     },
+     {
+      "k": "B",
+      "t": "rise"
+     },
+     {
+      "k": "C",
+      "t": "quarter"
+     },
+     {
+      "k": "D",
+      "t": "fifth"
+     },
+     {
+      "k": "E",
+      "t": "vocabulary"
+     },
+     {
+      "k": "F",
+      "t": "symbols"
+     },
+     {
+      "k": "G",
+      "t": "check"
+     },
+     {
+      "k": "H",
+      "t": "publish"
+     }
+    ],
+    "layout": {
+     "kind": "text",
+     "title": "The language of science",
+     "text": "A study of more than 700,000 summaries found a steady {11} in the readability of scientific writing. By 2015, over a {12} of the texts were too hard even for many graduates. The main cause appears to be the growing use of unnecessary {13}. This makes research harder to {14}, which is a serious matter for science."
+    },
+    "questions": [
+     {
+      "n": 11,
+      "a": "A",
+      "ev": "scientific writing has become harder and harder to read",
+      "why": "Khó đọc hơn nghĩa là độ dễ đọc giảm: “a fall in readability”. Chú ý chỗ trống nói về “readability”, không phải độ khó."
+     },
+     {
+      "n": 12,
+      "a": "D",
+      "ev": "by 2015 the figure had risen to 22 per cent",
+      "why": "22% lớn hơn một phần năm (20%) và nhỏ hơn một phần tư (25%)."
+     },
+     {
+      "n": 13,
+      "a": "E",
+      "ev": "Scientists increasingly use a general jargon of their own",
+      "why": "“Jargon” là một loại từ vựng, ứng với “vocabulary”. Danh sách dùng từ đồng nghĩa, không chép từ trong bài."
+     },
+     {
+      "n": 14,
+      "a": "G",
+      "ev": "A method that is described badly cannot easily be checked",
+      "why": "“Cannot easily be checked” đổi thành “harder to check”."
+     }
+    ]
+   }
+  ]
+ }
+]

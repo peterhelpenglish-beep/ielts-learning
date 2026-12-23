@@ -25,14 +25,15 @@ def check(where, passage):
                 err.append(f"{at}: dẫn chứng không có trong bài")
             if not q.get("why"):
                 err.append(f"{at}: thiếu giải thích")
+            if t == "summary" and json.dumps(g["layout"]).count("{%d}" % q["n"]) != 1:
+                err.append(f"{at}: thiếu hoặc thừa chỗ trống")
             if isinstance(q["a"], list):
                 for a in q["a"]:
                     if words(a) > g["limit"]:
                         err.append(f"{at}: '{a}' quá {g['limit']} từ")
                 if not re.search(rf"\b{re.escape(q['a'][0])}\b", text, re.I):
                     err.append(f"{at}: '{q['a'][0]}' không có trong bài")
-                blanks = json.dumps(g["layout"]).count("{%d}" % q["n"]) if t == "summary" else q["q"].count("{}")
-                if blanks != (0 if t == "short" else 1):
+                if t != "summary" and q["q"].count("{}") != (0 if t == "short" else 1):
                     err.append(f"{at}: thiếu hoặc thừa chỗ trống")
             else:
                 keys = KEYS.get(t) or (letters if t == "info" else [o["k"] for o in q.get("opts") or g["options"]])
@@ -47,6 +48,22 @@ for l in json.load(open("data/lessons.json", encoding="utf-8"))["lessons"]:
     nums, _ = check(f"Bài học {l['id']}", l["drill"])
     if nums != list(range(1, len(nums) + 1)):
         err.append(f"Bài học {l['id']}: số câu không liên tục")
+
+bank = json.load(open("data/bank.json", encoding="utf-8"))
+sets = {}
+for p in bank:
+    nums, w = check(f"Bài luyện {p['id']}", p)
+    if nums != list(range(1, len(nums) + 1)):
+        err.append(f"Bài luyện {p['id']}: số câu không liên tục")
+    types = [g["type"] for g in p["groups"]]
+    if len(set(types)) != len(types):
+        err.append(f"Bài luyện {p['id']}: mỗi dạng chỉ được có một nhóm câu hỏi")
+    for t in types:
+        sets[t] = sets.get(t, 0) + 1
+    print(f"Bài luyện {p['id']}: {w} từ, {len(nums)} câu")
+if len({p["id"] for p in bank}) != len(bank):
+    err.append("Ngân hàng: trùng id")
+print("Số bộ mỗi dạng:", sets)
 
 for t in json.load(open("data/index.json", encoding="utf-8")):
     test = json.load(open(t["file"], encoding="utf-8"))

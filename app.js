@@ -8,11 +8,11 @@ const words = s => s.trim().split(/\s+/).filter(Boolean).length;
 
 /* ---------- Tiến độ: chỉ lưu trên trình duyệt này ---------- */
 const KEY = 'ielts-reading-v1';
-let store = { lessons: {}, tests: {} };
+let store = { lessons: {}, tests: {}, sets: {} };
 try { store = { ...store, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch { } };
 
-let basics, lessons, tests;
+let basics, lessons, bank, tests;
 const testData = {};
 const getJSON = async f => { const r = await fetch(f); if (!r.ok) throw Error(f); return r.json(); };
 const typeName = id => lessons.find(l => l.id === id).vi;
@@ -27,6 +27,9 @@ const isRight = (g, q, v = '') => Array.isArray(q.a) ? words(v) <= g.limit && ma
 const BANDS = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5]];
 const band = n => (BANDS.find(([min]) => n >= min) || [0, 'dưới 2.5'])[1];
 
+/* Bảng, danh sách và các bước dùng chung cho trang hướng dẫn */
+const table = t => `<table class="tbl"><thead><tr>${t.head.map(h => `<th>${md(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(t.head[i])}">${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+
 /* ---------- Dựng bài đọc và câu hỏi ---------- */
 const passageHTML = (p, ev) => `<h2 lang="en">${esc(p.title)}</h2>` + p.paras.map(x => {
   let t = esc(x.t);
@@ -39,15 +42,17 @@ function groupHTML(g, p, ans, done) {
   const ns = g.questions.map(q => q.n);
   const cls = q => done ? (isRight(g, q, ans[q.n]) ? 'good' : 'bad') : '';
   const off = done ? 'disabled' : '';
-  const gap = q => `<span class="gap ${cls(q)}"><b>${q.n}</b><input type="text" id="q${q.n}" data-n="${q.n}" value="${esc(ans[q.n] || '')}" ${off} aria-label="Câu ${q.n}" autocomplete="off" autocapitalize="off" spellcheck="false"></span>`;
+  const gap = q => g.options ? `<span class="gap"><b>${q.n}</b>${select(q, g.options)}</span>` : `<span class="gap ${cls(q)}"><b>${q.n}</b><input type="text" id="q${q.n}" data-n="${q.n}" value="${esc(ans[q.n] || '')}" ${off} aria-label="Câu ${q.n}" autocomplete="off" autocapitalize="off" spellcheck="false"></span>`;
   const fill = (s, f) => esc(s).replace(/\{(\d*)\}/g, f);
   const fb = q => {
     if (!done) return '';
     const v = ans[q.n] || '', ok = isRight(g, q, v);
     const key = Array.isArray(q.a) ? q.a.join(' / ') : q.a;
     const long = !ok && Array.isArray(q.a) && words(v) > g.limit;
-    return `<div class="fb ${ok ? '' : 'no'}"><b class="v">${ok ? 'Đúng.' : v ? `Chưa đúng. Đáp án: ${esc(key)}.` : `Chưa trả lời. Đáp án: ${esc(key)}.`}</b> ${long ? `Bạn viết ${words(v)} từ, đề chỉ cho tối đa ${g.limit}. ` : ''}${md(q.why)}
-      <button type="button" data-ev="${q.n}">${q.a === 'NOT GIVEN' ? 'Xem câu gần nhất trong bài' : 'Xem câu chứng minh trong bài'}</button></div>`;
+    return `<div class="fb ${ok ? '' : 'no'}"><p class="v">${ok ? 'Đúng' : v ? 'Chưa đúng' : 'Chưa trả lời'}${ok ? '' : `. Đáp án: ${esc(key)}`}</p>
+      ${long ? `<p>Bạn viết ${words(v)} từ, đề chỉ cho tối đa ${g.limit}.</p>` : ''}
+      <dl><dt>${q.a === 'NOT GIVEN' ? 'Câu gần nhất' : 'Bằng chứng'}</dt><dd lang="en"><mark>${esc(q.ev)}</mark></dd><dt>Giải thích</dt><dd>${md(q.why)}</dd></dl>
+      <button type="button" data-ev="${q.n}">Xem vị trí trong bài đọc</button></div>`;
   };
   const item = (q, body) => `<div class="item" id="item${q.n}">${body}${fb(q)}</div>`;
   const ask = q => `<div class="ask"><span class="num">${q.n}</span><span lang="en">${esc(q.q)}</span></div>`;
@@ -67,6 +72,8 @@ function groupHTML(g, p, ans, done) {
     const y = g.layout, f = s => fill(s, (_, n) => gap(byN(n)));
     body += `<p class="laytitle" lang="en">${esc(y.title)}</p>` + (y.kind === 'flow'
       ? `<ol class="flow" lang="en">${y.steps.map(s => `<li>${f(s)}</li>`).join('')}</ol>`
+      : y.kind === 'notes' ? `<ul class="notes" lang="en">${y.items.map(x => `<li>${f(x)}</li>`).join('')}</ul>`
+      : y.kind === 'text' ? `<p class="cloze" lang="en">${f(y.text)}</p>`
       : `<div class="lay" lang="en"><table><thead><tr>${y.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${y.rows.map(r => `<tr>${r.map((c, i) => i ? `<td data-l="${esc(y.head[i])}">${f(c)}</td>` : `<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`);
     if (done) body += g.questions.map(q => item(q, `<div class="ask"><span class="num">${q.n}</span><span>${esc(ans[q.n] || '(để trống)')}</span></div>`)).join('');
   } else {
@@ -101,9 +108,11 @@ function showEvidence(box, p, n, scrollBack) {
 }
 
 /* ---------- Trang chủ ---------- */
+const setsOf = type => bank.filter(p => p.groups.some(g => g.type === type));
 const statusOf = id => {
-  const s = store.lessons[id];
-  return s?.best == null ? ['Chưa học', ''] : [`${s.best}/${s.total} đúng`, s.best === s.total ? 'full' : 'has'];
+  const all = setsOf(id), l = store.lessons[id], scores = all.map(p => store.sets[p.id]?.done[id]).filter(Boolean);
+  if (l?.best != null) scores.push([l.best, l.total]);
+  return !scores.length ? ['Chưa học', ''] : [`${scores.length}/${all.length + 1} bộ, đúng ${Math.round(100 * scores.reduce((t, x) => t + x[0], 0) / scores.reduce((t, x) => t + x[1], 0))}%`, scores.length > all.length ? 'full' : 'has'];
 };
 function testRow(t) {
   const s = store.tests[t.id];
@@ -120,12 +129,13 @@ function home() {
     <div class="picks">${CHOICES.tfng.map(k => `<button type="button" data-k="${k}">${k}</button>`).join('')}</div>
     <p class="say" role="status">Thử một câu. Bài đọc nói đúng như vậy, nói ngược lại, hay không nói gì?</p></div></div></section>
     <section class="sect"><div class="wrap"><h2>11 dạng câu hỏi</h2>
-    <p class="lead">Nên học lần lượt. Mỗi dạng có cách làm, bẫy hay gặp, ví dụ mẫu và một bài ngắn để tự làm.</p>
+    <p class="lead">Mỗi dạng có định nghĩa, cách làm qua một ví dụ, lỗi hay gặp và ba bộ câu hỏi để luyện.</p>
     ${next ? `<p class="row" style="margin-top:18px"><a class="btn" href="#dang-${next.id}">${next === lessons[0] ? 'Bắt đầu' : 'Học tiếp'}: ${esc(next.vi)}</a></p>` : ''}
     <div class="kinds">${groups.map(gr => `<div><h3>${esc(gr)}</h3><ul>${lessons.filter(l => l.group === gr).map(l => {
       const [t, c] = statusOf(l.id);
       return `<li><a href="#dang-${l.id}"><b>${esc(l.vi)}</b><small lang="en">${esc(l.en)}</small><span class="st ${c}">${t}</span></a></li>`;
     }).join('')}</ul></div>`).join('')}</div></div></section>
+    <section class="sect" style="padding-top:0"><div class="wrap"><h2>Ngân hàng luyện tập</h2><p class="lead">${bank.length} bài đọc, ${bank.flatMap(p => p.groups).flatMap(g => g.questions).length} câu hỏi. Luyện theo dạng hoặc làm trọn một bài đọc, chấm ngay từng nhóm câu.</p><p class="row" style="margin-top:18px"><a class="btn line" href="#luyen">Mở ngân hàng luyện tập</a></p></div></section>
     <section class="sect" style="padding-top:0"><div class="wrap"><h2>Thi thử</h2>${tests.map(testRow).join('')}</div></section>${footHTML}`;
   $('.demo').addEventListener('click', e => {
     const k = e.target.dataset.k;
@@ -141,7 +151,7 @@ const footHTML = `<footer class="foot"><div class="wrap"><p>Bài đọc được
 
 function basicsPage() {
   app.innerHTML = `<article class="lesson wrap"><header><h1>${esc(basics.title)}</h1></header>${basics.blocks.map(b =>
-    `<section class="block"><h2>${esc(b.h)}</h2>${b.eli5 ? `<p class="eli" style="margin-bottom:16px">${md(b.eli5)}</p>` : ''}<ul>${b.list.map(x => `<li>${md(x)}</li>`).join('')}</ul></section>`).join('')}
+    `<section class="part"><h2>${esc(b.h)}</h2>${b.p ? `<p>${md(b.p)}</p>` : ''}${b.table ? table(b.table) : ''}${b.list ? `<ul>${b.list.map(x => `<li>${md(x)}</li>`).join('')}</ul>` : ''}${b.steps ? `<ol>${b.steps.map(x => `<li>${md(x)}</li>`).join('')}</ol>` : ''}</section>`).join('')}
     <div class="row nav2"><a class="btn" href="#dang-${lessons[0].id}">Học dạng đầu tiên: ${esc(lessons[0].vi)}</a></div></article>`;
 }
 
@@ -152,14 +162,18 @@ function lessonPage(id) {
   const prev = lessons[i - 1], next = lessons[i + 1], x = l.example, d = l.drill;
   const s = store.lessons[id] ??= { ans: {} };
   app.innerHTML = `<article class="lesson wrap"><header><h1>${esc(l.vi)}</h1><p lang="en">${esc(l.en)}</p></header>
-    <div class="eli"><b>Giải thích như cho trẻ 5 tuổi</b>${md(l.eli5)}</div>
-    <dl class="facts"><div><dt>Dạng này kiểm tra gì</dt><dd>${md(l.skill)}</dd></div><div><dt>Thứ tự đáp án</dt><dd>${md(l.order)}</dd></div></dl>
-    <div class="two"><section><h2>Cách làm</h2><ol>${l.steps.map(t => `<li>${md(t)}</li>`).join('')}</ol></section>
-    <section><h2>Bẫy hay gặp</h2>${l.traps.map(([a, b]) => `<div class="trap"><b>${md(a)}</b>${md(b)}</div>`).join('')}</section></div>
-    <section class="eg"><h2>Ví dụ mẫu</h2><p class="txt" lang="en">${esc(x.text)}</p><p><b>Câu hỏi:</b> <span lang="en">${esc(x.q)}</span></p>
-      <div><b>Nghĩ từng bước:</b><ol>${x.think.map(t => `<li>${md(t)}</li>`).join('')}</ol></div><p class="ans">Đáp án: <b>${esc(x.a)}</b></p>${x.extra ? `<p>${md(x.extra)}</p>` : ''}</section>
-    <section class="drill"><h2>Đến lượt bạn</h2><div class="cols"><div class="psg"></div><div><form></form></div></div></section>
+    <div class="jump">${[['p1', 'Định nghĩa'], ['p2', 'Cách làm'], ['p3', 'Lỗi hay gặp'], ['p4', 'Luyện tập']].map(([k, t]) => `<button type="button" data-to="${k}">${t}</button>`).join('')}</div>
+    <section class="part" id="p1"><h2>Dạng này là gì</h2><p>${md(l.what)}</p>${table(l.cases)}
+      <p class="rule">${md(l.rule)}</p><p><b>Thứ tự:</b> ${md(l.order)}</p></section>
+    <section class="part" id="p2"><h2>Cách làm qua một ví dụ</h2>
+      <div class="eg"><b>Bài đọc</b><p class="txt" lang="en">${esc(x.text)}</p><b>Câu hỏi</b><p class="qq" lang="en">${esc(x.q)}</p></div>
+      <ol class="steps">${l.steps.map(([a, b]) => `<li><p>${md(a)}</p><p class="ap">${md(b)}</p></li>`).join('')}</ol>
+      <p class="ans">Đáp án: <b>${esc(x.a)}</b></p></section>
+    <section class="part" id="p3"><h2>Lỗi hay gặp</h2><dl class="errs">${l.errors.map(([a, b]) => `<div><dt><span>${md(a)}</span></dt><dd><span>${md(b)}</span></dd></div>`).join('')}</dl></section>
+    <section class="part drill" id="p4"><h2>Luyện tập</h2><div class="cols"><div class="psg"></div><div><form></form></div></div>
+      <h3 class="more">Luyện thêm dạng này</h3><ul class="sets">${setsOf(id).map(p => setLink(p, id, esc(p.title))).join('')}</ul></section>
     <div class="row nav2">${prev ? `<a href="#dang-${prev.id}">Trước: ${esc(prev.vi)}</a>` : '<span></span>'}${next ? `<a href="#dang-${next.id}">Tiếp: ${esc(next.vi)}</a>` : '<a href="#thi">Tiếp: Thi thử</a>'}</div></article>`;
+  app.querySelectorAll('[data-to]').forEach(b => b.onclick = () => $('#' + b.dataset.to).scrollIntoView({ behavior: 'smooth' }));
   const psg = $('.psg'), form = $('.drill form');
   const draw = () => {
     form.innerHTML = questionsHTML(d, s.ans, s.done) + (s.done
@@ -187,6 +201,71 @@ function lessonPage(id) {
       $('.drill').scrollIntoView();
     }
   });
+}
+
+/* ---------- Ngân hàng luyện tập ---------- */
+const setLink = (p, type, label) => {
+  const n = p.groups.find(g => g.type === type).questions.length, d = store.sets[p.id]?.done[type];
+  return `<li><a href="#bai-${p.id}-${type}"><span>${label}</span><span class="st ${d ? (d[0] === d[1] ? 'full' : 'has') : ''}">${d ? `${d[0]}/${d[1]} đúng` : `${n} câu`}</span></a></li>`;
+};
+function bankPage() {
+  app.innerHTML = `<section class="sect"><div class="wrap"><h1>Ngân hàng luyện tập</h1><p class="lead">Chọn một dạng để luyện riêng, hoặc mở cả bài đọc để làm mọi dạng của bài đó.</p>
+    <p class="pickkind"><label for="kind">Dạng câu hỏi</label><select id="kind"><option value="">Tất cả các dạng</option>${lessons.map(l => `<option value="${l.id}">${esc(l.vi)}</option>`).join('')}</select></p>
+    <div class="bank"></div></div></section>${footHTML}`;
+  const draw = () => {
+    const k = $('#kind').value;
+    $('.bank').innerHTML = (k ? setsOf(k) : bank).map(p => `<section><header><h2 lang="en">${esc(p.title)}</h2><p>${esc(p.topic)}, ${words(p.paras.map(x => x.t).join(' '))} từ</p>${k ? '' : `<a href="#bai-${p.id}">Làm cả bài</a>`}</header>
+      <ul class="sets">${p.groups.filter(g => !k || g.type === k).map(g => setLink(p, g.type, esc(typeName(g.type)))).join('')}</ul></section>`).join('');
+  };
+  draw();
+  $('#kind').onchange = draw;
+}
+function practiceRoom(id, type) {
+  const p = bank.find(x => x.id === id), groups = p?.groups.filter(g => !type || g.type === type);
+  if (!groups?.length) return bankPage();
+  const s = store.sets[id] ??= { ans: {}, done: {} };
+  const { room, read, askp, pane } = splitRoom(`<a href="${type ? '#dang-' + type : '#luyen'}">Thoát</a><b lang="en" class="ttl">${esc(p.title)}</b>`, '');
+  read.innerHTML = passageHTML(p);
+  askp.innerHTML = groups.map(g => `<form data-g="${g.type}"></form>`).join('') + `<div class="row nav2">${type && p.groups.length > 1 ? `<a class="btn line" href="#bai-${id}">Làm các dạng khác của bài này</a>` : ''}<a href="#luyen">Về ngân hàng luyện tập</a></div>`;
+  const draw = g => {
+    const d = s.done[g.type];
+    $(`[data-g=${g.type}]`, askp).innerHTML = groupHTML(g, p, s.ans, !!d) + (d
+      ? `<div class="score row" role="status"><span>Đúng ${d[0]}/${d[1]} câu</span><button class="btn line" type="button" data-again>Làm lại</button></div>`
+      : '<p style="margin-top:20px"><button class="btn">Kiểm tra đáp án</button></p>');
+  };
+  groups.forEach(draw);
+  onAnswer(askp, s.ans);
+  askp.addEventListener('submit', e => {
+    e.preventDefault();
+    const g = groups.find(x => x.type === e.target.dataset.g);
+    if (s.done[g.type]) return;
+    s.done[g.type] = [g.questions.filter(q => isRight(g, q, s.ans[q.n])).length, g.questions.length];
+    save(); draw(g);
+    e.target.scrollIntoView({ behavior: 'smooth' });
+  });
+  room.addEventListener('click', e => {
+    const d = e.target.dataset;
+    if (d.pane && e.target.tagName === 'BUTTON') { pane(d.pane); back.hidden = true; }
+    if (d.ev) { pane('read'); showEvidence(read, p, +d.ev, () => pane('ask')); }
+    if ('again' in d) {
+      const form = e.target.closest('form'), g = groups.find(x => x.type === form.dataset.g);
+      g.questions.forEach(q => delete s.ans[q.n]);
+      delete s.done[g.type];
+      save(); draw(g); form.scrollIntoView();
+    }
+  });
+  pane('read');
+}
+
+/* Khung hai cột bài đọc / câu hỏi; trên điện thoại chuyển qua lại bằng hai nút dưới cùng */
+function splitRoom(bar, foot) {
+  document.body.classList.add('inexam');
+  app.innerHTML = `<div class="exam" data-pane="read"><header class="bar">${bar}</header>
+    <section class="pane read-p psg" tabindex="0" aria-label="Bài đọc"></section><section class="pane ask-p" aria-label="Câu hỏi"></section>
+    <footer class="low-bar"><button class="sw" data-pane="read">Bài đọc</button><button class="sw" data-pane="ask">Câu hỏi</button>${foot}</footer></div>`;
+  const room = $('.exam');
+  const pane = k => { room.dataset.pane = k; room.querySelectorAll('.sw').forEach(b => b.setAttribute('aria-pressed', b.dataset.pane === k)); };
+  return { room, read: $('.read-p'), askp: $('.ask-p'), pane };
 }
 
 /* ---------- Thi thử ---------- */
@@ -249,21 +328,15 @@ const leaveExam = () => { clearInterval(tick); document.body.classList.remove('i
 
 function examRoom(T) {
   leaveExam();
-  document.body.classList.add('inexam');
   const s = store.tests[T.id], all = [];
   eachQ(T.passages, (q, g, p) => all.push({ q, g, i: T.passages.indexOf(p) }));
-  app.innerHTML = `<div class="exam" data-pane="read"><header class="bar">
-    ${s.done ? '<button data-result>Kết quả</button>' : '<a href="#thi">Thoát</a>'}
+  const { room, read, askp, pane } = splitRoom(`${s.done ? '<button data-result>Kết quả</button>' : '<a href="#thi">Thoát</a>'}
     <div class="tabs">${T.passages.map((_, i) => `<button data-p="${i}">Bài ${i + 1}</button>`).join('')}</div>
-    ${s.done ? `<b>${s.right}/${s.total}</b>` : `${s.end ? '<span id="clock" role="timer"></span>' : ''}<button class="send" data-send>Nộp bài</button>`}</header>
-    <section class="pane read-p psg" tabindex="0" aria-label="Bài đọc"></section><section class="pane ask-p" aria-label="Câu hỏi"></section>
-    <footer class="low-bar"><button class="sw" data-pane="read">Bài đọc</button><button class="sw" data-pane="ask">Câu hỏi</button><button class="cnt" data-list></button></footer></div>
-    <dialog id="list"><h3>Đi tới câu</h3><div class="grid40"></div><button class="btn line" data-close>Đóng</button></dialog>
-    <dialog id="sure"><h3>Nộp bài?</h3><p></p><div class="row"><button class="btn" data-ok>Nộp bài</button><button class="btn line" data-close>Làm tiếp</button></div></dialog>`;
-  const room = $('.exam'), read = $('.read-p'), askp = $('.ask-p');
+    ${s.done ? `<b>${s.right}/${s.total}</b>` : `${s.end ? '<span id="clock" role="timer"></span>' : ''}<button class="send" data-send>Nộp bài</button>`}`, '<button class="cnt" data-list></button>');
+  app.insertAdjacentHTML('beforeend', `<dialog id="list"><h3>Đi tới câu</h3><div class="grid40"></div><button class="btn line" data-close>Đóng</button></dialog>
+    <dialog id="sure"><h3>Nộp bài?</h3><p></p><div class="row"><button class="btn" data-ok>Nộp bài</button><button class="btn line" data-close>Làm tiếp</button></div></dialog>`);
   const answered = () => all.filter(({ q }) => (s.ans[q.n] || '').trim()).length;
   const count = () => { $('[data-list]').textContent = s.done ? 'Các câu' : `${answered()}/${all.length} câu`; };
-  const pane = k => { room.dataset.pane = k; room.querySelectorAll('.sw').forEach(b => b.setAttribute('aria-pressed', b.dataset.pane === k)); };
   const go = i => {
     s.p = i; save(); back.hidden = true;
     room.querySelectorAll('[data-p]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.p === i));
@@ -319,17 +392,19 @@ async function route() {
   const h = location.hash.slice(1) || 'hoc';
   if (h === 'nen-tang') basicsPage();
   else if (h === 'thi') testsPage();
+  else if (h === 'luyen') bankPage();
+  else if (h.startsWith('bai-')) practiceRoom(...h.slice(4).split('-'));
   else if (h.startsWith('dang-')) lessonPage(h.slice(5));
   else if (h.startsWith('de-')) await examPage(h.slice(3));
   else home();
-  const tab = h === 'nen-tang' ? h : /^(thi|de-)/.test(h) ? 'thi' : 'hoc';
+  const tab = h === 'nen-tang' ? h : /^(luyen|bai-)/.test(h) ? 'luyen' : /^(thi|de-)/.test(h) ? 'thi' : 'hoc';
   document.querySelectorAll('.top nav a').forEach(a => a.hash === '#' + tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, 0);
 }
 
 (async () => {
   try {
-    [{ basics, lessons }, tests] = await Promise.all([getJSON('data/lessons.json'), getJSON('data/index.json')]);
+    [{ basics, lessons }, bank, tests] = await Promise.all(['data/lessons.json', 'data/bank.json', 'data/index.json'].map(getJSON));
     addEventListener('hashchange', route);
     await route();
   } catch (e) {
