@@ -1,9 +1,9 @@
 // Marking, and the HTML for passages, question groups and feedback.
-import { $, esc, md, vi, words, data, back } from './util.js';
+import { $, esc, md, vi, words, data, back, picture } from './util.js';
 
 const CHOICES = { tfng: ['TRUE', 'FALSE', 'NOT GIVEN'], ynng: ['YES', 'NO', 'NOT GIVEN'] };
 const norm = s => s.trim().toLowerCase().replace(/[’‘]/g, "'").replace(/[.,;:!]+$/, '').trim().replace(/\s+/g, ' ').replace(/^(a|an|the) /, '');
-export const isRight = (g, q, v = '') => Array.isArray(q.a) ? words(v) <= g.limit && q.a.some(a => norm(a) === norm(v)) : v === q.a;
+export const isRight = (g, q, v = '') => g.type === 'two' ? q.a.includes(v) : Array.isArray(q.a) ? words(v) <= g.limit && q.a.some(a => norm(a) === norm(v)) : v === q.a;
 export const eachQ = (parts, f) => parts.forEach(p => p.groups.forEach(g => g.questions.forEach(q => f(q, g, p))));
 
 export const lessonOf = (skill, type) => data[skill].lessons.find(l => (l.type || l.id) === type);
@@ -23,8 +23,8 @@ export function groupHTML(skill, g, p, ans, done) {
 
   const feedback = q => {
     if (!done) return '';
-    const v = ans[q.n] || '', ok = isRight(g, q, v), typed = Array.isArray(q.a);
-    const key = typed ? q.a.join(' / ') : q.a;
+    const v = ans[q.n] || '', ok = isRight(g, q, v), two = g.type === 'two', typed = !two && Array.isArray(q.a);
+    const key = two ? q.a.join(' and ') + ', in either order' : typed ? q.a.join(' / ') : q.a;
     return `<div class="fb ${ok ? '' : 'no'}"><p class="v">${ok ? 'Correct' : v ? 'Incorrect' : 'Not answered'}${ok ? '' : `. Answer: ${esc(key)}`}</p>
       ${!ok && typed && words(v) > g.limit ? `<p>You wrote ${words(v)} words. The limit is ${g.limit}.</p>` : ''}
       <dl><dt>${q.a === 'NOT GIVEN' ? 'Closest sentence' : 'Evidence'}</dt><dd><mark>${esc(q.ev)}</mark></dd><dt>Explanation</dt>${vi('dd', q.why)}</dl>
@@ -43,16 +43,19 @@ export function groupHTML(skill, g, p, ans, done) {
     const f = s => fill(s, (_, n) => gap(g.questions.find(q => q.n === +n)));
     const title = `<p class="laytitle">${esc(y.title)}</p>`;
     if (y.kind === 'flow') return `${title}<ol class="flow">${y.steps.map(s => `<li>${f(s)}</li>`).join('')}</ol>`;
-    if (y.kind === 'notes') return `${title}<ul class="notes">${y.items.map(s => `<li>${f(s)}</li>`).join('')}</ul>`;
+    if (y.kind === 'notes') return `${title}<ul class="notes">${y.items.map(s => s.startsWith('# ') ? `<li class="hd">${esc(s.slice(2))}</li>` : `<li>${f(s)}</li>`).join('')}</ul>`;
     if (y.kind === 'text') return `${title}<p class="cloze">${f(y.text)}</p>`;
     return `${title}<div class="lay"><table><thead><tr>${y.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${y.rows.map(r =>
       `<tr>${r.map((c, i) => i ? `<td data-l="${esc(y.head[i])}">${f(c)}</td>` : `<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   };
 
   let body = '';
-  if (g.options) body += `<ul class="opts">${g.options.map(o => `<li><b>${o.k}</b><span>${esc(o.t)}</span></li>`).join('')}</ul>`;
-  if (g.img) body += `<img class="dia" src="${esc(g.img)}" alt="${esc(g.alt)}">`;
-  if (g.layout) {
+  const list = opts => opts?.[0].t ? `<ul class="opts">${opts.map(o => `<li><b>${o.k}</b><span>${esc(o.t)}</span></li>`).join('')}</ul>` : '';
+  body += list(g.options);
+  if (g.img) body += picture(g.img, g.alt);
+  if (g.pairs) {
+    body += g.pairs.map((x, i) => `<div data-pair><p class="prompt2">${esc(x.q)}</p>${list(x.options)}${g.questions.slice(2 * i, 2 * i + 2).map(q => item(q, ask(q, 'Your choice') + select(q, x.options))).join('')}</div>`).join('');
+  } else if (g.layout) {
     body += layout(g.layout);
     if (done) body += g.questions.map(q => item(q, ask(q, ans[q.n] || '(blank)'))).join('');
   } else {
@@ -69,7 +72,11 @@ export function groupHTML(skill, g, p, ans, done) {
 export function onAnswer(root, ans, after) {
   root.addEventListener('input', e => {
     const n = e.target.dataset.n;
-    if (n) { ans[n] = e.target.value; after(); }
+    if (!n) return;
+    ans[n] = e.target.value;
+    // In "choose two", picking a letter twice moves it instead of counting it twice.
+    for (const x of e.target.closest('[data-pair]')?.querySelectorAll('select') || []) if (x !== e.target && x.value === e.target.value) x.value = ans[x.dataset.n] = '';
+    after();
   });
 }
 

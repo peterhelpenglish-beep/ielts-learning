@@ -33,19 +33,23 @@ def check(where, part, types):
         for q in g["questions"]:
             at = f"{where}, question {q['n']}"
             nums.append(q["n"])
+            if t == "two":
+                pair = g["pairs"][g["questions"].index(q) // 2]
+                if len(set(q["a"])) != 2 or not set(q["a"]) <= {o["k"] for o in pair["options"]}:
+                    err.append(f"{at}: needs two of the letters on offer")
             if not any(q["ev"] in x for x in texts):
                 err.append(f"{at}: the evidence is not in the text")
             if not q.get("why"):
                 err.append(f"{at}: no explanation")
             if g.get("layout") and json.dumps(g["layout"]).count("{%d}" % q["n"]) != 1:
                 err.append(f"{at}: the layout needs exactly one gap for it")
-            if isinstance(q["a"], list):
+            if t != "two" and isinstance(q["a"], list):
                 for a in q["a"]:
                     if words(a) > g["limit"]:
                         err.append(f"{at}: '{a}' is longer than {g['limit']} word(s)")
-                if part.get("paras") and not re.search(rf"\b{re.escape(q['a'][0])}\b", whole, re.I):
+                if (part.get("paras") or not re.search(r"\d", q["a"][0])) and not re.search(rf"\b{re.escape(q['a'][0])}\b", whole, re.I):
                     err.append(f"{at}: '{q['a'][0]}' is not in the text")
-            else:
+            elif t != "two":
                 keys = KEYS.get(t) or (letters if t == "info" else [o["k"] for o in q.get("opts") or g["options"]])
                 if q["a"] not in keys:
                     err.append(f"{at}: answer '{q['a']}' is not one of the choices")

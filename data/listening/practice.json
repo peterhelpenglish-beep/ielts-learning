@@ -1,0 +1,1827 @@
+[
+ {
+  "id": "gym",
+  "title": "Joining a sports centre",
+  "topic": "Part 1, everyday conversation",
+  "audio": "audio/p-gym.mp3",
+  "dur": 110.3,
+  "script": [
+   {
+    "who": "Receptionist",
+    "t": "Hello, Parkside Sports Centre, Tony speaking.",
+    "at": 0.2
+   },
+   {
+    "who": "Caller",
+    "t": "Oh, hello. I've just moved to the area and I'd like to become a member.",
+    "at": 4.2
+   },
+   {
+    "who": "Receptionist",
+    "t": "Great. I'll take some details, if I may. What's your full name?",
+    "at": 9.7
+   },
+   {
+    "who": "Caller",
+    "t": "It's Helen Moorcroft.",
+    "at": 14.9
+   },
+   {
+    "who": "Receptionist",
+    "t": "Is that M, O, R, E?",
+    "at": 16.9
+   },
+   {
+    "who": "Caller",
+    "t": "No, it's double O. M, double O, R, C, R, O, F, T.",
+    "at": 19.4
+   },
+   {
+    "who": "Receptionist",
+    "t": "Lovely. And your address?",
+    "at": 24.7
+   },
+   {
+    "who": "Caller",
+    "t": "Twenty-seven Orchard Street. Sorry, that's my old one. I'm at fourteen, Mill Lane now.",
+    "at": 27.2
+   },
+   {
+    "who": "Receptionist",
+    "t": "Fourteen, Mill Lane. And a phone number?",
+    "at": 33.9
+   },
+   {
+    "who": "Caller",
+    "t": "Yes, it's oh double seven, one three eight, four four two.",
+    "at": 37.6
+   },
+   {
+    "who": "Receptionist",
+    "t": "Thanks. Now, what do you do? I ask because we have special prices for some jobs. Nurses, for example, and teachers.",
+    "at": 41.7
+   },
+   {
+    "who": "Caller",
+    "t": "I used to work in a hospital, but I'm a teacher now.",
+    "at": 50.7
+   },
+   {
+    "who": "Receptionist",
+    "t": "Then you get the lower price. That's twenty-nine pounds a month instead of thirty-five.",
+    "at": 54.4
+   },
+   {
+    "who": "Caller",
+    "t": "Oh, wonderful. And what does that include?",
+    "at": 60.2
+   },
+   {
+    "who": "Receptionist",
+    "t": "The gym and all the classes. The only thing you'd pay extra for is tennis.",
+    "at": 64.1
+   },
+   {
+    "who": "Caller",
+    "t": "That's all right, I'm mainly interested in the pool. When's the best time to avoid the crowds?",
+    "at": 69.4
+   },
+   {
+    "who": "Receptionist",
+    "t": "The pool is busy before work and then again after five. I'd come around lunchtime, honestly. It's almost empty.",
+    "at": 75.6
+   },
+   {
+    "who": "Caller",
+    "t": "Good to know. Do I need to bring anything the first time?",
+    "at": 83.9
+   },
+   {
+    "who": "Receptionist",
+    "t": "Yes, a photo for your card. We used to take them here, but the camera's broken. And you'll have a short meeting with a trainer. It takes twenty minutes and it's free.",
+    "at": 88.1
+   },
+   {
+    "who": "Caller",
+    "t": "And where should I park?",
+    "at": 98.6
+   },
+   {
+    "who": "Receptionist",
+    "t": "Don't use the front car park, it's for staff. There's plenty of space behind the building.",
+    "at": 100.6
+   },
+   {
+    "who": "Caller",
+    "t": "Perfect. Thank you very much.",
+    "at": 106.5
+   }
+  ],
+  "groups": [
+   {
+    "type": "form",
+    "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "limit": 2,
+    "layout": {
+     "kind": "notes",
+     "title": "Membership form",
+     "items": [
+      "Name: Helen {1}",
+      "Address: {2} Mill Lane",
+      "Phone: 077 138 442",
+      "Job: {3}",
+      "Price per month: £{4}",
+      "Not included: {5}",
+      "Bring on first visit: {6}"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "Moorcroft"
+      ],
+      "ev": "M, double O, R, C, R, O, F, T.",
+      "why": "Nhân viên đoán sai “M, O, R, E”. Người gọi sửa: “double O”."
+     },
+     {
+      "n": 2,
+      "a": [
+       "14",
+       "fourteen"
+      ],
+      "ev": "I'm at fourteen, Mill Lane now.",
+      "why": "27 Orchard Street là địa chỉ cũ: “that's my old one”."
+     },
+     {
+      "n": 3,
+      "a": [
+       "teacher",
+       "a teacher"
+      ],
+      "ev": "I used to work in a hospital, but I'm a teacher now.",
+      "why": "“Used to” là việc cũ. Việc hiện tại sau “but” là “teacher”."
+     },
+     {
+      "n": 4,
+      "a": [
+       "29",
+       "twenty-nine"
+      ],
+      "ev": "That's twenty-nine pounds a month instead of thirty-five.",
+      "why": "35 là giá thường. Giáo viên được giá 29: “instead of” loại 35."
+     },
+     {
+      "n": 5,
+      "a": [
+       "tennis"
+      ],
+      "ev": "The only thing you'd pay extra for is tennis.",
+      "why": "“Pay extra” = “not included”. Gym và lớp học đã nằm trong giá."
+     },
+     {
+      "n": 6,
+      "a": [
+       "photo",
+       "a photo"
+      ],
+      "ev": "Yes, a photo for your card.",
+      "why": "Máy ảnh ở trung tâm hỏng nên khách phải mang ảnh theo."
+     }
+    ]
+   },
+   {
+    "type": "short",
+    "instruction": "Answer the questions below. Write NO MORE THAN TWO WORDS for each answer.",
+    "limit": 2,
+    "questions": [
+     {
+      "n": 7,
+      "q": "When is the pool almost empty?",
+      "a": [
+       "lunchtime",
+       "around lunchtime"
+      ],
+      "ev": "I'd come around lunchtime, honestly.",
+      "why": "Trước giờ làm và sau 5 giờ đều đông. “It's almost empty” nói về giờ trưa."
+     },
+     {
+      "n": 8,
+      "q": "Who will Helen meet on her first visit?",
+      "a": [
+       "trainer",
+       "a trainer"
+      ],
+      "ev": "you'll have a short meeting with a trainer",
+      "why": "Câu hỏi “Who” cần người: một huấn luyện viên."
+     },
+     {
+      "n": 9,
+      "q": "Who is the front car park for?",
+      "a": [
+       "staff"
+      ],
+      "ev": "Don't use the front car park, it's for staff.",
+      "why": "Khách đỗ phía sau toà nhà, phía trước dành cho nhân viên."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "van",
+  "title": "Hiring a van",
+  "topic": "Part 1, everyday conversation",
+  "audio": "audio/p-van.mp3",
+  "dur": 120.8,
+  "script": [
+   {
+    "who": "Assistant",
+    "t": "City Van Hire, good afternoon.",
+    "at": 0.2
+   },
+   {
+    "who": "Customer",
+    "t": "Hello. I'm moving house next week and I need to hire a van. What sizes have you got?",
+    "at": 3.1
+   },
+   {
+    "who": "Assistant",
+    "t": "There are three. The small one is really for one or two pieces of furniture. It's forty-two pounds a day.",
+    "at": 10.3
+   },
+   {
+    "who": "Customer",
+    "t": "That's probably too small. I've got a sofa, a bed and a table, and lots of boxes.",
+    "at": 17.6
+   },
+   {
+    "who": "Assistant",
+    "t": "Then I'd look at the medium. It's fifty-five pounds a day, and it carries up to a thousand kilos. It would take a small flat in one trip.",
+    "at": 24.1
+   },
+   {
+    "who": "Customer",
+    "t": "And the large one?",
+    "at": 33.4
+   },
+   {
+    "who": "Assistant",
+    "t": "That's seventy pounds. It's the only one with a lift at the back, so you don't have to carry heavy things up. But you do have to be twenty-five or over to drive it.",
+    "at": 35.2
+   },
+   {
+    "who": "Customer",
+    "t": "I'm twenty-three.",
+    "at": 45.7
+   },
+   {
+    "who": "Assistant",
+    "t": "Then I'm afraid it's not possible. For the other two you only need to be twenty-one.",
+    "at": 47.6
+   },
+   {
+    "who": "Customer",
+    "t": "The medium, then. Which day is cheapest?",
+    "at": 52.8
+   },
+   {
+    "who": "Assistant",
+    "t": "The price is the same every day, but at weekends you have to book for at least two days. If you come between Monday and Thursday you can take it for just one.",
+    "at": 57.1
+   },
+   {
+    "who": "Customer",
+    "t": "Wednesday the ninth, then. What's included in the price?",
+    "at": 66.9
+   },
+   {
+    "who": "Assistant",
+    "t": "Insurance is, and so are blankets to protect the furniture. Fuel isn't, but the tank will be full when you collect it, and we just ask you to bring it back full.",
+    "at": 71.5
+   },
+   {
+    "who": "Customer",
+    "t": "Fair enough. And do you deliver the van?",
+    "at": 81.6
+   },
+   {
+    "who": "Assistant",
+    "t": "We used to, but not any more. You collect it from our office in Bridge Road. We're open from half past seven.",
+    "at": 85.3
+   },
+   {
+    "who": "Customer",
+    "t": "What should I bring? My passport?",
+    "at": 93.2
+   },
+   {
+    "who": "Assistant",
+    "t": "No, your driving licence, and a bank card in the same name. We can't take cash.",
+    "at": 96.7
+   },
+   {
+    "who": "Customer",
+    "t": "All right. And if I'm late bringing it back?",
+    "at": 103.0
+   },
+   {
+    "who": "Assistant",
+    "t": "The first hour doesn't matter. After that it's ten pounds an hour. But if you call us before six, we can usually let you keep it overnight for twenty.",
+    "at": 106.8
+   },
+   {
+    "who": "Customer",
+    "t": "That's very helpful. I'll book it now, please.",
+    "at": 116.7
+   }
+  ],
+  "groups": [
+   {
+    "type": "form",
+    "instruction": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "limit": 2,
+    "layout": {
+     "kind": "table",
+     "title": "Vans for hire",
+     "head": [
+      "Van",
+      "Price per day",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Small",
+       "£{1}",
+       "for one or two pieces of furniture"
+      ],
+      [
+       "Medium",
+       "£55",
+       "big enough for a small {2}"
+      ],
+      [
+       "Large",
+       "£{3}",
+       "has a {4}; drivers must be at least {5}"
+      ]
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "42",
+       "forty-two"
+      ],
+      "ev": "It's forty-two pounds a day.",
+      "why": "Giá của xe nhỏ được nói ngay sau phần mô tả xe nhỏ."
+     },
+     {
+      "n": 2,
+      "a": [
+       "flat"
+      ],
+      "ev": "It would take a small flat in one trip.",
+      "why": "“Take” = chở được. Đồ của cả một căn hộ nhỏ."
+     },
+     {
+      "n": 3,
+      "a": [
+       "70",
+       "seventy"
+      ],
+      "ev": "That's seventy pounds.",
+      "why": "“And the large one?” báo đang nói về xe lớn."
+     },
+     {
+      "n": 4,
+      "a": [
+       "lift",
+       "a lift"
+      ],
+      "ev": "It's the only one with a lift at the back",
+      "why": "“The only one with” = đặc điểm riêng của xe lớn."
+     },
+     {
+      "n": 5,
+      "a": [
+       "25",
+       "twenty-five"
+      ],
+      "ev": "you do have to be twenty-five or over to drive it",
+      "why": "23 là tuổi của khách, 21 là tuổi tối thiểu cho hai xe kia."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "instruction": "Choose the correct letter, A, B or C.",
+    "questions": [
+     {
+      "n": 6,
+      "q": "Why is a weekday better for the customer?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "The daily price is lower."
+       },
+       {
+        "k": "B",
+        "t": "He can hire the van for one day."
+       },
+       {
+        "k": "C",
+        "t": "The office opens earlier."
+       }
+      ],
+      "a": "B",
+      "ev": "at weekends you have to book for at least two days",
+      "why": "Giá mỗi ngày như nhau, nhưng cuối tuần phải thuê ít nhất hai ngày."
+     },
+     {
+      "n": 7,
+      "q": "What is included in the price?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "something to protect the furniture"
+       },
+       {
+        "k": "B",
+        "t": "fuel"
+       },
+       {
+        "k": "C",
+        "t": "delivery of the van"
+       }
+      ],
+      "a": "A",
+      "ev": "Insurance is, and so are blankets to protect the furniture.",
+      "why": "“So are blankets” = chăn cũng có trong giá. Xăng không gồm, giao xe đã ngừng."
+     },
+     {
+      "n": 8,
+      "q": "What must the customer do if he needs the van overnight?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "return it within one hour"
+       },
+       {
+        "k": "B",
+        "t": "pay ten pounds"
+       },
+       {
+        "k": "C",
+        "t": "phone before six o'clock"
+       }
+      ],
+      "a": "C",
+      "ev": "if you call us before six, we can usually let you keep it overnight",
+      "why": "Phải gọi trước 6 giờ. 10 bảng một giờ là phí trả muộn nếu không gọi."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "harbour",
+  "title": "A day at the harbour",
+  "topic": "Part 2, talk for visitors",
+  "audio": "audio/p-harbour.mp3",
+  "dur": 112.7,
+  "script": [
+   {
+    "who": "Guide",
+    "t": "Good morning, everyone, and welcome to Portsea. We've just come out of the station, so if you look at your map, you'll see it at the bottom. You've got five hours before the train home, so let me tell you what there is to see.",
+    "at": 0.2
+   },
+   {
+    "who": "Guide",
+    "t": "In front of you is Harbour Road, which goes straight up to the sea. If you like history, start with the boat museum. Take the first turning on the right, and walk to the far end of that street. The museum is the last building on your right.",
+    "at": 13.9
+   },
+   {
+    "who": "Guide",
+    "t": "If you stay on Harbour Road instead, you'll pass a large building on your left before you get to the sea. That's the fish market. It's noisy and it's wet, but it's wonderful.",
+    "at": 29.1
+   },
+   {
+    "who": "Guide",
+    "t": "At the top of the road you reach the sea front. Turn right there, and the first building, just on the corner, is the theatre. There's a show at two o'clock today for anyone who's interested.",
+    "at": 40.3
+   },
+   {
+    "who": "Guide",
+    "t": "Keep walking past the theatre and you'll see the pier stretching out into the water. Directly across the road from the pier is our favourite café.",
+    "at": 52.6
+   },
+   {
+    "who": "Guide",
+    "t": "Now, some of you asked about hiring a small boat. For that, turn left at the sea front, not right, and go all the way along. The boats are down on the water, on the opposite side of the road from the houses.",
+    "at": 61.9
+   },
+   {
+    "who": "Guide",
+    "t": "A word about the weather. It looks lovely now, but the wind usually gets up in the afternoon, so if you do want to take a boat out, please go this morning.",
+    "at": 75.2
+   },
+   {
+    "who": "Guide",
+    "t": "You'll all want to eat at some point. The restaurants on the sea front are pretty, but honestly you're paying for the view. What I would do is buy something at the fish market. They'll cook it for you while you wait, and there are tables outside.",
+    "at": 85.0
+   },
+   {
+    "who": "Guide",
+    "t": "The pier is free, by the way, so do walk along it. And I wouldn't bother with the souvenir shops near the station. You'll find the same things everywhere.",
+    "at": 99.7
+   },
+   {
+    "who": "Guide",
+    "t": "We'll meet back here at four.",
+    "at": 109.8
+   }
+  ],
+  "groups": [
+   {
+    "type": "map",
+    "instruction": "Label the map below. Choose the correct letter, A–H, for each place.",
+    "options": [
+     {
+      "k": "A"
+     },
+     {
+      "k": "B"
+     },
+     {
+      "k": "C"
+     },
+     {
+      "k": "D"
+     },
+     {
+      "k": "E"
+     },
+     {
+      "k": "F"
+     },
+     {
+      "k": "G"
+     },
+     {
+      "k": "H"
+     }
+    ],
+    "img": "img/plan-harbour.svg",
+    "alt": "Map of a harbour town. The station is at the bottom, and a road runs north to the sea front. A small street leaves it to the right. E and F are on that street, G is left of the main road, A, B, C and D are along the sea front from left to right, and H is on the water at the far left. The pier is opposite D.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "boat museum",
+      "a": "F",
+      "ev": "Take the first turning on the right, and walk to the far end of that street.",
+      "why": "Rẽ phải ở ngã đầu tiên. Đi về phía đông thì bên phải là phía nam, toà nhà cuối cùng: ô F. Ô E ở đầu đường."
+     },
+     {
+      "n": 2,
+      "q": "fish market",
+      "a": "G",
+      "ev": "you'll pass a large building on your left before you get to the sea",
+      "why": "Vẫn ở Harbour Road, bên trái, chưa tới biển: ô G."
+     },
+     {
+      "n": 3,
+      "q": "theatre",
+      "a": "C",
+      "ev": "Turn right there, and the first building, just on the corner, is the theatre.",
+      "why": "Tới bờ biển rẽ phải, toà đầu tiên ở góc: ô C."
+     },
+     {
+      "n": 4,
+      "q": "café",
+      "a": "D",
+      "ev": "Directly across the road from the pier is our favourite café.",
+      "why": "“Directly across the road from” = đối diện cầu tàu: ô D."
+     },
+     {
+      "n": 5,
+      "q": "boat hire",
+      "a": "H",
+      "ev": "The boats are down on the water, on the opposite side of the road from the houses.",
+      "why": "Rẽ trái, đi hết đường, nằm phía mặt nước chứ không phải phía dãy nhà: ô H, không phải A."
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "instruction": "Choose TWO letters, A–E.",
+    "pairs": [
+     {
+      "q": "Which TWO things does the guide recommend?",
+      "options": [
+       {
+        "k": "A",
+        "t": "having lunch on the sea front"
+       },
+       {
+        "k": "B",
+        "t": "going on the water before the afternoon"
+       },
+       {
+        "k": "C",
+        "t": "seeing the show at the theatre"
+       },
+       {
+        "k": "D",
+        "t": "eating at the fish market"
+       },
+       {
+        "k": "E",
+        "t": "buying presents near the station"
+       }
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "n": 6,
+      "a": [
+       "B",
+       "D"
+      ],
+      "ev": "if you do want to take a boat out, please go this morning",
+      "why": "B: đi thuyền buổi sáng, vì buổi chiều gió mạnh."
+     },
+     {
+      "n": 7,
+      "a": [
+       "B",
+       "D"
+      ],
+      "ev": "What I would do is buy something at the fish market.",
+      "why": "D: “What I would do” là lời khuyên. Nhà hàng ven biển thì đắt vì cảnh, cửa hàng lưu niệm thì “wouldn't bother”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "festival",
+  "title": "Volunteers at the music festival",
+  "topic": "Part 2, talk for volunteers",
+  "audio": "audio/p-festival.mp3",
+  "dur": 118.0,
+  "script": [
+   {
+    "who": "Organiser",
+    "t": "Thanks for coming, everybody. It's great to see so many volunteers this year. I'll go through the site first, and then I'll talk about the four teams.",
+    "at": 0.2
+   },
+   {
+    "who": "Organiser",
+    "t": "So, you'll all come in from the car park, across the main road and through the gate. As soon as you're inside, the first tent on your right is first aid. Please remember that, because people will ask you all day.",
+    "at": 10.2
+   },
+   {
+    "who": "Organiser",
+    "t": "The main stage has moved. Last year it was by the lake, and we had complaints about the noise from the people who live there. So this year it's right at the top of the central path. You can't miss it.",
+    "at": 24.5
+   },
+   {
+    "who": "Organiser",
+    "t": "Half way up the central path there's a crossroads. If you turn left, there are two tents at the end, one on each side. The one on your right is the water point, where people can fill their bottles. The other one is just for storage.",
+    "at": 37.7
+   },
+   {
+    "who": "Organiser",
+    "t": "If you go right at the crossroads, you'll find the children's area. We've kept it away from the lake for obvious reasons, so it's on the right-hand side of the path as you walk along, not on the lake side.",
+    "at": 52.7
+   },
+   {
+    "who": "Organiser",
+    "t": "Now, the teams. The parking team, I have to say this, you've got the hardest job, because you begin at six in the morning. Everyone else can come at nine.",
+    "at": 66.1
+   },
+   {
+    "who": "Organiser",
+    "t": "The ticket team. We had far too many people last year, and this year it's the opposite. I'm still looking for three more, so if you've got a friend who's free, please tell them.",
+    "at": 77.1
+   },
+   {
+    "who": "Organiser",
+    "t": "The litter team works in the evening, after the music. I know it doesn't sound like much fun, but you'll get a hot meal from one of the food stalls, and you don't pay a thing.",
+    "at": 88.6
+   },
+   {
+    "who": "Organiser",
+    "t": "And finally the stage team. You'll be moving some heavy and very expensive equipment, so that's only for people who've done it before. If you haven't, don't worry, we'll find something else for you.",
+    "at": 99.5
+   },
+   {
+    "who": "Organiser",
+    "t": "One last thing. Wear strong shoes. The forecast is for rain.",
+    "at": 112.1
+   }
+  ],
+  "groups": [
+   {
+    "type": "map",
+    "instruction": "Label the plan below. Choose the correct letter, A–G, for each place.",
+    "options": [
+     {
+      "k": "A"
+     },
+     {
+      "k": "B"
+     },
+     {
+      "k": "C"
+     },
+     {
+      "k": "D"
+     },
+     {
+      "k": "E"
+     },
+     {
+      "k": "F"
+     },
+     {
+      "k": "G"
+     }
+    ],
+    "img": "img/plan-festival.svg",
+    "alt": "Plan of a festival field. The car park and main road are at the bottom. A central path runs north to E and crosses another path half way. A and B are left and right of the entrance, C and D are at the left end of the crossing path, below and above it, F and G are at the right end, below and above it. The lake is in the north-east next to G.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "first aid",
+      "a": "B",
+      "ev": "As soon as you're inside, the first tent on your right is first aid.",
+      "why": "Vừa qua cổng, bên phải: ô B."
+     },
+     {
+      "n": 2,
+      "q": "main stage",
+      "a": "E",
+      "ev": "this year it's right at the top of the central path",
+      "why": "Năm ngoái ở cạnh hồ (G), năm nay ở cuối đường giữa: ô E."
+     },
+     {
+      "n": 3,
+      "q": "water point",
+      "a": "D",
+      "ev": "The one on your right is the water point",
+      "why": "Rẽ trái là đi về phía tây, nên bên phải là phía bắc: ô D. Ô C là lều chứa đồ."
+     },
+     {
+      "n": 4,
+      "q": "children's area",
+      "a": "F",
+      "ev": "it's on the right-hand side of the path as you walk along, not on the lake side",
+      "why": "Rẽ phải là đi về phía đông, bên phải là phía nam, xa hồ: ô F."
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "instruction": "What does the speaker say about each team? Choose the correct letter, A–F.",
+    "options": [
+     {
+      "k": "A",
+      "t": "Its members receive free food."
+     },
+     {
+      "k": "B",
+      "t": "Its members must have experience."
+     },
+     {
+      "k": "C",
+      "t": "It starts work before the others."
+     },
+     {
+      "k": "D",
+      "t": "Its members must be over eighteen."
+     },
+     {
+      "k": "E",
+      "t": "It needs more people."
+     },
+     {
+      "k": "F",
+      "t": "It works by the lake."
+     }
+    ],
+    "questions": [
+     {
+      "n": 5,
+      "q": "Parking team",
+      "a": "C",
+      "ev": "you begin at six in the morning",
+      "why": "Sáu giờ, trong khi mọi người khác chín giờ mới tới: bắt đầu sớm nhất."
+     },
+     {
+      "n": 6,
+      "q": "Ticket team",
+      "a": "E",
+      "ev": "I'm still looking for three more",
+      "why": "“Still looking for three more” = chưa đủ người."
+     },
+     {
+      "n": 7,
+      "q": "Litter team",
+      "a": "A",
+      "ev": "you'll get a hot meal from one of the food stalls, and you don't pay a thing",
+      "why": "“Don't pay a thing” = miễn phí."
+     },
+     {
+      "n": 8,
+      "q": "Stage team",
+      "a": "B",
+      "ev": "that's only for people who've done it before",
+      "why": "“Done it before” = có kinh nghiệm."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "modules",
+  "title": "Choosing next year's modules",
+  "topic": "Part 3, students talking",
+  "audio": "audio/p-modules.mp3",
+  "dur": 141.1,
+  "script": [
+   {
+    "who": "Sofia",
+    "t": "Hi, Ryan. Have you chosen your modules for next year yet? The form has to be in by Friday.",
+    "at": 0.2
+   },
+   {
+    "who": "Ryan",
+    "t": "Not yet. I missed the meeting. Did you go?",
+    "at": 7.5
+   },
+   {
+    "who": "Sofia",
+    "t": "Yes, it was useful, actually. I'd thought they were just going to read the course guide to us, but they'd invited some third-year students, and they told us what each module is really like.",
+    "at": 11.7
+   },
+   {
+    "who": "Ryan",
+    "t": "And what did they say?",
+    "at": 22.8
+   },
+   {
+    "who": "Sofia",
+    "t": "Well, let's start with Media History. They all said that the lectures were excellent, but there's an enormous amount to get through every week. Two whole books, sometimes.",
+    "at": 24.8
+   },
+   {
+    "who": "Ryan",
+    "t": "Hmm. I'm a slow reader. What about Advertising?",
+    "at": 35.3
+   },
+   {
+    "who": "Sofia",
+    "t": "That's the one everybody wants. They only take thirty people, and last year over a hundred applied. So put it first on your form or forget it.",
+    "at": 40.3
+   },
+   {
+    "who": "Ryan",
+    "t": "OK. And Statistics? I know I should do it.",
+    "at": 50.0
+   },
+   {
+    "who": "Sofia",
+    "t": "You should. They said it was dull, but when they applied for summer jobs, that was the one that every company asked about.",
+    "at": 54.9
+   },
+   {
+    "who": "Ryan",
+    "t": "That's worth knowing. What about Film Studies?",
+    "at": 62.7
+   },
+   {
+    "who": "Sofia",
+    "t": "It sounds like fun, but the assessment's strange. There's no essay and no project. Everything depends on one exam in June.",
+    "at": 66.5
+   },
+   {
+    "who": "Ryan",
+    "t": "Oh no, I'd hate that. I'm hopeless in exams. I think I'll go for Advertising and Statistics.",
+    "at": 75.1
+   },
+   {
+    "who": "Sofia",
+    "t": "Me too, as it happens. Listen, there's something else. We still have to finish our presentation for Doctor Hall.",
+    "at": 83.3
+   },
+   {
+    "who": "Ryan",
+    "t": "I know. I looked at it again last night. I think the content's good, and the slides look nice, but it's going to take us twenty-five minutes, and we've only got fifteen.",
+    "at": 91.2
+   },
+   {
+    "who": "Sofia",
+    "t": "I noticed that as well. What if we drop the part about radio?",
+    "at": 102.9
+   },
+   {
+    "who": "Ryan",
+    "t": "But that's the most original part. Nobody else will have that. I'd rather shorten the introduction and take out a couple of the examples.",
+    "at": 107.8
+   },
+   {
+    "who": "Sofia",
+    "t": "Yes, you're right. Let's do that. Shall we practise it together tomorrow? I'm free after three.",
+    "at": 117.4
+   },
+   {
+    "who": "Ryan",
+    "t": "I've got a football match. Could you do the morning?",
+    "at": 124.5
+   },
+   {
+    "who": "Sofia",
+    "t": "I've got a class at nine, but I'll be finished by ten. Ten thirty in the library?",
+    "at": 128.3
+   },
+   {
+    "who": "Ryan",
+    "t": "We can't talk in the library. Let's meet in the café.",
+    "at": 133.7
+   },
+   {
+    "who": "Sofia",
+    "t": "Fine. See you there.",
+    "at": 138.3
+   }
+  ],
+  "groups": [
+   {
+    "type": "match",
+    "instruction": "What do the students say about each module? Choose the correct letter, A–F.",
+    "options": [
+     {
+      "k": "A",
+      "t": "It is difficult to get a place."
+     },
+     {
+      "k": "B",
+      "t": "The lectures are poor."
+     },
+     {
+      "k": "C",
+      "t": "There is only one form of assessment."
+     },
+     {
+      "k": "D",
+      "t": "There is a lot of reading."
+     },
+     {
+      "k": "E",
+      "t": "It includes a group project."
+     },
+     {
+      "k": "F",
+      "t": "It helps people to find work."
+     }
+    ],
+    "questions": [
+     {
+      "n": 1,
+      "q": "Media History",
+      "a": "D",
+      "ev": "there's an enormous amount to get through every week",
+      "why": "“Two whole books” mỗi tuần = phải đọc rất nhiều."
+     },
+     {
+      "n": 2,
+      "q": "Advertising",
+      "a": "A",
+      "ev": "They only take thirty people, and last year over a hundred applied.",
+      "why": "30 chỗ mà hơn 100 người xin = khó được nhận."
+     },
+     {
+      "n": 3,
+      "q": "Statistics",
+      "a": "F",
+      "ev": "that was the one that every company asked about",
+      "why": "Mọi công ty đều hỏi tới môn này = có ích khi xin việc. “Dull” có thật nhưng không nằm trong bảng."
+     },
+     {
+      "n": 4,
+      "q": "Film Studies",
+      "a": "C",
+      "ev": "Everything depends on one exam in June.",
+      "why": "Không bài luận, không dự án, chỉ một bài thi."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "instruction": "Choose the correct letter, A, B or C.",
+    "questions": [
+     {
+      "n": 5,
+      "q": "What did Sofia like about the meeting?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "The teachers explained the course guide."
+       },
+       {
+        "k": "B",
+        "t": "Older students described the modules."
+       },
+       {
+        "k": "C",
+        "t": "It was short."
+       }
+      ],
+      "a": "B",
+      "ev": "they told us what each module is really like",
+      "why": "Cô tưởng họ chỉ đọc lại sách hướng dẫn, nhưng sinh viên năm ba tới kể thực tế."
+     },
+     {
+      "n": 6,
+      "q": "What is the problem with the presentation?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "The slides are not attractive."
+       },
+       {
+        "k": "B",
+        "t": "The content is not original."
+       },
+       {
+        "k": "C",
+        "t": "It is too long."
+       }
+      ],
+      "a": "C",
+      "ev": "it's going to take us twenty-five minutes, and we've only got fifteen",
+      "why": "Nội dung và slide đều ổn. Vấn đề là dài quá mười phút."
+     },
+     {
+      "n": 7,
+      "q": "Where will they meet tomorrow?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "in the café"
+       },
+       {
+        "k": "B",
+        "t": "in the library"
+       },
+       {
+        "k": "C",
+        "t": "in a classroom"
+       }
+      ],
+      "a": "A",
+      "ev": "Let's meet in the café.",
+      "why": "Thư viện bị loại vì không nói chuyện được. Sofia đồng ý: “Fine”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grounds",
+  "title": "The coffee experiment",
+  "topic": "Part 3, students and tutor",
+  "audio": "audio/p-coffee.mp3",
+  "dur": 120.7,
+  "script": [
+   {
+    "who": "Tutor",
+    "t": "So, Leila, Oscar, how's your biology project coming along?",
+    "at": 0.2
+   },
+   {
+    "who": "Leila",
+    "t": "Quite well, I think. We want to find out whether used coffee helps plants to grow.",
+    "at": 5.1
+   },
+   {
+    "who": "Tutor",
+    "t": "Nice idea. Take me through what you're going to do.",
+    "at": 10.8
+   },
+   {
+    "who": "Oscar",
+    "t": "Well, first we need a lot of used coffee. We thought of asking our friends to save it, but that would take weeks. The canteen throws away kilos of it every day, so we'll get it from there.",
+    "at": 14.6
+   },
+   {
+    "who": "Tutor",
+    "t": "Sensible.",
+    "at": 27.2
+   },
+   {
+    "who": "Leila",
+    "t": "Then we have to dry it, because wet coffee goes bad. We were going to leave it in the sun, but you can't rely on the weather, so we'll use an oven, on a low temperature.",
+    "at": 28.5
+   },
+   {
+    "who": "Tutor",
+    "t": "Good. And then?",
+    "at": 38.2
+   },
+   {
+    "who": "Oscar",
+    "t": "Then we mix it with soil. We'll have four pots for each mixture. One mixture has no coffee at all, then ten per cent, and then twenty-five.",
+    "at": 40.2
+   },
+   {
+    "who": "Leila",
+    "t": "And then we plant the seeds. Oscar wanted tomatoes, but they take ages. We've gone for beans, because you can see results in a week.",
+    "at": 50.3
+   },
+   {
+    "who": "Tutor",
+    "t": "And where will you keep the pots?",
+    "at": 59.5
+   },
+   {
+    "who": "Leila",
+    "t": "All together by the window in the lab, so that they get the same light.",
+    "at": 61.6
+   },
+   {
+    "who": "Tutor",
+    "t": "Right. And what will you measure?",
+    "at": 66.0
+   },
+   {
+    "who": "Oscar",
+    "t": "We'll measure the height every two days, and at the end of the month we'll weigh them.",
+    "at": 68.5
+   },
+   {
+    "who": "Tutor",
+    "t": "Before you weigh them, remember to wash the roots. Otherwise you're weighing soil.",
+    "at": 73.7
+   },
+   {
+    "who": "Oscar",
+    "t": "Oh, yes. I hadn't thought of that.",
+    "at": 79.0
+   },
+   {
+    "who": "Tutor",
+    "t": "Now, did anything go wrong when you tried it out last week?",
+    "at": 82.4
+   },
+   {
+    "who": "Leila",
+    "t": "A few things. We'd worried about the smell, but it wasn't too bad. The real trouble was that somebody moved our pots, and we didn't know which was which any more.",
+    "at": 86.6
+   },
+   {
+    "who": "Tutor",
+    "t": "So write the numbers on the pots themselves.",
+    "at": 96.3
+   },
+   {
+    "who": "Oscar",
+    "t": "Yes, we've done that now. And the other thing was water. Leila and I both watered them on the same day, twice, so they got far too much.",
+    "at": 99.4
+   },
+   {
+    "who": "Tutor",
+    "t": "Make a list and put it on the wall.",
+    "at": 109.6
+   },
+   {
+    "who": "Leila",
+    "t": "Good idea. The seeds themselves were fine. Nearly all of them came up.",
+    "at": 112.0
+   },
+   {
+    "who": "Tutor",
+    "t": "Well, it sounds as if you're ready to begin.",
+    "at": 117.5
+   }
+  ],
+  "groups": [
+   {
+    "type": "flow",
+    "instruction": "Complete the flow chart below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "layout": {
+     "kind": "flow",
+     "title": "Does coffee help plants?",
+     "steps": [
+      "Collect used coffee from the {1}",
+      "Dry the coffee in an {2}",
+      "Mix it with {3} in different amounts",
+      "Plant {4} in the pots and put them by the window",
+      "Measure the {5} every two days",
+      "Wash the {6} and weigh the plants"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "canteen"
+      ],
+      "ev": "The canteen throws away kilos of it every day, so we'll get it from there.",
+      "why": "Xin bạn bè thì mất nhiều tuần. Hai bạn sẽ lấy ở căng tin."
+     },
+     {
+      "n": 2,
+      "a": [
+       "oven"
+      ],
+      "ev": "so we'll use an oven, on a low temperature",
+      "why": "Phơi nắng bị loại vì không tin được thời tiết."
+     },
+     {
+      "n": 3,
+      "a": [
+       "soil"
+      ],
+      "ev": "Then we mix it with soil.",
+      "why": "“Mix it with” đi thẳng tới đáp án."
+     },
+     {
+      "n": 4,
+      "a": [
+       "beans"
+      ],
+      "ev": "We've gone for beans, because you can see results in a week.",
+      "why": "“Gone for” = đã chọn. Cà chua bị loại vì lâu."
+     },
+     {
+      "n": 5,
+      "a": [
+       "height"
+      ],
+      "ev": "We'll measure the height every two days",
+      "why": "“Every two days” giống trên sơ đồ. Cân nặng đo vào cuối tháng."
+     },
+     {
+      "n": 6,
+      "a": [
+       "roots"
+      ],
+      "ev": "Before you weigh them, remember to wash the roots.",
+      "why": "Thầy nhắc thêm một bước trước khi cân: rửa rễ."
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "instruction": "Choose TWO letters, A–E.",
+    "pairs": [
+     {
+      "q": "Which TWO problems did the students have last week?",
+      "options": [
+       {
+        "k": "A",
+        "t": "The smell was unpleasant."
+       },
+       {
+        "k": "B",
+        "t": "They mixed up the pots."
+       },
+       {
+        "k": "C",
+        "t": "Few of the seeds grew."
+       },
+       {
+        "k": "D",
+        "t": "The coffee went bad."
+       },
+       {
+        "k": "E",
+        "t": "The plants were given too much water."
+       }
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "n": 7,
+      "a": [
+       "B",
+       "E"
+      ],
+      "ev": "somebody moved our pots, and we didn't know which was which any more",
+      "why": "B: “didn't know which was which” = lẫn các chậu với nhau."
+     },
+     {
+      "n": 8,
+      "a": [
+       "B",
+       "E"
+      ],
+      "ev": "they got far too much",
+      "why": "E: hai người cùng tưới nên cây bị quá nhiều nước. Mùi thì “wasn't too bad”, hạt nảy mầm gần hết."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mouse",
+  "title": "How the mouse came to the laboratory",
+  "topic": "Part 4, lecture",
+  "src": {
+   "cite": "Phifer-Rixey M, Nachman MW (2015). Insights into mammalian biology from the wild house mouse Mus musculus. eLife 4: e05959.",
+   "url": "https://doi.org/10.7554/eLife.05959",
+   "lic": "CC BY 4.0"
+  },
+  "audio": "audio/p-mouse.mp3",
+  "dur": 163.0,
+  "script": [
+   {
+    "who": "Lecturer",
+    "t": "Good morning. Last week we looked at the history of the fruit fly. Today it's the turn of the most common mammal in science, the house mouse. How did this small animal get from our kitchens into our laboratories?",
+    "at": 0.2
+   },
+   {
+    "who": "Lecturer",
+    "t": "Well, people were breeding mice long before science was interested in them. In China, Japan and Europe there was an old trade in mice with unusual colours or unusual behaviour. They were kept, in other words, as pets.",
+    "at": 15.7
+   },
+   {
+    "who": "Lecturer",
+    "t": "One of the most important breeders was an American woman, Abbie Lathrop. She was a retired teacher who lived in a small town in Massachusetts, and in the early nineteen hundreds she began to breed mice for sale. She soon discovered that some of her best customers were not children, but scientists.",
+    "at": 31.5
+   },
+   {
+    "who": "Lecturer",
+    "t": "At that time, researchers had just become interested in how characteristics pass from parents to their young. They needed a mammal that didn't take up much space, that bred quickly, and that showed differences you could see easily, such as the colour of the coat.",
+    "at": 52.1
+   },
+   {
+    "who": "Lecturer",
+    "t": "The mouse was perfect. A mouse is pregnant for only about three weeks, and the young can have babies of their own at six to eight weeks old. In nineteen oh nine the first family of almost identical mice was created, and there are now hundreds of these families.",
+    "at": 69.2
+   },
+   {
+    "who": "Lecturer",
+    "t": "Let's turn now to wild mice, because they can tell us things that laboratory mice can't. House mice have followed human beings almost everywhere. They eat grain, seeds and insects. They live at sea level, and they live more than four thousand metres up in the mountains.",
+    "at": 87.9
+   },
+   {
+    "who": "Lecturer",
+    "t": "And they change quickly. On the east coast of the United States, for example, mice in the north are bigger than mice in the south, and they also build bigger nests. When both kinds were brought into a laboratory, those differences stayed for several generations. So it isn't just a matter of the weather. It's in their genes.",
+    "at": 106.6
+   },
+   {
+    "who": "Lecturer",
+    "t": "My last example is Gough Island, a very small island in the South Atlantic. Mice probably arrived there in the nineteenth century, on ships that were hunting seals or whales. There were no other land mammals on the island, and today those mice are unusually large. Unfortunately, they've also learned to eat the young of the sea birds that nest there, and one kind of albatross is now in serious danger.",
+    "at": 128.2
+   },
+   {
+    "who": "Lecturer",
+    "t": "So the next time you see a mouse, remember that it has taught us a great deal about our own bodies.",
+    "at": 156.2
+   }
+  ],
+  "groups": [
+   {
+    "type": "notes",
+    "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "layout": {
+     "kind": "notes",
+     "title": "The house mouse",
+     "items": [
+      "# Before science",
+      "Unusual mice were kept as {1} in Asia and Europe",
+      "# Abbie Lathrop",
+      "A former {2} who sold mice",
+      "Many of her buyers were {3}",
+      "# Why scientists chose the mouse",
+      "It needed little {4} and bred fast",
+      "It had visible differences, such as the colour of its {5}",
+      "# Wild mice",
+      "Diet: grain, seeds and {6}"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "pets"
+      ],
+      "ev": "They were kept, in other words, as pets.",
+      "why": "“In other words” tóm lại ý trước: chuột màu lạ được nuôi làm thú cưng."
+     },
+     {
+      "n": 2,
+      "a": [
+       "teacher"
+      ],
+      "ev": "She was a retired teacher",
+      "why": "“Retired” = “former” trên giấy."
+     },
+     {
+      "n": 3,
+      "a": [
+       "scientists"
+      ],
+      "ev": "some of her best customers were not children, but scientists",
+      "why": "“Not A but B”: loại “children”, lấy “scientists”."
+     },
+     {
+      "n": 4,
+      "a": [
+       "space"
+      ],
+      "ev": "They needed a mammal that didn't take up much space",
+      "why": "“Didn't take up much” = “needed little”."
+     },
+     {
+      "n": 5,
+      "a": [
+       "coat"
+      ],
+      "ev": "such as the colour of the coat",
+      "why": "“Differences you could see easily” = “visible differences”."
+     },
+     {
+      "n": 6,
+      "a": [
+       "insects"
+      ],
+      "ev": "They eat grain, seeds and insects.",
+      "why": "Đề đã in “grain, seeds”, còn lại “insects”."
+     }
+    ]
+   },
+   {
+    "type": "sentence",
+    "instruction": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "questions": [
+     {
+      "n": 7,
+      "q": "Mice in the north of the United States make larger {} than those in the south.",
+      "a": [
+       "nests"
+      ],
+      "ev": "they also build bigger nests",
+      "why": "“Build bigger” = “make larger”. Đáp án số nhiều: “nests”."
+     },
+     {
+      "n": 8,
+      "q": "Mice probably reached Gough Island on {}.",
+      "a": [
+       "ships"
+      ],
+      "ev": "Mice probably arrived there in the nineteenth century, on ships that were hunting seals or whales.",
+      "why": "“Arrived” = “reached”. Phương tiện là “ships”."
+     },
+     {
+      "n": 9,
+      "q": "On the island, mice now eat young {}.",
+      "a": [
+       "birds"
+      ],
+      "ev": "they've also learned to eat the young of the sea birds that nest there",
+      "why": "“The young of the sea birds” = “young birds”. Chỉ một từ nên bỏ “sea”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "elephant",
+  "title": "Why elephants rarely get cancer",
+  "topic": "Part 4, lecture",
+  "src": {
+   "cite": "Sulak M, Fong L, Mika K et al. (2016). TP53 copy number expansion is associated with the evolution of increased body size and an enhanced DNA damage response in elephants. eLife 5: e11994.",
+   "url": "https://doi.org/10.7554/eLife.11994",
+   "lic": "CC BY 4.0"
+  },
+  "audio": "audio/p-elephant.mp3",
+  "dur": 150.7,
+  "script": [
+   {
+    "who": "Lecturer",
+    "t": "Today I want to look at a puzzle that has interested biologists for many years. It's about size, and it's about cancer.",
+    "at": 0.2
+   },
+   {
+    "who": "Lecturer",
+    "t": "Let me start with some basic facts. Every time a cell in the body divides, there's a small chance of a mistake. As the years go by, those mistakes add up, and in the end some of them can lead to cancer.",
+    "at": 8.7
+   },
+   {
+    "who": "Lecturer",
+    "t": "So here's what you'd expect. A big animal has far more cells than a small one, and big animals generally live longer. A large whale, the bowhead, can live for more than two hundred years. There's a tiny fish, by contrast, whose whole life lasts just fifty-nine days. The whale, then, ought to have a much higher risk of cancer.",
+    "at": 22.3
+   },
+   {
+    "who": "Lecturer",
+    "t": "But it doesn't work like that. When you compare different kinds of animal, there's no link between size and cancer at all. This is known as Peto's paradox. So large animals must have some kind of protection. The question is, what?",
+    "at": 43.5
+   },
+   {
+    "who": "Lecturer",
+    "t": "In twenty sixteen a team of researchers published an answer for one very large animal, the elephant. They were interested in a single gene. It's called T P fifty-three, and some people call it the guardian of our cells.",
+    "at": 58.8
+   },
+   {
+    "who": "Lecturer",
+    "t": "What does it do? It notices when a cell has been damaged. If the damage is small, it stops the cell from growing for a while, so that there's time for repairs. If the damage is serious, it makes the cell die. That sounds cruel, but a dead cell can't become a cancer.",
+    "at": 73.1
+   },
+   {
+    "who": "Lecturer",
+    "t": "The researchers looked at sixty-one different animals. All of them had this gene. Most had just one copy, as we do. The African elephant had twenty.",
+    "at": 91.0
+   },
+   {
+    "who": "Lecturer",
+    "t": "They then looked at the elephant's relatives, including some that no longer exist, such as the mammoth. For this they used old genetic material that other scientists had already collected. And they found a pattern. As the bodies of these animals got larger over time, the number of copies went up as well.",
+    "at": 101.8
+   },
+   {
+    "who": "Lecturer",
+    "t": "Finally, they tested living cells in the laboratory. When elephant cells were damaged, they reacted much more strongly than the cells of other animals. They were quicker to give up and die.",
+    "at": 121.6
+   },
+   {
+    "who": "Lecturer",
+    "t": "Now, I should be careful here. This doesn't mean that we can simply give people extra copies of the gene. We still don't know exactly how the copies work together. But it does show us that nature has found more than one answer to cancer, and we'd be foolish not to study them.",
+    "at": 133.6
+   }
+  ],
+  "groups": [
+   {
+    "type": "notes",
+    "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "limit": 2,
+    "layout": {
+     "kind": "notes",
+     "title": "Size and cancer",
+     "items": [
+      "# The puzzle",
+      "When a cell divides, there may be a {1}",
+      "Expected: a large animal such as a {2} has more risk",
+      "Found: no link between size and cancer",
+      "# The gene",
+      "Small damage: growth stops, giving time for {3}",
+      "Serious damage: the gene makes the cell {4}",
+      "# Copies of the gene",
+      "Most animals: 1. African elephant: {5}"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "mistake",
+       "mistakes"
+      ],
+      "ev": "there's a small chance of a mistake",
+      "why": "“A small chance of” = “may be”. Danh từ số ít sau “a”."
+     },
+     {
+      "n": 2,
+      "a": [
+       "whale"
+      ],
+      "ev": "The whale, then, ought to have a much higher risk of cancer.",
+      "why": "“Ought to” là điều người ta tưởng. Con vật lớn, sống lâu trong ví dụ là cá voi."
+     },
+     {
+      "n": 3,
+      "a": [
+       "repairs",
+       "repair"
+      ],
+      "ev": "so that there's time for repairs",
+      "why": "Hỏng nhẹ thì tế bào ngừng lớn để có thời gian sửa."
+     },
+     {
+      "n": 4,
+      "a": [
+       "die"
+      ],
+      "ev": "If the damage is serious, it makes the cell die.",
+      "why": "Sau “makes the cell” cần động từ nguyên mẫu: “die”."
+     },
+     {
+      "n": 5,
+      "a": [
+       "20",
+       "twenty"
+      ],
+      "ev": "The African elephant had twenty.",
+      "why": "61 là số loài được xem xét. Voi châu Phi có 20 bản."
+     }
+    ]
+   },
+   {
+    "type": "short",
+    "instruction": "Answer the questions below. Write NO MORE THAN THREE WORDS for each answer.",
+    "limit": 3,
+    "questions": [
+     {
+      "n": 6,
+      "q": "Which extinct animal does the speaker mention?",
+      "a": [
+       "the mammoth",
+       "mammoth"
+      ],
+      "ev": "including some that no longer exist, such as the mammoth",
+      "why": "“No longer exist” = “extinct”."
+     },
+     {
+      "n": 7,
+      "q": "What increased along with the number of copies?",
+      "a": [
+       "bodies",
+       "body size",
+       "size",
+       "their bodies"
+      ],
+      "ev": "As the bodies of these animals got larger over time, the number of copies went up as well.",
+      "why": "Cơ thể càng lớn thì số bản càng nhiều. Viết “bodies” hay “body size” đều được."
+     },
+     {
+      "n": 8,
+      "q": "Where were the living cells tested?",
+      "a": [
+       "in the laboratory",
+       "the laboratory",
+       "laboratory",
+       "in a laboratory"
+      ],
+      "ev": "Finally, they tested living cells in the laboratory.",
+      "why": "Câu hỏi “Where” cần nơi chốn."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chocolate",
+  "title": "From tree to chocolate",
+  "topic": "Part 2, factory tour",
+  "audio": "audio/p-chocolate.mp3",
+  "dur": 112.2,
+  "script": [
+   {
+    "who": "Guide",
+    "t": "Welcome to our little chocolate factory. Before we go in and you all start eating, let me explain how a bean on a tree becomes the bar in your hand.",
+    "at": 0.2
+   },
+   {
+    "who": "Guide",
+    "t": "Cocoa trees are unusual, because the fruit grows straight out of the trunk, not from the ends of the branches. The fruit is about the size of a rugby ball. Farmers cut it down by hand with a long knife. Nobody has ever invented a machine that can do it without hurting the tree.",
+    "at": 9.9
+   },
+   {
+    "who": "Guide",
+    "t": "Next they open the fruit and take out the beans, which are covered in a soft, white flesh. At this stage they don't taste of chocolate at all. They're very bitter.",
+    "at": 27.6
+   },
+   {
+    "who": "Guide",
+    "t": "Then comes the most important stage. The beans are put in a pile and covered with banana leaves for about six days. They get hot, the white flesh disappears, and the flavour begins to develop.",
+    "at": 38.3
+   },
+   {
+    "who": "Guide",
+    "t": "After that the beans have to be dried. Most small farms just spread them out in the sun, and somebody turns them over every few hours. When they're dry, they go into bags and travel here by sea.",
+    "at": 51.2
+   },
+   {
+    "who": "Guide",
+    "t": "The first thing we do in the factory is clean them. You'd be surprised what we find. Stones, mostly. Then they're roasted, and you'll smell that as soon as we open the door.",
+    "at": 64.3
+   },
+   {
+    "who": "Guide",
+    "t": "Roasting makes the shells come loose, so we can blow them away with air. Nothing is wasted, by the way. We sell the shells to gardeners.",
+    "at": 76.1
+   },
+   {
+    "who": "Guide",
+    "t": "The part that's left is ground between heavy rollers until it turns into a thick liquid. We add sugar, and for milk chocolate we add milk powder. Ordinary milk won't do, because water and chocolate don't mix.",
+    "at": 85.5
+   },
+   {
+    "who": "Guide",
+    "t": "And finally, the liquid is slowly cooled and poured into moulds. If you cool it too fast, the chocolate loses its shine.",
+    "at": 99.4
+   },
+   {
+    "who": "Guide",
+    "t": "Right. Coats off, please, and follow me.",
+    "at": 108.0
+   }
+  ],
+  "groups": [
+   {
+    "type": "flow",
+    "instruction": "Complete the flow chart below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "layout": {
+     "kind": "flow",
+     "title": "Making chocolate",
+     "steps": [
+      "Cut down the fruit with a {1}",
+      "Take out the beans",
+      "Cover the beans with banana {2} for six days",
+      "Dry the beans in the {3}",
+      "Clean and roast the beans",
+      "Remove the shells using {4}",
+      "Grind the beans and add {5}",
+      "Cool the liquid and pour it into moulds"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "knife"
+      ],
+      "ev": "Farmers cut it down by hand with a long knife.",
+      "why": "“With a long” đi với dụng cụ. Máy móc bị loại: “Nobody has ever invented”."
+     },
+     {
+      "n": 2,
+      "a": [
+       "leaves"
+      ],
+      "ev": "covered with banana leaves for about six days",
+      "why": "Đề đã in “banana”, chỉ điền “leaves”."
+     },
+     {
+      "n": 3,
+      "a": [
+       "sun"
+      ],
+      "ev": "Most small farms just spread them out in the sun",
+      "why": "“Spread them out” là cách phơi khô."
+     },
+     {
+      "n": 4,
+      "a": [
+       "air"
+      ],
+      "ev": "so we can blow them away with air",
+      "why": "“Blow them away” = “remove”. Dụng cụ là không khí."
+     },
+     {
+      "n": 5,
+      "a": [
+       "sugar"
+      ],
+      "ev": "We add sugar, and for milk chocolate we add milk powder.",
+      "why": "Sữa bột chỉ cho sôcôla sữa. Mọi loại đều thêm đường."
+     }
+    ]
+   },
+   {
+    "type": "sentence",
+    "instruction": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "questions": [
+     {
+      "n": 6,
+      "q": "The fruit of the cocoa tree grows on its {}.",
+      "a": [
+       "trunk"
+      ],
+      "ev": "the fruit grows straight out of the trunk, not from the ends of the branches",
+      "why": "“Not from the ends of the branches” loại “branches”."
+     },
+     {
+      "n": 7,
+      "q": "The factory sells the shells to {}.",
+      "a": [
+       "gardeners"
+      ],
+      "ev": "We sell the shells to gardeners.",
+      "why": "Người mua là người làm vườn, số nhiều."
+     },
+     {
+      "n": 8,
+      "q": "Chocolate that is cooled too quickly has less {}.",
+      "a": [
+       "shine"
+      ],
+      "ev": "If you cool it too fast, the chocolate loses its shine.",
+      "why": "“Loses” = “has less”, “too fast” = “too quickly”. Từ cần điền là danh từ “shine”."
+     }
+    ]
+   }
+  ]
+ }
+]

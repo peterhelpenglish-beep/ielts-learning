@@ -1,0 +1,14 @@
+[
+ {
+  "id": "l01",
+  "file": "data/listening/l01.json",
+  "title": "Test 1",
+  "about": "A room with a host family, a nature reserve, a museum study, and the bones in the Star cave"
+ },
+ {
+  "id": "l02",
+  "file": "data/listening/l02.json",
+  "title": "Test 2",
+  "about": "A lost bag, a town food week, a podcast, and an animal that does not grow old"
+ }
+]

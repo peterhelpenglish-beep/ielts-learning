@@ -1,5 +1,5 @@
 // Draws the charts, tables, processes and maps used in Writing Task 1.
-import { $$, esc } from './util.js';
+import { $$, esc, picture } from './util.js';
 
 const COLOURS = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)', 'var(--c5)'];
 const DASH = ['', '9 5', '2 5'];
@@ -27,9 +27,9 @@ function barChart(v, W) {
 function pieChart(p, title) {
   let a = -Math.PI / 2;
   const at = (t, r) => `${110 + r * Math.cos(t)} ${110 + r * Math.sin(t)}`;
-  return `<figure><figcaption>${esc(p.name)}</figcaption><svg viewBox="0 0 220 220" role="img" aria-label="${esc(title)}, ${esc(p.name)}">${p.v.map((n, k) => {
-    const b = a + n / 100 * 2 * Math.PI, m = (a + b) / 2, big = n > 50 ? 1 : 0, r = n < 7 ? 88 : 68;
-    const s = `<path d="M110 110L${at(a, 105)}A105 105 0 ${big} 1 ${at(b, 105)}Z" fill="${COLOURS[k]}" class="slice"/><text x="${110 + r * Math.cos(m)}" y="${116 + r * Math.sin(m)}" text-anchor="middle" class="in">${n}%</text>`;
+  return `<figure><figcaption>${esc(p.name)}</figcaption><svg viewBox="-24 -24 268 268" role="img" aria-label="${esc(title)}, ${esc(p.name)}">${p.v.map((n, k) => {
+    const b = a + n / 100 * 2 * Math.PI, m = (a + b) / 2, big = n > 50 ? 1 : 0, small = n < 8, r = small ? 119 : 68;
+    const s = `<path d="M110 110L${at(a, 105)}A105 105 0 ${big} 1 ${at(b, 105)}Z" fill="${COLOURS[k]}" class="slice"/><text x="${110 + r * Math.cos(m)}" y="${116 + r * Math.sin(m)}" text-anchor="middle" class="${small ? 'out' : 'in'}">${n}%</text>`;
     a = b;
     return s;
   }).join('')}</svg></figure>`;
@@ -42,7 +42,7 @@ export function visualHTML(v) {
   if (v.kind === 'pie') return `<div class="vis">${title}${legend(v.labels)}<div class="pies">${v.pies.map(p => pieChart(p, v.title)).join('')}</div></div>`;
   if (v.kind === 'table') return `<div class="vis">${title}<div class="scroll"><table class="num"><thead><tr>${v.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${v.rows.map(r => `<tr>${r.map((c, i) => i ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
   if (v.kind === 'process') return `<div class="vis">${title}<ol class="flow num">${v.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>${v.cycle ? '<p class="cycle">The cycle then starts again.</p>' : ''}</div>`;
-  if (v.kind === 'image') return `<div class="vis">${title}<img class="dia" src="${esc(v.src)}" alt="${esc(v.alt)}"></div>`;
+  if (v.kind === 'image') return `<div class="vis">${title}${picture(v.src, v.alt)}</div>`;
   return `<div class="vis">${title}${legend(v.series.map(s => s.name))}<div class="plot" data-v="${esc(JSON.stringify(v))}"></div></div>`;
 }
 export function drawPlots() {

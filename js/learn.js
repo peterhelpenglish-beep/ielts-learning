@@ -1,5 +1,5 @@
 // Home, skill overview, foundations, lessons and the practice list.
-import { $, $$, app, back, esc, md, vi, words, store, save, data, SKILLS, table, footer } from './util.js';
+import { $, $$, app, back, esc, md, vi, words, store, save, data, SKILLS, table, clip, picture, footer } from './util.js';
 import { isRight, eachQ, lessonOf, setsOf, passageHTML, groupHTML, onAnswer, showEvidence } from './quiz.js';
 
 const progress = (skill, l) => {
@@ -28,7 +28,7 @@ export function homePage() {
   });
 }
 const skillLinks = k => {
-  const d = data[k], total = k === 'writing' ? `${d.practice.length} tasks` : `${d.practice.flatMap(p => p.groups).flatMap(g => g.questions).length} questions`;
+  const d = data[k], total = k === 'writing' ? `${d.practice.length - d.tests.flatMap(t => t.tasks).length} tasks` : `${d.practice.flatMap(p => p.groups).flatMap(g => g.questions).length} questions`;
   return `<ul class="sets"><li><a href="#${k}"><span>Learn</span><span class="st">${d.lessons.length} lessons</span></a></li>
     <li><a href="#${k}-practice"><span>Practice</span><span class="st">${total}</span></a></li>
     <li><a href="#${k}-tests"><span>Mock tests</span><span class="st">${d.tests.length} full tests</span></a></li></ul>`;
@@ -48,7 +48,7 @@ export function skillPage(skill) {
 
 export function basicsPage(skill) {
   const b = data[skill].basics;
-  app.innerHTML = shell(skill, 'basics', `<header><h1>${esc(b.title)}</h1></header>${b.blocks.map(x => `<section class="part"><h2 lang="vi">${esc(x.h)}</h2>${x.p ? vi('p', x.p) : ''}${x.table ? table(x.table) : ''}
+  app.innerHTML = shell(skill, 'basics', `<header><h1>${esc(b.title)}</h1></header>${b.blocks.map(x => `<section class="part"><h2 lang="vi">${esc(x.h)}</h2>${x.p ? vi('p', x.p) : ''}${clip(x.audio)}${x.table ? table(x.table) : ''}
     ${x.list ? `<ul>${x.list.map(t => vi('li', t)).join('')}</ul>` : ''}${x.steps ? `<ol>${x.steps.map(t => vi('li', t)).join('')}</ol>` : ''}</section>`).join('')}
     <div class="row nav2"><a class="btn" href="#type-${data[skill].lessons[0].id}">First lesson: ${esc(data[skill].lessons[0].title)}</a></div>`);
 }
@@ -71,16 +71,16 @@ export function lessonPage(skill, l, player) {
     <section class="part" id="p1"><h2>What it is</h2>${vi('p', l.what)}${table(l.cases)}
       <div class="rule"><b>Key rule</b>${vi('p', l.rule)}</div><div class="order"><b>Order of answers</b>${vi('p', l.order)}</div></section>
     <section class="part" id="p2"><h2>Method, step by step</h2>
-      <div class="eg"><b>${d.script ? 'Recording' : 'Passage'}</b><p class="txt">${esc(x.text)}</p><b>Question</b><p class="qq">${esc(x.q)}</p></div>
+      <div class="eg"><b>${d.script ? 'Recording' : 'Passage'}</b><p class="txt">${esc(x.text)}</p>${clip(x.audio)}${x.img ? picture(x.img, x.alt) : ''}<b>Question</b><p class="qq">${esc(x.q)}</p></div>
       <ol class="steps">${l.steps.map(([a, b]) => `<li>${vi('p', a)}${vi('p', b, 'class="ap"')}</li>`).join('')}</ol>
       <p class="ans">Answer: <b>${esc(x.a)}</b></p></section>
     <section class="part" id="p3"><h2>Signals to look for</h2>${table(l.signals)}</section>
     <section class="part" id="p4"><h2>A harder example</h2>
-      <div class="eg"><b>${d.script ? 'Recording' : 'Passage'}</b><p class="txt">${esc(h.text)}</p>${h.q ? `<b>Question</b><p class="qq">${esc(h.q)}</p>` : ''}</div>
+      <div class="eg"><b>${d.script ? 'Recording' : 'Passage'}</b><p class="txt">${esc(h.text)}</p>${clip(h.audio)}${h.q ? `<b>Question</b><p class="qq">${esc(h.q)}</p>` : ''}</div>
       <ol class="hard">${h.items.map(([a, b, c]) => `<li><p>${esc(a)}</p><b class="${b === '✗' ? 'x' : ''}">${b === '✗' ? 'Wrong' : b === '✓' ? 'Right' : esc(b)}</b>${vi('p', c)}</li>`).join('')}</ol></section>
     <section class="part" id="p5"><h2>Timing and tactics</h2><ul>${l.tactics.map(li).join('')}</ul></section>
     <section class="part" id="p6"><h2>Common mistakes</h2><dl class="errs">${l.errors.map(([a, b]) => `<div><dt>${vi('span', a)}</dt><dd>${vi('span', b)}</dd></div>`).join('')}</dl></section>
-    <section class="part drill" id="p7"><h2>Practice</h2><div class="cols"><div class="psg"></div><div>${player ? player.html(d) : ''}<form></form></div></div>
+    <section class="part drill" id="p7"><h2>Practice</h2><div class="cols ${player ? 'rec' : ''}"><div class="psg"></div><div>${player ? player.html(d) : ''}<form></form></div></div>
       <h3 class="more">More practice of this type</h3><ul class="sets">${setsOf(skill, l.type || l.id).map(p => setLink(p, l.type || l.id, esc(p.title))).join('')}</ul></section>
     <div class="row nav2">${prev ? `<a href="#type-${prev.id}">Previous: ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#type-${next.id}">Next: ${esc(next.title)}</a>` : `<a href="#${skill}-tests">Next: mock tests</a>`}</div>`);
   $$('[data-to]').forEach(b => b.onclick = () => $('#' + b.dataset.to).scrollIntoView({ behavior: 'smooth' }));

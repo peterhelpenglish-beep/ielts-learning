@@ -21,7 +21,9 @@ export const getJSON = async f => {
   return r.json();
 };
 export const data = {}; // filled in by main.js: notes, reading, listening, writing
-export const SKILLS = { reading: 'Reading', writing: 'Writing' };
+export const SKILLS = { reading: 'Reading', listening: 'Listening', writing: 'Writing' };
 
+export const picture = (src, alt) => `<a class="zoom" href="${esc(src)}" target="_blank" rel="noopener" title="Open the picture on its own"><img class="dia" src="${esc(src)}" alt="${esc(alt)}"></a>`;
+export const clip = src => src ? `<button type="button" class="clip" data-clip="${esc(src)}">Listen</button>` : '';
 export const table = t => `<table class="tbl" lang="vi"><thead><tr>${t.head.map(h => `<th>${md(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 export const footer = () => `<footer class="foot"><div class="wrap">${data.notes.footer.map(t => vi('p', t)).join('')}</div></footer>`;

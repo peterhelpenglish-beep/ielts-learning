@@ -1,48 +1,56 @@
 {
-  "home": "Luyện IELTS theo từng dạng câu hỏi. Mỗi đáp án đều đi kèm câu bằng chứng và lời giải thích bằng tiếng Việt.",
-  "demo": {
-    "start": "Thử một câu. Bài đọc nói đúng như vậy, nói ngược lại, hay không nói gì?",
-    "TRUE": "Chưa đúng. Năm 1890 thuộc thế kỷ 19, không phải thế kỷ 20.",
-    "FALSE": "Đúng. Năm 1890 thuộc thế kỷ 19, câu hỏi nói thế kỷ 20. Bài nói ngược lại nên là FALSE.",
-    "NOT GIVEN": "Chưa đúng. Bài có nói thời điểm là năm 1890, tức thế kỷ 19. Có thông tin và trái với câu hỏi nên là FALSE."
-  },
-  "reading": "Học cách làm từng dạng câu hỏi, luyện riêng dạng đó, rồi thi thử 60 phút.",
-  "practice": "Chọn một dạng để luyện riêng, hoặc mở cả bài để làm mọi dạng của bài đó.",
-  "tests": "Nên học hết các dạng trước rồi hãy thi, để điểm phản ánh đúng khả năng của bạn.",
-  "start": {
-    "reading": [
-      "3 bài đọc, 40 câu, 60 phút, tính cả thời gian ghi đáp án.",
-      "Câu trả lời tự lưu. Nếu bấm giờ, đồng hồ vẫn chạy khi bạn thoát ra.",
-      "Hết giờ bài tự nộp. Sau khi nộp, bạn xem được điểm, band ước tính và giải thích từng câu."
-    ],
-    "writing": [
-      "Hai bài viết trong 60 phút: Task 1 ít nhất 150 từ, Task 2 ít nhất 250 từ.",
-      "Bài viết tự lưu trên trình duyệt này.",
-      "Khi kết thúc, bạn xem được dàn ý, bài mẫu và kết quả soát hình thức. Trang không chấm band cho bài viết."
-    ]
-  },
-  "band": "Mỗi đề thi thật có bảng quy đổi hơi khác nhau, nên đây chỉ là con số tham khảo.",
-  "review": "Xếp từ yếu đến mạnh. Bấm vào để mở lại bài học.",
-  "unanswered": "Trả lời sai không bị trừ điểm, nên hãy đoán cả những câu không chắc.",
-  "redo": "Đáp án và điểm lần trước sẽ bị xoá.",
-  "perfect": "Bạn đã nắm được dạng này.",
-  "retry": "Đọc kỹ phần giải thích ở các câu sai rồi làm lại.",
-  "footer": [
-    "Bài đọc được viết lại từ các nghiên cứu truy cập mở, nguồn ghi cuối mỗi bài. Câu hỏi tự soạn, không phải đề thi thật và không liên quan tới các đơn vị tổ chức IELTS.",
-    "Tiến độ chỉ lưu trên trình duyệt này. Đổi máy hoặc xoá dữ liệu trình duyệt thì phải học lại từ đầu."
+ "home": "Luyện IELTS theo từng dạng câu hỏi. Mỗi đáp án đều đi kèm câu bằng chứng và lời giải thích bằng tiếng Việt.",
+ "demo": {
+  "start": "Thử một câu. Bài đọc nói đúng như vậy, nói ngược lại, hay không nói gì?",
+  "TRUE": "Chưa đúng. Năm 1890 thuộc thế kỷ 19, không phải thế kỷ 20.",
+  "FALSE": "Đúng. Năm 1890 thuộc thế kỷ 19, câu hỏi nói thế kỷ 20. Bài nói ngược lại nên là FALSE.",
+  "NOT GIVEN": "Chưa đúng. Bài có nói thời điểm là năm 1890, tức thế kỷ 19. Có thông tin và trái với câu hỏi nên là FALSE."
+ },
+ "reading": "Học cách làm từng dạng câu hỏi, luyện riêng dạng đó, rồi thi thử 60 phút.",
+ "practice": "Chọn một dạng để luyện riêng, hoặc mở cả bài để làm mọi dạng của bài đó.",
+ "tests": "Nên học hết các dạng trước rồi hãy thi, để điểm phản ánh đúng khả năng của bạn.",
+ "start": {
+  "reading": [
+   "3 bài đọc, 40 câu, 60 phút, tính cả thời gian ghi đáp án.",
+   "Câu trả lời tự lưu. Nếu bấm giờ, đồng hồ vẫn chạy khi bạn thoát ra.",
+   "Hết giờ bài tự nộp. Sau khi nộp, bạn xem được điểm, band ước tính và giải thích từng câu."
   ],
-  "writing": "Học cấu trúc và ngôn ngữ của từng dạng đề, xem bài mẫu có chú thích, rồi tự viết có bấm giờ.",
-  "editor": "Tự viết trước khi xem bài mẫu. Bài mẫu mở ra sau khi bạn bấm Finish.",
-  "checks": {
-    "words": "Độ dài so với mức tối thiểu của đề.",
-    "paragraphs": "Nên có 4 đoạn. Xuống dòng để tách đoạn.",
-    "overview": "Task 1 cần một câu tổng quan, thường mở đầu bằng *Overall*.",
-    "position": "Task 2 cần câu nêu quan điểm, ví dụ *I agree that, In my view*.",
-    "opinion": "Task 1 không nêu ý kiến cá nhân.",
-    "contractions": "Văn học thuật không viết tắt: dùng *do not* thay cho *don't*.",
-    "informal": "Từ thân mật nên thay: *kids → children, a lot of → many, stuff → things cụ thể*.",
-    "long": "Câu trên 40 từ dễ sai ngữ pháp. Thử tách làm hai.",
-    "repeat": "Từ lặp nhiều. Tìm từ đồng nghĩa hoặc đại từ thay thế."
-  },
-  "checknote": "Đây là soát hình thức tự động, không phải chấm điểm nội dung. Hãy so với bài mẫu bên dưới, hoặc sao chép bài kèm yêu cầu nhận xét để gửi giáo viên hay công cụ AI."
+  "writing": [
+   "Hai bài viết trong 60 phút: Task 1 ít nhất 150 từ, Task 2 ít nhất 250 từ.",
+   "Bài viết tự lưu trên trình duyệt này.",
+   "Khi kết thúc, bạn xem được dàn ý, bài mẫu và kết quả soát hình thức. Trang không chấm band cho bài viết."
+  ],
+  "listening": [
+   "4 phần, 40 câu, 24 phút. Đề thi thật dài khoảng 30 phút vì có nhiều khoảng lặng hơn. Nên dùng tai nghe.",
+   "Mỗi phần có một bản ghi, chỉ phát một lần. Nghe xong phần nào thì sang phần đó, phần tiếp theo không tự phát.",
+   "Câu trả lời và chỗ nghe dở tự lưu. Hết giờ bài tự nộp, sau đó bạn xem được lời thoại và giải thích từng câu."
+  ]
+ },
+ "band": "Mỗi đề thi thật có bảng quy đổi hơi khác nhau, nên đây chỉ là con số tham khảo.",
+ "review": "Xếp từ yếu đến mạnh. Bấm vào để mở lại bài học.",
+ "unanswered": "Trả lời sai không bị trừ điểm, nên hãy đoán cả những câu không chắc.",
+ "redo": "Đáp án và điểm lần trước sẽ bị xoá.",
+ "perfect": "Bạn đã nắm được dạng này.",
+ "retry": "Đọc kỹ phần giải thích ở các câu sai rồi làm lại.",
+ "footer": [
+  "Bài đọc và bài giảng được viết lại từ các nghiên cứu truy cập mở, nguồn ghi cuối mỗi bài. Giọng đọc phần Listening do máy tạo. Câu hỏi tự soạn, không phải đề thi thật và không liên quan tới các đơn vị tổ chức IELTS.",
+  "Tiến độ chỉ lưu trên trình duyệt này. Đổi máy hoặc xoá dữ liệu trình duyệt thì phải học lại từ đầu."
+ ],
+ "writing": "Học cấu trúc và ngôn ngữ của từng dạng đề, xem bài mẫu có chú thích, rồi tự viết có bấm giờ.",
+ "editor": "Tự viết trước khi xem bài mẫu. Bài mẫu mở ra sau khi bạn bấm Finish.",
+ "checks": {
+  "words": "Độ dài so với mức tối thiểu của đề.",
+  "paragraphs": "Nên có 4 đoạn. Xuống dòng để tách đoạn.",
+  "overview": "Task 1 cần một câu tổng quan, thường mở đầu bằng *Overall*.",
+  "position": "Task 2 cần câu nêu quan điểm, ví dụ *I agree that, In my view*.",
+  "opinion": "Task 1 không nêu ý kiến cá nhân.",
+  "contractions": "Văn học thuật không viết tắt: dùng *do not* thay cho *don't*.",
+  "informal": "Từ thân mật nên thay: *kids → children, a lot of → many, stuff → things cụ thể*.",
+  "long": "Câu trên 40 từ dễ sai ngữ pháp. Thử tách làm hai.",
+  "repeat": "Từ lặp nhiều. Tìm từ đồng nghĩa hoặc đại từ thay thế."
+ },
+ "checknote": "Đây là soát hình thức tự động, không phải chấm điểm nội dung. Hãy so với bài mẫu bên dưới, hoặc sao chép bài kèm yêu cầu nhận xét để gửi giáo viên hay công cụ AI.",
+ "listening": "Học cách làm từng dạng câu hỏi, nghe bản ghi có lời thoại kèm mốc thời gian, rồi thi thử đủ 4 phần.",
+ "once": "Đọc câu hỏi của phần này trước khi bấm. Bản ghi chỉ phát một lần, không tua, và đã có sẵn khoảng lặng để đọc câu hỏi.",
+ "hidden": "Lời thoại hiện ra sau khi bạn kiểm tra đáp án. Nghe trước, đừng đọc trước."
 }

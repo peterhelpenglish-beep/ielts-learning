@@ -91,6 +91,7 @@ function startPage(t) {
 }
 
 function finish(t) {
+  t.player?.stop();
   const s = store.tests[t.id];
   s.right = s.total = 0; s.types = {};
   eachQ(t.passages, (q, g) => {
@@ -121,7 +122,7 @@ function testRoom(t) {
   const s = store.tests[t.id], all = [], { player } = t;
   eachQ(t.passages, (q, g, p) => all.push({ q, g, i: t.passages.indexOf(p) }));
   const { el, read, ask, pane } = room(t.skill, `${s.done ? '<button data-result>Results</button>' : `<a href="#${t.skill}-tests">Exit</a>`}
-    <div class="tabs">${t.passages.map((_, i) => `<button data-p="${i}">Part ${i + 1}</button>`).join('')}</div>
+    <div class="tabs">${t.passages.map((_, i) => `<button data-p="${i}" aria-label="Part ${i + 1}"><span>Part&nbsp;</span>${i + 1}</button>`).join('')}</div>
     ${s.done ? `<b>${s.right}/${s.total}</b>` : `${s.end ? '<span id="clock" role="timer"></span>' : ''}<button class="send" data-send>Submit</button>`}`, '<button class="cnt" data-list></button>');
   app.insertAdjacentHTML('beforeend', `<dialog id="list"><h3>Go to question</h3><div class="grid40"></div><button class="btn line" data-close>Close</button></dialog>
     <dialog id="sure"><h3></h3>${vi('p', '')}<div class="row"><button class="btn" data-ok>Submit</button><button class="btn line" data-close>Keep working</button></div></dialog>`);

@@ -1,0 +1,2225 @@
+{
+ "basics": {
+  "title": "Foundations of IELTS Listening",
+  "blocks": [
+   {
+    "h": "Cấu trúc bài thi",
+    "table": {
+     "head": [
+      "Phần",
+      "Nội dung",
+      "Dạng hay gặp"
+     ],
+     "rows": [
+      [
+       "Part 1",
+       "Hai người nói chuyện đời thường: đặt chỗ, hỏi thông tin",
+       "Form and table completion"
+      ],
+      [
+       "Part 2",
+       "Một người giới thiệu: khu du lịch, dịch vụ địa phương",
+       "Map, Matching, Multiple choice"
+      ],
+      [
+       "Part 3",
+       "Hai đến bốn người bàn chuyện học: sinh viên và giảng viên",
+       "Multiple choice, Matching, Flow chart"
+      ],
+      [
+       "Part 4",
+       "Một bài giảng ngắn, không có đoạn nghỉ",
+       "Note completion"
+      ]
+     ]
+    },
+    "list": [
+     "4 phần, 40 câu, khoảng 30 phút. Mỗi câu 1 điểm, sai không bị trừ.",
+     "**Mỗi bản ghi chỉ phát một lần.**",
+     "Thi trên máy có 2 phút soát lại bài. Thi trên giấy có 10 phút chép đáp án."
+    ]
+   },
+   {
+    "h": "Ba việc làm cho mỗi phần",
+    "steps": [
+     "**Trước khi nghe:** đọc câu hỏi, gạch chân từ khoá, đoán loại từ hoặc loại thông tin cần nghe.",
+     "**Trong khi nghe:** bám theo từ khoá của câu hiện tại và liếc trước câu kế tiếp.",
+     "**Sau khi nghe:** kiểm tra chính tả, số ít số nhiều, số từ. Đoán mọi câu còn trống."
+    ]
+   },
+   {
+    "h": "Đáp án được nói bằng từ khác",
+    "p": "Đề viết *free* thì bản ghi nói *it doesn't cost anything*. Nghe **ý**, đừng chờ đúng từ in trên giấy.",
+    "table": {
+     "head": [
+      "Trên giấy",
+      "Trong bản ghi"
+     ],
+     "rows": [
+      [
+       "*cheap*",
+       "*it won't cost you much*"
+      ],
+      [
+       "*twice a week*",
+       "*on Mondays and Fridays*"
+      ],
+      [
+       "*near the station*",
+       "*a two-minute walk from the trains*"
+      ],
+      [
+       "*he disagreed*",
+       "*he wasn't convinced*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Bẫy chung của mọi dạng",
+    "p": "Bản ghi luôn cài thông tin sai trước hoặc sau thông tin đúng. Có ba kiểu:",
+    "table": {
+     "head": [
+      "Kiểu bẫy",
+      "Ví dụ",
+      "Đáp án"
+     ],
+     "rows": [
+      [
+       "Sửa lại",
+       "*Let's meet at six. No, make it seven.*",
+       "7"
+      ],
+      [
+       "Thông tin cũ",
+       "*It was ten pounds, now it's twelve.*",
+       "12"
+      ],
+      [
+       "Đề nghị bị từ chối",
+       "*How about Monday? I'm busy. Tuesday, then.*",
+       "Tuesday"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Nghe chữ cái và con số",
+    "p": "Bấm nghe rồi tự viết ra giấy, sau đó so với bảng.",
+    "audio": "audio/letters.mp3",
+    "table": {
+     "head": [
+      "Bạn nghe",
+      "Bạn viết"
+     ],
+     "rows": [
+      [
+       "*W, I, double L, O, W, B, Y*",
+       "WILLOWBY"
+      ],
+      [
+       "*G, E, O, R, G, E, S*",
+       "GEORGES"
+      ],
+      [
+       "*oh seven eight, double two, five, triple nine*",
+       "078 225 999"
+      ],
+      [
+       "*fifteen* rồi *fifty*",
+       "15, 50"
+      ],
+      [
+       "*the thirty-first of August*",
+       "31 August"
+      ],
+      [
+       "*nineteen oh six*",
+       "1906"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Quy tắc viết đáp án",
+    "list": [
+     "ONE WORD ONLY: đúng một từ. ONE WORD AND/OR A NUMBER: một từ, một số, hoặc một từ và một số.",
+     "Sai chính tả là mất điểm. Viết theo tiếng Anh Anh hay Anh Mỹ đều được.",
+     "Viết hoa hay viết thường đều được.",
+     "Từ đã in sẵn trên giấy thì không viết lại."
+    ]
+   },
+   {
+    "h": "Cách luyện ở nhà với trang này",
+    "steps": [
+     "Nghe một lượt ở tốc độ 1×, không dừng, và trả lời như thi thật.",
+     "Kiểm tra đáp án, rồi mở lời thoại ở các câu sai. Bấm vào mốc thời gian để nghe lại đúng câu đó.",
+     "Tìm nguyên nhân: không biết từ, biết từ mà không nhận ra âm, hay mắc bẫy.",
+     "Nghe lại từng câu và chép ra giấy. Câu nào khó thì giảm tốc độ xuống 0.75×.",
+     "Hôm sau nghe lại cả bài một lần nữa, không nhìn chữ."
+    ]
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "l-form",
+   "type": "form",
+   "group": "Write what you hear",
+   "title": "Form and table completion",
+   "what": "Đề cho một tờ đơn hoặc bảng còn trống vài ô. Bạn nghe cuộc nói chuyện và điền đúng từ, đúng số người nói đọc ra. Dạng này gần như luôn có ở Part 1.",
+   "cases": {
+    "head": [
+     "Ô trống thường hỏi",
+     "Nghe gì"
+    ],
+    "rows": [
+     [
+      "Họ tên, tên đường",
+      "người nói đánh vần từng chữ cái"
+     ],
+     [
+      "Số điện thoại, mã đặt chỗ",
+      "đọc từng số; *oh* là 0, *double three* là 33"
+     ],
+     [
+      "Ngày, giờ",
+      "*the fifteenth of May, half past seven*"
+     ],
+     [
+      "Giá tiền",
+      "thường có hai con số, chỉ một số đúng"
+     ],
+     [
+      "Danh từ",
+      "đồ vật, nơi chốn, nghề nghiệp"
+     ]
+    ]
+   },
+   "rule": "Lấy thông tin **cuối cùng** hai người thống nhất. Người nói hay sửa lại lời mình, và con số nói trước thường là bẫy.",
+   "order": "Các ô đi đúng thứ tự trong bản ghi. Với bảng, đọc theo hàng, từ trái sang phải.",
+   "example": {
+    "text": "Clerk: And when would you like to collect the car?\nCustomer: Friday the twelfth, please. Oh no, wait, I'm working that day. Saturday the thirteenth.",
+    "audio": "audio/eg-form.mp3",
+    "q": "Collection date: ______ (ONE WORD AND/OR A NUMBER)",
+    "a": "13th / Saturday 13th"
+   },
+   "steps": [
+    [
+     "Đọc trước tờ đơn, đoán loại thông tin của từng ô.",
+     "Ô này cần một ngày."
+    ],
+    [
+     "Nghe từ khoá báo sắp tới ô đó.",
+     "*Collect the car* ứng với *Collection date*."
+    ],
+    [
+     "Nghe hết lượt nói, đừng dừng ở con số đầu tiên.",
+     "Có *Friday the twelfth*, nhưng sau đó là *oh no, wait*."
+    ],
+    [
+     "Ghi thông tin sau cùng.",
+     "*Saturday the thirteenth*. Viết 13th hay Saturday 13th đều được."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Người nói dùng",
+     "Nghĩa là"
+    ],
+    "rows": [
+     [
+      "*Actually… / Oh no, wait… / Sorry, I mean…*",
+      "sắp sửa lại điều vừa nói"
+     ],
+     [
+      "*It used to be… / It was…*",
+      "thông tin cũ, không phải đáp án"
+     ],
+     [
+      "*double L, triple five*",
+      "LL, 555"
+     ],
+     [
+      "*thirteen / thirty*",
+      "13 nhấn âm sau, 30 nhấn âm đầu"
+     ],
+     [
+      "*capital B, hyphen, dot, at*",
+      "B hoa, dấu -, dấu . và @ trong địa chỉ"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Agent: So that's two nights at ninety pounds.\nCaller: The website says eighty-five.\nAgent: Ah, that's the price without breakfast. Would you like it without?\nCaller: No, we'll have breakfast. And is there parking?\nAgent: There is, but it's another eight pounds a night.\nCaller: That's fine, we're coming by train anyway.",
+    "audio": "audio/hard-form.mp3",
+    "q": "1  Price per night: £______\n2  Travelling by: ______",
+    "items": [
+     [
+      "1",
+      "90",
+      "Có ba con số. 85 là giá không có bữa sáng, 8 là tiền đỗ xe. Khách chọn có bữa sáng nên giá là 90."
+     ],
+     [
+      "2",
+      "train",
+      "Khách hỏi chỗ đỗ xe nên dễ viết *car*, nhưng câu cuối nói *coming by train*."
+     ]
+    ]
+   },
+   "tactics": [
+    "Dùng thời gian chờ đầu bài để ghi cạnh mỗi ô: *tên, số, ngày, danh từ*.",
+    "Viết ngay khi nghe, viết tắt cũng được, sửa lại sau.",
+    "Lỡ một ô thì bỏ, nhìn ngay ô tiếp theo. Cố nhớ lại sẽ mất luôn hai ô nữa.",
+    "Tập nghe bảng chữ cái tiếng Anh. Người Việt hay nhầm *A* với *E*, *E* với *I*, *G* với *J*."
+   ],
+   "errors": [
+    [
+     "Ghi con số nghe được đầu tiên.",
+     "Chờ người kia xác nhận: *That's right, Great, OK*."
+    ],
+    [
+     "Viết lại đơn vị đã in sẵn.",
+     "Đề in £___ thì chỉ viết số."
+    ],
+    [
+     "Quên -s số nhiều.",
+     "Nghe âm cuối và xem ngữ pháp của dòng chữ."
+    ],
+    [
+     "Viết sai chính tả tên được đánh vần.",
+     "Sai một chữ cái là mất điểm. Đọc nhẩm lại sau khi viết."
+    ]
+   ],
+   "drill": {
+    "title": "Booking a swimming course",
+    "audio": "audio/d-form.mp3",
+    "dur": 59.6,
+    "script": [
+     {
+      "who": "Receptionist",
+      "t": "Good morning, Riverside Pool. How can I help?",
+      "at": 0.2
+     },
+     {
+      "who": "Caller",
+      "t": "Hello. I'd like to book a swimming course for my daughter, please.",
+      "at": 4.4
+     },
+     {
+      "who": "Receptionist",
+      "t": "Of course. What's her name?",
+      "at": 9.4
+     },
+     {
+      "who": "Caller",
+      "t": "It's Lucy Brennock. That's B, R, E, double N, O, C, K.",
+      "at": 12.2
+     },
+     {
+      "who": "Receptionist",
+      "t": "Thank you. And has she had lessons before?",
+      "at": 18.0
+     },
+     {
+      "who": "Caller",
+      "t": "Yes, she finished the beginners' course last year, so I think she should join the improvers.",
+      "at": 21.8
+     },
+     {
+      "who": "Receptionist",
+      "t": "Right. That class is on Tuesdays and Thursdays.",
+      "at": 27.8
+     },
+     {
+      "who": "Caller",
+      "t": "She has music on Tuesday. So Thursday, please.",
+      "at": 32.3
+     },
+     {
+      "who": "Receptionist",
+      "t": "Thursday it is. The class begins at quarter past four, but do come ten minutes early the first time.",
+      "at": 37.2
+     },
+     {
+      "who": "Caller",
+      "t": "And how much is it?",
+      "at": 44.3
+     },
+     {
+      "who": "Receptionist",
+      "t": "Last year it was sixty pounds a term, but it's gone up to sixty-eight.",
+      "at": 46.3
+     },
+     {
+      "who": "Caller",
+      "t": "OK, that's fine. Does she need to bring anything?",
+      "at": 50.8
+     },
+     {
+      "who": "Receptionist",
+      "t": "Just a towel. We can lend her everything else.",
+      "at": 55.5
+     }
+    ],
+    "groups": [
+     {
+      "type": "form",
+      "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "limit": 2,
+      "layout": {
+       "kind": "notes",
+       "title": "Course booking",
+       "items": [
+        "Child's name: Lucy {1}",
+        "Course: {2}",
+        "Day: {3}",
+        "Time: 4.15 p.m.",
+        "Cost per term: £{4}",
+        "Bring: {5}"
+       ]
+      },
+      "questions": [
+       {
+        "n": 1,
+        "a": [
+         "Brennock"
+        ],
+        "ev": "That's B, R, E, double N, O, C, K.",
+        "why": "Người gọi đánh vần từng chữ. “Double N” là hai chữ N liền nhau."
+       },
+       {
+        "n": 2,
+        "a": [
+         "improvers"
+        ],
+        "ev": "so I think she should join the improvers",
+        "why": "“Beginners” là lớp bé đã học xong năm ngoái. Lớp sẽ học là “improvers”."
+       },
+       {
+        "n": 3,
+        "a": [
+         "Thursday"
+        ],
+        "ev": "Thursday it is.",
+        "why": "Có hai ngày được nhắc. Thứ Ba bị loại vì bé học nhạc; nhân viên xác nhận lại thứ Năm."
+       },
+       {
+        "n": 4,
+        "a": [
+         "68",
+         "sixty-eight"
+        ],
+        "ev": "it's gone up to sixty-eight",
+        "why": "60 là giá năm ngoái: “last year it was”. Giá hiện tại là 68."
+       },
+       {
+        "n": 5,
+        "a": [
+         "towel",
+         "a towel"
+        ],
+        "ev": "Just a towel.",
+        "why": "“Need to bring” ứng với “Bring” trên đơn. Nhân viên nói chỉ cần khăn."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "l-notes",
+   "type": "notes",
+   "group": "Write what you hear",
+   "title": "Note completion",
+   "what": "Đề cho bản ghi chép có đề mục và gạch đầu dòng, thiếu một số từ. Hay gặp ở Part 4, khi một người giảng bài liên tục khoảng 5 phút không nghỉ.",
+   "cases": {
+    "head": [
+     "Phần có sẵn trên giấy",
+     "Giúp bạn điều gì"
+    ],
+    "rows": [
+     [
+      "Đề mục in đậm",
+      "biết bài giảng đang ở phần nào"
+     ],
+     [
+      "Từ đứng trước chỗ trống",
+      "biết loại từ: sau *the* là danh từ, sau *to* là động từ"
+     ],
+     [
+      "Dòng không có chỗ trống",
+      "mốc để biết người nói đã đi tới đâu"
+     ],
+     [
+      "Con số, tên riêng",
+      "đọc nguyên văn trong bản ghi nên dễ bám theo"
+     ]
+    ]
+   },
+   "rule": "Từ cần điền được nói **nguyên văn** trong bản ghi. Các từ còn lại trên dòng ghi chép đã được viết lại bằng từ khác.",
+   "order": "Đáp án đi đúng thứ tự ghi chép, từ trên xuống dưới.",
+   "example": {
+    "text": "Paper was expensive in those days, so most traders kept their records on pieces of broken pottery, which cost nothing.",
+    "audio": "audio/eg-notes.mp3",
+    "q": "Traders usually wrote records on broken ______ (ONE WORD ONLY)",
+    "a": "pottery"
+   },
+   "steps": [
+    [
+     "Đọc đề mục và cả dòng, gạch chân từ khoá.",
+     "*Traders, records, broken*."
+    ],
+    [
+     "Đoán loại từ và nghĩa.",
+     "Sau *broken* cần danh từ, là một vật liệu viết lên được."
+    ],
+    [
+     "Nghe từ khoá hoặc từ đồng nghĩa.",
+     "*Kept their records* = *wrote records*."
+    ],
+    [
+     "Ghi đúng từ nghe được và kiểm tra số từ.",
+     "*Pottery*. *Paper* được nói trước nhưng bị loại vì đắt."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Giảng viên nói",
+     "Bài đang chuyển sang"
+    ],
+    "rows": [
+     [
+      "*Let's turn to… / Moving on to…*",
+      "đề mục mới"
+     ],
+     [
+      "*The main reason was… / This was due to…*",
+      "nguyên nhân"
+     ],
+     [
+      "*As a result… / This meant that…*",
+      "kết quả"
+     ],
+     [
+      "*However… / But surprisingly…*",
+      "thông tin trái với điều vừa nói, hay chứa đáp án"
+     ],
+     [
+      "*What's interesting is… / The key point here…*",
+      "ý quan trọng"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "You might expect the birds to be frightened by noise. In fact they hardly noticed it. What drove them away was light, and in particular the lamps along the new road.",
+    "audio": "audio/hard-notes.mp3",
+    "q": "1  Birds were not affected by ______\n2  They left the area because of ______ (ONE WORD ONLY)",
+    "items": [
+     [
+      "1",
+      "noise",
+      "*Hardly noticed it* = *not affected*. *It* thay cho *noise* ở câu trước."
+     ],
+     [
+      "2",
+      "light / lamps",
+      "*Drove them away* = *left the area because of*. Cả hai từ đều đúng nghĩa và đều có trong bản ghi."
+     ]
+    ]
+   },
+   "tactics": [
+    "Bạn có khoảng 45 giây để đọc 10 câu. Đọc đề mục trước, rồi mới đọc từng dòng.",
+    "Đặt bút ở câu đang chờ, mắt nhìn trước câu kế tiếp.",
+    "Nghe thấy đề mục sau mà câu trước còn trống thì bỏ câu đó.",
+    "Hết bài, đọc lại cả dòng để kiểm tra số ít, số nhiều và chính tả."
+   ],
+   "errors": [
+    [
+     "Điền từ đồng nghĩa của mình.",
+     "Nghe *pottery* thì ghi *pottery*, không đổi thành *clay*."
+    ],
+    [
+     "Viết hai từ khi đề cho một từ.",
+     "*Broken* đã in sẵn, chỉ viết *pottery*."
+    ],
+    [
+     "Mải ghi chép thêm.",
+     "Chỉ ghi vào chỗ trống. Mọi chữ khác làm bạn lỡ câu sau."
+    ]
+   ],
+   "drill": {
+    "title": "How the pencil was made",
+    "audio": "audio/d-notes.mp3",
+    "dur": 66.5,
+    "script": [
+     {
+      "who": "Lecturer",
+      "t": "Today I'd like to say a few words about an object that you probably all have in your bag, the pencil.",
+      "at": 0.2
+     },
+     {
+      "who": "Lecturer",
+      "t": "The story starts in the north of England in the sixteenth century, when people discovered a large quantity of a soft, black material called graphite. Local farmers were the first to find a use for it. They used it to mark their sheep.",
+      "at": 7.8
+     },
+     {
+      "who": "Lecturer",
+      "t": "Now graphite is excellent for writing, but it has two problems. It breaks easily, and it makes your hands dirty. So early users wrapped it in string, and it was only later that somebody thought of putting it inside wood.",
+      "at": 23.3
+     },
+     {
+      "who": "Lecturer",
+      "t": "The next step forward came in France in seventeen ninety-five. Because of war, France could no longer buy graphite from England. An engineer called Conté solved the problem by mixing powdered graphite with clay and baking it in an oven.",
+      "at": 38.2
+     },
+     {
+      "who": "Lecturer",
+      "t": "This had an unexpected advantage. By changing the quantity of clay, he could control how hard the pencil was. And that is still how pencils are made today.",
+      "at": 55.2
+     }
+    ],
+    "groups": [
+     {
+      "type": "notes",
+      "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "limit": 1,
+      "layout": {
+       "kind": "notes",
+       "title": "The pencil",
+       "items": [
+        "# England, 16th century",
+        "Farmers used graphite to mark their {1}",
+        "At first, graphite was covered with {2} to keep hands clean",
+        "# France, 1795",
+        "Supply from England stopped because of {3}",
+        "Conté mixed graphite powder with {4} and baked it",
+        "The hardness could now be controlled"
+       ]
+      },
+      "questions": [
+       {
+        "n": 1,
+        "a": [
+         "sheep"
+        ],
+        "ev": "They used it to mark their sheep.",
+        "why": "“Local farmers” và “mark” có sẵn trên giấy; vật được đánh dấu là “sheep”."
+       },
+       {
+        "n": 2,
+        "a": [
+         "string"
+        ],
+        "ev": "So early users wrapped it in string",
+        "why": "“Wood” đến sau: “only later”. Lúc đầu người ta quấn bằng “string”."
+       },
+       {
+        "n": 3,
+        "a": [
+         "war"
+        ],
+        "ev": "Because of war, France could no longer buy graphite from England.",
+        "why": "“Because of” báo nguyên nhân. “Could no longer buy” = “supply stopped”."
+       },
+       {
+        "n": 4,
+        "a": [
+         "clay"
+        ],
+        "ev": "by mixing powdered graphite with clay and baking it in an oven",
+        "why": "Thứ trộn với bột graphite là “clay”. “Oven” là nơi nung, không phải thứ trộn vào."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "l-flow",
+   "type": "flow",
+   "group": "Write what you hear",
+   "title": "Flow-chart completion",
+   "what": "Đề cho một chuỗi bước nối nhau bằng mũi tên, mỗi bước thiếu một từ. Nội dung là một quy trình: thí nghiệm, cách làm đồ vật, các bước của một dự án. Hay gặp ở Part 3 và 4.",
+   "cases": {
+    "head": [
+     "Bước trong sơ đồ bắt đầu bằng",
+     "Cần nghe"
+    ],
+    "rows": [
+     [
+      "động từ: *Collect, Remove, Heat*",
+      "đồ vật đi sau động từ"
+     ],
+     [
+      "*using ___ / with a ___*",
+      "dụng cụ"
+     ],
+     [
+      "*for ___*",
+      "thời gian"
+     ],
+     [
+      "*until ___ / when ___*",
+      "điều kiện chuyển bước"
+     ]
+    ]
+   },
+   "rule": "Bám theo **từ chỉ thứ tự** để biết đang ở bước nào: *first, then, after that, once, before, finally*.",
+   "order": "Các bước đi đúng thứ tự trong bản ghi. Cẩn thận với *before that* và *but first*: người nói quay lại một bước.",
+   "example": {
+    "text": "Anna: So once we've picked the leaves, do we dry them?\nTom: Not yet. We have to wash them first, just in cold water. Then they go on the paper to dry.",
+    "audio": "audio/eg-flow.mp3",
+    "q": "Pick leaves → Wash leaves in ______ → Dry them on paper (NO MORE THAN TWO WORDS)",
+    "a": "cold water"
+   },
+   "steps": [
+    [
+     "Đọc cả sơ đồ để hiểu quy trình.",
+     "Hái lá, rửa lá, phơi lá."
+    ],
+    [
+     "Xem trước và sau chỗ trống.",
+     "Sau *in* cần một chất lỏng."
+    ],
+    [
+     "Nghe từ chỉ thứ tự.",
+     "*Not yet. We have to wash them first* cho biết bước rửa đứng trước bước phơi."
+    ],
+    [
+     "Ghi từ và đối chiếu với bước sau.",
+     "*Cold water*, sau đó mới tới *paper*."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Nghe thấy",
+     "Nghĩa là"
+    ],
+    "rows": [
+     [
+      "*To begin with / The first thing is*",
+      "bước đầu"
+     ],
+     [
+      "*Once that's done / After that / Next*",
+      "sang bước kế tiếp"
+     ],
+     [
+      "*But before that / First, though*",
+      "quay lại chèn một bước trước đó"
+     ],
+     [
+      "*At the same time / Meanwhile*",
+      "hai việc song song"
+     ],
+     [
+      "*The last stage / Finally*",
+      "bước cuối"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Dan: Then we give people the questionnaire.\nMaya: Shouldn't we test it on a few friends before that?\nDan: Good point. Yes, let's do that. And then we give it to forty students, not sixty, or we'll never finish.",
+    "audio": "audio/hard-flow.mp3",
+    "q": "1  Try the questionnaire on ______\n2  Give it to ______ students (ONE WORD AND/OR A NUMBER)",
+    "items": [
+     [
+      "1",
+      "friends",
+      "Bước này được nói sau nhưng xảy ra trước: *before that*. Dan đồng ý: *Good point*."
+     ],
+     [
+      "2",
+      "40",
+      "Có hai số. *Not sixty* loại 60."
+     ]
+    ]
+   },
+   "tactics": [
+    "Đọc sơ đồ như đọc một câu chuyện, kể lại bằng một câu trước khi nghe.",
+    "Khi có hai người, ý kiến chỉ thành đáp án khi người kia đồng ý.",
+    "Nếu lỡ một bước, nghe từ khoá của bước kế tiếp để bắt lại."
+   ],
+   "errors": [
+    [
+     "Ghi ý kiến bị bác bỏ.",
+     "Chờ phản hồi: *I'm not sure, Actually, Wouldn't it be better…* là dấu hiệu không đồng ý."
+    ],
+    [
+     "Điền sai loại từ.",
+     "Sau *Remove the ___* phải là danh từ."
+    ],
+    [
+     "Lẫn thứ tự khi nghe *before that*.",
+     "Nhìn xem ô trống đứng trước hay sau bước vừa nói."
+    ]
+   ],
+   "drill": {
+    "title": "Testing the river",
+    "audio": "audio/d-flow.mp3",
+    "dur": 58.2,
+    "script": [
+     {
+      "who": "Ellie",
+      "t": "Right, Jack, let's go through how we're going to test the river water.",
+      "at": 0.2
+     },
+     {
+      "who": "Jack",
+      "t": "OK. So first we choose the places. I thought we could take samples from five bridges.",
+      "at": 4.6
+     },
+     {
+      "who": "Ellie",
+      "t": "Five is a lot. We've only got one morning.",
+      "at": 12.0
+     },
+     {
+      "who": "Jack",
+      "t": "Three, then?",
+      "at": 15.5
+     },
+     {
+      "who": "Ellie",
+      "t": "Three's fine. And we collect the water in glass bottles, not plastic ones, because plastic can affect the results.",
+      "at": 17.2
+     },
+     {
+      "who": "Jack",
+      "t": "Right. Then we put them straight in the fridge at the lab.",
+      "at": 25.1
+     },
+     {
+      "who": "Ellie",
+      "t": "Yes, but before that we need to write a label for each one, otherwise we'll mix them up.",
+      "at": 29.7
+     },
+     {
+      "who": "Jack",
+      "t": "Good point. So we do the labels by the river. Then the fridge.",
+      "at": 35.4
+     },
+     {
+      "who": "Ellie",
+      "t": "And the next day we test each sample for salt.",
+      "at": 40.7
+     },
+     {
+      "who": "Jack",
+      "t": "I thought we were testing for oil as well?",
+      "at": 44.2
+     },
+     {
+      "who": "Ellie",
+      "t": "We don't have the equipment for that. Just salt. And then finally we put all the results on a map.",
+      "at": 47.7
+     },
+     {
+      "who": "Jack",
+      "t": "Yes, that'll look much better than a table.",
+      "at": 54.9
+     }
+    ],
+    "groups": [
+     {
+      "type": "flow",
+      "instruction": "Complete the flow chart below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "limit": 2,
+      "layout": {
+       "kind": "flow",
+       "title": "Testing river water",
+       "steps": [
+        "Choose {1} bridges",
+        "Collect the water in {2} bottles",
+        "Write a {3} for each sample",
+        "Keep the samples in a fridge",
+        "Test each sample for {4}",
+        "Show the results on a {5}"
+       ]
+      },
+      "questions": [
+       {
+        "n": 1,
+        "a": [
+         "3",
+         "three"
+        ],
+        "ev": "Three's fine.",
+        "why": "Jack đề nghị 5, Ellie cho là quá nhiều. Hai người thống nhất 3."
+       },
+       {
+        "n": 2,
+        "a": [
+         "glass"
+        ],
+        "ev": "we collect the water in glass bottles, not plastic ones",
+        "why": "“Not plastic ones” loại nhựa. Tính từ đứng trước “bottles” là “glass”."
+       },
+       {
+        "n": 3,
+        "a": [
+         "label"
+        ],
+        "ev": "before that we need to write a label for each one",
+        "why": "“Before that” chèn bước này vào trước khi cho vào tủ lạnh."
+       },
+       {
+        "n": 4,
+        "a": [
+         "salt"
+        ],
+        "ev": "Just salt.",
+        "why": "“Oil” được nhắc nhưng không có thiết bị để đo. Chỉ đo “salt”."
+       },
+       {
+        "n": 5,
+        "a": [
+         "map",
+         "a map"
+        ],
+        "ev": "we put all the results on a map",
+        "why": "“Finally” báo bước cuối. “Table” bị loại vì trông kém hơn."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "l-sentence",
+   "type": "sentence",
+   "group": "Write what you hear",
+   "title": "Sentence completion",
+   "what": "Mỗi câu hỏi là một câu hoàn chỉnh thiếu một chỗ. Bạn điền từ nghe được sao cho câu đúng nghĩa và đúng ngữ pháp.",
+   "cases": {
+    "head": [
+     "Quanh chỗ trống có",
+     "Cần điền"
+    ],
+    "rows": [
+     [
+      "*a, an* đứng trước",
+      "danh từ số ít"
+     ],
+     [
+      "*many, several, some* đứng trước",
+      "danh từ số nhiều"
+     ],
+     [
+      "*is, was, became* đứng trước",
+      "tính từ hoặc danh từ"
+     ],
+     [
+      "*to, should, can* đứng trước",
+      "động từ nguyên mẫu"
+     ]
+    ]
+   },
+   "rule": "Câu trên giấy là bản **viết lại** của câu trong bản ghi. Nghe theo ý, rồi lấy đúng từ người nói dùng.",
+   "order": "Câu hỏi đi đúng thứ tự trong bản ghi.",
+   "example": {
+    "text": "The tower was put up in eighteen ninety, not to impress visitors, but so that ships could find the harbour in fog.",
+    "audio": "audio/eg-sentence.mp3",
+    "q": "The tower was built to help ______. (ONE WORD ONLY)",
+    "a": "ships"
+   },
+   "steps": [
+    [
+     "Gạch chân từ khoá.",
+     "*Tower, built, help*."
+    ],
+    [
+     "Đoán từ còn thiếu.",
+     "Giúp ai hoặc cái gì: danh từ."
+    ],
+    [
+     "Nghe câu cùng ý.",
+     "*Was put up* = *was built*; *so that ships could find the harbour* = *to help ships*."
+    ],
+    [
+     "Loại phần bị phủ định.",
+     "*Not to impress visitors* loại *visitors*. Đáp án: *ships*."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Trong bản ghi",
+     "Trên giấy có thể viết"
+    ],
+    "rows": [
+     [
+      "*not A but B*",
+      "chỉ nhắc B"
+     ],
+     [
+      "*It costs nothing*",
+      "*It is free*"
+     ],
+     [
+      "*You don't have to…*",
+      "*It is not necessary to…*"
+     ],
+     [
+      "*Fewer and fewer people…*",
+      "*The number of people is falling*"
+     ],
+     [
+      "*No one had done this before*",
+      "*It was the first time*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "People often tell me they gave up running because of their knees. When I ask a bit more, it's usually their shoes. They've been wearing the same pair for years.",
+    "audio": "audio/hard-sentence.mp3",
+    "q": "1  Many people blame their ______ when they stop running.\n2  The real problem is often old ______. (ONE WORD ONLY)",
+    "items": [
+     [
+      "1",
+      "knees",
+      "*Gave up because of their knees* là lý do họ nói ra, ứng với *blame*."
+     ],
+     [
+      "2",
+      "shoes",
+      "*When I ask a bit more, it's usually…* cho biết nguyên nhân thật."
+     ]
+    ]
+   },
+   "tactics": [
+    "Đọc trước hai câu liền nhau, vì bản ghi có thể trả lời chúng trong cùng một lượt nói.",
+    "Điền xong, đọc thầm cả câu. Nghe sai ngữ pháp là dấu hiệu thiếu -s hoặc sai loại từ.",
+    "Từ khoá trên giấy hiếm khi được đọc nguyên văn, trừ tên riêng và con số."
+   ],
+   "errors": [
+    [
+     "Bắt từ khoá rồi chép từ đứng cạnh.",
+     "Từ đứng cạnh từ khoá hay là bẫy. Hiểu hết câu rồi hãy viết."
+    ],
+    [
+     "Bỏ qua *not, hardly, never*.",
+     "Những từ này đảo ngược nghĩa của câu."
+    ],
+    [
+     "Viết quá số từ.",
+     "Đếm lại trước khi sang câu sau."
+    ]
+   ],
+   "drill": {
+    "title": "Welcome to the library",
+    "audio": "audio/d-sentence.mp3",
+    "dur": 50.2,
+    "script": [
+     {
+      "who": "Librarian",
+      "t": "Welcome, everyone, and thank you for coming to this short introduction to the city library.",
+      "at": 0.2
+     },
+     {
+      "who": "Librarian",
+      "t": "Now, many of you will remember the old building by the market. We moved here three years ago, and the reason wasn't size. This building is actually smaller. We moved because the old roof was leaking and the books were getting damp.",
+      "at": 6.5
+     },
+     {
+      "who": "Librarian",
+      "t": "To join, all you need is something with your address on it. A bill is fine. We no longer ask for a photograph.",
+      "at": 21.3
+     },
+     {
+      "who": "Librarian",
+      "t": "You can keep books for three weeks. If they come back late, you won't have to pay anything, but you won't be able to borrow again until everything is returned.",
+      "at": 29.6
+     },
+     {
+      "who": "Librarian",
+      "t": "On the first floor you'll find our newest service. People can come and learn how to repair things, mostly clothes at the moment, and we hope to add bicycles in the spring.",
+      "at": 39.5
+     }
+    ],
+    "groups": [
+     {
+      "type": "sentence",
+      "instruction": "Complete the sentences below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "limit": 2,
+      "questions": [
+       {
+        "n": 1,
+        "q": "The library moved because of a problem with the {}.",
+        "a": [
+         "roof"
+        ],
+        "ev": "We moved because the old roof was leaking",
+        "why": "“The reason wasn't size” loại kích thước. Nguyên nhân thật là mái bị dột."
+       },
+       {
+        "n": 2,
+        "q": "New members must show a document with their {} on it.",
+        "a": [
+         "address"
+        ],
+        "ev": "all you need is something with your address on it",
+        "why": "“All you need” = “must show”. “Photograph” là yêu cầu cũ: “no longer”."
+       },
+       {
+        "n": 3,
+        "q": "Books can be borrowed for {} weeks.",
+        "a": [
+         "3",
+         "three"
+        ],
+        "ev": "You can keep books for three weeks.",
+        "why": "“Keep” = “borrow”. “Three years” ở trên là lúc chuyển nhà, không phải hạn mượn."
+       },
+       {
+        "n": 4,
+        "q": "At present, visitors mainly learn to repair {}.",
+        "a": [
+         "clothes"
+        ],
+        "ev": "mostly clothes at the moment",
+        "why": "“Mostly” = “mainly”, “at the moment” = “at present”. Xe đạp là kế hoạch cho mùa xuân."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "l-short",
+   "type": "short",
+   "group": "Write what you hear",
+   "title": "Short-answer questions",
+   "what": "Đề đặt câu hỏi *What, Where, When, Who, How many…* và bạn trả lời bằng vài từ nghe được, không viết thành câu.",
+   "cases": {
+    "head": [
+     "Câu hỏi bắt đầu bằng",
+     "Cần nghe"
+    ],
+    "rows": [
+     [
+      "*Who*",
+      "người, nghề nghiệp"
+     ],
+     [
+      "*Where*",
+      "nơi chốn"
+     ],
+     [
+      "*When, How long*",
+      "thời điểm, khoảng thời gian"
+     ],
+     [
+      "*How much, How many*",
+      "con số"
+     ],
+     [
+      "*What… made of / used for*",
+      "vật liệu, mục đích"
+     ]
+    ]
+   },
+   "rule": "Trả lời **đúng từ để hỏi**, dùng đúng từ trong bản ghi, không vượt giới hạn số từ.",
+   "order": "Câu hỏi đi đúng thứ tự trong bản ghi.",
+   "example": {
+    "text": "The walls look like stone, don't they? In fact they're painted wood, which was far cheaper.",
+    "audio": "audio/eg-short.mp3",
+    "q": "What are the walls made of? (NO MORE THAN TWO WORDS)",
+    "a": "wood / painted wood"
+   },
+   "steps": [
+    [
+     "Khoanh từ để hỏi và danh từ chính.",
+     "*What… made of*: cần vật liệu của *walls*."
+    ],
+    [
+     "Nghe danh từ chính.",
+     "*The walls look like stone*. Chưa phải đáp án vì *look like* chỉ là vẻ ngoài."
+    ],
+    [
+     "Nghe phần đính chính.",
+     "*In fact they're painted wood*."
+    ],
+    [
+     "Viết gọn.",
+     "*Wood* hoặc *painted wood*. Không viết *They are made of painted wood*."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Câu hỏi",
+     "Người nói có thể dùng"
+    ],
+    "rows": [
+     [
+      "*How long…?*",
+      "*It took nearly a decade*"
+     ],
+     [
+      "*Why…?*",
+      "*so that…, in order to…, because…*"
+     ],
+     [
+      "*How often…?*",
+      "*twice a week, every other day*"
+     ],
+     [
+      "*Who paid for…?*",
+      "*was funded by…, the money came from…*"
+     ],
+     [
+      "*What can visitors buy?*",
+      "*on sale, available in the shop*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "The garden is looked after by volunteers these days, though the plants are still paid for by the council. If you'd like to help, don't write to us. Just turn up on any Monday morning.",
+    "audio": "audio/hard-short.mp3",
+    "q": "1  Who pays for the plants?\n2  When can new helpers come? (NO MORE THAN TWO WORDS)",
+    "items": [
+     [
+      "1",
+      "(the) council",
+      "*Volunteers* chăm sóc vườn, không trả tiền. Câu hỏi là *pays*."
+     ],
+     [
+      "2",
+      "Monday morning",
+      "*Turn up* = *come*. Đúng hai từ."
+     ]
+    ]
+   },
+   "tactics": [
+    "Bỏ mạo từ nếu sát giới hạn số từ.",
+    "Câu hỏi có hai ý, như *TWO things*, thì cần đủ hai mới được điểm.",
+    "Ghi chữ số cho nhanh: *15* thay cho *fifteen*."
+   ],
+   "errors": [
+    [
+     "Viết cả câu.",
+     "Chỉ viết phần thông tin được hỏi."
+    ],
+    [
+     "Trả lời sai người, sai vật.",
+     "Trong một câu thường có hai người, hai nơi. Kiểm tra lại động từ trong câu hỏi."
+    ],
+    [
+     "Thiếu đơn vị.",
+     "Câu *How long* cần *3 weeks*, không chỉ *3*."
+    ]
+   ],
+   "drill": {
+    "title": "A walk through the old town",
+    "audio": "audio/d-short.mp3",
+    "dur": 51.0,
+    "script": [
+     {
+      "who": "Guide",
+      "t": "Good afternoon, and welcome to our walk through the old town. My name's Oliver, and we'll be together for about ninety minutes.",
+      "at": 0.2
+     },
+     {
+      "who": "Guide",
+      "t": "We're standing in what used to be the fish market. These days you won't find any fish here. On Saturdays it's full of people selling flowers.",
+      "at": 9.0
+     },
+     {
+      "who": "Guide",
+      "t": "The tall house on your left was built for a doctor in seventeen thirty. He lived on the top floor and saw his patients downstairs. Later it was a school, and today it's a hotel.",
+      "at": 18.9
+     },
+     {
+      "who": "Guide",
+      "t": "If you look up, you'll see a small bell. It was rung every evening to tell people to put out their fires. In a town made of wood, a fire could destroy everything in a night.",
+      "at": 31.4
+     },
+     {
+      "who": "Guide",
+      "t": "We'll finish at the bridge, where there's a very good café. If you show them your tour ticket, they'll give you a free coffee.",
+      "at": 42.9
+     }
+    ],
+    "groups": [
+     {
+      "type": "short",
+      "instruction": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "limit": 3,
+      "questions": [
+       {
+        "n": 1,
+        "q": "How long does the walk take?",
+        "a": [
+         "90 minutes",
+         "ninety minutes"
+        ],
+        "ev": "we'll be together for about ninety minutes",
+        "why": "Câu hỏi là “How long” nên cần cả số và đơn vị."
+       },
+       {
+        "n": 2,
+        "q": "What is sold in the square on Saturdays?",
+        "a": [
+         "flowers"
+        ],
+        "ev": "On Saturdays it's full of people selling flowers.",
+        "why": "“Fish” là chuyện ngày xưa: “used to be”."
+       },
+       {
+        "n": 3,
+        "q": "Who was the tall house built for?",
+        "a": [
+         "a doctor",
+         "doctor"
+        ],
+        "ev": "The tall house on your left was built for a doctor",
+        "why": "“School” và “hotel” là các công dụng về sau."
+       },
+       {
+        "n": 4,
+        "q": "What did the bell warn people to put out?",
+        "a": [
+         "their fires",
+         "fires"
+        ],
+        "ev": "It was rung every evening to tell people to put out their fires.",
+        "why": "“Tell people to” = “warn”. Đáp án là thứ phải dập: “fires”."
+       },
+       {
+        "n": 5,
+        "q": "What can people get free with a tour ticket?",
+        "a": [
+         "coffee",
+         "a coffee"
+        ],
+        "ev": "they'll give you a free coffee",
+        "why": "“Give you a free” = “get free”."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "l-mcq",
+   "type": "mcq",
+   "group": "Choose an option",
+   "title": "Multiple choice: one answer",
+   "what": "Mỗi câu có ba lựa chọn A, B, C. Chỉ một ý khớp với điều người nói muốn nói. Có ở Part 2, 3 và 4.",
+   "cases": {
+    "head": [
+     "Lựa chọn sai thường",
+     "Ví dụ"
+    ],
+    "rows": [
+     [
+      "Có nhắc nhưng bị phủ định",
+      "*We thought of moving, but decided to stay*"
+     ],
+     [
+      "Đúng ở thời điểm khác",
+      "*It used to be free*"
+     ],
+     [
+      "Là ý của người khác",
+      "*My sister loved it, but I…*"
+     ],
+     [
+      "Dùng đúng từ trong bản ghi, sai ý",
+      "*cheap* xuất hiện nhưng nói về thứ khác"
+     ]
+    ]
+   },
+   "rule": "Cả ba lựa chọn thường **đều được nhắc tới**. Chọn ý trả lời đúng câu hỏi, không chọn ý có từ bạn vừa nghe.",
+   "order": "Câu hỏi đi đúng thứ tự trong bản ghi. Các lựa chọn A, B, C thì không.",
+   "example": {
+    "text": "Interviewer: So why did you open your own bakery? Was it the money?\nBaker: Not at all, I earned more in my old job. And I'd never planned to be my own boss. I just wanted to be at home when my children finished school.",
+    "audio": "audio/eg-mcq.mp3",
+    "q": "Why did the woman open a bakery?\nA  to earn more money\nB  to be her own boss\nC  to have more time with her family",
+    "a": "C"
+   },
+   "steps": [
+    [
+     "Đọc câu hỏi, gạch chân từ để hỏi.",
+     "*Why… open*: cần lý do."
+    ],
+    [
+     "Tóm mỗi lựa chọn bằng một hai chữ.",
+     "A tiền, B làm chủ, C gia đình."
+    ],
+    [
+     "Nghe và gạch bỏ dần.",
+     "*Not at all* loại A. *I'd never planned* loại B."
+    ],
+    [
+     "Kiểm tra lựa chọn còn lại bằng nghĩa.",
+     "*Be at home when my children finished school* = *more time with her family*."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Nghe thấy",
+     "Nên làm gì"
+    ],
+    "rows": [
+     [
+      "*but, however, actually, in fact*",
+      "ý sau từ này thường là đáp án"
+     ],
+     [
+      "*I'd expected… / I was going to…*",
+      "dự định đã không xảy ra"
+     ],
+     [
+      "*What really mattered was…*",
+      "đáp án cho câu hỏi về lý do chính"
+     ],
+     [
+      "*Some people say…*",
+      "ý của người khác, chờ ý của người nói"
+     ],
+     [
+      "*not so much A as B*",
+      "B quan trọng hơn A"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Tutor: How did you find the course?\nStudent: Well, everyone had warned me about the reading, and there was a lot of it, but I'd done it all by March. The lectures were clear enough. It was working out who would do what in my group that kept me awake.",
+    "audio": "audio/hard-mcq.mp3",
+    "q": "What was the most difficult part of the course for the student?",
+    "items": [
+     [
+      "A  the amount of reading",
+      "✗",
+      "Người khác cảnh báo điều này, còn cô đã đọc xong từ tháng Ba."
+     ],
+     [
+      "B  understanding the lectures",
+      "✗",
+      "*Clear enough* = đủ dễ hiểu."
+     ],
+     [
+      "C  organising work in a group",
+      "✓",
+      "*Working out who would do what* = chia việc; *kept me awake* = lo tới mất ngủ."
+     ]
+    ]
+   },
+   "tactics": [
+    "Thời gian chờ có hạn: đọc câu hỏi trước, lựa chọn sau.",
+    "Đánh dấu ✗ cạnh ý bị loại ngay lúc nghe, đừng chờ hết bài.",
+    "Nghe sang câu sau mà chưa chắc thì chọn ý còn lại và đi tiếp."
+   ],
+   "errors": [
+    [
+     "Chọn ý có từ giống bản ghi.",
+     "Đáp án đúng thường được diễn đạt bằng từ khác."
+    ],
+    [
+     "Quyết định quá sớm.",
+     "Người nói hay đổi ý ở câu cuối. Nghe hết lượt nói."
+    ],
+    [
+     "Đọc lựa chọn khi đang nghe.",
+     "Tóm tắt mỗi lựa chọn trước khi bản ghi bắt đầu."
+    ]
+   ],
+   "drill": {
+    "title": "An interview with a beekeeper",
+    "audio": "audio/d-mcq.mp3",
+    "dur": 58.6,
+    "script": [
+     {
+      "who": "Interviewer",
+      "t": "Martin, you've kept bees for twenty years now. What got you started?",
+      "at": 0.2
+     },
+     {
+      "who": "Beekeeper",
+      "t": "People always think I read a book about it, or that it was a family tradition. The truth is that a neighbour was moving to a flat and couldn't take her bees with her. She asked if I'd have them.",
+      "at": 5.4
+     },
+     {
+      "who": "Interviewer",
+      "t": "And was it difficult at first?",
+      "at": 17.2
+     },
+     {
+      "who": "Beekeeper",
+      "t": "I was ready for the stings. They're nothing really. And the equipment isn't expensive. But I had no idea how much time I'd need. In May and June I was out there every single evening.",
+      "at": 19.5
+     },
+     {
+      "who": "Interviewer",
+      "t": "You sell your honey at the market. Is that how you make your living?",
+      "at": 32.0
+     },
+     {
+      "who": "Beekeeper",
+      "t": "I wish! No, the honey pays for the bees and not much else. My income comes from teaching. I run courses for beginners, and those are full until next year.",
+      "at": 36.6
+     },
+     {
+      "who": "Interviewer",
+      "t": "What advice would you give to somebody who wants to start?",
+      "at": 47.6
+     },
+     {
+      "who": "Beekeeper",
+      "t": "Don't buy anything yet. Find a local club and go along for a summer. You'll soon know if it's for you.",
+      "at": 51.4
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "n": 1,
+        "q": "Why did Martin begin to keep bees?",
+        "opts": [
+         {
+          "k": "A",
+          "t": "He had read a book about it."
+         },
+         {
+          "k": "B",
+          "t": "Somebody needed a home for them."
+         },
+         {
+          "k": "C",
+          "t": "His family had always done it."
+         }
+        ],
+        "a": "B",
+        "ev": "a neighbour was moving to a flat and couldn't take her bees with her",
+        "why": "Đọc sách và truyền thống gia đình là điều “people always think”. Sự thật là hàng xóm nhờ nhận đàn ong."
+       },
+       {
+        "n": 2,
+        "q": "What surprised him in the beginning?",
+        "opts": [
+         {
+          "k": "A",
+          "t": "how painful the stings were"
+         },
+         {
+          "k": "B",
+          "t": "how much the equipment cost"
+         },
+         {
+          "k": "C",
+          "t": "how much time was needed"
+         }
+        ],
+        "a": "C",
+        "ev": "But I had no idea how much time I'd need.",
+        "why": "“Had no idea” = bất ngờ. Ong đốt thì ông đã sẵn sàng, dụng cụ thì không đắt."
+       },
+       {
+        "n": 3,
+        "q": "Most of his income comes from",
+        "opts": [
+         {
+          "k": "A",
+          "t": "running courses."
+         },
+         {
+          "k": "B",
+          "t": "selling honey."
+         },
+         {
+          "k": "C",
+          "t": "selling bees."
+         }
+        ],
+        "a": "A",
+        "ev": "My income comes from teaching.",
+        "why": "Tiền mật ong chỉ đủ nuôi ong: “not much else”."
+       },
+       {
+        "n": 4,
+        "q": "What does he advise beginners to do first?",
+        "opts": [
+         {
+          "k": "A",
+          "t": "take a course"
+         },
+         {
+          "k": "B",
+          "t": "join a club"
+         },
+         {
+          "k": "C",
+          "t": "buy good equipment"
+         }
+        ],
+        "a": "B",
+        "ev": "Find a local club and go along for a summer.",
+        "why": "“Don't buy anything yet” loại C. Việc đầu tiên là tới câu lạc bộ."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "l-two",
+   "type": "two",
+   "group": "Choose an option",
+   "title": "Multiple choice: two answers",
+   "what": "Một câu hỏi, năm lựa chọn A–E, chọn **hai**. Hai đáp án tính là hai câu, mỗi ý đúng được 1 điểm. Thứ tự viết không quan trọng.",
+   "cases": {
+    "head": [
+     "Câu hỏi hay gặp",
+     "Cần nghe"
+    ],
+    "rows": [
+     [
+      "*Which TWO things does… mention / recommend?*",
+      "điều người nói khuyên hoặc nhấn mạnh"
+     ],
+     [
+      "*Which TWO problems…?*",
+      "khó khăn, thường đi với *unfortunately, the trouble is*"
+     ],
+     [
+      "*Which TWO changes…?*",
+      "cái mới khác cái cũ"
+     ],
+     [
+      "*What TWO points do they agree on?*",
+      "ý được cả hai người đồng tình"
+     ]
+    ]
+   },
+   "rule": "Cả năm ý có thể đều được nhắc. Chỉ nhận ý **khớp với động từ trong câu hỏi**: *like, dislike, recommend, plan, agree*.",
+   "order": "Hai đáp án có thể nằm gần nhau hoặc cách xa nhau, và không theo thứ tự A đến E.",
+   "example": {
+    "text": "The café is staying as it is, because everyone loves it. What we are doing is making the car park bigger, and from June we'll open on Sundays as well. New signs would be nice, but there's no money this year.",
+    "audio": "audio/eg-two.mp3",
+    "q": "Which TWO changes will be made?\nA  a new café\nB  a larger car park\nC  longer opening hours at night\nD  opening on an extra day\nE  new signs",
+    "a": "B, D"
+   },
+   "steps": [
+    [
+     "Gạch chân động từ và danh từ trong câu hỏi.",
+     "*Changes will be made*: điều chắc chắn sẽ làm."
+    ],
+    [
+     "Đọc năm ý, tìm điểm khác nhau.",
+     "C là giờ buổi tối, D là thêm ngày."
+    ],
+    [
+     "Nghe từng ý, ghi ✓ hoặc ✗.",
+     "Café *staying as it is* ✗. *Making the car park bigger* ✓. *Open on Sundays as well* ✓. Signs: *no money* ✗."
+    ],
+    [
+     "Đủ hai ✓ thì so lại với câu hỏi.",
+     "B và D đều là thay đổi chắc chắn xảy ra."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Nghe thấy",
+     "Ý đó là"
+    ],
+    "rows": [
+     [
+      "*What we are doing is… / We've decided to…*",
+      "đã chốt, nhận"
+     ],
+     [
+      "*We'd love to, but… / It would be nice, but…*",
+      "không làm, loại"
+     ],
+     [
+      "*as well, also, another thing*",
+      "ý thứ hai sắp tới"
+     ],
+     [
+      "*both of us, exactly, I thought so too*",
+      "hai người đồng ý"
+     ],
+     [
+      "*Not everyone agrees, I'm not convinced*",
+      "có người phản đối, loại nếu đề hỏi *agree*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Amy: The speaker was so funny. I laughed all the way through.\nBen: Really? I got a bit tired of the jokes. But those photographs!\nAmy: Oh, they were wonderful. And I liked that she kept it short.\nBen: Yes, forty minutes is just right.",
+    "audio": "audio/hard-two.mp3",
+    "q": "Which TWO things did both students like about the talk?",
+    "items": [
+     [
+      "A  the humour",
+      "✗",
+      "Chỉ Amy thích. Ben *got a bit tired of the jokes*."
+     ],
+     [
+      "B  the pictures",
+      "✓",
+      "Ben khen *those photographs*, Amy đáp *wonderful*."
+     ],
+     [
+      "C  the length",
+      "✓",
+      "Amy thích *she kept it short*, Ben đồng ý *just right*."
+     ]
+    ]
+   },
+   "tactics": [
+    "Đọc cả năm ý mất thời gian: gạch chân đúng một chữ chính trong mỗi ý.",
+    "Nghe đủ hai ý rồi vẫn nghe tiếp. Người nói có thể rút lại điều vừa nói.",
+    "Chỉ chắc một ý thì vẫn đoán ý thứ hai. Sai không bị trừ điểm."
+   ],
+   "errors": [
+    [
+     "Chỉ chọn một chữ cái.",
+     "Mỗi chữ cái là 1 điểm, để trống là mất điểm."
+    ],
+    [
+     "Chọn ý chỉ một người thích khi đề hỏi cả hai.",
+     "Tìm phản hồi của người còn lại."
+    ],
+    [
+     "Bỏ sót *all, every, only*.",
+     "Ý có từ tuyệt đối thường sai vì bản ghi nói nhẹ hơn."
+    ]
+   ],
+   "drill": {
+    "title": "Changes at the sports centre",
+    "audio": "audio/d-two.mp3",
+    "dur": 56.5,
+    "script": [
+     {
+      "who": "Manager",
+      "t": "Thanks for coming to our members' evening. I know that some of you have heard there are going to be changes, so let me explain what is really happening.",
+      "at": 0.2
+     },
+     {
+      "who": "Manager",
+      "t": "First of all, prices. I'm happy to say that they are not going up this year. The thing you asked for most often was more classes in the early morning, and from next month there'll be yoga and cycling at half past six, five days a week.",
+      "at": 10.5
+     },
+     {
+      "who": "Manager",
+      "t": "Several people suggested a second swimming pool. We did look into it, but there simply isn't room.",
+      "at": 27.2
+     },
+     {
+      "who": "Manager",
+      "t": "We've also listened to your comments about the changing rooms. The builders start on the first of March, and when they finish you'll have new showers and lockers that actually lock.",
+      "at": 35.1
+     },
+     {
+      "who": "Manager",
+      "t": "The café will keep the same opening hours, although there will be a different menu in summer. That's still being discussed.",
+      "at": 47.4
+     }
+    ],
+    "groups": [
+     {
+      "type": "two",
+      "instruction": "Choose TWO letters, A–E.",
+      "pairs": [
+       {
+        "q": "Which TWO improvements will members see soon?",
+        "options": [
+         {
+          "k": "A",
+          "t": "more early classes"
+         },
+         {
+          "k": "B",
+          "t": "lower prices"
+         },
+         {
+          "k": "C",
+          "t": "a second pool"
+         },
+         {
+          "k": "D",
+          "t": "better changing rooms"
+         },
+         {
+          "k": "E",
+          "t": "longer café hours"
+         }
+        ]
+       }
+      ],
+      "questions": [
+       {
+        "n": 1,
+        "a": [
+         "A",
+         "D"
+        ],
+        "ev": "there'll be yoga and cycling at half past six, five days a week",
+        "why": "A: “more classes in the early morning” bắt đầu từ tháng sau."
+       },
+       {
+        "n": 2,
+        "a": [
+         "A",
+         "D"
+        ],
+        "ev": "when they finish you'll have new showers and lockers that actually lock",
+        "why": "D: “new showers and lockers” trong phòng thay đồ. Giá không tăng, không có chỗ cho bể bơi thứ hai, café giữ nguyên giờ."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "l-match",
+   "type": "match",
+   "group": "Choose an option",
+   "title": "Matching",
+   "what": "Đề cho danh sách 3–6 mục, như tên người, địa điểm, môn học, và một bảng ý kiến hoặc đặc điểm A–G. Bạn nối mỗi mục với một chữ cái. Hay gặp ở Part 2 và 3.",
+   "cases": {
+    "head": [
+     "Kiểu đề",
+     "Cần nghe"
+    ],
+    "rows": [
+     [
+      "Nối người với việc làm",
+      "ai nhận việc nào, thường có đổi việc giữa chừng"
+     ],
+     [
+      "Nối nơi chốn với đặc điểm",
+      "điều đặc biệt nhất của từng nơi"
+     ],
+     [
+      "Nối môn học hay sách với ý kiến",
+      "khen hay chê, và chê vì gì"
+     ],
+     [
+      "Bảng có ít chữ cái hơn câu hỏi",
+      "một chữ cái được dùng nhiều lần"
+     ]
+    ]
+   },
+   "rule": "Các **mục đánh số** được nhắc đúng thứ tự. Các **chữ cái** thì xáo trộn và luôn được diễn đạt bằng từ khác.",
+   "order": "Theo thứ tự các mục đánh số. Nghe tên mục, rồi chờ ý đi kèm.",
+   "example": {
+    "text": "Hill House is worth a visit, but do phone first, because it closes without warning. Then there's Park Farm. My children never want to leave.",
+    "audio": "audio/eg-match.mp3",
+    "q": "1  Hill House\n2  Park Farm\nA  good for families\nB  expensive\nC  irregular opening times",
+    "a": "1 C, 2 A"
+   },
+   "steps": [
+    [
+     "Đọc danh sách chữ cái, nghĩ cách nói khác cho mỗi ý.",
+     "A gia đình = trẻ em thích; C giờ mở cửa thất thường = hay đóng cửa."
+    ],
+    [
+     "Nghe tên mục số 1.",
+     "*Hill House*."
+    ],
+    [
+     "Nghe ý đi kèm và nối.",
+     "*Closes without warning* = *irregular opening times*: C."
+    ],
+    [
+     "Sang mục 2 ngay khi nghe tên.",
+     "*My children never want to leave* = *good for families*: A."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Trong bảng",
+     "Người nói có thể dùng"
+    ],
+    "rows": [
+     [
+      "*too difficult*",
+      "*I couldn't follow it, it was over my head*"
+     ],
+     [
+      "*good value*",
+      "*worth every penny*"
+     ],
+     [
+      "*out of date*",
+      "*a lot has changed since then*"
+     ],
+     [
+      "*popular*",
+      "*you need to book weeks ahead*"
+     ],
+     [
+      "*quiet*",
+      "*you'll have the place to yourself*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Leo: I'll write the introduction, shall I?\nKate: Could I do that? I've already got some notes. You're better with numbers.\nLeo: All right, give me the results, then.",
+    "audio": "audio/hard-match.mp3",
+    "q": "1  Leo\n2  Kate",
+    "items": [
+     [
+      "A  the introduction",
+      "2",
+      "Leo đề nghị trước, nhưng Kate xin nhận và Leo đồng ý: *All right*."
+     ],
+     [
+      "B  the results",
+      "1",
+      "*Better with numbers*, *give me the results*."
+     ],
+     [
+      "C  the slides",
+      "✗",
+      "Không ai nhắc tới."
+     ]
+    ]
+   },
+   "tactics": [
+    "Đọc danh sách chữ cái kỹ hơn danh sách tên, vì phần đó bị viết lại.",
+    "Gạch chữ cái đã dùng, trừ khi đề ghi *You may use any letter more than once*.",
+    "Khi có hai người, chỉ ghi khi họ đã thống nhất."
+   ],
+   "errors": [
+    [
+     "Nối theo một từ nghe quen.",
+     "Kiểm tra cả ý: *not expensive* không khớp với *expensive*."
+    ],
+    [
+     "Mắc kẹt ở một mục.",
+     "Nghe thấy tên mục sau thì bỏ mục trước, để dành chữ cái còn lại."
+    ],
+    [
+     "Quên rằng có ý thừa.",
+     "Bảng thường nhiều ý hơn số câu. Không cần dùng hết."
+    ]
+   ],
+   "drill": {
+    "title": "Choosing a museum",
+    "audio": "audio/d-match.mp3",
+    "dur": 47.5,
+    "script": [
+     {
+      "who": "Nina",
+      "t": "We need to choose a museum for the class visit. Have you looked at the list?",
+      "at": 0.2
+     },
+     {
+      "who": "Paul",
+      "t": "Yes. I started with the Science Museum. The students would love it, but it's booked up until the summer.",
+      "at": 5.0
+     },
+     {
+      "who": "Nina",
+      "t": "Oh, that's a pity. What about the Toy Museum?",
+      "at": 13.1
+     },
+     {
+      "who": "Paul",
+      "t": "I went there last week. It's lovely, but it's tiny. Two rooms. We've got thirty students, they'd be standing on each other's feet.",
+      "at": 16.7
+     },
+     {
+      "who": "Nina",
+      "t": "And the Transport Museum?",
+      "at": 26.1
+     },
+     {
+      "who": "Paul",
+      "t": "That's the one where they can climb into the buses and drive the old trains. Nothing's behind glass.",
+      "at": 28.3
+     },
+     {
+      "who": "Nina",
+      "t": "That sounds perfect. I also wondered about the City Museum.",
+      "at": 35.6
+     },
+     {
+      "who": "Paul",
+      "t": "Well, it doesn't cost anything, which would please the head teacher. But I found it rather dull, I must say.",
+      "at": 40.0
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instruction": "What does Paul say about each museum? Choose the correct letter, A–E.",
+      "options": [
+       {
+        "k": "A",
+        "t": "It is free."
+       },
+       {
+        "k": "B",
+        "t": "It is too small."
+       },
+       {
+        "k": "C",
+        "t": "It is a long way from the school."
+       },
+       {
+        "k": "D",
+        "t": "It has no places at the moment."
+       },
+       {
+        "k": "E",
+        "t": "Visitors can touch the objects."
+       }
+      ],
+      "questions": [
+       {
+        "n": 1,
+        "q": "Science Museum",
+        "a": "D",
+        "ev": "it's booked up until the summer",
+        "why": "“Booked up until the summer” = không còn chỗ trong thời gian tới."
+       },
+       {
+        "n": 2,
+        "q": "Toy Museum",
+        "a": "B",
+        "ev": "It's lovely, but it's tiny.",
+        "why": "“Tiny”, “two rooms” = quá nhỏ cho ba mươi học sinh."
+       },
+       {
+        "n": 3,
+        "q": "Transport Museum",
+        "a": "E",
+        "ev": "they can climb into the buses and drive the old trains",
+        "why": "Được leo lên xe, lái tàu, “nothing's behind glass” = được chạm vào hiện vật."
+       },
+       {
+        "n": 4,
+        "q": "City Museum",
+        "a": "A",
+        "ev": "it doesn't cost anything",
+        "why": "“Doesn't cost anything” = miễn phí. Chán là ý riêng của Paul, không có trong bảng."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "l-map",
+   "type": "map",
+   "group": "Choose an option",
+   "title": "Map and plan labelling",
+   "what": "Đề cho bản đồ hoặc sơ đồ với các ô chữ A–H. Bạn nghe chỉ đường và gán đúng chữ cái cho từng nơi. Dạng này hay ở Part 2.",
+   "cases": {
+    "head": [
+     "Trên bản đồ có",
+     "Dùng để"
+    ],
+    "rows": [
+     [
+      "Lối vào, chỗ bạn đang đứng",
+      "làm điểm xuất phát, quyết định đâu là trái, đâu là phải"
+     ],
+     [
+      "Mũi tên N",
+      "hiểu *north, south, east, west*"
+     ],
+     [
+      "Nơi đã ghi tên sẵn",
+      "mốc: *next to the lake, opposite the café*"
+     ],
+     [
+      "Đường, ngã tư",
+      "đếm: *the second turning on the left*"
+     ]
+    ]
+   },
+   "rule": "Đặt bút ở **điểm xuất phát** và di theo lời người nói. Trái, phải tính theo hướng đang đi, không theo hướng tờ giấy.",
+   "order": "Các nơi được nói đúng thứ tự câu hỏi, nhưng không theo thứ tự chữ cái.",
+   "example": {
+    "text": "Come in through the main entrance and you'll see the ticket desk straight in front of you. The shop is just to your left as you come in. The café is at the back of the building, in the far right-hand corner.",
+    "audio": "audio/eg-map.mp3",
+    "q": "1  shop\n2  café",
+    "a": "1 C, 2 B",
+    "img": "img/plan-museum.svg",
+    "alt": "Plan of a museum. The main entrance is at the bottom. A is top left, B top right, C bottom left and D bottom right."
+   },
+   "steps": [
+    [
+     "Tìm điểm xuất phát và các mốc có tên.",
+     "*Main entrance* ở dưới, *ticket desk* ở giữa."
+    ],
+    [
+     "Xem các chữ cái gần mốc nào.",
+     "C và D gần cửa, A và B ở phía trong."
+    ],
+    [
+     "Nghe hướng rồi di bút.",
+     "*To your left as you come in*: đi từ dưới lên, bên trái là C."
+    ],
+    [
+     "Nghe hết phần mô tả.",
+     "*At the back, far right-hand corner*: phía trong, bên phải là B."
+    ]
+   ],
+   "signals": {
+    "head": [
+     "Nghe thấy",
+     "Vị trí"
+    ],
+    "rows": [
+     [
+      "*opposite, facing*",
+      "đối diện"
+     ],
+     [
+      "*beyond, past*",
+      "đi qua rồi tới, nằm xa hơn"
+     ],
+     [
+      "*at the far end*",
+      "cuối đường"
+     ],
+     [
+      "*on the corner of, at the junction*",
+      "ở góc, chỗ hai đường gặp nhau"
+     ],
+     [
+      "*in the north-east corner*",
+      "góc trên bên phải"
+     ],
+     [
+      "*just before you reach*",
+      "ngay trước khi tới"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "From the ticket desk, most people walk straight on into the main gallery. But if you need a locker, turn round, and it's in the corner on your left as you face the entrance.",
+    "audio": "audio/hard-map.mp3",
+    "q": "Which letter shows the lockers on the plan above?",
+    "items": [
+     [
+      "C",
+      "✗",
+      "Dễ chọn C vì nghe *left*. Đó là bên trái khi bạn đi vào."
+     ],
+     [
+      "D",
+      "✓",
+      "*Turn round*, *as you face the entrance*: bạn quay mặt ra cửa, lúc này bên trái là góc D."
+     ]
+    ]
+   },
+   "tactics": [
+    "Trước khi nghe, nói thầm vị trí từng chữ: *A góc trên trái, cạnh đường*.",
+    "Nghe tên nơi trước, rồi mới tới chỉ đường; đôi khi ngược lại, nên luôn nghe hết câu.",
+    "Mất dấu thì chờ người nói quay về mốc quen: *Back at the entrance…*"
+   ],
+   "errors": [
+    [
+     "Nhầm trái phải khi đi từ trên xuống.",
+     "Xoay tờ giấy theo hướng đi nếu cần."
+    ],
+    [
+     "Chọn chữ cái gần từ khoá đầu tiên.",
+     "*Next to the lake* có thể có hai ô. Nghe thêm chi tiết thứ hai."
+    ],
+    [
+     "Bỏ qua công trình cũ.",
+     "*Where the old café used to be* chỉ là mốc, không phải đáp án."
+    ]
+   ],
+   "drill": {
+    "title": "Welcome to Oak Farm",
+    "audio": "audio/d-map.mp3",
+    "dur": 45.9,
+    "script": [
+     {
+      "who": "Farmer",
+      "t": "Hello, everybody, and welcome to Oak Farm. We're standing at the gate, at the bottom of your plan. Let me show you where everything is.",
+      "at": 0.2
+     },
+     {
+      "who": "Farmer",
+      "t": "If you walk straight ahead from here you'll come to the pond, where the paths cross. The farm shop is before you get there, on your right-hand side.",
+      "at": 9.8
+     },
+     {
+      "who": "Farmer",
+      "t": "Now, at the pond, keep going north, right to the end of the path. That's where you'll find the café, with a lovely view over the fields.",
+      "at": 19.0
+     },
+     {
+      "who": "Farmer",
+      "t": "Lots of children ask about the lambs. They're in the big barn. From the pond, go north again, but look to your left. It's the building on that side of the path.",
+      "at": 27.7
+     },
+     {
+      "who": "Farmer",
+      "t": "And finally, the picnic area. It's in the north-east part of the farm, across from the lambs.",
+      "at": 38.7
+     }
+    ],
+    "groups": [
+     {
+      "type": "map",
+      "instruction": "Label the plan below. Choose the correct letter for each place.",
+      "options": [
+       {
+        "k": "A"
+       },
+       {
+        "k": "B"
+       },
+       {
+        "k": "C"
+       },
+       {
+        "k": "D"
+       },
+       {
+        "k": "E"
+       }
+      ],
+      "img": "img/plan-farm.svg",
+      "alt": "Plan of a farm. The gate is at the bottom. Two paths cross at a pond in the centre. A is north-west, B north-east, C south-west, D south-east and E at the north end of the path.",
+      "questions": [
+       {
+        "n": 1,
+        "q": "farm shop",
+        "a": "D",
+        "ev": "The farm shop is before you get there, on your right-hand side.",
+        "why": "Đi từ cổng lên phía bắc, chưa tới ao, bên phải: ô D."
+       },
+       {
+        "n": 2,
+        "q": "café",
+        "a": "E",
+        "ev": "keep going north, right to the end of the path",
+        "why": "“Right to the end of the path” = tận cuối đường: ô E."
+       },
+       {
+        "n": 3,
+        "q": "lambs",
+        "a": "A",
+        "ev": "From the pond, go north again, but look to your left.",
+        "why": "Qua ao, đi lên phía bắc, bên trái: ô A."
+       },
+       {
+        "n": 4,
+        "q": "picnic area",
+        "a": "B",
+        "ev": "It's in the north-east part of the farm, across from the lambs.",
+        "why": "“North-east” là góc trên bên phải, đối diện chuồng cừu non: ô B."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

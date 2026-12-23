@@ -1,0 +1,1199 @@
+{
+ "id": "l01",
+ "title": "Test 1",
+ "minutes": 24,
+ "passages": [
+  {
+   "title": "A room with a host family",
+   "topic": "Part 1",
+   "audio": "audio/t1-p1.mp3",
+   "dur": 259.5,
+   "script": [
+    {
+     "who": "Narrator",
+     "t": "Part one. You will hear a student talking to an accommodation officer about staying with a local family. First, you have some time to look at questions one to five.",
+     "at": 0.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen carefully and answer questions one to five.",
+     "at": 32.3
+    },
+    {
+     "who": "Officer",
+     "t": "Good morning, Student Accommodation. How can I help you?",
+     "at": 38.8
+    },
+    {
+     "who": "Student",
+     "t": "Hello. I'm starting a course here next month and I'd like to stay with a family.",
+     "at": 43.5
+    },
+    {
+     "who": "Officer",
+     "t": "Of course. Let me take a few details. What's your name, please?",
+     "at": 49.1
+    },
+    {
+     "who": "Student",
+     "t": "It's Daniel Kowper.",
+     "at": 54.5
+    },
+    {
+     "who": "Officer",
+     "t": "Is that with a C?",
+     "at": 56.5
+    },
+    {
+     "who": "Student",
+     "t": "No, with a K. K, O, W, P, E, R.",
+     "at": 58.5
+    },
+    {
+     "who": "Officer",
+     "t": "Thank you, Daniel. And which course are you taking?",
+     "at": 62.7
+    },
+    {
+     "who": "Student",
+     "t": "I was going to study business, but I've changed to design.",
+     "at": 66.7
+    },
+    {
+     "who": "Officer",
+     "t": "Design, lovely. And when would you like to move in?",
+     "at": 70.9
+    },
+    {
+     "who": "Student",
+     "t": "The course begins on the eighteenth of September, but I'd like a few days to settle in. Would the fifteenth be possible?",
+     "at": 75.0
+    },
+    {
+     "who": "Officer",
+     "t": "The fifteenth of September. Yes, that's a Friday. And how long do you want to stay?",
+     "at": 83.2
+    },
+    {
+     "who": "Student",
+     "t": "The whole course is nine months, but I'm hoping to share a flat with friends after Christmas. So let's say four months.",
+     "at": 89.6
+    },
+    {
+     "who": "Officer",
+     "t": "Four months. That's fine. Now, some questions about you, so that we find the right family. Do you eat everything?",
+     "at": 97.5
+    },
+    {
+     "who": "Student",
+     "t": "Nearly everything. I eat meat, but I don't eat fish, I'm afraid. I've never liked it.",
+     "at": 106.1
+    },
+    {
+     "who": "Officer",
+     "t": "No fish. OK.",
+     "at": 112.4
+    },
+    {
+     "who": "Narrator",
+     "t": "Before you hear the rest of the conversation, you have some time to look at questions six to ten.",
+     "at": 115.3
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen and answer questions six to ten.",
+     "at": 141.9
+    },
+    {
+     "who": "Officer",
+     "t": "Do you have any problems with animals? Many of our families have a dog.",
+     "at": 148.2
+    },
+    {
+     "who": "Student",
+     "t": "Dogs are fine. I love dogs. But cats make me ill, so it can't be a house with a cat.",
+     "at": 153.2
+    },
+    {
+     "who": "Officer",
+     "t": "That's important, I'll write that down. And what do you like doing in your free time?",
+     "at": 160.1
+    },
+    {
+     "who": "Student",
+     "t": "I used to play a lot of football. These days it's mostly swimming. And I play the guitar, but only quietly!",
+     "at": 166.0
+    },
+    {
+     "who": "Officer",
+     "t": "Well, there's a pool near most of our families. Now, let me see. I think I have somebody for you. Mrs Dawson. She lives in a village called Marley, about six kilometres from the college.",
+     "at": 173.4
+    },
+    {
+     "who": "Student",
+     "t": "Is there a bus?",
+     "at": 186.4
+    },
+    {
+     "who": "Officer",
+     "t": "There is, but it's not very reliable. Most of our students there go by bicycle. There's a safe path all the way, and it takes about twenty-five minutes.",
+     "at": 188.2
+    },
+    {
+     "who": "Student",
+     "t": "That sounds good. And how much does it cost?",
+     "at": 198.3
+    },
+    {
+     "who": "Officer",
+     "t": "With breakfast only, it's a hundred and ten pounds a week. With breakfast and dinner it's a hundred and forty-five.",
+     "at": 201.7
+    },
+    {
+     "who": "Student",
+     "t": "I'd like dinner as well, please.",
+     "at": 209.2
+    },
+    {
+     "who": "Officer",
+     "t": "So that's a hundred and forty-five pounds a week. You pay the family directly, at the start of each month.",
+     "at": 211.7
+    },
+    {
+     "who": "Student",
+     "t": "And is there a deposit?",
+     "at": 218.5
+    },
+    {
+     "who": "Officer",
+     "t": "Yes, one week's rent. Now, you'll have your own room, with a desk. The only thing the family doesn't provide is towels, so please bring your own.",
+     "at": 220.6
+    },
+    {
+     "who": "Student",
+     "t": "No problem. Can I visit Mrs Dawson before I decide?",
+     "at": 230.1
+    },
+    {
+     "who": "Officer",
+     "t": "That's a good idea. She works during the week, but she's at home on Saturday mornings. Shall I ask her about this Saturday, at eleven?",
+     "at": 234.9
+    },
+    {
+     "who": "Student",
+     "t": "Eleven is a bit early for me, I'm coming by train. Could we say half past twelve?",
+     "at": 243.8
+    },
+    {
+     "who": "Officer",
+     "t": "I'm sure that's fine. I'll send you an email with the address.",
+     "at": 249.6
+    },
+    {
+     "who": "Student",
+     "t": "Thank you very much for your help.",
+     "at": 254.2
+    },
+    {
+     "who": "Narrator",
+     "t": "That is the end of part one.",
+     "at": 256.5
+    }
+   ],
+   "groups": [
+    {
+     "type": "form",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "limit": 2,
+     "layout": {
+      "kind": "notes",
+      "title": "Homestay request",
+      "items": [
+       "Name: Daniel {1}",
+       "Course: {2}",
+       "Moving in: {3} September",
+       "Length of stay: {4} months",
+       "Food: does not eat {5}",
+       "Animals: no house with a {6}",
+       "Main hobby now: {7}",
+       "# Family",
+       "Name: Mrs Dawson, Marley village",
+       "Travel to college: by {8}",
+       "Cost with two meals: £{9} per week",
+       "Student must bring: {10}"
+      ]
+     },
+     "questions": [
+      {
+       "n": 1,
+       "a": [
+        "Kowper"
+       ],
+       "ev": "K, O, W, P, E, R.",
+       "why": "Tên được đánh vần. Bắt đầu bằng K, không phải C."
+      },
+      {
+       "n": 2,
+       "a": [
+        "design"
+       ],
+       "ev": "I was going to study business, but I've changed to design.",
+       "why": "“Was going to” là dự định cũ. Khoá đang học là “design”."
+      },
+      {
+       "n": 3,
+       "a": [
+        "15",
+        "15th",
+        "fifteen",
+        "fifteenth"
+       ],
+       "ev": "The fifteenth of September. Yes, that's a Friday.",
+       "why": "18 là ngày khai giảng. Ngày chuyển vào là 15."
+      },
+      {
+       "n": 4,
+       "a": [
+        "4",
+        "four"
+       ],
+       "ev": "So let's say four months.",
+       "why": "Khoá học dài chín tháng, nhưng cậu chỉ ở bốn tháng."
+      },
+      {
+       "n": 5,
+       "a": [
+        "fish"
+       ],
+       "ev": "I don't eat fish, I'm afraid",
+       "why": "Cậu ăn thịt, không ăn cá."
+      },
+      {
+       "n": 6,
+       "a": [
+        "cat",
+        "cats"
+       ],
+       "ev": "it can't be a house with a cat",
+       "why": "Chó thì được. Mèo làm cậu bị ốm."
+      },
+      {
+       "n": 7,
+       "a": [
+        "swimming"
+       ],
+       "ev": "These days it's mostly swimming.",
+       "why": "Bóng đá là “used to”. Hiện nay chủ yếu bơi."
+      },
+      {
+       "n": 8,
+       "a": [
+        "bicycle",
+        "bike"
+       ],
+       "ev": "Most of our students there go by bicycle.",
+       "why": "Có xe buýt nhưng “not very reliable”, nên phần lớn đi xe đạp."
+      },
+      {
+       "n": 9,
+       "a": [
+        "145"
+       ],
+       "ev": "So that's a hundred and forty-five pounds a week.",
+       "why": "110 chỉ có bữa sáng. Cậu chọn thêm bữa tối nên là 145."
+      },
+      {
+       "n": 10,
+       "a": [
+        "towels"
+       ],
+       "ev": "The only thing the family doesn't provide is towels, so please bring your own.",
+       "why": "“Doesn't provide” nên sinh viên phải tự mang."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Marsh End nature reserve",
+   "topic": "Part 2",
+   "audio": "audio/t1-p2.mp3",
+   "dur": 273.3,
+   "script": [
+    {
+     "who": "Narrator",
+     "t": "Part two. You will hear a ranger talking to a group of visitors at a nature reserve. First, you have some time to look at questions eleven to fifteen.",
+     "at": 0.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen carefully and answer questions eleven to fifteen.",
+     "at": 35.8
+    },
+    {
+     "who": "Ranger",
+     "t": "Good morning, and welcome to Marsh End. My name's Robert, and I'm one of three rangers here. Before you go off and explore, let me tell you a little about the place.",
+     "at": 42.3
+    },
+    {
+     "who": "Ranger",
+     "t": "You may be surprised to hear that a hundred years ago there was no lake here at all. This was farmland. Then in the nineteen thirties a company began taking out gravel for building roads, and when they left, the holes slowly filled with water. The birds did the rest.",
+     "at": 53.6
+    },
+    {
+     "who": "Ranger",
+     "t": "The company offered the land to the town, but the town council didn't have the money to look after it. So a group of local people got together and formed a charity, and it's that charity that still runs the reserve today. There were twelve of them at the start. We now have more than two thousand members.",
+     "at": 72.1
+    },
+    {
+     "who": "Ranger",
+     "t": "What makes Marsh End special? Well, people often come for the ducks and the geese, and there are thousands of them in winter. But you can see those in lots of places. What you won't easily find anywhere else in this region is the water vole, a small, shy animal that lives in the banks. If you sit quietly, you have a good chance of seeing one.",
+     "at": 92.3
+    },
+    {
+     "who": "Ranger",
+     "t": "Now, some of you came last year and may notice a few differences. We'd planned to open a new café this spring, and I'm sorry to say it isn't ready. The paths, though, have all been given a hard surface, so you can now go everywhere with a wheelchair or a pushchair. The opening hours haven't changed.",
+     "at": 116.2
+    },
+    {
+     "who": "Ranger",
+     "t": "I do have one request. You're welcome to take photographs, and dogs are allowed if they're on a lead. But please don't give the birds any bread. It makes them ill, and it's bad for the water.",
+     "at": 136.3
+    },
+    {
+     "who": "Narrator",
+     "t": "Before you hear the rest of the talk, you have some time to look at questions sixteen to twenty.",
+     "at": 149.6
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen and answer questions sixteen to twenty.",
+     "at": 180.5
+    },
+    {
+     "who": "Ranger",
+     "t": "Right, let's look at the map. We're at the entrance, at the bottom, and the visitor centre is just on your right.",
+     "at": 186.6
+    },
+    {
+     "who": "Ranger",
+     "t": "If you need the toilets, they're not in the visitor centre itself. They're in the small building directly opposite it, on the other side of the main path.",
+     "at": 194.4
+    },
+    {
+     "who": "Ranger",
+     "t": "Now walk up the main path. The first path on the right takes you round the lake. Follow it to the east side of the water, the side furthest from the main path, and there you'll find a wooden hide. That's a kind of hut, where you can watch the birds without being seen.",
+     "at": 204.4
+    },
+    {
+     "who": "Ranger",
+     "t": "If you carry on round the lake, the path turns back towards the main path. On that northern part, on the side away from the water, there's a picnic area with tables. It gets the sun all day.",
+     "at": 221.8
+    },
+    {
+     "who": "Ranger",
+     "t": "On the other side of the main path, to the west, there's another path which makes a square. The land in the middle of that square is our butterfly garden. It was planted by schoolchildren five years ago, and in July it's full of colour.",
+     "at": 235.5
+    },
+    {
+     "who": "Ranger",
+     "t": "And finally, if you've got the energy, go right to the top of the main path. When you can't go any further, you'll see the tower straight in front of you. There are sixty steps, but on a clear day you can see the sea.",
+     "at": 251.2
+    },
+    {
+     "who": "Ranger",
+     "t": "I'll be in the visitor centre until four, so do come and tell me what you've seen.",
+     "at": 264.8
+    },
+    {
+     "who": "Narrator",
+     "t": "That is the end of part two.",
+     "at": 270.8
+    }
+   ],
+   "groups": [
+    {
+     "type": "mcq",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 11,
+       "q": "What was the land used for just before the lake formed?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "farming"
+        },
+        {
+         "k": "B",
+         "t": "taking stone out of the ground"
+        },
+        {
+         "k": "C",
+         "t": "building houses"
+        }
+       ],
+       "a": "B",
+       "ev": "a company began taking out gravel for building roads",
+       "why": "Ban đầu là đất nông trại, sau đó một công ty lấy sỏi; hố còn lại ngập nước thành hồ. “Just before” hỏi giai đoạn sau."
+      },
+      {
+       "n": 12,
+       "q": "Who runs the reserve today?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "the town council"
+        },
+        {
+         "k": "B",
+         "t": "a company"
+        },
+        {
+         "k": "C",
+         "t": "a charity"
+        }
+       ],
+       "a": "C",
+       "ev": "it's that charity that still runs the reserve today",
+       "why": "Công ty đã rời đi, hội đồng thị trấn không có tiền. Hội từ thiện của người dân điều hành."
+      },
+      {
+       "n": 13,
+       "q": "According to the speaker, what is special about the reserve?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "a small animal that is rare in the region"
+        },
+        {
+         "k": "B",
+         "t": "the large number of ducks"
+        },
+        {
+         "k": "C",
+         "t": "the plants along the banks"
+        }
+       ],
+       "a": "A",
+       "ev": "What you won't easily find anywhere else in this region is the water vole",
+       "why": "Vịt và ngỗng thì nhiều nơi có. Loài hiếm trong vùng là một loài thú nhỏ."
+      },
+      {
+       "n": 14,
+       "q": "What has changed since last year?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "There is a new café."
+        },
+        {
+         "k": "B",
+         "t": "The paths have been improved."
+        },
+        {
+         "k": "C",
+         "t": "The reserve is open for longer."
+        }
+       ],
+       "a": "B",
+       "ev": "The paths, though, have all been given a hard surface",
+       "why": "Café chưa xong, giờ mở cửa giữ nguyên. Lối đi đã được làm lại."
+      },
+      {
+       "n": 15,
+       "q": "Visitors are asked not to",
+       "opts": [
+        {
+         "k": "A",
+         "t": "take photographs."
+        },
+        {
+         "k": "B",
+         "t": "bring dogs."
+        },
+        {
+         "k": "C",
+         "t": "feed the birds."
+        }
+       ],
+       "a": "C",
+       "ev": "please don't give the birds any bread",
+       "why": "Chụp ảnh được phép, chó được phép nếu có dây. Chỉ không cho chim ăn bánh mì."
+      }
+     ]
+    },
+    {
+     "type": "map",
+     "instruction": "Label the map below. Choose the correct letter, A–H, for each place.",
+     "options": [
+      {
+       "k": "A"
+      },
+      {
+       "k": "B"
+      },
+      {
+       "k": "C"
+      },
+      {
+       "k": "D"
+      },
+      {
+       "k": "E"
+      },
+      {
+       "k": "F"
+      },
+      {
+       "k": "G"
+      },
+      {
+       "k": "H"
+      }
+     ],
+     "img": "img/plan-reserve.svg",
+     "alt": "Map of a nature reserve. The entrance is at the bottom with the visitor centre on the right of the main path and A on the left. A path on the right goes round a lake, with B south-east, C east and D north of it. A square path on the left has H in the middle and G on its west side. E is at the top of the main path and F to the left of E.",
+     "questions": [
+      {
+       "n": 16,
+       "q": "toilets",
+       "a": "A",
+       "ev": "They're in the small building directly opposite it, on the other side of the main path.",
+       "why": "Đối diện trung tâm du khách, bên kia đường chính: ô A."
+      },
+      {
+       "n": 17,
+       "q": "bird hide",
+       "a": "C",
+       "ev": "Follow it to the east side of the water, the side furthest from the main path",
+       "why": "Phía đông của hồ, xa đường chính nhất: ô C."
+      },
+      {
+       "n": 18,
+       "q": "picnic area",
+       "a": "D",
+       "ev": "On that northern part, on the side away from the water, there's a picnic area with tables.",
+       "why": "Đoạn phía bắc của đường quanh hồ, bên không giáp nước: ô D."
+      },
+      {
+       "n": 19,
+       "q": "butterfly garden",
+       "a": "H",
+       "ev": "The land in the middle of that square is our butterfly garden.",
+       "why": "Phía tây có đường hình vuông; vườn nằm ở giữa hình đó: ô H."
+      },
+      {
+       "n": 20,
+       "q": "tower",
+       "a": "E",
+       "ev": "When you can't go any further, you'll see the tower straight in front of you.",
+       "why": "Đi hết đường chính lên phía bắc, thẳng trước mặt: ô E. Ô F lệch sang trái."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A study of museum visitors",
+   "topic": "Part 3",
+   "audio": "audio/t1-p3.mp3",
+   "dur": 313.3,
+   "script": [
+    {
+     "who": "Narrator",
+     "t": "Part three. You will hear two students, Anna and Ben, talking to their tutor about a study of museum visitors. First, you have some time to look at questions twenty-one to twenty-six.",
+     "at": 0.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen carefully and answer questions twenty-one to twenty-six.",
+     "at": 43.3
+    },
+    {
+     "who": "Dr Reed",
+     "t": "Come in, both of you. So, you've finished your study at the city museum. How did it go?",
+     "at": 50.2
+    },
+    {
+     "who": "Anna",
+     "t": "Really well, I think. We watched a hundred and twenty visitors over two weekends and wrote down where they stopped and for how long.",
+     "at": 56.4
+    },
+    {
+     "who": "Dr Reed",
+     "t": "And what surprised you most? I remember that Ben expected people to walk straight past the labels.",
+     "at": 64.7
+    },
+    {
+     "who": "Ben",
+     "t": "I did, and I was right about that. Most people read a label for about four seconds. No, what I hadn't expected was how many people came in, turned right and just followed the wall. Nearly everyone did it.",
+     "at": 71.4
+    },
+    {
+     "who": "Anna",
+     "t": "Yes, that was new to me too. And I couldn't believe how tired people got. After about forty minutes they stopped looking at anything properly.",
+     "at": 85.8
+    },
+    {
+     "who": "Ben",
+     "t": "Oh, that didn't surprise me. I'm like that myself. But the other thing that amazed us both was the children. We thought they'd be bored, and they stayed longer at the old tools than their parents did.",
+     "at": 94.9
+    },
+    {
+     "who": "Anna",
+     "t": "That's true. They had to be pulled away.",
+     "at": 108.8
+    },
+    {
+     "who": "Dr Reed",
+     "t": "Interesting. Now, let's talk about the different rooms. What did you find in the Roman room?",
+     "at": 112.0
+    },
+    {
+     "who": "Anna",
+     "t": "Well, that's got the most famous objects in the whole museum, but it's so dark that people couldn't see them. Some of them were using their phones as a torch.",
+     "at": 118.3
+    },
+    {
+     "who": "Dr Reed",
+     "t": "Oh dear. And the costume gallery?",
+     "at": 128.0
+    },
+    {
+     "who": "Ben",
+     "t": "People loved that. The trouble was, there was nowhere to sit down. We saw quite a few older visitors looking for a chair and then giving up and leaving.",
+     "at": 131.3
+    },
+    {
+     "who": "Dr Reed",
+     "t": "What about the natural history room?",
+     "at": 141.6
+    },
+    {
+     "who": "Anna",
+     "t": "That one was a bit sad. Half of the things in there have the wrong names on them. A bird expert was visiting on the first Sunday, and he found six mistakes.",
+     "at": 144.1
+    },
+    {
+     "who": "Dr Reed",
+     "t": "I'll have to tell the director. And the map room?",
+     "at": 154.4
+    },
+    {
+     "who": "Ben",
+     "t": "That's a beautiful room, and almost nobody went in. It's behind the stairs, and there isn't a single sign.",
+     "at": 158.1
+    },
+    {
+     "who": "Narrator",
+     "t": "Before you hear the rest of the discussion, you have some time to look at questions twenty-seven to thirty.",
+     "at": 165.5
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen and answer questions twenty-seven to thirty.",
+     "at": 197.4
+    },
+    {
+     "who": "Dr Reed",
+     "t": "Let's think about your report. How are you getting on with it?",
+     "at": 204.5
+    },
+    {
+     "who": "Anna",
+     "t": "We've got a first version. Ben's done the graphs.",
+     "at": 208.7
+    },
+    {
+     "who": "Dr Reed",
+     "t": "Yes, I had a look at it last night. Your writing is clear, and I liked the graphs very much. But when I'd finished, I still didn't know exactly how you'd chosen the people you watched. Was it every visitor, or every fifth one?",
+     "at": 212.4
+    },
+    {
+     "who": "Ben",
+     "t": "It was every third person who came through the door.",
+     "at": 226.4
+    },
+    {
+     "who": "Dr Reed",
+     "t": "Then say so. Somebody else has to be able to repeat what you did.",
+     "at": 230.3
+    },
+    {
+     "who": "Anna",
+     "t": "OK. I'll add that. We were also wondering about the interviews. We did twelve, but they don't tell us very much. People just said that everything was very nice.",
+     "at": 235.3
+    },
+    {
+     "who": "Dr Reed",
+     "t": "People are polite. I wouldn't throw them away, but don't give them a whole chapter. Put them in at the end, as an extra.",
+     "at": 247.4
+    },
+    {
+     "who": "Ben",
+     "t": "That's a relief. I thought you'd ask us to do more of them.",
+     "at": 255.3
+    },
+    {
+     "who": "Dr Reed",
+     "t": "No, no. Now, there's a student conference in May, and I think you should present this.",
+     "at": 259.7
+    },
+    {
+     "who": "Anna",
+     "t": "Really? I'd be terrified.",
+     "at": 265.5
+    },
+    {
+     "who": "Ben",
+     "t": "I'd love to. But isn't it in Scotland? We can't afford the train.",
+     "at": 268.6
+    },
+    {
+     "who": "Dr Reed",
+     "t": "The department will pay for your travel. What you'd need to do is send them a short summary by the end of next week. Two hundred words, no more.",
+     "at": 274.1
+    },
+    {
+     "who": "Anna",
+     "t": "Well, if Ben does most of the talking.",
+     "at": 283.8
+    },
+    {
+     "who": "Ben",
+     "t": "It's a deal.",
+     "at": 286.9
+    },
+    {
+     "who": "Dr Reed",
+     "t": "Good. And one more thing. The museum has asked whether it can read the report.",
+     "at": 288.5
+    },
+    {
+     "who": "Ben",
+     "t": "Should we make it shorter for them?",
+     "at": 294.8
+    },
+    {
+     "who": "Dr Reed",
+     "t": "They'll want the whole thing, I imagine. But before you send it, take out the names of the people you interviewed. You promised them that nobody would know who they were.",
+     "at": 297.3
+    },
+    {
+     "who": "Anna",
+     "t": "Of course. I'll do that today.",
+     "at": 307.1
+    },
+    {
+     "who": "Narrator",
+     "t": "That is the end of part three.",
+     "at": 310.3
+    }
+   ],
+   "groups": [
+    {
+     "type": "two",
+     "instruction": "Choose TWO letters, A–E.",
+     "pairs": [
+      {
+       "q": "Which TWO things surprised both students?",
+       "options": [
+        {
+         "k": "A",
+         "t": "how quickly people read the labels"
+        },
+        {
+         "k": "B",
+         "t": "the direction in which people walked"
+        },
+        {
+         "k": "C",
+         "t": "how tired people became"
+        },
+        {
+         "k": "D",
+         "t": "the number of visitors"
+        },
+        {
+         "k": "E",
+         "t": "how interested the children were"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "n": 21,
+       "a": [
+        "B",
+        "E"
+       ],
+       "ev": "how many people came in, turned right and just followed the wall",
+       "why": "B: Ben không ngờ tới, và Anna nói “that was new to me too”."
+      },
+      {
+       "n": 22,
+       "a": [
+        "B",
+        "E"
+       ],
+       "ev": "We thought they'd be bored, and they stayed longer at the old tools than their parents did.",
+       "why": "E: “the other thing that amazed us both was the children”. Mệt mỏi chỉ làm Anna ngạc nhiên; nhãn thì Ben đã đoán trước."
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "instruction": "What problem did the students notice in each room? Choose the correct letter, A–F.",
+     "options": [
+      {
+       "k": "A",
+       "t": "There are not enough seats."
+      },
+      {
+       "k": "B",
+       "t": "It is hard to find."
+      },
+      {
+       "k": "C",
+       "t": "It is too noisy."
+      },
+      {
+       "k": "D",
+       "t": "There is not enough light."
+      },
+      {
+       "k": "E",
+       "t": "The objects are not interesting."
+      },
+      {
+       "k": "F",
+       "t": "Some information is not correct."
+      }
+     ],
+     "questions": [
+      {
+       "n": 23,
+       "q": "Roman room",
+       "a": "D",
+       "ev": "it's so dark that people couldn't see them",
+       "why": "“So dark” = thiếu ánh sáng."
+      },
+      {
+       "n": 24,
+       "q": "Costume gallery",
+       "a": "A",
+       "ev": "there was nowhere to sit down",
+       "why": "“Nowhere to sit down”, “looking for a chair” = thiếu ghế."
+      },
+      {
+       "n": 25,
+       "q": "Natural history room",
+       "a": "F",
+       "ev": "Half of the things in there have the wrong names on them.",
+       "why": "Tên sai, chuyên gia tìm ra sáu lỗi = thông tin không đúng."
+      },
+      {
+       "n": 26,
+       "q": "Map room",
+       "a": "B",
+       "ev": "It's behind the stairs, and there isn't a single sign.",
+       "why": "Nằm sau cầu thang, không có biển chỉ dẫn = khó tìm."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 27,
+       "q": "What does Dr Reed want the students to add to the report?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "how they selected the visitors"
+        },
+        {
+         "k": "B",
+         "t": "more graphs"
+        },
+        {
+         "k": "C",
+         "t": "a clearer conclusion"
+        }
+       ],
+       "a": "A",
+       "ev": "I still didn't know exactly how you'd chosen the people you watched",
+       "why": "Bài viết rõ, đồ thị tốt. Thiếu cách chọn người để quan sát."
+      },
+      {
+       "n": 28,
+       "q": "What does she say about the interviews?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "They should be removed."
+        },
+        {
+         "k": "B",
+         "t": "More of them are needed."
+        },
+        {
+         "k": "C",
+         "t": "They should have a small place in the report."
+        }
+       ],
+       "a": "C",
+       "ev": "Put them in at the end, as an extra.",
+       "why": "Không bỏ đi, không dành cả chương, cũng không cần làm thêm: đặt ở cuối."
+      },
+      {
+       "n": 29,
+       "q": "What must the students do to take part in the conference?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "pay for their own travel"
+        },
+        {
+         "k": "B",
+         "t": "send a summary"
+        },
+        {
+         "k": "C",
+         "t": "write a shorter report"
+        }
+       ],
+       "a": "B",
+       "ev": "send them a short summary by the end of next week",
+       "why": "Khoa trả tiền đi lại. Việc phải làm là gửi bản tóm tắt."
+      },
+      {
+       "n": 30,
+       "q": "What will Anna do before the museum gets the report?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "make the report shorter"
+        },
+        {
+         "k": "B",
+         "t": "ask the visitors for permission"
+        },
+        {
+         "k": "C",
+         "t": "remove people's names"
+        }
+       ],
+       "a": "C",
+       "ev": "take out the names of the people you interviewed",
+       "why": "Bảo tàng nhận bản đầy đủ, chỉ cần xoá tên người được phỏng vấn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The bones in the Star cave",
+   "topic": "Part 4",
+   "src": {
+    "cite": "Dirks PHGM, Roberts EM, Hilbert-Wolf H et al. (2017). The age of Homo naledi and associated sediments in the Rising Star Cave, South Africa. eLife 6: e24231.",
+    "url": "https://doi.org/10.7554/eLife.24231",
+    "lic": "CC BY 4.0"
+   },
+   "audio": "audio/t1-p4.mp3",
+   "dur": 291.0,
+   "script": [
+    {
+     "who": "Narrator",
+     "t": "Part four. You will hear part of a lecture about the discovery of an ancient human relative. First, you have some time to look at questions thirty-one to forty.",
+     "at": 0.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen carefully and answer questions thirty-one to forty.",
+     "at": 55.9
+    },
+    {
+     "who": "Lecturer",
+     "t": "In today's lecture I'm going to talk about one of the most surprising discoveries in the study of human origins, and about a mistake that experts are always tempted to make.",
+     "at": 62.4
+    },
+    {
+     "who": "Lecturer",
+     "t": "The story begins in South Africa in October two thousand and thirteen, in a system of caves called Rising Star. About thirty metres under the ground there's a small space that is extremely difficult to reach. When people finally got into it, they found bones lying on the floor. A great many bones.",
+     "at": 74.0
+    },
+    {
+     "who": "Lecturer",
+     "t": "Two short expeditions followed, one in November of that year, and one the following March. By the end of the second, the team had collected more than fifteen hundred pieces. Most were bone, but a good number were teeth. In fact teeth were extremely useful, because by comparing them the scientists could work out how many individuals there were. The answer was at least fifteen, both children and adults.",
+     "at": 95.3
+    },
+    {
+     "who": "Lecturer",
+     "t": "That's remarkable. New members of our family are often described from a single jaw, or from part of a skull. Here, almost every part of the body was there several times.",
+     "at": 121.1
+    },
+    {
+     "who": "Lecturer",
+     "t": "There was something else that was strange. In most caves in this area, human remains are mixed with the bones of many other animals. In this one there was almost nothing else. A few bones from a bird, and some teeth from small animals like rats. That was all.",
+     "at": 132.5
+    },
+    {
+     "who": "Lecturer",
+     "t": "So what did these people look like? The researchers decided that they belonged to a species nobody had seen before, and they called it Homo naledi. In the Sotho language, naledi means star, after the name of the cave.",
+     "at": 149.7
+    },
+    {
+     "who": "Lecturer",
+     "t": "Let me describe them. In height and weight they were similar to a small modern person. Their hands and their feet were very like ours. If you saw only a foot, you might think it belonged to somebody alive today. But the shoulders were different, and above all the brain was tiny. It was about the size you'd find in species that lived two million years ago or more.",
+     "at": 164.6
+    },
+    {
+     "who": "Lecturer",
+     "t": "Now, here comes the question that everybody asked. How old were they? The first report didn't give a date, and other scientists started guessing. Because of the small brain, many of them said that the bones must be very old, perhaps two million years.",
+     "at": 188.0
+    },
+    {
+     "who": "Lecturer",
+     "t": "To find out, a second team used several different methods. They tested the rock that had formed on top of the bones, they tested the mud around them, and they tested three of the teeth. And here I want you to notice how careful they were. The most important tests were done by separate laboratories, and none of them was told what the others had found. In that way nobody could be influenced.",
+     "at": 204.8
+    },
+    {
+     "who": "Lecturer",
+     "t": "The results were published in two thousand and seventeen, and they astonished everyone. The bones were between two hundred and thirty-six thousand and three hundred and thirty-five thousand years old. That's not old at all. It means that these people with their small brains were alive at about the same time as the first members of our own species.",
+     "at": 228.8
+    },
+    {
+     "who": "Lecturer",
+     "t": "So what can we learn from this? First, that human history isn't a simple line from small brains to large ones. Different kinds of human shared the same continent. And secondly, that you can't tell the age of a bone from its appearance. You have to test it. That's the mistake I mentioned at the beginning, and even very good scientists had made it.",
+     "at": 251.8
+    },
+    {
+     "who": "Lecturer",
+     "t": "There are still many things we don't know. The biggest question is how the bodies got into such a difficult place. In my next lecture I'll look at some of the ideas, and at why people disagree about them so strongly.",
+     "at": 273.9
+    },
+    {
+     "who": "Narrator",
+     "t": "That is the end of part four, and the end of the test.",
+     "at": 287.0
+    }
+   ],
+   "groups": [
+    {
+     "type": "notes",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "limit": 2,
+     "layout": {
+      "kind": "notes",
+      "title": "Homo naledi",
+      "items": [
+       "# The discovery",
+       "Bones were found about {31} metres below the surface",
+       "The number of individuals was calculated by comparing {32}",
+       "New species are often known only from a {33} or part of a skull",
+       "Other remains: small animals and a few bones of a {34}",
+       "# Description",
+       "The name “naledi” means {35}",
+       "Hands and {36} were similar to those of modern humans",
+       "The {37} was very small",
+       "# How old were the bones?",
+       "Tests were made on rock, teeth and {38}",
+       "Important tests were done in different {39}",
+       "# Conclusion",
+       "It is impossible to know the age of a bone from its {40}"
+      ]
+     },
+     "questions": [
+      {
+       "n": 31,
+       "a": [
+        "30",
+        "thirty"
+       ],
+       "ev": "About thirty metres under the ground there's a small space",
+       "why": "“Under the ground” = “below the surface”."
+      },
+      {
+       "n": 32,
+       "a": [
+        "teeth"
+       ],
+       "ev": "In fact teeth were extremely useful, because by comparing them the scientists could work out how many individuals there were.",
+       "why": "So sánh răng để đếm số người. “Work out how many” = “calculate the number”."
+      },
+      {
+       "n": 33,
+       "a": [
+        "jaw",
+        "single jaw"
+       ],
+       "ev": "New members of our family are often described from a single jaw, or from part of a skull.",
+       "why": "Đề đã in “part of a skull”, còn lại “jaw”."
+      },
+      {
+       "n": 34,
+       "a": [
+        "bird"
+       ],
+       "ev": "A few bones from a bird",
+       "why": "Ngoài xương người chỉ có xương chim và răng thú nhỏ."
+      },
+      {
+       "n": 35,
+       "a": [
+        "star"
+       ],
+       "ev": "In the Sotho language, naledi means star",
+       "why": "“Means” đi thẳng tới đáp án."
+      },
+      {
+       "n": 36,
+       "a": [
+        "feet",
+        "foot"
+       ],
+       "ev": "Their hands and their feet were very like ours.",
+       "why": "“Very like ours” = “similar to modern humans”. Đề đã in “hands”."
+      },
+      {
+       "n": 37,
+       "a": [
+        "brain"
+       ],
+       "ev": "above all the brain was tiny",
+       "why": "“Tiny” = “very small”. “Above all” báo điểm quan trọng nhất."
+      },
+      {
+       "n": 38,
+       "a": [
+        "mud"
+       ],
+       "ev": "they tested the mud around them",
+       "why": "Ba thứ được đo: đá, bùn, răng. Đề đã in đá và răng."
+      },
+      {
+       "n": 39,
+       "a": [
+        "laboratories"
+       ],
+       "ev": "The most important tests were done by separate laboratories",
+       "why": "“Separate” = “different”. Danh từ số nhiều."
+      },
+      {
+       "n": 40,
+       "a": [
+        "appearance"
+       ],
+       "ev": "you can't tell the age of a bone from its appearance",
+       "why": "“You can't tell” = “it is impossible to know”."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

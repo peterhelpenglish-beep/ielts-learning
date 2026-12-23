@@ -1,0 +1,1201 @@
+{
+ "id": "l02",
+ "title": "Test 2",
+ "minutes": 24,
+ "passages": [
+  {
+   "title": "A lost bag",
+   "topic": "Part 1",
+   "audio": "audio/t2-p1.mp3",
+   "dur": 258.7,
+   "script": [
+    {
+     "who": "Narrator",
+     "t": "Part one. You will hear a woman phoning a railway company about a lost bag. First, you have some time to look at questions one to six.",
+     "at": 0.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen carefully and answer questions one to six.",
+     "at": 30.1
+    },
+    {
+     "who": "Assistant",
+     "t": "Northern Railways, lost property. Good afternoon.",
+     "at": 36.2
+    },
+    {
+     "who": "Customer",
+     "t": "Oh, hello. I left a bag on one of your trains yesterday, and I'm hoping somebody's found it.",
+     "at": 40.7
+    },
+    {
+     "who": "Assistant",
+     "t": "Let's see what we can do. Can I have your name?",
+     "at": 47.1
+    },
+    {
+     "who": "Customer",
+     "t": "Yes, it's Judith Lindqvist.",
+     "at": 51.3
+    },
+    {
+     "who": "Assistant",
+     "t": "Could you spell the surname for me?",
+     "at": 54.0
+    },
+    {
+     "who": "Customer",
+     "t": "It's L, I, N, D, Q, V, I, S, T.",
+     "at": 56.6
+    },
+    {
+     "who": "Assistant",
+     "t": "Thank you. And which train were you on?",
+     "at": 60.9
+    },
+    {
+     "who": "Customer",
+     "t": "I was going to Weston. I usually get the ten fifteen, but I missed it, so it was the eleven forty.",
+     "at": 64.7
+    },
+    {
+     "who": "Assistant",
+     "t": "The eleven forty to Weston. And do you remember where you were sitting?",
+     "at": 71.3
+    },
+    {
+     "who": "Customer",
+     "t": "Near the front. I think it was coach C. No, that was on the way home. It was coach B.",
+     "at": 76.7
+    },
+    {
+     "who": "Assistant",
+     "t": "Coach B. Right. Now, can you describe the bag?",
+     "at": 83.9
+    },
+    {
+     "who": "Customer",
+     "t": "It's a small backpack. It's got a brown leather bottom, but the bag itself is green.",
+     "at": 89.0
+    },
+    {
+     "who": "Assistant",
+     "t": "Green. And what was inside?",
+     "at": 94.7
+    },
+    {
+     "who": "Customer",
+     "t": "Well, there was a book, but that doesn't matter. And my lunch! The thing I'm really worried about is my camera. It was a present from my husband.",
+     "at": 98.2
+    },
+    {
+     "who": "Assistant",
+     "t": "A camera. I'll make a note of that. Is your name on anything?",
+     "at": 107.8
+    },
+    {
+     "who": "Customer",
+     "t": "Not on the bag. But there's a library card in the front pocket, and that's got my name on it.",
+     "at": 113.5
+    },
+    {
+     "who": "Assistant",
+     "t": "That's helpful.",
+     "at": 119.5
+    },
+    {
+     "who": "Narrator",
+     "t": "Before you hear the rest of the conversation, you have some time to look at questions seven to ten.",
+     "at": 121.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen and answer questions seven to ten.",
+     "at": 147.3
+    },
+    {
+     "who": "Assistant",
+     "t": "I'm just looking at the computer. There were three bags handed in at Weston yesterday, and one of them sounds a bit like yours.",
+     "at": 153.1
+    },
+    {
+     "who": "Customer",
+     "t": "Oh, wonderful! Can I come and get it today?",
+     "at": 161.7
+    },
+    {
+     "who": "Assistant",
+     "t": "I'm afraid it isn't here yet. Everything that's found at the smaller stations is sent to our main office by van. It should arrive tomorrow.",
+     "at": 165.5
+    },
+    {
+     "who": "Customer",
+     "t": "And where is the main office?",
+     "at": 175.6
+    },
+    {
+     "who": "Assistant",
+     "t": "It used to be inside the central station, but we've moved. We're next to the bus station now, behind the post office.",
+     "at": 178.0
+    },
+    {
+     "who": "Customer",
+     "t": "I know it. And what do I need to bring?",
+     "at": 186.5
+    },
+    {
+     "who": "Assistant",
+     "t": "Something with your photo on it, such as a passport. And there's a small charge, I'm afraid. It's six pounds.",
+     "at": 189.9
+    },
+    {
+     "who": "Customer",
+     "t": "That's all right. What time do you close?",
+     "at": 198.3
+    },
+    {
+     "who": "Assistant",
+     "t": "At five during the week. On Saturdays we're only open in the morning, until twelve thirty.",
+     "at": 201.8
+    },
+    {
+     "who": "Customer",
+     "t": "I work until half past five, so it'll have to be Saturday.",
+     "at": 208.7
+    },
+    {
+     "who": "Assistant",
+     "t": "That's no problem. We keep things for quite a long time.",
+     "at": 213.1
+    },
+    {
+     "who": "Customer",
+     "t": "How long, exactly?",
+     "at": 217.7
+    },
+    {
+     "who": "Assistant",
+     "t": "It was three months until last year, but we've got less space in the new office, so now it's six weeks. After that we give everything to a charity.",
+     "at": 220.0
+    },
+    {
+     "who": "Customer",
+     "t": "Well, I'll certainly be there before that. Should I phone first?",
+     "at": 230.3
+    },
+    {
+     "who": "Assistant",
+     "t": "You don't need to phone, but it would be a good idea to write down this number. It's your report number, and it'll save you time. It's four, seven, double one, eight.",
+     "at": 235.2
+    },
+    {
+     "who": "Customer",
+     "t": "Four, seven, one, one, eight. Thank you so much. You've been very kind.",
+     "at": 246.3
+    },
+    {
+     "who": "Assistant",
+     "t": "Not at all. I hope it's the right one.",
+     "at": 252.7
+    },
+    {
+     "who": "Narrator",
+     "t": "That is the end of part one.",
+     "at": 256.1
+    }
+   ],
+   "groups": [
+    {
+     "type": "form",
+     "instruction": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+     "limit": 3,
+     "layout": {
+      "kind": "notes",
+      "title": "Lost property report",
+      "items": [
+       "Name: Judith {1}",
+       "Train: the {2} to Weston",
+       "Coach: {3}",
+       "Colour of bag: {4}",
+       "Most important item inside: {5}",
+       "Name can be found on: {6}"
+      ]
+     },
+     "questions": [
+      {
+       "n": 1,
+       "a": [
+        "Lindqvist"
+       ],
+       "ev": "It's L, I, N, D, Q, V, I, S, T.",
+       "why": "Sau Q là V, không phải U. Viết đúng từng chữ nghe được."
+      },
+      {
+       "n": 2,
+       "a": [
+        "11.40",
+        "11:40",
+        "eleven forty"
+       ],
+       "ev": "I missed it, so it was the eleven forty",
+       "why": "10.15 là chuyến cô thường đi nhưng đã lỡ."
+      },
+      {
+       "n": 3,
+       "a": [
+        "B"
+       ],
+       "ev": "It was coach B.",
+       "why": "“No, that was on the way home” loại toa C."
+      },
+      {
+       "n": 4,
+       "a": [
+        "green"
+       ],
+       "ev": "the bag itself is green",
+       "why": "Màu nâu chỉ là phần đáy bằng da."
+      },
+      {
+       "n": 5,
+       "a": [
+        "camera",
+        "a camera"
+       ],
+       "ev": "The thing I'm really worried about is my camera.",
+       "why": "Sách thì “doesn't matter”. Món quý là máy ảnh."
+      },
+      {
+       "n": 6,
+       "a": [
+        "library card",
+        "library",
+        "card"
+       ],
+       "ev": "there's a library card in the front pocket",
+       "why": "Tên cô có trên thẻ thư viện, không có trên túi."
+      }
+     ]
+    },
+    {
+     "type": "short",
+     "instruction": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+     "limit": 3,
+     "questions": [
+      {
+       "n": 7,
+       "q": "How will the bag travel to the main office?",
+       "a": [
+        "by van",
+        "van",
+        "a van"
+       ],
+       "ev": "is sent to our main office by van",
+       "why": "“Sent… by van” trả lời câu hỏi “How”."
+      },
+      {
+       "n": 8,
+       "q": "What is the main office next to?",
+       "a": [
+        "the bus station",
+        "bus station"
+       ],
+       "ev": "We're next to the bus station now, behind the post office.",
+       "why": "Ga trung tâm là chỗ cũ. “Behind the post office” trả lời cho “behind”, không phải “next to”."
+      },
+      {
+       "n": 9,
+       "q": "What should the customer bring to prove who she is?",
+       "a": [
+        "a passport",
+        "passport",
+        "photo",
+        "a photo",
+        "her passport"
+       ],
+       "ev": "Something with your photo on it, such as a passport.",
+       "why": "“Something with your photo on it” = giấy tờ chứng minh mình là ai."
+      },
+      {
+       "n": 10,
+       "q": "How long are lost items kept?",
+       "a": [
+        "6 weeks",
+        "six weeks"
+       ],
+       "ev": "so now it's six weeks",
+       "why": "Ba tháng là quy định cũ: “until last year”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Harwell food week",
+   "topic": "Part 2",
+   "audio": "audio/t2-p2.mp3",
+   "dur": 265.5,
+   "script": [
+    {
+     "who": "Narrator",
+     "t": "Part two. You will hear a woman talking on local radio about a food week in the town of Harwell. First, you have some time to look at questions eleven to sixteen.",
+     "at": 0.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen carefully and answer questions eleven to sixteen.",
+     "at": 42.1
+    },
+    {
+     "who": "Organiser",
+     "t": "Thank you for inviting me. Yes, the Harwell food week starts on Monday, and there's something different every evening, so let me take you through it.",
+     "at": 49.0
+    },
+    {
+     "who": "Organiser",
+     "t": "On Monday we begin with a talk by Sam Porter, who's a baker here in town. He'll be talking about bread, of course, but he's also bringing his oven, or at least a small one, so you'll be able to taste the results as they come out.",
+     "at": 58.1
+    },
+    {
+     "who": "Organiser",
+     "t": "On Tuesday there's a film about fishing villages in Portugal. Now, please note that this one isn't in the town hall like everything else. The hall doesn't have a big enough screen, so we're using the old cinema in Bank Street.",
+     "at": 71.8
+    },
+    {
+     "who": "Organiser",
+     "t": "Wednesday is for the family. It's called Little Cooks, and children between six and twelve will make a pizza from the beginning. Mums and dads, you can go and have a coffee, because we've got plenty of trained helpers.",
+     "at": 85.7
+    },
+    {
+     "who": "Organiser",
+     "t": "Then on Thursday there's the market dinner. Five local farmers cook for a hundred people at one long table. It's always the first event to fill up, so if you'd like to come, don't wait. Go to our website and reserve your seat today.",
+     "at": 99.1
+    },
+    {
+     "who": "Organiser",
+     "t": "Now, we've been running the food week for six years, and people often ask me why we do it. It's true that it brings visitors to the town, and the restaurants are happy about that. But that was never our purpose. When we began, half of the small food shops in Harwell had closed in ten years. We wanted people to discover the ones that were left. And the other thing was waste. A third of the food that people buy ends up in the bin, and we wanted to show how easy it is to cook with what you've already got in the fridge.",
+     "at": 114.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Before you hear the rest of the talk, you have some time to look at questions seventeen to twenty.",
+     "at": 145.7
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen and answer questions seventeen to twenty.",
+     "at": 177.3
+    },
+    {
+     "who": "Organiser",
+     "t": "The big day is Saturday, when the whole of the town centre becomes a market. Last year we had forty stalls, and this year there are sixty, so we've had to move. We've outgrown the main square. You'll find us along the river, where there's much more room.",
+     "at": 184.2
+    },
+    {
+     "who": "Organiser",
+     "t": "How should you get there? Well, the car parks will be full by ten, I can promise you that. There's a free bus from the station, but it only goes once an hour. If you live in Harwell, honestly, I'd leave the car at home and walk. It's the quickest way.",
+     "at": 200.1
+    },
+    {
+     "who": "Organiser",
+     "t": "At twelve o'clock there's the soup competition. Anybody can enter. You don't have to pay, and you don't have to be a good cook. The only rule is that everything in your soup must be grown within thirty kilometres of Harwell. So no coconut milk, I'm afraid!",
+     "at": 216.0
+    },
+    {
+     "who": "Organiser",
+     "t": "And who decides the winner? In the past we invited a famous chef, and last year it was the mayor. This time we thought we'd let the public choose. Everyone who tries the soups gets a wooden spoon, and you put your spoon in the box of the one you like best.",
+     "at": 233.3
+    },
+    {
+     "who": "Organiser",
+     "t": "If you'd like to help, we still need people on Sunday morning to clear up. We'll give you breakfast.",
+     "at": 249.3
+    },
+    {
+     "who": "Organiser",
+     "t": "The whole programme is on our website, and there are printed copies in the library. I do hope we'll see you there.",
+     "at": 255.8
+    },
+    {
+     "who": "Narrator",
+     "t": "That is the end of part two.",
+     "at": 262.8
+    }
+   ],
+   "groups": [
+    {
+     "type": "match",
+     "instruction": "What does the speaker say about each evening? Choose the correct letter, A–F.",
+     "options": [
+      {
+       "k": "A",
+       "t": "It is in a different building."
+      },
+      {
+       "k": "B",
+       "t": "People should book in advance."
+      },
+      {
+       "k": "C",
+       "t": "People can try some food."
+      },
+      {
+       "k": "D",
+       "t": "It is only for farmers."
+      },
+      {
+       "k": "E",
+       "t": "It has been cancelled."
+      },
+      {
+       "k": "F",
+       "t": "It is for children."
+      }
+     ],
+     "questions": [
+      {
+       "n": 11,
+       "q": "Monday",
+       "a": "C",
+       "ev": "you'll be able to taste the results as they come out",
+       "why": "Bánh ra lò là được nếm ngay = có đồ ăn thử."
+      },
+      {
+       "n": 12,
+       "q": "Tuesday",
+       "a": "A",
+       "ev": "we're using the old cinema in Bank Street",
+       "why": "Mọi sự kiện khác ở toà thị chính, riêng tối này ở rạp phim cũ."
+      },
+      {
+       "n": 13,
+       "q": "Wednesday",
+       "a": "F",
+       "ev": "children between six and twelve will make a pizza from the beginning",
+       "why": "“Children between six and twelve” = dành cho trẻ em."
+      },
+      {
+       "n": 14,
+       "q": "Thursday",
+       "a": "B",
+       "ev": "Go to our website and reserve your seat today.",
+       "why": "“Reserve your seat” = phải đặt trước."
+      }
+     ]
+    },
+    {
+     "type": "two",
+     "instruction": "Choose TWO letters, A–E.",
+     "pairs": [
+      {
+       "q": "Which TWO reasons for starting the food week does the speaker give?",
+       "options": [
+        {
+         "k": "A",
+         "t": "to bring visitors to the town"
+        },
+        {
+         "k": "B",
+         "t": "to help small food shops"
+        },
+        {
+         "k": "C",
+         "t": "to support new restaurants"
+        },
+        {
+         "k": "D",
+         "t": "to reduce food waste"
+        },
+        {
+         "k": "E",
+         "t": "to raise money for farmers"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "n": 15,
+       "a": [
+        "B",
+        "D"
+       ],
+       "ev": "We wanted people to discover the ones that were left.",
+       "why": "B: “the ones that were left” là các cửa hàng thực phẩm nhỏ còn lại."
+      },
+      {
+       "n": 16,
+       "a": [
+        "B",
+        "D"
+       ],
+       "ev": "And the other thing was waste.",
+       "why": "D: “the other thing” báo mục đích thứ hai: bớt lãng phí đồ ăn. Thu hút du khách là có thật nhưng “never our purpose”."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 17,
+       "q": "Why has the Saturday market moved?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "The square is being repaired."
+        },
+        {
+         "k": "B",
+         "t": "There are more stalls than before."
+        },
+        {
+         "k": "C",
+         "t": "Visitors complained about the noise."
+        }
+       ],
+       "a": "B",
+       "ev": "this year there are sixty, so we've had to move",
+       "why": "Từ 40 lên 60 quầy, quảng trường không đủ chỗ: “outgrown”."
+      },
+      {
+       "n": 18,
+       "q": "What is the best way for local people to get to the market?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "by car"
+        },
+        {
+         "k": "B",
+         "t": "by bus"
+        },
+        {
+         "k": "C",
+         "t": "on foot"
+        }
+       ],
+       "a": "C",
+       "ev": "I'd leave the car at home and walk",
+       "why": "Bãi xe đầy trước mười giờ, xe buýt mỗi giờ một chuyến. Đi bộ nhanh nhất."
+      },
+      {
+       "n": 19,
+       "q": "What is the rule for the soup competition?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "The ingredients must be local."
+        },
+        {
+         "k": "B",
+         "t": "People must pay to enter."
+        },
+        {
+         "k": "C",
+         "t": "Only trained cooks can take part."
+        }
+       ],
+       "a": "A",
+       "ev": "everything in your soup must be grown within thirty kilometres of Harwell",
+       "why": "Nguyên liệu phải trồng gần đó. Không phải trả tiền, không cần nấu giỏi."
+      },
+      {
+       "n": 20,
+       "q": "Who will choose the winner this year?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "a famous chef"
+        },
+        {
+         "k": "B",
+         "t": "the mayor"
+        },
+        {
+         "k": "C",
+         "t": "the visitors"
+        }
+       ],
+       "a": "C",
+       "ev": "This time we thought we'd let the public choose.",
+       "why": "Đầu bếp nổi tiếng và thị trưởng là các năm trước."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Planning a podcast",
+   "topic": "Part 3",
+   "audio": "audio/t2-p3.mp3",
+   "dur": 305.7,
+   "script": [
+    {
+     "who": "Narrator",
+     "t": "Part three. You will hear two students, Mark and Julia, planning a podcast for their history course. First, you have some time to look at questions twenty-one to twenty-five.",
+     "at": 0.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen carefully and answer questions twenty-one to twenty-five.",
+     "at": 36.6
+    },
+    {
+     "who": "Mark",
+     "t": "Julia, have you got a minute? We need to plan this podcast for the history course. It's got to be finished in five weeks.",
+     "at": 43.4
+    },
+    {
+     "who": "Julia",
+     "t": "Yes, sure. So we've agreed on the subject, haven't we? The old market hall.",
+     "at": 51.2
+    },
+    {
+     "who": "Mark",
+     "t": "We have. The question is, where do we start? I thought we could go straight out and interview people.",
+     "at": 57.2
+    },
+    {
+     "who": "Julia",
+     "t": "I think we ought to know something first, or we won't know what to ask them. Why don't we spend the first week looking at old newspapers? The library's got all of them, right back to eighteen eighty.",
+     "at": 63.6
+    },
+    {
+     "who": "Mark",
+     "t": "OK, that makes sense. And then the interviews. Who shall we talk to? The mayor?",
+     "at": 75.4
+    },
+    {
+     "who": "Julia",
+     "t": "She's only lived here for two years. I'd rather talk to people who used to work there. My neighbour sold cheese in that hall for thirty years.",
+     "at": 81.7
+    },
+    {
+     "who": "Mark",
+     "t": "Oh, perfect. So we interview the workers. And we record it all on our phones?",
+     "at": 90.6
+    },
+    {
+     "who": "Julia",
+     "t": "The sound's never very good on a phone. The media department lends out proper microphones, and it's free for students. We just have to fill in a form.",
+     "at": 96.4
+    },
+    {
+     "who": "Mark",
+     "t": "Great, I'll do that. Then once we've got the recordings, we write the script.",
+     "at": 105.9
+    },
+    {
+     "who": "Julia",
+     "t": "Hang on. Before we write anything, we should listen to everything and choose the best parts. Otherwise the script will be far too long. I'd say we pick six short clips.",
+     "at": 111.3
+    },
+    {
+     "who": "Mark",
+     "t": "Six. Yes, all right. Then the script, and then we put it all together. What about music?",
+     "at": 122.3
+    },
+    {
+     "who": "Julia",
+     "t": "I'd leave out the music. What I'd love to have is the sound of the market itself, you know, people shouting, boxes being moved. We could record that on a Saturday.",
+     "at": 128.9
+    },
+    {
+     "who": "Mark",
+     "t": "I like that. That's much better than music.",
+     "at": 139.3
+    },
+    {
+     "who": "Narrator",
+     "t": "Before you hear the rest of the discussion, you have some time to look at questions twenty-six to thirty.",
+     "at": 142.7
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen and answer questions twenty-six to thirty.",
+     "at": 179.1
+    },
+    {
+     "who": "Julia",
+     "t": "Did you listen to the podcast that Professor Lane recommended? The one about the railway?",
+     "at": 185.2
+    },
+    {
+     "who": "Mark",
+     "t": "I did. I thought I'd be bored, to be honest, because it's nearly an hour long. But the way they told it, like a detective story, I couldn't stop.",
+     "at": 191.2
+    },
+    {
+     "who": "Julia",
+     "t": "Yes, they kept you waiting for the answer. I didn't think the voices were anything special, though.",
+     "at": 200.4
+    },
+    {
+     "who": "Mark",
+     "t": "No. But we could do the same thing with the market hall. Nobody really knows why it closed. We could start with that question.",
+     "at": 206.6
+    },
+    {
+     "who": "Julia",
+     "t": "Ooh, yes. I'd thought we'd start with when it was built and go through the years, but your way's better. Let's begin with the closing.",
+     "at": 215.2
+    },
+    {
+     "who": "Mark",
+     "t": "Good. Now, who's going to speak? I don't mind doing it.",
+     "at": 223.7
+    },
+    {
+     "who": "Julia",
+     "t": "I think we should both do it. If there's only one voice for twenty minutes, people get tired.",
+     "at": 228.1
+    },
+    {
+     "who": "Mark",
+     "t": "Fine by me. But we'll need to practise, because last time I spoke much too fast.",
+     "at": 234.4
+    },
+    {
+     "who": "Julia",
+     "t": "You did, a bit! We'll practise. By the way, have you read the instructions about how it'll be marked?",
+     "at": 240.2
+    },
+    {
+     "who": "Mark",
+     "t": "Not carefully.",
+     "at": 247.2
+    },
+    {
+     "who": "Julia",
+     "t": "Well, I was quite surprised. The sound quality hardly counts, only ten per cent. And there aren't any marks for being funny. Half of the marks are for how well we use our sources.",
+     "at": 248.8
+    },
+    {
+     "who": "Mark",
+     "t": "Half! Then we'd better keep a careful list of everything we use.",
+     "at": 260.8
+    },
+    {
+     "who": "Julia",
+     "t": "Exactly. And there's one more thing I'm not happy about. We have to hand in a written report as well, two thousand words, and it's due on the very same day.",
+     "at": 265.9
+    },
+    {
+     "who": "Mark",
+     "t": "Can't we ask for more time?",
+     "at": 275.9
+    },
+    {
+     "who": "Julia",
+     "t": "I tried. She said no. So I suggest that we write a bit of the report every week, instead of leaving it all to the end.",
+     "at": 278.1
+    },
+    {
+     "who": "Mark",
+     "t": "That's a good plan. I'll set up a shared document tonight. And shall I ring the library about the newspapers?",
+     "at": 286.2
+    },
+    {
+     "who": "Julia",
+     "t": "No, I'm there tomorrow anyway, I'll ask. You could get in touch with the media department, though.",
+     "at": 293.4
+    },
+    {
+     "who": "Mark",
+     "t": "OK, I'll go and see them this afternoon.",
+     "at": 299.9
+    },
+    {
+     "who": "Narrator",
+     "t": "That is the end of part three.",
+     "at": 303.1
+    }
+   ],
+   "groups": [
+    {
+     "type": "flow",
+     "instruction": "Complete the flow chart below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "limit": 2,
+     "layout": {
+      "kind": "flow",
+      "title": "Making the podcast",
+      "steps": [
+       "Read old {21} in the library",
+       "Interview former {22}",
+       "Use {23} borrowed from the media department",
+       "Choose {24} short clips from the recordings",
+       "Write the script",
+       "Add the sound of the {25}"
+      ]
+     },
+     "questions": [
+      {
+       "n": 21,
+       "a": [
+        "newspapers",
+        "old newspapers"
+       ],
+       "ev": "Why don't we spend the first week looking at old newspapers?",
+       "why": "Mark đồng ý: “OK, that makes sense”."
+      },
+      {
+       "n": 22,
+       "a": [
+        "workers"
+       ],
+       "ev": "So we interview the workers.",
+       "why": "Thị trưởng bị loại vì mới sống ở đây hai năm. “People who used to work there” = “former workers”."
+      },
+      {
+       "n": 23,
+       "a": [
+        "microphones"
+       ],
+       "ev": "The media department lends out proper microphones",
+       "why": "Điện thoại bị loại vì âm thanh không tốt. “Lends out” = “borrow” từ phía người mượn."
+      },
+      {
+       "n": 24,
+       "a": [
+        "6",
+        "six"
+       ],
+       "ev": "I'd say we pick six short clips.",
+       "why": "Bước này được chèn vào trước khi viết kịch bản: “Before we write anything”."
+      },
+      {
+       "n": 25,
+       "a": [
+        "market",
+        "the market"
+       ],
+       "ev": "What I'd love to have is the sound of the market itself",
+       "why": "Nhạc bị loại. Thay vào đó là âm thanh của khu chợ."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 26,
+       "q": "What did Mark like about the podcast on the railway?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "It was short."
+        },
+        {
+         "k": "B",
+         "t": "The story was told in an exciting way."
+        },
+        {
+         "k": "C",
+         "t": "The speakers had good voices."
+        }
+       ],
+       "a": "B",
+       "ev": "the way they told it, like a detective story, I couldn't stop",
+       "why": "Bài dài gần một tiếng, giọng đọc bình thường. Cái hay là cách kể."
+      },
+      {
+       "n": 27,
+       "q": "How will the students begin their podcast?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "with the building of the hall"
+        },
+        {
+         "k": "B",
+         "t": "with an interview"
+        },
+        {
+         "k": "C",
+         "t": "with the end of the market hall"
+        }
+       ],
+       "a": "C",
+       "ev": "Let's begin with the closing.",
+       "why": "Julia định kể từ lúc xây, nhưng đổi theo ý Mark: bắt đầu bằng việc khu chợ đóng cửa."
+      },
+      {
+       "n": 28,
+       "q": "Why does Julia want two speakers?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "to keep the listeners interested"
+        },
+        {
+         "k": "B",
+         "t": "because Mark speaks too fast"
+        },
+        {
+         "k": "C",
+         "t": "because the instructions say so"
+        }
+       ],
+       "a": "A",
+       "ev": "If there's only one voice for twenty minutes, people get tired.",
+       "why": "Lý do là người nghe chán khi chỉ có một giọng. Nói quá nhanh là vấn đề khác của Mark."
+      },
+      {
+       "n": 29,
+       "q": "Most marks will be given for",
+       "opts": [
+        {
+         "k": "A",
+         "t": "sound quality."
+        },
+        {
+         "k": "B",
+         "t": "humour."
+        },
+        {
+         "k": "C",
+         "t": "use of sources."
+        }
+       ],
+       "a": "C",
+       "ev": "Half of the marks are for how well we use our sources.",
+       "why": "Chất lượng âm thanh 10%, hài hước không có điểm, một nửa là cách dùng nguồn."
+      },
+      {
+       "n": 30,
+       "q": "What will Mark do this afternoon?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "telephone the library"
+        },
+        {
+         "k": "B",
+         "t": "visit the media department"
+        },
+        {
+         "k": "C",
+         "t": "start the shared document"
+        }
+       ],
+       "a": "B",
+       "ev": "OK, I'll go and see them this afternoon.",
+       "why": "“Them” là khoa truyền thông. Julia lo thư viện, còn tài liệu chung thì tối nay Mark mới tạo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The animal that does not grow old",
+   "topic": "Part 4",
+   "src": {
+    "cite": "Ruby JG, Smith M, Buffenstein R (2018). Naked mole-rat mortality rates defy Gompertzian laws by not increasing with age. eLife 7: e31157.",
+    "url": "https://doi.org/10.7554/eLife.31157",
+    "lic": "CC BY 4.0"
+   },
+   "audio": "audio/t2-p4.mp3",
+   "dur": 271.8,
+   "script": [
+    {
+     "who": "Narrator",
+     "t": "Part four. You will hear part of a lecture about an unusual animal, the naked mole-rat. First, you have some time to look at questions thirty-one to forty.",
+     "at": 0.2
+    },
+    {
+     "who": "Narrator",
+     "t": "Now listen carefully and answer questions thirty-one to forty.",
+     "at": 56.6
+    },
+    {
+     "who": "Lecturer",
+     "t": "Good afternoon. This term we've been looking at why living things grow old, and today I'd like to introduce you to an animal that seems to break the rules. It's called the naked mole-rat.",
+     "at": 63.3
+    },
+    {
+     "who": "Lecturer",
+     "t": "It isn't pretty, I must admit. It's about the size of a mouse, it's pink, and it has almost no hair. It lives in the dry parts of Africa, and it spends its whole life under the ground.",
+     "at": 74.9
+    },
+    {
+     "who": "Lecturer",
+     "t": "Now, living underground has both good and bad sides. There's very little oxygen down there, and it can be hard to find food. On the other hand, the animals are protected from the weather, and very few other animals can get in to hunt them. As we'll see, that safety may be important.",
+     "at": 86.3
+    },
+    {
+     "who": "Lecturer",
+     "t": "The way they live together is also unusual. A group has about sixty members on average, though some have as many as three hundred. Only one female has babies, and we call her the queen. She keeps her position by pushing and frightening the others. The rest of the group never have young of their own. They work. They look after the tunnels, and they care for the queen's babies.",
+     "at": 104.1
+    },
+    {
+     "who": "Lecturer",
+     "t": "But what interests us today is how long they live. As a rule, small animals have short lives. For an animal of this weight, you'd expect about six years. But in zoos and laboratories, some naked mole-rats have lived for more than thirty.",
+     "at": 127.1
+    },
+    {
+     "who": "Lecturer",
+     "t": "And during those years they hardly seem to change. Their hearts work as well at twenty as they did when they were young. Their bones stay strong. Cancer is very rare. And the queens can go on having babies even after the age of thirty.",
+     "at": 142.4
+    },
+    {
+     "who": "Lecturer",
+     "t": "Now, let me remind you of something from our first lecture. In eighteen twenty-five a man called Benjamin Gompertz studied the ages at which people died. He worked in insurance, so he had a good reason to be interested. He noticed that once we're adults, our risk of dying doubles about every eight years. Later it was found that the same thing happens in other mammals. The risk goes up much faster in mice than it does in us, but it always goes up.",
+     "at": 157.8
+    },
+    {
+     "who": "Lecturer",
+     "t": "So in twenty eighteen three researchers decided to find out whether that was true of the naked mole-rat. They were lucky, because one laboratory had kept these animals for about thirty-five years, and it had written down the dates of birth and death of every one. That gave them records for more than three thousand animals.",
+     "at": 185.3
+    },
+    {
+     "who": "Lecturer",
+     "t": "The result was quite extraordinary. The risk of dying didn't go up at all. For a mole-rat of twenty, it was no higher than for a mole-rat of two. No other mammal that we know of behaves like that.",
+     "at": 203.9
+    },
+    {
+     "who": "Lecturer",
+     "t": "Does that mean that they live for ever? No. They still die, from illness or from fighting, for example. It simply means that age itself doesn't make death more likely, at least not in the years that we have been able to study. And I should add that there weren't many very old animals in the records, so other scientists have asked for more information before they're completely sure.",
+     "at": 216.5
+    },
+    {
+     "who": "Lecturer",
+     "t": "Why should this animal be so different? One idea goes back to the safety I mentioned. If you're likely to be eaten next week, there's no point in having a body that lasts. You should have your babies quickly. But in a safe home, it's worth keeping the body in good repair. We see something similar in bats and birds, which can fly away from danger.",
+     "at": 239.6
+    },
+    {
+     "who": "Lecturer",
+     "t": "Next week we'll look inside the cells of the mole-rat, and we'll ask whether any of this could be useful to us.",
+     "at": 261.1
+    },
+    {
+     "who": "Narrator",
+     "t": "That is the end of part four, and the end of the test.",
+     "at": 267.6
+    }
+   ],
+   "groups": [
+    {
+     "type": "notes",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "limit": 2,
+     "layout": {
+      "kind": "notes",
+      "title": "The naked mole-rat",
+      "items": [
+       "# Appearance and home",
+       "Size of a mouse, with very little {31}",
+       "Problems of living underground: little {32}, hard to find food",
+       "Advantages: protection from the {33} and from hunters",
+       "# Life in the group",
+       "Average size of a group: {34}",
+       "Only the queen has young",
+       "Other members take care of the {35} and the babies",
+       "# Length of life",
+       "Expected for this weight: about {36} years. Real: over 30 years",
+       "Even in older animals, the heart works well and the {37} remain strong"
+      ]
+     },
+     "questions": [
+      {
+       "n": 31,
+       "a": [
+        "hair"
+       ],
+       "ev": "it has almost no hair",
+       "why": "“Almost no” = “very little”."
+      },
+      {
+       "n": 32,
+       "a": [
+        "oxygen"
+       ],
+       "ev": "There's very little oxygen down there",
+       "why": "Mặt xấu của việc sống dưới đất: ít oxy, khó tìm thức ăn."
+      },
+      {
+       "n": 33,
+       "a": [
+        "weather",
+        "the weather"
+       ],
+       "ev": "the animals are protected from the weather",
+       "why": "“On the other hand” báo chuyển sang mặt tốt."
+      },
+      {
+       "n": 34,
+       "a": [
+        "60",
+        "sixty"
+       ],
+       "ev": "A group has about sixty members on average",
+       "why": "300 là con số lớn nhất. “On average” = “average size”."
+      },
+      {
+       "n": 35,
+       "a": [
+        "tunnels"
+       ],
+       "ev": "They look after the tunnels, and they care for the queen's babies.",
+       "why": "“Look after” = “take care of”. Đề đã in phần con non."
+      },
+      {
+       "n": 36,
+       "a": [
+        "6",
+        "six"
+       ],
+       "ev": "For an animal of this weight, you'd expect about six years.",
+       "why": "30 là tuổi thật. 6 là tuổi người ta tưởng."
+      },
+      {
+       "n": 37,
+       "a": [
+        "bones"
+       ],
+       "ev": "Their bones stay strong.",
+       "why": "“Stay strong” = “remain strong”."
+      }
+     ]
+    },
+    {
+     "type": "sentence",
+     "instruction": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+     "limit": 1,
+     "questions": [
+      {
+       "n": 38,
+       "q": "Benjamin Gompertz worked in the {} business.",
+       "a": [
+        "insurance"
+       ],
+       "ev": "He worked in insurance, so he had a good reason to be interested.",
+       "why": "“Worked in” đi thẳng tới ngành nghề."
+      },
+      {
+       "n": 39,
+       "q": "The researchers used {} that a laboratory had kept for about 35 years.",
+       "a": [
+        "records"
+       ],
+       "ev": "That gave them records for more than three thousand animals.",
+       "why": "Ngày sinh, ngày chết được “written down”, tức là hồ sơ: “records”."
+      },
+      {
+       "n": 40,
+       "q": "One idea is that animals live longer when their home is {}.",
+       "a": [
+        "safe"
+       ],
+       "ev": "But in a safe home, it's worth keeping the body in good repair.",
+       "why": "Sau “is” cần tính từ: “safe”. “Safety” là danh từ nên sai ngữ pháp."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
