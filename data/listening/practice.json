@@ -1829,7 +1829,7 @@
   "title": "A cooking course",
   "topic": "Part 1, everyday conversation",
   "audio": "audio/p-cooking.mp3",
-  "dur": 121.0,
+  "dur": 121.3,
   "script": [
    {
     "who": "Teacher",
@@ -1858,93 +1858,93 @@
    },
    {
     "who": "Caller",
-    "t": "W, E, X, L, E, Y.",
+    "t": "That's W, E, X, L, E, Y.",
     "at": 18.7
    },
    {
     "who": "Teacher",
     "t": "Thank you. Now, the course is on Tuesday evenings. It was going to start on the third of October, but the kitchen's being painted that week, so the first class is on the tenth.",
-    "at": 21.7
+    "at": 22.0
    },
    {
     "who": "Caller",
     "t": "The tenth of October. Fine. What time?",
-    "at": 33.3
+    "at": 33.6
    },
    {
     "who": "Teacher",
     "t": "Half past six until nine.",
-    "at": 37.4
+    "at": 37.8
    },
    {
     "who": "Caller",
     "t": "I finish work at six, so I can just make it. And how long does it last?",
-    "at": 40.0
+    "at": 40.4
    },
    {
     "who": "Teacher",
     "t": "Six weeks. We used to do eight, but people found it hard to come to all of them.",
-    "at": 45.0
+    "at": 45.4
    },
    {
     "who": "Caller",
     "t": "And the price?",
-    "at": 50.8
+    "at": 51.1
    },
    {
     "who": "Teacher",
     "t": "It's a hundred and thirty-five pounds, and that includes all the food. If you've been on one of our courses before, it's a hundred and twenty.",
-    "at": 52.4
+    "at": 52.7
    },
    {
     "who": "Caller",
     "t": "No, it's my first one.",
-    "at": 61.0
+    "at": 61.4
    },
    {
     "who": "Teacher",
     "t": "A hundred and thirty-five, then. Do you have any allergies? Is there anything you can't eat?",
-    "at": 63.3
+    "at": 63.6
    },
    {
     "who": "Caller",
     "t": "I'm fine with most things, but I can't eat nuts.",
-    "at": 70.0
+    "at": 70.3
    },
    {
     "who": "Teacher",
     "t": "No nuts. That's very important, thank you for telling me. And how did you hear about us?",
-    "at": 73.6
+    "at": 73.9
    },
    {
     "who": "Caller",
     "t": "I saw your poster in the library. No, sorry, that was for something else. A friend told me about you.",
-    "at": 80.3
+    "at": 80.6
    },
    {
     "who": "Teacher",
     "t": "That's nice to hear. Now, you don't need to bring any equipment. We've got knives and pans and so on. But everybody brings an apron. And a box, if you'd like to take some food home.",
-    "at": 87.4
+    "at": 87.8
    },
    {
     "who": "Caller",
     "t": "Great. Is there anywhere to park?",
-    "at": 99.7
+    "at": 100.0
    },
    {
     "who": "Teacher",
     "t": "Not in our street, I'm afraid. But the supermarket opposite lets our students use its car park for nothing after six.",
-    "at": 102.7
+    "at": 103.0
    },
    {
     "who": "Caller",
     "t": "That's handy. And who's the teacher?",
-    "at": 110.7
+    "at": 111.1
    },
    {
     "who": "Teacher",
     "t": "Well, it'll be me for the first class. After that it's Paolo, who used to run a restaurant in Rome.",
-    "at": 113.9
+    "at": 114.2
    }
   ],
   "groups": [
