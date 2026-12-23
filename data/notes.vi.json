@@ -1,0 +1,22 @@
+{
+  "home": "Luyện IELTS theo từng dạng câu hỏi. Mỗi đáp án đều đi kèm câu bằng chứng và lời giải thích bằng tiếng Việt.",
+  "demo": {
+    "start": "Thử một câu. Bài đọc nói đúng như vậy, nói ngược lại, hay không nói gì?",
+    "TRUE": "Chưa đúng. Năm 1890 thuộc thế kỷ 19, không phải thế kỷ 20.",
+    "FALSE": "Đúng. Năm 1890 thuộc thế kỷ 19, câu hỏi nói thế kỷ 20. Bài nói ngược lại nên là FALSE.",
+    "NOT GIVEN": "Chưa đúng. Bài có nói thời điểm là năm 1890, tức thế kỷ 19. Có thông tin và trái với câu hỏi nên là FALSE."
+  },
+  "reading": "Học cách làm từng dạng câu hỏi, luyện riêng dạng đó, rồi thi thử 60 phút.",
+  "practice": "Chọn một dạng để luyện riêng, hoặc mở cả bài để làm mọi dạng của bài đó.",
+  "tests": "Nên học hết các dạng trước rồi hãy thi, để điểm phản ánh đúng khả năng của bạn.",
+  "start": {
+    "reading": ["3 bài đọc, 40 câu, 60 phút, tính cả thời gian ghi đáp án.", "Câu trả lời tự lưu. Nếu bấm giờ, đồng hồ vẫn chạy khi bạn thoát ra.", "Hết giờ bài tự nộp. Sau khi nộp, bạn xem được điểm, band ước tính và giải thích từng câu."]
+  },
+  "band": "Mỗi đề thi thật có bảng quy đổi hơi khác nhau, nên đây chỉ là con số tham khảo.",
+  "review": "Xếp từ yếu đến mạnh. Bấm vào để mở lại bài học.",
+  "unanswered": "Trả lời sai không bị trừ điểm, nên hãy đoán cả những câu không chắc.",
+  "redo": "Đáp án và điểm lần trước sẽ bị xoá.",
+  "perfect": "Bạn đã nắm được dạng này.",
+  "retry": "Đọc kỹ phần giải thích ở các câu sai rồi làm lại.",
+  "footer": ["Bài đọc được viết lại từ các nghiên cứu truy cập mở, nguồn ghi cuối mỗi bài. Câu hỏi tự soạn, không phải đề thi thật và không liên quan tới các đơn vị tổ chức IELTS.", "Tiến độ chỉ lưu trên trình duyệt này. Đổi máy hoặc xoá dữ liệu trình duyệt thì phải học lại từ đầu."]
+}

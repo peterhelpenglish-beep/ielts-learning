@@ -1,0 +1,27 @@
+// Shared helpers, saved progress and loaded data.
+export const $ = (s, r = document) => r.querySelector(s);
+export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+export const app = $('#app');
+export const back = $('#back');
+
+export const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt()};`);
+// Minimal markup used in the Vietnamese notes: **bold** and *italic*.
+export const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i lang="en">$1</i>');
+export const vi = (tag, s, attrs = '') => `<${tag} lang="vi" ${attrs}>${md(s)}</${tag}>`;
+export const words = s => s.trim().split(/\s+/).filter(Boolean).length;
+
+const KEY = 'ielts-reading-v1';
+export let store = { lessons: {}, tests: {}, sets: {}, essays: {} };
+try { store = { ...store, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { }
+export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch { } };
+
+export const getJSON = async f => {
+  const r = await fetch(f);
+  if (!r.ok) throw Error(f);
+  return r.json();
+};
+export const data = {}; // filled in by main.js: notes, reading, listening, writing
+export const SKILLS = { reading: 'Reading' };
+
+export const table = t => `<table class="tbl" lang="vi"><thead><tr>${t.head.map(h => `<th>${md(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+export const footer = () => `<footer class="foot"><div class="wrap">${data.notes.footer.map(t => vi('p', t)).join('')}</div></footer>`;

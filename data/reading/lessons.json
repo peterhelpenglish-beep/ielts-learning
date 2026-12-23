@@ -1,6 +1,6 @@
 {
  "basics": {
-  "title": "Nền tảng trước khi học từng dạng",
+  "title": "Foundations of IELTS Reading",
   "blocks": [
    {
     "h": "Cấu trúc bài thi",
@@ -134,9 +134,8 @@
  "lessons": [
   {
    "id": "tfng",
-   "group": "Đúng, sai hay không có",
-   "vi": "Đúng / Sai / Không có thông tin",
-   "en": "True / False / Not Given",
+   "group": "Judge a statement",
+   "title": "True / False / Not Given",
    "what": "Đề đưa ra một câu nhận định về sự việc hoặc số liệu. Bạn so câu đó với bài đọc rồi cho biết bài xác nhận, nói ngược lại, hay không nói tới.",
    "cases": {
     "head": [
@@ -182,6 +181,60 @@
      "Chọn đáp án theo bảng trên.",
      "Bài nói điều trái với nhận định, nên chọn FALSE."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Từ trong nhận định",
+     "Cần kiểm tra điều gì trong bài"
+    ],
+    "rows": [
+     [
+      "*all, every, none, only*",
+      "Bài có nói đúng tới mức tuyệt đối đó không, hay chỉ là *most, some, few*"
+     ],
+     [
+      "*more, less, the first, the largest*",
+      "Bài có so sánh đúng hai đối tượng đó không. Không so sánh thì là NOT GIVEN"
+     ],
+     [
+      "*because, in order to, led to*",
+      "Bài có nêu quan hệ nhân quả không, hay chỉ kể hai việc xảy ra cạnh nhau"
+     ],
+     [
+      "*before, after, since, until*",
+      "Thứ tự thời gian có đúng không"
+     ],
+     [
+      "*may, might, is likely to*",
+      "Bài khẳng định chắc chắn hay chỉ dự đoán"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Most of the early maps of the coast were drawn by sailors, who sold them to merchants in the port. The maps were often inaccurate, but nobody seems to have complained.",
+    "items": [
+     [
+      "Sailors made all of the early maps.",
+      "FALSE",
+      "*Most* trong bài, *all* trong nhận định. Bài cho biết có một số bản đồ không do thuỷ thủ vẽ."
+     ],
+     [
+      "Merchants bought maps from sailors.",
+      "TRUE",
+      "*Sold them to merchants* nhìn từ phía người mua là *bought from sailors*."
+     ],
+     [
+      "The merchants knew that the maps were inaccurate.",
+      "NOT GIVEN",
+      "Bài nói bản đồ sai và không ai phàn nàn, nhưng không nói thương nhân có biết hay không. Đây là suy đoán của người đọc."
+     ]
+    ]
+   },
+   "tactics": [
+    "Dành khoảng 1 phút cho mỗi câu.",
+    "Đáp án đi theo thứ tự: tìm được câu 1 và câu 3 thì câu 2 nằm ở giữa.",
+    "Trong một nhóm 5–6 câu, hiếm khi thiếu hẳn một loại đáp án. Nếu bạn chưa có NOT GIVEN nào, xem lại câu mình phân vân nhất.",
+    "Phân vân giữa FALSE và NOT GIVEN: thử đặt ngón tay vào đúng câu phủ nhận. Không đặt được thì chọn NOT GIVEN."
    ],
    "errors": [
     [
@@ -252,9 +305,8 @@
   },
   {
    "id": "ynng",
-   "group": "Đúng, sai hay không có",
-   "vi": "Tác giả nghĩ gì: Có / Không / Không nói",
-   "en": "Yes / No / Not Given",
+   "group": "Judge a statement",
+   "title": "Yes / No / Not Given",
    "what": "Đề đưa ra một ý kiến. Bạn cho biết ý kiến đó có giống quan điểm của tác giả hay không. Dạng này hay gặp ở bài đọc số 3, loại bài có tranh luận.",
    "cases": {
     "head": [
@@ -300,6 +352,59 @@
      "So quan điểm của tác giả với câu hỏi.",
      "Tác giả nghĩ bài tập có thể có ích, trái với câu hỏi, nên chọn NO."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Cách tác giả thể hiện quan điểm",
+     "Ví dụ"
+    ],
+    "rows": [
+     [
+      "Nói thẳng",
+      "*I believe, in my view, it seems to me*"
+     ],
+     [
+      "Từ đánh giá",
+      "*sensible, regrettable, persuasive, misguided*"
+     ],
+     [
+      "Trạng từ thái độ",
+      "*surely, unfortunately, rightly, hardly*"
+     ],
+     [
+      "Nên hay không nên",
+      "*should, ought to, there is no reason to*"
+     ],
+     [
+      "Giữ khoảng cách với ý kiến người khác",
+      "*so-called, supposedly, it is claimed that*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Critics call the new museum a waste of money. The building was certainly expensive, and I would have chosen a cheaper design. Yet a city that spends nothing on culture is a poorer place, whatever its bank account may say.",
+    "items": [
+     [
+      "The museum could have been built for less money.",
+      "YES",
+      "Tác giả nói sẽ chọn thiết kế rẻ hơn (*I would have chosen a cheaper design*), nghĩa là có phương án rẻ hơn."
+     ],
+     [
+      "It is a waste for a city to spend money on culture.",
+      "NO",
+      "Đây là ý của *critics*. Tác giả nói ngược lại sau từ *Yet*."
+     ],
+     [
+      "More people will visit the city because of the museum.",
+      "NOT GIVEN",
+      "Bài không nói về lượng khách."
+     ]
+    ]
+   },
+   "tactics": [
+    "Đọc cả đoạn trước khi chọn. Quan điểm thường nằm ở câu cuối hoặc sau *but, yet, however*.",
+    "Gạch tên những người được nhắc tới: *critics, some scientists, the author of the study*. Ý của họ không phải ý tác giả, trừ khi tác giả nói mình đồng ý.",
+    "Một câu hỏi có thể đúng một nửa. Chỉ cần một vế trái ý tác giả thì chọn NO."
    ],
    "errors": [
     [
@@ -370,9 +475,8 @@
   },
   {
    "id": "mcq",
-   "group": "Chọn và nối",
-   "vi": "Trắc nghiệm",
-   "en": "Multiple choice",
+   "group": "Choose and match",
+   "title": "Multiple choice",
    "what": "Đề có một câu hỏi và bốn lựa chọn. Bạn chọn một đáp án đúng. Câu hỏi có thể về chi tiết, ý chính, hoặc mục đích của tác giả.",
    "cases": {
     "head": [
@@ -418,6 +522,65 @@
      "Kiểm tra vì sao các phương án còn lại sai.",
      "A trái với bài (*not because customers stayed away*). C không được nhắc tới."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Kiểu câu hỏi",
+     "Tìm gì trong bài"
+    ],
+    "rows": [
+     [
+      "*What does the writer say about…?*",
+      "Một chi tiết, thường nằm gọn trong 1–2 câu"
+     ],
+     [
+      "*Why…? / What reason is given…?*",
+      "*because, since, as, due to, in order to*"
+     ],
+     [
+      "*The writer mentions X in order to…*",
+      "Câu ngay trước hoặc sau X: X minh hoạ cho ý nào"
+     ],
+     [
+      "*What is the main point of paragraph C?*",
+      "Ý bao quát cả đoạn, không phải một ví dụ"
+     ],
+     [
+      "*What does the writer suggest / imply?*",
+      "Ý không nói thẳng nhưng suy ra được từ câu chữ"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "When the factory began to offer free breakfasts, sick days fell by a third. Managers were delighted, but the change came in the same month as a new heating system, and no one can say how much of the credit belongs to the porridge.",
+    "q": "What does the writer say about the free breakfasts?",
+    "items": [
+     [
+      "A  They cost less than the heating system.",
+      "✗",
+      "Bài không nói về chi phí."
+     ],
+     [
+      "B  They were the reason why fewer workers fell ill.",
+      "✗",
+      "Đúng một nửa: số ngày nghỉ có giảm, nhưng bài nói không rõ lý do."
+     ],
+     [
+      "C  Their effect cannot be separated from that of another change.",
+      "✓",
+      "*No one can say how much of the credit belongs to…*: không tách được tác dụng của bữa sáng với hệ thống sưởi."
+     ],
+     [
+      "D  Managers were disappointed with the result.",
+      "✗",
+      "Trái với *delighted*."
+     ]
+    ]
+   },
+   "tactics": [
+    "Khoảng 1,5 phút mỗi câu.",
+    "Với đề chọn hai đáp án (*Choose TWO letters*), mỗi chữ đúng tính một điểm riêng, thứ tự không quan trọng.",
+    "Loại được hai phương án mà vẫn phân vân: so từng chữ khác nhau giữa hai câu còn lại, rồi quay lại bài kiểm tra đúng chỗ khác nhau đó."
    ],
    "errors": [
     [
@@ -535,9 +698,8 @@
   },
   {
    "id": "info",
-   "group": "Chọn và nối",
-   "vi": "Tìm thông tin nằm ở đoạn nào",
-   "en": "Matching information",
+   "group": "Choose and match",
+   "title": "Matching information",
    "what": "Bài đọc có các đoạn đánh chữ A, B, C. Đề mô tả một mẩu thông tin, bạn cho biết nó nằm ở đoạn nào.",
    "cases": {
     "head": [
@@ -587,6 +749,64 @@
      "Kiểm tra câu đó có đúng loại thông tin không.",
      "Có *because* và có lý do cụ thể, nên chọn B."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Đề yêu cầu",
+     "Bài thường có"
+    ],
+    "rows": [
+     [
+      "*a mention of / a reference to*",
+      "Chỉ một cụm từ thoáng qua, dễ bỏ sót"
+     ],
+     [
+      "*a contrast between*",
+      "*whereas, unlike, on the other hand*"
+     ],
+     [
+      "*a prediction*",
+      "*will, is expected to, by 2050*"
+     ],
+     [
+      "*a definition of a term*",
+      "*is known as, that is, means*, dấu gạch ngang giải thích"
+     ],
+     [
+      "*a method, a procedure*",
+      "Chuỗi động từ: *placed, measured, repeated*"
+     ],
+     [
+      "*evidence that / proof that*",
+      "Số liệu kèm *showed, found, revealed*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "A  Salt was once so valuable that Roman soldiers may have received part of their pay in it.\nB  Today most salt comes from mines or from sea water left to dry in shallow ponds.\nC  Doctors warn that we eat too much of it. In one survey, people guessed that their daily intake was five grams; the true figure was nine.",
+    "items": [
+     [
+      "a description of how something is produced",
+      "B",
+      "*Left to dry in shallow ponds* mô tả cách làm ra muối."
+     ],
+     [
+      "evidence that people misjudge something",
+      "C",
+      "Đoán năm gam, thực tế chín gam. Không có chữ *misjudge* trong bài, bạn phải tự suy ra từ hai con số."
+     ],
+     [
+      "a past use that differs from today's",
+      "A",
+      "*Was once*: ngày xưa dùng muối để trả lương."
+     ]
+    ]
+   },
+   "tactics": [
+    "Làm sau các dạng khác của cùng bài đọc.",
+    "Vừa làm các câu khác vừa ghi 2–3 chữ tóm ý cạnh mỗi đoạn. Tới dạng này, bạn chỉ cần nhìn ghi chú.",
+    "Đọc hết các yêu cầu trước rồi đọc bài một lượt, thay vì đọc lại cả bài cho từng yêu cầu.",
+    "Yêu cầu nào quá 2 phút chưa thấy thì để lại. Khi các đoạn khác đã dùng, phạm vi sẽ hẹp lại."
    ],
    "errors": [
     [
@@ -667,9 +887,8 @@
   },
   {
    "id": "headings",
-   "group": "Chọn và nối",
-   "vi": "Chọn tiêu đề cho đoạn",
-   "en": "Matching headings",
+   "group": "Choose and match",
+   "title": "Matching headings",
    "what": "Đề cho một danh sách tiêu đề. Bạn chọn tiêu đề nêu đúng ý chính của từng đoạn. Danh sách luôn có vài tiêu đề thừa.",
    "cases": {
     "head": [
@@ -715,6 +934,66 @@
      "Thử lại: từng câu trong đoạn có phục vụ tiêu đề đó không?",
      "i chỉ ứng với câu cuối. iii chỉ là một trong nhiều lợi ích. Vậy ii đúng."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Dấu hiệu trong đoạn",
+     "Ý chính thường nằm ở"
+    ],
+    "rows": [
+     [
+      "Câu đầu nêu nhận định, sau đó là ví dụ",
+      "Câu đầu"
+     ],
+     [
+      "*But, However, Yet* ở câu thứ hai hoặc ba",
+      "Câu có từ đó"
+     ],
+     [
+      "Câu hỏi ở đầu đoạn",
+      "Câu trả lời cho câu hỏi đó"
+     ],
+     [
+      "Nhiều ví dụ rồi mới có câu tổng kết: *In short, What this shows*",
+      "Câu cuối"
+     ],
+     [
+      "Kể diễn biến theo thời gian",
+      "Không có câu chủ đề, phải tự tóm: chuyện gì đã thay đổi?"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "For years, engineers assumed that wider roads would shorten journeys. In city after city, however, new lanes filled up within months. Drivers who had taken the bus went back to their cars, and others began to travel at busier times. The extra space had created the extra traffic.",
+    "q": "i  The benefits of public transport\nii  How a solution fed the problem\niii  Why engineers prefer wide roads\niv  Travelling at busy times",
+    "items": [
+     [
+      "i",
+      "✗",
+      "Xe buýt chỉ được nhắc trong một câu."
+     ],
+     [
+      "ii",
+      "✓",
+      "Giải pháp là mở rộng đường, vấn đề là kẹt xe; đường rộng hơn lại sinh thêm xe. Câu cuối đoạn nói đúng ý này."
+     ],
+     [
+      "iii",
+      "✗",
+      "Câu đầu có nói tới kỹ sư, nhưng *however* báo rằng ý chính đi theo hướng khác."
+     ],
+     [
+      "iv",
+      "✗",
+      "Chỉ là một chi tiết giải thích."
+     ]
+    ]
+   },
+   "tactics": [
+    "Làm dạng này trước các dạng khác của cùng bài đọc.",
+    "Bắt đầu với đoạn ngắn nhất hoặc dễ nhất, không cần theo thứ tự A, B, C.",
+    "Tiêu đề đã dùng thì gạch đi. Càng về sau càng ít lựa chọn.",
+    "Tiêu đề dạng câu hỏi hoặc có *why, how* cần đoạn văn giải thích lý do hoặc cách thức, không chỉ mô tả."
    ],
    "errors": [
     [
@@ -821,9 +1100,8 @@
   },
   {
    "id": "features",
-   "group": "Chọn và nối",
-   "vi": "Nối ý với người, nơi, thời kỳ",
-   "en": "Matching features",
+   "group": "Choose and match",
+   "title": "Matching features",
    "what": "Đề cho một danh sách tên (người, nơi, thời kỳ, nhóm) và một số nhận định. Bạn nối mỗi nhận định với đúng tên.",
    "cases": {
     "head": [
@@ -865,6 +1143,60 @@
      "Nối với người có hành động tương ứng.",
      "*Sold his pictures* là thu được tiền, nên chọn Tuan (B)."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Động từ đi với tên người",
+     "Người đó đang làm gì"
+    ],
+    "rows": [
+     [
+      "*argue, claim, maintain, insist*",
+      "Nêu quan điểm"
+     ],
+     [
+      "*find, discover, show, demonstrate*",
+      "Đưa ra kết quả"
+     ],
+     [
+      "*suggest, propose, speculate*",
+      "Đưa ra giả thuyết, chưa chắc chắn"
+     ],
+     [
+      "*question, doubt, challenge, dismiss*",
+      "Phản đối ý của người khác"
+     ],
+     [
+      "*develop, invent, pioneer*",
+      "Tạo ra thứ mới"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Ferro was the first to notice that the frogs changed colour, but it was Lindqvist who proved that temperature was the cause. Okafor accepts the result; she doubts, however, that it applies outside the laboratory.",
+    "q": "A  Ferro   B  Lindqvist   C  Okafor",
+    "items": [
+     [
+      "established the reason for a change",
+      "B",
+      "*Proved that temperature was the cause* = tìm ra lý do. Ferro chỉ nhận thấy hiện tượng."
+     ],
+     [
+      "questions how widely a finding can be used",
+      "C",
+      "*Doubts that it applies outside the laboratory*."
+     ],
+     [
+      "made the original observation",
+      "A",
+      "*The first to notice*."
+     ]
+    ]
+   },
+   "tactics": [
+    "Khoanh tròn mọi tên trong bài trước khi đọc các nhận định.",
+    "Nếu một tên xuất hiện một lần duy nhất, làm tên đó trước: chỉ có một chỗ để đọc.",
+    "Các tên thường nằm rải ở nhiều đoạn, nên làm dạng này sau khi đã đọc lướt cả bài."
    ],
    "errors": [
     [
@@ -950,9 +1282,8 @@
   },
   {
    "id": "endings",
-   "group": "Chọn và nối",
-   "vi": "Nối nửa câu còn lại",
-   "en": "Matching sentence endings",
+   "group": "Choose and match",
+   "title": "Matching sentence endings",
    "what": "Đề cho nửa đầu của câu và một danh sách nửa cuối. Bạn ghép để được câu đúng với nội dung bài. Luôn có vài nửa cuối thừa.",
    "cases": {
     "head": [
@@ -1002,6 +1333,65 @@
      "Chọn nửa cuối cùng ý với bài.",
      "*Disturb the animals* ứng với *wake the bats*, nên chọn A."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Từ nối ở cuối nửa đầu",
+     "Quan hệ cần tìm trong bài"
+    ],
+    "rows": [
+     [
+      "*because, since, due to*",
+      "Nguyên nhân"
+     ],
+     [
+      "*so that, in order to*",
+      "Mục đích"
+     ],
+     [
+      "*if, unless, provided that*",
+      "Điều kiện"
+     ],
+     [
+      "*although, whereas, unlike*",
+      "Tương phản"
+     ],
+     [
+      "*which means that, resulting in*",
+      "Kết quả"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "The first bicycles had no brakes. Riders slowed down by pressing a foot against the front wheel, a method that wore out a pair of boots in a few weeks.",
+    "q": "Early cyclists often had to buy new boots because\nA  they walked long distances.\nB  their feet did the work of a brake.\nC  the boots were badly made.\nD  replacing the front wheel.",
+    "items": [
+     [
+      "A",
+      "✗",
+      "Không được nhắc tới."
+     ],
+     [
+      "B",
+      "✓",
+      "Dùng chân ép vào bánh xe để giảm tốc, tức là chân làm thay việc của phanh."
+     ],
+     [
+      "C",
+      "✗",
+      "Nghe hợp lý, nhưng bài nói giày mòn vì cách dùng, không phải vì chất lượng."
+     ],
+     [
+      "D",
+      "✗",
+      "Sai ngữ pháp: sau *because* cần chủ ngữ và động từ."
+     ]
+    ]
+   },
+   "tactics": [
+    "Khoảng 1 phút mỗi câu.",
+    "Danh sách nửa cuối dài gấp rưỡi hoặc gấp đôi số câu. Đừng đọc kỹ cả danh sách ngay từ đầu.",
+    "Sau khi ghép xong, đọc cả câu và hỏi: nếu đây là nhận định True/False thì có TRUE không?"
    ],
    "errors": [
     [
@@ -1084,9 +1474,8 @@
   },
   {
    "id": "sentence",
-   "group": "Điền từ",
-   "vi": "Hoàn thành câu",
-   "en": "Sentence completion",
+   "group": "Fill in the gap",
+   "title": "Sentence completion",
    "what": "Đề cho một câu có chỗ trống. Bạn điền từ lấy nguyên văn trong bài, không vượt quá số từ cho phép.",
    "cases": {
     "head": [
@@ -1140,6 +1529,56 @@
      "Chép từ, đếm số từ, đọc lại cả câu.",
      "*Heavy floods* là hai từ. Bỏ *heavy*, còn *floods*."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Bài đọc",
+     "Câu hỏi có thể viết lại thành"
+    ],
+    "rows": [
+     [
+      "*X caused Y*",
+      "*Y was the result of X; Y was due to X*"
+     ],
+     [
+      "*They could not work without water*",
+      "*Water was essential for their work*"
+     ],
+     [
+      "*The number doubled*",
+      "*There were twice as many*"
+     ],
+     [
+      "*Only in winter do they migrate*",
+      "*Migration is limited to the winter*"
+     ],
+     [
+      "*He was the first to use glass*",
+      "*Nobody had used glass before him*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Because the river froze for four months each year, the villagers stored grain in stone towers raised on wooden legs, which kept out rats.",
+    "q": "1  The towers were designed to protect food from ______.\n2  Transport by water was impossible for ______ of the year. (NO MORE THAN TWO WORDS)",
+    "items": [
+     [
+      "1",
+      "rats",
+      "*Kept out rats* = bảo vệ khỏi chuột. Đừng chọn *villagers* hay *river* chỉ vì chúng là danh từ."
+     ],
+     [
+      "2",
+      "four months",
+      "*Froze for four months* nên không đi thuyền được. *Four months* là hai từ, đúng giới hạn."
+     ]
+    ]
+   },
+   "tactics": [
+    "Khoảng 1 phút mỗi câu.",
+    "Trước khi dò, ghi cạnh chỗ trống loại từ cần tìm: *n, v, adj, số*.",
+    "Hai từ khoá khác nhau trong câu hỏi giúp bạn chắc chắn hơn một từ. Tìm chỗ có cả hai.",
+    "Tên riêng và con số trong câu hỏi thường được giữ nguyên trong bài: dò chúng trước."
    ],
    "errors": [
     [
@@ -1207,9 +1646,8 @@
   },
   {
    "id": "summary",
-   "group": "Điền từ",
-   "vi": "Tóm tắt, ghi chú, bảng, sơ đồ quy trình",
-   "en": "Summary, note, table, flow-chart completion",
+   "group": "Fill in the gap",
+   "title": "Summary, note, table, flow-chart completion",
    "what": "Đề tóm tắt một phần của bài đọc dưới dạng đoạn văn, ghi chú, bảng hoặc sơ đồ các bước, rồi bỏ trống vài chỗ để bạn điền.",
    "cases": {
     "head": [
@@ -1259,6 +1697,60 @@
      "Chép từ và kiểm tra số từ.",
      "*Sun*: một từ, đúng yêu cầu."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Loại đề",
+     "Lưu ý"
+    ],
+    "rows": [
+     [
+      "Điền từ trong bài",
+      "Chép nguyên văn, đúng số từ"
+     ],
+     [
+      "Chọn từ trong danh sách A–J",
+      "Từ trong danh sách là từ đồng nghĩa. Ghi chữ cái, không ghi từ"
+     ],
+     [
+      "Sơ đồ các bước",
+      "Bám *first, then, next, once, finally* và động từ bị động"
+     ],
+     [
+      "Bảng so sánh",
+      "Một dòng có thể lấy từ hai đoạn khác nhau: mỗi cột một đối tượng"
+     ],
+     [
+      "Ghi chú",
+      "Câu bị rút gọn, thiếu mạo từ và động từ *to be*. Đừng cố điền cho đủ ngữ pháp"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "The leaves are picked by hand at dawn. They are spread on bamboo trays, where they lose about half of their moisture, and are then rolled so that the juices come to the surface. Only after this are they heated.",
+    "q": "Picking by hand → drying on 1 ______ → rolling to release 2 ______ → 3 ______ (choose from: A heating  B freezing  C weighing)",
+    "items": [
+     [
+      "1",
+      "bamboo trays",
+      "Nơi làm héo lá. Nếu đề cho một từ thì điền *trays*."
+     ],
+     [
+      "2",
+      "juices",
+      "*Come to the surface* = được ép ra ngoài."
+     ],
+     [
+      "3",
+      "A",
+      "*Only after this are they heated*: đây là bước cuối. Đề có danh sách nên ghi chữ cái."
+     ]
+    ]
+   },
+   "tactics": [
+    "Tìm từ khoá trong tiêu đề của bản tóm tắt để biết nó lấy từ đoạn nào.",
+    "Đọc hết bản tóm tắt một lượt trước khi điền, kể cả các chỗ trống.",
+    "Với danh sách từ cho sẵn: chia nhanh thành danh từ, động từ, tính từ. Mỗi chỗ trống thường chỉ hợp với 2–3 từ."
    ],
    "errors": [
     [
@@ -1358,9 +1850,8 @@
   },
   {
    "id": "diagram",
-   "group": "Điền từ",
-   "vi": "Điền nhãn vào hình",
-   "en": "Diagram label completion",
+   "group": "Fill in the gap",
+   "title": "Diagram label completion",
    "what": "Đề cho một hình vẽ có các nhãn bỏ trống: một vật, một bộ phận hoặc một quy trình. Bạn điền nhãn bằng từ lấy trong bài.",
    "cases": {
     "head": [
@@ -1390,7 +1881,7 @@
    "order": "Đáp án thường nằm gọn trong một hoặc hai đoạn, có thể không theo thứ tự.",
    "example": {
     "text": "A metal lid sits on top of the pot, and a short pipe near the base lets the water out.",
-    "q": "Hình cái nồi, mũi tên chỉ vào phần trên cùng: metal ______ (ONE WORD ONLY)",
+    "q": "A picture of a pot, with an arrow pointing to the very top: metal ______ (ONE WORD ONLY)",
     "a": "lid"
    },
    "steps": [
@@ -1410,6 +1901,56 @@
      "Chép phần còn thiếu của nhãn.",
      "Nhãn đã có *metal*, nên chỉ điền *lid*."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Loại hình",
+     "Cách đọc"
+    ],
+    "rows": [
+     [
+      "Cấu tạo một vật",
+      "Đi từ trên xuống hoặc từ ngoài vào trong, theo đúng thứ tự bài mô tả"
+     ],
+     [
+      "Quy trình",
+      "Tìm điểm bắt đầu, rồi đi theo mũi tên"
+     ],
+     [
+      "Mặt cắt",
+      "Chú ý *layer, inner, outer, between*"
+     ],
+     [
+      "Sơ đồ mặt bằng",
+      "Chú ý *opposite, next to, at the far end*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "Water enters the tank through a pipe at the top. It passes down through a layer of sand, then a layer of charcoal, and collects in a clay basin, from which it is drawn off by a tap.",
+    "q": "A cross-section of the filter with three labels, from top to bottom: 1 on the second layer, 2 at the base, 3 fixed outside the base (NO MORE THAN TWO WORDS)",
+    "items": [
+     [
+      "1",
+      "charcoal",
+      "Thứ tự trong bài: cát trước, than sau. Lớp thứ hai là than."
+     ],
+     [
+      "2",
+      "clay basin",
+      "Nước *collects in* đây, tức là phần đáy."
+     ],
+     [
+      "3",
+      "tap",
+      "*Drawn off by a tap*: bộ phận để lấy nước ra."
+     ]
+    ]
+   },
+   "tactics": [
+    "Khoảng 1 phút mỗi nhãn, nhưng dành 30 giây đầu chỉ để xem hình.",
+    "Các nhãn có sẵn là điểm mốc. Tìm chúng trong bài trước, đáp án nằm quanh đó.",
+    "Nhãn thường là danh từ hoặc cụm danh từ ngắn."
    ],
    "errors": [
     [
@@ -1442,8 +1983,8 @@
       "type": "diagram",
       "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
       "limit": 1,
-      "img": "data/img/malaise.svg",
-      "alt": "Sơ đồ bẫy Malaise trông như cái lều: số 1 chỉ vào tấm lưới tối màu treo ở giữa, số 2 chỉ vào phần sáng màu dốc lên phía trên, số 3 chỉ vào vật đựng gắn ở điểm cao nhất, số 4 chỉ vào chất lỏng bên trong.",
+      "img": "img/malaise.svg",
+      "alt": "Diagram of a tent-like insect trap. 1 points to the dark net hanging in the centre, 2 to the pale sloping part above, 3 to the container at the highest point, 4 to the liquid inside it.",
       "questions": [
        {
         "n": 1,
@@ -1488,9 +2029,8 @@
   },
   {
    "id": "short",
-   "group": "Điền từ",
-   "vi": "Trả lời ngắn",
-   "en": "Short-answer questions",
+   "group": "Fill in the gap",
+   "title": "Short-answer questions",
    "what": "Đề đặt câu hỏi trực tiếp. Bạn trả lời bằng vài từ lấy trong bài, không vượt quá số từ cho phép.",
    "cases": {
     "head": [
@@ -1544,6 +2084,60 @@
      "Bỏ từ thừa cho đúng số từ.",
      "Chỉ được một từ, nên bỏ *a*."
     ]
+   ],
+   "signals": {
+    "head": [
+     "Câu hỏi",
+     "Bài có thể viết"
+    ],
+    "rows": [
+     [
+      "*What was the purpose of…?*",
+      "*in order to, so that, designed to*"
+     ],
+     [
+      "*What caused…?*",
+      "*as a result of, because of, due to*"
+     ],
+     [
+      "*What did X use to…?*",
+      "*with the help of, by means of, using*"
+     ],
+     [
+      "*What is the name of…?*",
+      "*known as, called, named*"
+     ],
+     [
+      "*How long / How often…?*",
+      "con số kèm *hours, years, every, once*"
+     ]
+    ]
+   },
+   "hard": {
+    "text": "The bell was cast in 1740 from melted cannons. It cracked during a severe frost and was silent until a local jeweller repaired it with silver.",
+    "q": "1  What was the bell made from?\n2  What damaged the bell?\n3  Who made it possible to ring the bell again? (NO MORE THAN TWO WORDS)",
+    "items": [
+     [
+      "1",
+      "melted cannons",
+      "*Cast from* = làm từ."
+     ],
+     [
+      "2",
+      "severe frost",
+      "*Cracked during a severe frost*: thứ gây nứt là đợt rét. Bỏ *a* cho đủ hai từ."
+     ],
+     [
+      "3",
+      "local jeweller",
+      "Hỏi *who* nên cần người, không phải *silver*."
+     ]
+    ]
+   },
+   "tactics": [
+    "Khoảng 1 phút mỗi câu.",
+    "Trả lời gọn nhất có thể: ít từ hơn thì ít rủi ro sai chính tả hơn.",
+    "Kiểm tra lại từ để hỏi sau khi có đáp án: *who* ra người, *where* ra nơi chốn."
    ],
    "errors": [
     [

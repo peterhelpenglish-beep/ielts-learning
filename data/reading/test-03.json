@@ -1,0 +1,621 @@
+{
+ "id": "03",
+ "title": "Test 3",
+ "minutes": 60,
+ "passages": [
+  {
+   "title": "Life in a Jar of Flour",
+   "topic": "Food",
+   "src": {
+    "cite": "Landis EA, Oliverio AM, McKenney EA et al. (2021). The diversity and function of sourdough starter microbiomes. eLife 10: e61644.",
+    "url": "https://doi.org/10.7554/eLife.61644",
+    "lic": "CC BY 4.0"
+   },
+   "paras": [
+    {
+     "t": "Long before yeast could be bought in packets, bakers had found a way of making bread rise. They mixed flour with water, left the mixture in a warm place, and waited. After a few days it began to bubble and to give off a sour smell. If a little of this mixture was added to fresh dough, the dough swelled, and the bread that came out of the oven was light and full of flavour. The bubbling mixture is known as a sourdough starter, and people have relied on it for thousands of years."
+    },
+    {
+     "t": "What the early bakers could not know was that a starter is alive. It contains a community of yeasts and bacteria that feed on the carbohydrates in flour. As they do so they produce carbon dioxide, the gas that makes the dough rise. The bacteria also release acids, which give the bread its taste and help to keep it fresh. A starter does not last for ever by itself. Some of it has to be thrown away or used from time to time, and the rest must be given more flour and water. As long as this 'feeding' continues, a starter can be kept going for decades, and many are handed down in families or passed on to friends."
+    },
+    {
+     "t": "Bakers have strong opinions about their starters. The most widespread belief is that each region has its own. San Francisco, for example, is famous for a sourdough that is said to be impossible to make anywhere else, because the necessary microbes live only in the air of the city. The idea sounds reasonable, but it had never been properly tested. Earlier studies had looked at only a small number of starters, most of them from Europe, and had used methods that were difficult to compare."
+    },
+    {
+     "t": "In 2021 a team led by Elizabeth Landis and Angela Oliverio published the results of a much larger survey. They asked ordinary people who baked at home to send them samples, and received 500 starters. Most came from the United States, and the others from Canada, Europe, Australia, New Zealand and Thailand. Each baker also completed a form that asked how old the starter was, where it was kept, how often it was fed and what kind of flour was used. In the laboratory, the team identified the microbes in each sample from their DNA."
+    },
+    {
+     "t": "The number of species in a typical starter proved to be small. Most contained a single type of yeast and about three types of bacteria. What surprised the bakers was that geography explained almost nothing. Two starters from neighbouring streets could be quite different, while two from opposite sides of an ocean might be nearly the same. The researchers offer a simple explanation. Starters are given away, sold and carried from place to place, and flour, which brings microbes of its own, is transported over great distances. Any local differences that might once have existed have probably been mixed together."
+    },
+    {
+     "t": "If place does not matter, what does? The age of a starter and the way in which it was looked after had some influence, but no single habit was decisive. The microbes themselves seem to play a larger part. When the researchers put selected species together in the laboratory, they found that some regularly drove out others, while certain pairs lived side by side without difficulty. The same combinations turned up again and again in the samples from people's kitchens."
+    },
+    {
+     "t": "The survey also drew attention to a group of microbes that had been largely ignored. Acetic acid bacteria, the kind that turn wine into vinegar, were present in many of the starters. To find out what they do, the team made dough from 40 of the samples, measured how fast it rose, and asked trained tasters to describe the smell. Where acetic acid bacteria were plentiful, the dough generally rose more slowly and smelled strongly of vinegar. A baker who dislikes that smell may therefore want to discourage them, although the study does not say how this can best be done."
+    },
+    {
+     "t": "There are limits to what the survey can tell us. Its methods could separate one species from another, but not the different strains within a species, and it is possible that these do vary from region to region. For the moment, though, a baker in Hanoi or Helsinki has no reason to envy San Francisco. What matters is not where a starter comes from but which microbes have settled in it, and how they get along."
+    }
+   ],
+   "groups": [
+    {
+     "type": "summary",
+     "instruction": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+     "limit": 1,
+     "layout": {
+      "kind": "flow",
+      "title": "Making and keeping a sourdough starter",
+      "steps": [
+       "Flour is mixed with {1} and left in a warm place.",
+       "After a few days the mixture starts to {2}.",
+       "A small amount is added to fresh {3}, which then rises.",
+       "What remains is kept alive by regular {4}."
+      ]
+     },
+     "questions": [
+      {
+       "n": 1,
+       "a": [
+        "water"
+       ],
+       "ev": "They mixed flour with water",
+       "why": "Hai nguyên liệu ban đầu: bột mì và nước."
+      },
+      {
+       "n": 2,
+       "a": [
+        "bubble"
+       ],
+       "ev": "After a few days it began to bubble and to give off a sour smell",
+       "why": "Sau “begins to” cần động từ nguyên mẫu."
+      },
+      {
+       "n": 3,
+       "a": [
+        "dough"
+       ],
+       "ev": "If a little of this mixture was added to fresh dough, the dough swelled",
+       "why": "“Some of it” ứng với “a little of this mixture”."
+      },
+      {
+       "n": 4,
+       "a": [
+        "feeding"
+       ],
+       "ev": "As long as this 'feeding' continues",
+       "why": "“Kept alive by regular …” cần danh từ. Trong bài, việc cho thêm bột và nước được gọi là “feeding”."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 5,
+       "q": "The acids in a starter help bread to stay fresh.",
+       "a": "TRUE",
+       "ev": "release acids, which give the bread its taste and help to keep it fresh",
+       "why": "“Stay fresh” ứng với “keep it fresh”."
+      },
+      {
+       "n": 6,
+       "q": "Earlier studies had examined starters from all over the world.",
+       "a": "FALSE",
+       "ev": "Earlier studies had looked at only a small number of starters, most of them from Europe",
+       "why": "Phần lớn từ châu Âu, không phải khắp thế giới."
+      },
+      {
+       "n": 7,
+       "q": "The people who sent samples were professional bakers.",
+       "a": "FALSE",
+       "ev": "They asked ordinary people who baked at home to send them samples",
+       "why": "Người làm bánh tại nhà, không phải thợ chuyên nghiệp."
+      },
+      {
+       "n": 8,
+       "q": "Bakers who took part were paid for their samples.",
+       "a": "NOT GIVEN",
+       "ev": "They asked ordinary people who baked at home to send them samples",
+       "why": "Bài không nói gì về tiền."
+      },
+      {
+       "n": 9,
+       "q": "Starters from places close to each other were usually similar.",
+       "a": "FALSE",
+       "ev": "Two starters from neighbouring streets could be quite different",
+       "why": "Khoảng cách gần không có nghĩa là giống nhau."
+      }
+     ]
+    },
+    {
+     "type": "sentence",
+     "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+     "limit": 1,
+     "questions": [
+      {
+       "n": 10,
+       "q": "Local differences may have disappeared partly because {} is moved over long distances.",
+       "a": [
+        "flour"
+       ],
+       "ev": "flour, which brings microbes of its own, is transported over great distances",
+       "why": "“Moved over long distances” ứng với “transported over great distances”."
+      },
+      {
+       "n": 11,
+       "q": "Acetic acid bacteria are the microbes that change wine into {}.",
+       "a": [
+        "vinegar"
+       ],
+       "ev": "Acetic acid bacteria, the kind that turn wine into vinegar",
+       "why": "“Change … into” ứng với “turn … into”."
+      },
+      {
+       "n": 12,
+       "q": "Trained {} were asked to describe the smell of the dough.",
+       "a": [
+        "tasters"
+       ],
+       "ev": "asked trained tasters to describe the smell",
+       "why": "Câu hỏi chuyển sang bị động. Chép đúng số nhiều."
+      },
+      {
+       "n": 13,
+       "q": "The methods used in the survey could not distinguish between {} of the same species.",
+       "a": [
+        "strains"
+       ],
+       "ev": "could separate one species from another, but not the different strains within a species",
+       "why": "“Distinguish between” ứng với “separate”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Seeds from the Desert",
+   "topic": "Archaeology",
+   "src": {
+    "cite": "Fuks D, Melamed Y, Langgut D et al. (2023). Unprecedented yet gradual nature of first millennium CE intercontinental crop plant dispersal revealed in ancient Negev desert refuse. eLife 12: e85118.",
+    "url": "https://doi.org/10.7554/eLife.85118",
+    "lic": "CC BY 4.0"
+   },
+   "paras": [
+    {
+     "k": "A",
+     "t": "Look at a plate of food almost anywhere in the world, and you will find plants that began their history somewhere else. The tomato is American, the banana Asian, and wheat comes from the Middle East. How crops travelled in prehistoric times has been studied intensively. Much less attention has been given to later periods, although it was then that many of today's most familiar fruits and vegetables arrived in the countries where they are now grown."
+    },
+    {
+     "k": "B",
+     "t": "One theory about these later movements has been especially influential. In the 1970s the historian Andrew Watson argued that the growth of the Islamic world, between about 700 and 1100, brought with it a revolution in farming. Crops from India and other warm regions, such as sugar cane, oranges and bananas, were carried westwards to the Mediterranean, together with the methods of watering that they required. Watson's critics replied that several of the plants on his list, among them the lemon and rice, had already been known in the area under Roman rule, and that others arrived later or were never of much importance."
+    },
+    {
+     "k": "C",
+     "t": "Arguments of this kind are difficult to settle from books, because ancient writers were seldom interested in vegetables. Seeds are better witnesses, but they rarely survive. A team led by Daniel Fuks has now examined an exceptional collection of them from the Negev, a desert in the south of modern Israel. In the middle of the first millennium several towns flourished there, thanks to farmers who collected the little rain that fell and led it to their fields. The region was famous for its wine. Outside the towns of Elusa, Shivta and Nessana, the inhabitants threw their rubbish onto large heaps, and in the dry ground much of it has been preserved."
+    },
+    {
+     "k": "D",
+     "t": "To recover the plant remains, the archaeologists took buckets of earth from the heaps, which had grown slowly over several generations, so that the deeper layers were generally the older ones. Some of it was passed through sieves with finer and finer holes. Some was stirred into water, so that light material such as burnt seeds floated to the top and could be collected. In this way they obtained around 50,000 pieces of plants, belonging to 144 different kinds. The most common were wheat, barley and grapes. The age of the most interesting finds was determined by radiocarbon dating."
+    },
+    {
+     "k": "E",
+     "t": "If Watson was right, the heaps from the Islamic period should have contained a number of new crops. In fact there was only one, the aubergine, whose seeds were found at Shivta in a layer from the late eighth century or after. They are among the earliest ever discovered in the region. The Roman contribution was much greater. About a third of the food plants had been brought to the area between the first century BC and the fourth century AD. They included peaches, plums, pistachio nuts and two that had never before been found by archaeologists in that part of the world: the white lupin, which is a kind of bean, and the jujube, a small sweet fruit from Asia."
+    },
+    {
+     "k": "F",
+     "t": "Does this mean that the Islamic revolution never happened? The authors are cautious. The aubergine is a summer crop, and the only one in the collection; its arrival fits Watson's view that farmers in the Islamic period began to use their land in summer as well as in winter. The heaps, moreover, cover no more than the first two or three centuries of Islamic rule, and habits may have changed later. What the evidence does show is that nothing changed suddenly. Even in the Islamic period, people continued to live mainly on the crops that their ancestors had been growing for thousands of years."
+    },
+    {
+     "k": "G",
+     "t": "For Fuks and his colleagues, the lesson is a more general one. New plants were being introduced to the region before the Romans, during their rule and long after it, and each wave added a little to what was there before. Yet the first thousand years of our era seem to have added more than any earlier period. The variety on our plates is the result of a slow process, and not of a single revolution."
+    }
+   ],
+   "groups": [
+    {
+     "type": "info",
+     "instruction": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+     "questions": [
+      {
+       "n": 14,
+       "q": "a description of techniques for separating seeds from soil",
+       "a": "D",
+       "ev": "Some was stirred into water, so that light material such as burnt seeds floated to the top and could be collected",
+       "why": "Hai kỹ thuật: rây và đãi nước."
+      },
+      {
+       "n": 15,
+       "q": "an explanation of how people grew crops in very dry conditions",
+       "a": "C",
+       "ev": "farmers who collected the little rain that fell and led it to their fields",
+       "why": "“Very dry conditions” ứng với “a desert” và “the little rain that fell”."
+      },
+      {
+       "n": 16,
+       "q": "a reason why written sources are of limited use",
+       "a": "C",
+       "ev": "ancient writers were seldom interested in vegetables",
+       "why": "“Written sources” ứng với “books, ancient writers”. Một đoạn có thể là đáp án của hai câu."
+      },
+      {
+       "n": 17,
+       "q": "a mention of the present-day importance of crops from other places",
+       "a": "A",
+       "ev": "many of today's most familiar fruits and vegetables arrived in the countries where they are now grown",
+       "why": "Đoạn mở đầu nối quá khứ với bữa ăn ngày nay."
+      },
+      {
+       "n": 18,
+       "q": "a warning that the evidence covers only a limited time",
+       "a": "F",
+       "ev": "cover no more than the first two or three centuries of Islamic rule",
+       "why": "“Covers only a limited time” ứng với “no more than …”."
+      }
+     ]
+    },
+    {
+     "type": "features",
+     "instruction": "Match each statement with the correct plant, A–E.",
+     "options": [
+      {
+       "k": "A",
+       "t": "aubergine"
+      },
+      {
+       "k": "B",
+       "t": "jujube"
+      },
+      {
+       "k": "C",
+       "t": "lemon"
+      },
+      {
+       "k": "D",
+       "t": "white lupin"
+      },
+      {
+       "k": "E",
+       "t": "sugar cane"
+      }
+     ],
+     "questions": [
+      {
+       "n": 19,
+       "q": "It arrived in the area during the Islamic period.",
+       "a": "A",
+       "ev": "In fact there was only one, the aubergine",
+       "why": "Cây mới duy nhất của thời kỳ Hồi giáo."
+      },
+      {
+       "n": 20,
+       "q": "It is a type of bean.",
+       "a": "D",
+       "ev": "the white lupin, which is a kind of bean",
+       "why": "“Type” ứng với “kind”."
+      },
+      {
+       "n": 21,
+       "q": "It was already known in the region in Roman times, according to Watson's critics.",
+       "a": "C",
+       "ev": "several of the plants on his list, among them the lemon and rice, had already been known in the area under Roman rule",
+       "why": "Trong các lựa chọn chỉ có “lemon” được nhắc ở câu này."
+      },
+      {
+       "n": 22,
+       "q": "It is a fruit from Asia that archaeologists had not found in the region before.",
+       "a": "B",
+       "ev": "the jujube, a small sweet fruit from Asia",
+       "why": "Đậu lupin trắng cũng lần đầu được tìm thấy, nhưng không phải quả."
+      }
+     ]
+    },
+    {
+     "type": "short",
+     "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+     "limit": 2,
+     "questions": [
+      {
+       "n": 23,
+       "q": "For which product was the Negev well known?",
+       "a": [
+        "wine"
+       ],
+       "ev": "The region was famous for its wine",
+       "why": "“Well known” ứng với “famous”."
+      },
+      {
+       "n": 24,
+       "q": "What did the inhabitants leave outside their towns?",
+       "a": [
+        "rubbish"
+       ],
+       "ev": "the inhabitants threw their rubbish onto large heaps",
+       "why": "“Leave” ứng với “threw … onto large heaps”."
+      },
+      {
+       "n": 25,
+       "q": "How many different kinds of plant were identified?",
+       "a": [
+        "144"
+       ],
+       "ev": "belonging to 144 different kinds",
+       "why": "50.000 là số mẩu thực vật, 144 mới là số loài."
+      },
+      {
+       "n": 26,
+       "q": "In which season is the aubergine grown?",
+       "a": [
+        "summer"
+       ],
+       "ev": "The aubergine is a summer crop",
+       "why": "Hỏi mùa nên cần tên mùa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Monkey That Likes Us",
+   "topic": "Environment",
+   "src": {
+    "cite": "Cooper EB, Brent LJN, Snyder-Mackler N et al. (2022). The rhesus macaque as a success story of the Anthropocene. eLife 11: e78169.",
+    "url": "https://doi.org/10.7554/eLife.78169",
+    "lic": "CC BY 4.0"
+   },
+   "paras": [
+    {
+     "k": "A",
+     "t": "Most of what we read about wild animals nowadays is a story of loss. Forests are cut down, cities expand, and one species after another retreats or disappears. It is refreshing, therefore, to meet an animal that has done well out of us. The rhesus macaque, a sturdy brown monkey, lives across eleven countries of Asia, from the dry hills of the west to the coast of China. Apart from human beings, hardly any primate occupies a larger area."
+    },
+    {
+     "k": "B",
+     "t": "The secret of its success is that it is not particular. Most monkeys and apes are specialists: they need a certain kind of forest and a certain kind of food, and they are in trouble when either is taken away. Rhesus macaques live at sea level and at heights of over 4,000 metres, in swamps, in semi-deserts and in places with snowy winters. They prefer fruit when they can get it, but will turn to leaves, insects, crabs, birds' eggs and even soil. Their bodies vary as well. In accordance with a well-known rule, those in the cold north are much bigger than those in the warm south, since a large body holds its heat better."
+    },
+    {
+     "k": "C",
+     "t": "Oddly enough, the macaque seems to feel most at home where nature has been disturbed. It is found in its greatest numbers not in thick forest but in open country with few trees. The reason may lie in the distant past, when the ice ages repeatedly broke up the forests of Asia and the macaque learned to live at their edges. When people began to clear the land for farming, they were, without intending it, preparing the ground for a monkey. Today macaques raid fields and orchards, and in the cities they steal food from kitchens, or receive it from people who feed them for religious reasons."
+    },
+    {
+     "k": "D",
+     "t": "Life in town has changed them. Monkeys caught in cities and compared with others from the forest proved to be more active, more curious about new objects and more aggressive. They were not, however, any better at solving problems. Whether such differences are learned by each animal during its own lifetime, or whether city life is already changing the species itself, nobody can yet say. It is a pity that the question has attracted so little research, because it applies to a great many other animals that are now moving into our towns."
+    },
+    {
+     "k": "E",
+     "t": "There is a certain irony in this lack of knowledge, for no other primate has been studied so much. Rhesus macaques make up about two thirds of all the monkeys and apes used in American laboratories. In 1938 the scientist Clarence Carpenter released 409 of them on Cayo Santiago, a small island near Puerto Rico, where their descendants are counted every day and can be recognised individually. We know an extraordinary amount about this one population, and about animals in cages. Most of what is written about the behaviour of the species therefore comes from monkeys that are fed by human beings. About those that live in the wild in Asia we know surprisingly little. Even their number is uncertain."
+    },
+    {
+     "k": "F",
+     "t": "The macaque's good fortune has a price. Because it is officially listed as being of 'least concern', it is left out of most plans to protect wildlife, and local populations could decline without anyone noticing. In towns and villages, meanwhile, it is widely regarded as a pest. I have some sympathy with a farmer who has lost a season's vegetables to a troop of monkeys. But catching the animals and releasing them somewhere else, which is the usual response, simply passes the problem on to other people. It would be wiser to protect kitchens and rubbish bins, and to persuade well-meaning visitors to stop handing out bananas."
+    },
+    {
+     "k": "G",
+     "t": "Is the rhesus macaque really a success story? In numbers it certainly is. But I hesitate to celebrate. An animal that thrives on ruined forests and stolen food tells us at least as much about ourselves as about monkeys, and for every species that has learned to live beside us there are many that cannot. We should admire the macaque for its flexibility. We should not use it as an excuse to go on as before."
+    }
+   ],
+   "groups": [
+    {
+     "type": "headings",
+     "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
+     "options": [
+      {
+       "k": "i",
+       "t": "The effects of an urban way of life"
+      },
+      {
+       "k": "ii",
+       "t": "How monkeys became laboratory animals"
+      },
+      {
+       "k": "iii",
+       "t": "Ready to live anywhere and eat anything"
+      },
+      {
+       "k": "iv",
+       "t": "The drawbacks of doing well"
+      },
+      {
+       "k": "v",
+       "t": "A species in danger of extinction"
+      },
+      {
+       "k": "vi",
+       "t": "At ease in damaged surroundings"
+      },
+      {
+       "k": "vii",
+       "t": "Much studied, but poorly known in the wild"
+      },
+      {
+       "k": "viii",
+       "t": "The best way to feed monkeys"
+      }
+     ],
+     "questions": [
+      {
+       "n": 27,
+       "q": "Paragraph B",
+       "a": "iii",
+       "ev": "The secret of its success is that it is not particular",
+       "why": "“Not particular” nghĩa là không kén chọn: “willing to live anywhere and eat anything”."
+      },
+      {
+       "n": 28,
+       "q": "Paragraph C",
+       "a": "vi",
+       "ev": "the macaque seems to feel most at home where nature has been disturbed",
+       "why": "“Damaged surroundings” ứng với “disturbed”."
+      },
+      {
+       "n": 29,
+       "q": "Paragraph D",
+       "a": "i",
+       "ev": "Life in town has changed them",
+       "why": "Câu đầu đoạn nêu ý chính."
+      },
+      {
+       "n": 30,
+       "q": "Paragraph E",
+       "a": "vii",
+       "ev": "There is a certain irony in this lack of knowledge, for no other primate has been studied so much",
+       "why": "Nghịch lý: nghiên cứu nhiều nhất mà vẫn biết ít về khỉ hoang dã."
+      },
+      {
+       "n": 31,
+       "q": "Paragraph F",
+       "a": "iv",
+       "ev": "The macaque's good fortune has a price",
+       "why": "“Drawbacks” ứng với “a price”: bị bỏ khỏi kế hoạch bảo tồn và bị coi là loài phá hoại."
+      }
+     ]
+    },
+    {
+     "type": "ynng",
+     "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 32,
+       "q": "It is pleasant to read about an animal that has benefited from human activity.",
+       "a": "YES",
+       "ev": "It is refreshing, therefore, to meet an animal that has done well out of us",
+       "why": "“Pleasant” ứng với “refreshing”, “benefited” ứng với “done well”."
+      },
+      {
+       "n": 33,
+       "q": "Enough research has been done on how animals adapt to city life.",
+       "a": "NO",
+       "ev": "It is a pity that the question has attracted so little research",
+       "why": "“It is a pity” cho thấy tác giả tiếc vì có quá ít nghiên cứu."
+      },
+      {
+       "n": 34,
+       "q": "Laboratories should stop using rhesus macaques.",
+       "a": "NOT GIVEN",
+       "ev": "Rhesus macaques make up about two thirds of all the monkeys and apes used in American laboratories",
+       "why": "Tác giả nêu số liệu, không bày tỏ ý kiến về việc này."
+      },
+      {
+       "n": 35,
+       "q": "Moving monkeys to another area is a sensible solution.",
+       "a": "NO",
+       "ev": "simply passes the problem on to other people",
+       "why": "Tác giả cho rằng cách này chỉ đẩy vấn đề sang người khác."
+      },
+      {
+       "n": 36,
+       "q": "The success of the macaque does not justify our treatment of nature.",
+       "a": "YES",
+       "ev": "We should not use it as an excuse to go on as before",
+       "why": "“Does not justify” ứng với “not use it as an excuse”."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "n": 37,
+       "q": "Why are macaques in the north larger than those in the south?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "They have more food."
+        },
+        {
+         "k": "B",
+         "t": "They lose less heat."
+        },
+        {
+         "k": "C",
+         "t": "They belong to a different species."
+        },
+        {
+         "k": "D",
+         "t": "They have fewer enemies."
+        }
+       ],
+       "a": "B",
+       "ev": "since a large body holds its heat better",
+       "why": "“Lose less heat” diễn đạt lại “holds its heat better”."
+      },
+      {
+       "n": 38,
+       "q": "What does the writer suggest about farmers who clear forests?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "They wanted to drive the monkeys away."
+        },
+        {
+         "k": "B",
+         "t": "They copied methods from the distant past."
+        },
+        {
+         "k": "C",
+         "t": "They feed the monkeys for religious reasons."
+        },
+        {
+         "k": "D",
+         "t": "They accidentally created good conditions for macaques."
+        }
+       ],
+       "a": "D",
+       "ev": "they were, without intending it, preparing the ground for a monkey",
+       "why": "“Accidentally” ứng với “without intending it”."
+      },
+      {
+       "n": 39,
+       "q": "What did a comparison of city and forest monkeys show?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "City monkeys were not more skilful at solving problems."
+        },
+        {
+         "k": "B",
+         "t": "City monkeys were less interested in new things."
+        },
+        {
+         "k": "C",
+         "t": "Forest monkeys were more aggressive."
+        },
+        {
+         "k": "D",
+         "t": "City life had changed the species genetically."
+        }
+       ],
+       "a": "A",
+       "ev": "They were not, however, any better at solving problems",
+       "why": "A nói đúng ý này. Khỉ thành phố hiếu động và hung hăng hơn, nhưng không giải quyết vấn đề giỏi hơn."
+      },
+      {
+       "n": 40,
+       "q": "What is said about the monkeys of Cayo Santiago?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "They were taken there from laboratories."
+        },
+        {
+         "k": "B",
+         "t": "Their number is uncertain."
+        },
+        {
+         "k": "C",
+         "t": "They are known to researchers as individuals."
+        },
+        {
+         "k": "D",
+         "t": "They live in cages."
+        }
+       ],
+       "a": "C",
+       "ev": "their descendants are counted every day and can be recognised individually",
+       "why": "“Known as individuals” ứng với “recognised individually”."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

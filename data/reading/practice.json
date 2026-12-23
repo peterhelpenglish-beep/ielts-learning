@@ -2,7 +2,7 @@
  {
   "id": "huh",
   "title": "A Word Everyone Knows",
-  "topic": "Ngôn ngữ học",
+  "topic": "Language",
   "src": {
    "cite": "Dingemanse M, Torreira F, Enfield NJ (2013). Is “Huh?” a Universal Word? PLOS ONE 8(11): e78273.",
    "url": "https://doi.org/10.1371/journal.pone.0078273",
@@ -186,7 +186,7 @@
  {
   "id": "tooth",
   "title": "An Ancient Visit to the Dentist?",
-  "topic": "Khảo cổ học",
+  "topic": "Archaeology",
   "src": {
    "cite": "Bernardini F et al. (2012). Beeswax as Dental Filling on a Neolithic Human Tooth. PLOS ONE 7(9): e44904.",
    "url": "https://doi.org/10.1371/journal.pone.0044904",
@@ -276,8 +276,8 @@
     "type": "diagram",
     "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
     "limit": 1,
-    "img": "data/img/tooth.svg",
-    "alt": "Hình cắt dọc chiếc răng nanh: số 8 chỉ vào lớp chất phủ trên mặt răng, số 9 chỉ vào phần bên dưới lớp ngoài cứng, số 10 chỉ vào đường chạy từ mặt răng xuống giữa răng.",
+    "img": "img/tooth.svg",
+    "alt": "Section through a canine tooth. 8 points to the substance covering the top, 9 to the part beneath the hard outer layer, 10 to the line running from the top towards the centre.",
     "questions": [
      {
       "n": 8,
@@ -349,7 +349,7 @@
  {
   "id": "bees",
   "title": "Bees That Pull Strings",
-  "topic": "Hành vi động vật",
+  "topic": "Animal behaviour",
   "src": {
    "cite": "Alem S, Perry CJ et al. (2016). Associative Mechanisms Allow for Social Learning and Cultural Transmission of String Pulling in an Insect. PLOS Biology 14(10): e1002564.",
    "url": "https://doi.org/10.1371/journal.pbio.1002564",
@@ -559,7 +559,7 @@
  {
   "id": "penguins",
   "title": "How Penguins Share the Warmth",
-  "topic": "Động vật học",
+  "topic": "Animals",
   "src": {
    "cite": "Zitterbart DP, Wienecke B, Butler JP, Fabry B (2011). Coordinated Movements Prevent Jamming in an Emperor Penguin Huddle. PLOS ONE 6(6): e20260.",
    "url": "https://doi.org/10.1371/journal.pone.0020260",
@@ -615,8 +615,8 @@
     "type": "diagram",
     "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
     "limit": 1,
-    "img": "data/img/penguins.svg",
-    "alt": "Sơ đồ nhìn từ trên xuống một đám chim cánh cụt di chuyển sang phải: số 4 chỉ vào con chim đang nhập vào phía sau bên trái, số 5 chỉ vào dải chuyển động chạy ngang qua đám, số 6 chỉ vào con chim đang rời đi phía bên phải.",
+    "img": "img/penguins.svg",
+    "alt": "Penguin huddle seen from above, moving right. 4 points to a bird joining on the left, 5 to a band of movement crossing the huddle, 6 to a bird leaving on the right.",
     "questions": [
      {
       "n": 4,
@@ -740,7 +740,7 @@
  {
   "id": "coffee",
   "title": "The Wild Relatives of Your Coffee",
-  "topic": "Môi trường",
+  "topic": "Environment",
   "src": {
    "cite": "Davis AP, Gole TW, Baena S, Moat J (2012). The Impact of Climate Change on Indigenous Arabica Coffee. PLOS ONE 7(11): e47981.",
    "url": "https://doi.org/10.1371/journal.pone.0047981",
@@ -950,7 +950,7 @@
  {
   "id": "readability",
   "title": "Why Is Science So Hard to Read?",
-  "topic": "Khoa học và xã hội",
+  "topic": "Science and society",
   "src": {
    "cite": "Plavén-Sigray P, Matheson GJ, Schiffler BC, Thompson WH (2017). The readability of scientific texts is decreasing over time. eLife 6: e27725.",
    "url": "https://doi.org/10.7554/eLife.27725",
@@ -1204,6 +1204,1186 @@
       "a": "G",
       "ev": "A method that is described badly cannot easily be checked",
       "why": "“Cannot easily be checked” đổi thành “harder to check”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trunk",
+  "title": "How the Elephant Got Its Trunk",
+  "topic": "Evolution",
+  "src": {
+   "cite": "Li C, Deng T, Wang Y et al. (2024). The trunk replaces the longer mandible as the main feeding organ in elephant evolution. eLife 12: e90908.",
+   "url": "https://doi.org/10.7554/eLife.90908",
+   "lic": "CC BY 4.0"
+  },
+  "paras": [
+   {
+    "k": "A",
+    "t": "The trunk of an elephant can tear down a branch or pick up a single blade of grass, and no other living animal has anything quite like it. Yet the elephant's ancestors were remarkable for a different reason. Between about 20 and 11 million years ago, many of them had lower jaws that stretched far out in front of the face and ended in a pair of tusks. In time these long jaws disappeared, and how and why this happened has never been well understood."
+   },
+   {
+    "k": "B",
+    "t": "Chunxiao Li and colleagues looked for the answer in fossils from northern China, where three families of these animals lived between 17 and 15 million years ago. They used a computer model to see how each type of jaw would cope with different plants, and studied the chemistry of tooth enamel to learn what kind of country the animals lived in. A trunk has no bones and leaves no fossil, so the team judged its form from the part of the skull around the nose."
+   },
+   {
+    "k": "C",
+    "t": "The three families turned out to have gone separate ways. Choerolophodon had a jaw suited to dealing with branches, and a short, simple trunk. Gomphotherium was less specialised: it could manage both trees and grass, and its trunk was rather like that of an elephant. The jaw of Platybelodon worked best on grass, and the bones of its face suggest a long, strong and flexible trunk."
+   },
+   {
+    "k": "D",
+    "t": "What happened next was shaped by the climate. After about 14.5 million years ago the world grew cooler. In northern China Choerolophodon soon died out and Gomphotherium declined, while Platybelodon became the most common of the three. The researchers believe that a useful trunk allowed animals to move into more open country and feed there. At first it only assisted the jaw. Later it took over the work completely, and modern elephants, whose jaws are short, rely on the trunk alone."
+   }
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
+    "options": [
+     {
+      "k": "i",
+      "t": "Ways of studying what cannot be seen"
+     },
+     {
+      "k": "ii",
+      "t": "The risks of living in open country"
+     },
+     {
+      "k": "iii",
+      "t": "From helper to replacement"
+     },
+     {
+      "k": "iv",
+      "t": "An unexplained loss"
+     },
+     {
+      "k": "v",
+      "t": "Why elephants eat so much"
+     },
+     {
+      "k": "vi",
+      "t": "Three different solutions"
+     }
+    ],
+    "questions": [
+     {
+      "n": 1,
+      "q": "Paragraph A",
+      "a": "iv",
+      "ev": "In time these long jaws disappeared, and how and why this happened has never been well understood",
+      "why": "Đoạn giới thiệu một đặc điểm đã biến mất mà chưa ai giải thích được: “an unexplained loss”."
+     },
+     {
+      "n": 2,
+      "q": "Paragraph B",
+      "a": "i",
+      "ev": "They used a computer model to see how each type of jaw would cope with different plants",
+      "why": "Cả đoạn kể các phương pháp: mô hình máy tính, men răng, xương quanh mũi."
+     },
+     {
+      "n": 3,
+      "q": "Paragraph C",
+      "a": "vi",
+      "ev": "The three families turned out to have gone separate ways",
+      "why": "“Three different solutions” ứng với “gone separate ways”; mỗi câu sau tả một loài."
+     },
+     {
+      "n": 4,
+      "q": "Paragraph D",
+      "a": "iii",
+      "ev": "Later it took over the work completely",
+      "why": "Đoạn kể vòi từ chỗ phụ giúp tới chỗ thay hẳn hàm: “from helper to replacement”."
+     }
+    ]
+   },
+   {
+    "type": "features",
+    "instruction": "Match each description with the correct animal, A–D.",
+    "options": [
+     {
+      "k": "A",
+      "t": "Choerolophodon"
+     },
+     {
+      "k": "B",
+      "t": "Gomphotherium"
+     },
+     {
+      "k": "C",
+      "t": "Platybelodon"
+     },
+     {
+      "k": "D",
+      "t": "the modern elephant"
+     }
+    ],
+    "questions": [
+     {
+      "n": 5,
+      "q": "Its trunk was long and could bend easily, but it still used its jaw.",
+      "a": "C",
+      "ev": "the bones of its face suggest a long, strong and flexible trunk",
+      "why": "“Could bend easily” ứng với “flexible”. Voi ngày nay thì không còn dùng hàm để lấy thức ăn."
+     },
+     {
+      "n": 6,
+      "q": "It was able to eat a mixture of plants.",
+      "a": "B",
+      "ev": "it could manage both trees and grass",
+      "why": "“A mixture” ứng với “both trees and grass”."
+     },
+     {
+      "n": 7,
+      "q": "It was the first of the three to disappear from northern China.",
+      "a": "A",
+      "ev": "In northern China Choerolophodon soon died out and Gomphotherium declined",
+      "why": "“Died out” là biến mất; Gomphotherium lúc đó mới chỉ suy giảm."
+     },
+     {
+      "n": 8,
+      "q": "It collects food with its trunk and nothing else.",
+      "a": "D",
+      "ev": "modern elephants, whose jaws are short, rely on the trunk alone",
+      "why": "“Nothing else” ứng với “alone”."
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+    "questions": [
+     {
+      "n": 9,
+      "q": "The long lower jaws of elephant ancestors carried tusks.",
+      "a": "TRUE",
+      "ev": "ended in a pair of tusks",
+      "why": "“Carried” ứng với “ended in”."
+     },
+     {
+      "n": 10,
+      "q": "Several fossil trunks have been found in northern China.",
+      "a": "FALSE",
+      "ev": "A trunk has no bones and leaves no fossil",
+      "why": "Bài nói vòi không để lại hoá thạch, nên không thể tìm thấy."
+     },
+     {
+      "n": 11,
+      "q": "Platybelodon was larger than the other two animals.",
+      "a": "NOT GIVEN",
+      "ev": "Platybelodon became the most common of the three",
+      "why": "“Most common” nói về số lượng. Bài không so kích thước."
+     },
+     {
+      "n": 12,
+      "q": "The world became warmer after about 14.5 million years ago.",
+      "a": "FALSE",
+      "ev": "After about 14.5 million years ago the world grew cooler",
+      "why": "“Cooler” trái với “warmer”."
+     }
+    ]
+   },
+   {
+    "type": "diagram",
+    "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+    "limit": 1,
+    "img": "img/trunk.svg",
+    "alt": "Side view of the head of an extinct elephant relative. 13 points to the long soft part above the jaw, 14 to the long lower part of the head, 15 to the two flat objects at its tip.",
+    "questions": [
+     {
+      "n": 13,
+      "q": "strong and flexible {}",
+      "a": [
+       "trunk"
+      ],
+      "ev": "a long, strong and flexible trunk",
+      "why": "Mũi tên chỉ phần dài phía trên hàm."
+     },
+     {
+      "n": 14,
+      "q": "long lower {}",
+      "a": [
+       "jaw"
+      ],
+      "ev": "many of them had lower jaws that stretched far out in front of the face",
+      "why": "Đoạn A gọi bộ phận này là “lower jaws”. Hình chỉ vẽ một con nên dùng số ít “jaw”, từ cũng có ở đoạn C và D."
+     },
+     {
+      "n": 15,
+      "q": "pair of {}",
+      "a": [
+       "tusks"
+      ],
+      "ev": "ended in a pair of tusks",
+      "why": "Sau “pair of” cần danh từ số nhiều."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "puffins",
+  "title": "Flying Under Water",
+  "topic": "Animals",
+  "src": {
+   "cite": "Lapsansky AB, Zatz D, Tobalske BW (2020). Alcids ‘fly’ at efficient Strouhal numbers in both air and water but vary stroke velocity and angle. eLife 9: e55774.",
+   "url": "https://doi.org/10.7554/eLife.55774",
+   "lic": "CC BY 4.0"
+  },
+  "paras": [
+   {
+    "k": "A",
+    "t": "A tool made for two jobs is seldom as good as two separate tools. The same has long been said of birds that use their wings both to fly through the air and to swim under water. Water is far denser than air, so a wing that suits one ought to be a poor match for the other. Penguins seem to prove the point: they are superb swimmers that have lost the ability to fly."
+   },
+   {
+    "k": "B",
+    "t": "Puffins and their relatives, a group known as alcids, are a challenge to this idea. They dive extremely well, and yet they can still fly. Anthony Lapsansky and two colleagues filmed four species at the Alaska SeaLife Center, where the birds live in an outdoor aviary built over a tank of almost 400,000 litres of salt water. From the films they measured how fast, how far and at what angle the wings moved."
+   },
+   {
+    "k": "C",
+    "t": "To judge efficiency they calculated a figure that relates the speed and size of a wingbeat to the forward speed of the animal. The alcids achieved values as good as those of birds that only fly, and they did so in both air and water. To manage it, however, they had to move their wings about 50 per cent more slowly when swimming. There may be a price to pay, because a muscle works best at one particular speed. Either the birds' muscles are inefficient for part of the time, or they have two sets, like the gears of a bicycle."
+   },
+   {
+    "k": "D",
+    "t": "Swimming on the level brings another difficulty. The air that a bird carries down with it makes it float. This upward push, called buoyancy, is strongest near the surface, because deeper water presses the air into a smaller space. A puffin that wants to travel horizontally must therefore hold itself down, and it does so with quick, short wingbeats in which the upstroke drives the body downwards. When the bird is descending, buoyancy merely slows it, and there is no need to use the upstroke in this way."
+   }
+  ],
+  "groups": [
+   {
+    "type": "info",
+    "instruction": "The passage has four paragraphs, A–D. Which paragraph contains the following information?",
+    "questions": [
+     {
+      "n": 1,
+      "q": "a possible disadvantage of using the same wings in air and water",
+      "a": "C",
+      "ev": "There may be a price to pay, because a muscle works best at one particular speed",
+      "why": "“Disadvantage” ứng với “a price to pay”. Đoạn A nói lý thuyết chung, còn đoạn C nêu cái giá cụ thể."
+     },
+     {
+      "n": 2,
+      "q": "a description of the place where birds were observed",
+      "a": "B",
+      "ev": "the birds live in an outdoor aviary built over a tank of almost 400,000 litres of salt water",
+      "why": "Mô tả địa điểm quay phim."
+     },
+     {
+      "n": 3,
+      "q": "an example of a bird that supports a common belief",
+      "a": "A",
+      "ev": "Penguins seem to prove the point",
+      "why": "“Supports a common belief” ứng với “prove the point”."
+     }
+    ]
+   },
+   {
+    "type": "diagram",
+    "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+    "limit": 1,
+    "img": "img/puffin.svg",
+    "alt": "A puffin swimming horizontally just below the top of the water. 4 points to an arrow pushing the bird up, 5 to a movement of the wing, 6 to the top of the water.",
+    "questions": [
+     {
+      "n": 4,
+      "q": "upward push called {}",
+      "a": [
+       "buoyancy"
+      ],
+      "ev": "This upward push, called buoyancy",
+      "why": "“Called” đứng ngay trước tên gọi cần điền."
+     },
+     {
+      "n": 5,
+      "q": "the {} drives the body down",
+      "a": [
+       "upstroke"
+      ],
+      "ev": "the upstroke drives the body downwards",
+      "why": "Động tác vỗ cánh lên đẩy thân xuống."
+     },
+     {
+      "n": 6,
+      "q": "push is strongest near the {}",
+      "a": [
+       "surface"
+      ],
+      "ev": "is strongest near the surface",
+      "why": "Mũi tên chỉ mặt nước."
+     }
+    ]
+   },
+   {
+    "type": "sentence",
+    "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "limit": 1,
+    "questions": [
+     {
+      "n": 7,
+      "q": "Penguins swim very well but have lost the {} to fly.",
+      "a": [
+       "ability"
+      ],
+      "ev": "they are superb swimmers that have lost the ability to fly",
+      "why": "Sau “the” và trước “to fly” cần danh từ."
+     },
+     {
+      "n": 8,
+      "q": "When they are swimming, alcids move their wings more {} than in the air.",
+      "a": [
+       "slowly"
+      ],
+      "ev": "they had to move their wings about 50 per cent more slowly when swimming",
+      "why": "Bổ nghĩa cho “move” nên cần trạng từ."
+     },
+     {
+      "n": 9,
+      "q": "The birds may have two sets of {}, which are compared to the gears of a bicycle.",
+      "a": [
+       "muscles"
+      ],
+      "ev": "Either the birds' muscles are inefficient for part of the time, or they have two sets, like the gears of a bicycle",
+      "why": "“Two sets” thay cho “two sets of muscles” đã nhắc ở vế trước."
+     }
+    ]
+   },
+   {
+    "type": "short",
+    "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+    "limit": 2,
+    "questions": [
+     {
+      "n": 10,
+      "q": "How many species were filmed?",
+      "a": [
+       "four"
+      ],
+      "ev": "filmed four species at the Alaska SeaLife Center",
+      "why": "Hỏi “how many” nên cần con số."
+     },
+     {
+      "n": 11,
+      "q": "What kind of water was in the tank?",
+      "a": [
+       "salt water",
+       "salt"
+      ],
+      "ev": "a tank of almost 400,000 litres of salt water",
+      "why": "“What kind of water” nên cần từ chỉ loại nước."
+     },
+     {
+      "n": 12,
+      "q": "What effect does buoyancy have on a bird that is descending?",
+      "a": [
+       "slows it"
+      ],
+      "ev": "buoyancy merely slows it",
+      "why": "Câu trả lời là một cụm động từ ngắn, đúng hai từ."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "soil",
+  "title": "Reading the Soil",
+  "topic": "Conservation",
+  "src": {
+   "cite": "Urban L, Miller AK, Eason D et al. (2023). Non-invasive real-time genomic monitoring of the critically endangered kākāpō. eLife 12: e84553.",
+   "url": "https://doi.org/10.7554/eLife.84553",
+   "lic": "CC BY 4.0"
+  },
+  "paras": [
+   {
+    "k": "A",
+    "t": "The kākāpō, a parrot that cannot fly, is one of the rarest birds in the world. One of its last populations lives on Whenua Hou, a New Zealand island that is kept free of predators. Conservationists follow the movements, health and breeding of every single bird, which means that each one has to be caught and handled regularly. The work is expensive, and it causes the birds stress."
+   },
+   {
+    "k": "B",
+    "t": "Lara Urban and her colleagues wondered whether the ground could supply some of the same information. All animals leave traces of themselves behind, and these contain DNA. The team collected samples of surface soil from six sites on the island, some of them beside feeding stations and others four or 20 metres away. Less than a gram of soil was needed for each test. The DNA was extracted and read by a device that reports results while it is still working, and these were compared with the genetic record of the island's birds."
+   },
+   {
+    "k": "C",
+    "t": "The method proved accurate. Soil from places that the birds often visited gave a strong kākāpō signal, which faded quickly with distance. The samples also held traces of 20 other species, among them a rare bat. One surprise was a faint sign of a rat, an animal that should not be on the island. The team suggests that a bird of prey may have carried the remains there, or that the sample was contaminated in the laboratory."
+   },
+   {
+    "k": "D",
+    "t": "Most impressive of all, the soil pointed not only to a species but to an individual, a bird named Sinbad. Radio records confirmed that Sinbad had been close to the spot three days before the sample was taken. If the technique can be developed further, the numbers and genetic health of rare animals might one day be checked without anyone having to touch them."
+   }
+  ],
+  "groups": [
+   {
+    "type": "tfng",
+    "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "Whenua Hou has a large number of predators.",
+      "a": "FALSE",
+      "ev": "a New Zealand island that is kept free of predators",
+      "why": "“Free of predators” nghĩa là không có thú săn mồi."
+     },
+     {
+      "n": 2,
+      "q": "Soil was collected at different distances from places where the birds eat.",
+      "a": "TRUE",
+      "ev": "some of them beside feeding stations and others four or 20 metres away",
+      "why": "Có mẫu ngay cạnh, có mẫu cách 4 và 20 mét."
+     },
+     {
+      "n": 3,
+      "q": "The rare bat had never been recorded on the island before.",
+      "a": "NOT GIVEN",
+      "ev": "among them a rare bat",
+      "why": "Bài chỉ nói loài dơi này hiếm, không nói trước đây đã được ghi nhận hay chưa."
+     },
+     {
+      "n": 4,
+      "q": "The researchers are certain how traces of a rat came to be in the soil.",
+      "a": "FALSE",
+      "ev": "a bird of prey may have carried the remains there, or that the sample was contaminated in the laboratory",
+      "why": "Họ đưa ra hai khả năng với “may”, tức là chưa chắc chắn."
+     }
+    ]
+   },
+   {
+    "type": "info",
+    "instruction": "The passage has four paragraphs, A–D. Which paragraph contains the following information?",
+    "questions": [
+     {
+      "n": 5,
+      "q": "evidence from another source that supports a result",
+      "a": "D",
+      "ev": "Radio records confirmed that Sinbad had been close to the spot",
+      "why": "“Supports” ứng với “confirmed”."
+     },
+     {
+      "n": 6,
+      "q": "the drawbacks of the present way of working",
+      "a": "A",
+      "ev": "The work is expensive, and it causes the birds stress",
+      "why": "“Drawbacks” là hai nhược điểm: tốn kém và gây căng thẳng cho chim."
+     },
+     {
+      "n": 7,
+      "q": "alternative explanations for an unexpected finding",
+      "a": "C",
+      "ev": "One surprise was a faint sign of a rat",
+      "why": "“Unexpected” ứng với “surprise”, theo sau là hai cách giải thích."
+     }
+    ]
+   },
+   {
+    "type": "summary",
+    "instruction": "Complete the flow-chart below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+    "limit": 1,
+    "layout": {
+     "kind": "flow",
+     "title": "From soil to bird",
+     "steps": [
+      "Surface soil is collected at {8} sites.",
+      "Less than a {9} is used for each test.",
+      "{10} is taken out of the soil.",
+      "A device reads it and reports results as it works.",
+      "The results are checked against the genetic {11} of the birds."
+     ]
+    },
+    "questions": [
+     {
+      "n": 8,
+      "a": [
+       "six",
+       "6"
+      ],
+      "ev": "collected samples of surface soil from six sites on the island",
+      "why": "Chỗ trống đứng trước “sites” nên cần con số."
+     },
+     {
+      "n": 9,
+      "a": [
+       "gram"
+      ],
+      "ev": "Less than a gram of soil was needed for each test",
+      "why": "Sau “less than a” cần đơn vị đo."
+     },
+     {
+      "n": 10,
+      "a": [
+       "DNA"
+      ],
+      "ev": "The DNA was extracted and read by a device",
+      "why": "Thứ được “extracted” rồi được máy đọc."
+     },
+     {
+      "n": 11,
+      "a": [
+       "record"
+      ],
+      "ev": "these were compared with the genetic record of the island's birds",
+      "why": "Sau tính từ “genetic” cần danh từ."
+     }
+    ]
+   },
+   {
+    "type": "short",
+    "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+    "limit": 2,
+    "questions": [
+     {
+      "n": 12,
+      "q": "What type of bird is the kākāpō?",
+      "a": [
+       "parrot"
+      ],
+      "ev": "The kākāpō, a parrot that cannot fly",
+      "why": "Phần giữa hai dấu phẩy giải thích kākāpō là gì."
+     },
+     {
+      "n": 13,
+      "q": "What was the name of the bird identified by the soil test?",
+      "a": [
+       "Sinbad"
+      ],
+      "ev": "a bird named Sinbad",
+      "why": "“Named” đứng ngay trước tên."
+     },
+     {
+      "n": 14,
+      "q": "What kind of records showed where this bird had been?",
+      "a": [
+       "radio",
+       "radio records"
+      ],
+      "ev": "Radio records confirmed that Sinbad had been close to the spot",
+      "why": "“What kind of records” nên cần từ đứng trước “records”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chimps",
+  "title": "Do Friendly Chimps Live Longer?",
+  "topic": "Animal behaviour",
+  "src": {
+   "cite": "Altschul DM, Hopkins WD, Herrelko ES et al. (2018). Personality links with lifespan in chimpanzees. eLife 7: e33781.",
+   "url": "https://doi.org/10.7554/eLife.33781",
+   "lic": "CC BY 4.0"
+  },
+  "paras": [
+   {
+    "k": "A",
+    "t": "Every species has to decide, in a sense, how to spend its energy. It can reproduce early and often, and die young; or it can grow slowly, look after its body, and live for many years. Individuals within a species differ too, and this may be one reason why personality exists. A bold, aggressive animal and a calm, careful one are following different plans, and either plan can succeed."
+   },
+   {
+    "k": "B",
+    "t": "To test the idea, Drew Altschul and his colleagues turned to a collection of records on 538 chimpanzees living in zoos, research centres and sanctuaries in five countries. The personality of each animal had been rated on a questionnaire between seven and 24 years earlier. The ratings were grouped into six traits: the five that are used to describe human beings, and a sixth, dominance. Since then 187 of the chimpanzees had died, so the team could see which traits went with a long life."
+   },
+   {
+    "k": "C",
+    "t": "One result stood out among the males. Those rated high in agreeableness, which means that they were cooperative and seldom aggressive, tended to live longer. Among females there was a weaker link between long life and openness, the tendency to explore new things. Chimpanzees become less open as they grow older, however, so this may be an effect of age and not of personality. To the researchers' surprise, extraversion made no difference, although it has been linked to long life in gorillas."
+   },
+   {
+    "k": "D",
+    "t": "The contrast with our own species is just as interesting. In humans, conscientious people tend to live longer, and the usual explanation is that they behave in healthier ways. No such effect was found in the chimpanzees. The authors point out that these were captive animals. In the wild, a careful chimpanzee might treat itself with medicinal plants, but in captivity it has no opportunity to do so, and being careful brings no extra reward."
+   }
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
+    "options": [
+     {
+      "k": "i",
+      "t": "Why a human pattern was not repeated"
+     },
+     {
+      "k": "ii",
+      "t": "Making use of information from the past"
+     },
+     {
+      "k": "iii",
+      "t": "How chimpanzees choose a leader"
+     },
+     {
+      "k": "iv",
+      "t": "The dangers of life in a zoo"
+     },
+     {
+      "k": "v",
+      "t": "More than one way to succeed"
+     },
+     {
+      "k": "vi",
+      "t": "Different results for males and females"
+     }
+    ],
+    "questions": [
+     {
+      "n": 1,
+      "q": "Paragraph A",
+      "a": "v",
+      "ev": "either plan can succeed",
+      "why": "“More than one way to succeed” ứng với “either plan can succeed”."
+     },
+     {
+      "n": 2,
+      "q": "Paragraph B",
+      "a": "ii",
+      "ev": "turned to a collection of records on 538 chimpanzees",
+      "why": "Nhóm nghiên cứu dùng dữ liệu đã có sẵn từ nhiều năm trước."
+     },
+     {
+      "n": 3,
+      "q": "Paragraph C",
+      "a": "vi",
+      "ev": "One result stood out among the males",
+      "why": "Đoạn lần lượt nói con đực rồi con cái, mỗi giới liên quan tới một nét khác nhau."
+     },
+     {
+      "n": 4,
+      "q": "Paragraph D",
+      "a": "i",
+      "ev": "No such effect was found in the chimpanzees",
+      "why": "Ở người có mối liên hệ này, ở tinh tinh thì không, và tác giả giải thích lý do."
+     }
+    ]
+   },
+   {
+    "type": "features",
+    "instruction": "Match each description with the correct personality trait, A–E.",
+    "options": [
+     {
+      "k": "A",
+      "t": "agreeableness"
+     },
+     {
+      "k": "B",
+      "t": "conscientiousness"
+     },
+     {
+      "k": "C",
+      "t": "dominance"
+     },
+     {
+      "k": "D",
+      "t": "extraversion"
+     },
+     {
+      "k": "E",
+      "t": "openness"
+     }
+    ],
+    "questions": [
+     {
+      "n": 5,
+      "q": "It is connected with long life in another kind of ape.",
+      "a": "D",
+      "ev": "it has been linked to long life in gorillas",
+      "why": "“Another kind of ape” là khỉ đột (gorillas)."
+     },
+     {
+      "n": 6,
+      "q": "It is a quality of animals that do not often fight.",
+      "a": "A",
+      "ev": "they were cooperative and seldom aggressive",
+      "why": "“Do not often fight” ứng với “seldom aggressive”."
+     },
+     {
+      "n": 7,
+      "q": "It becomes weaker as chimpanzees age.",
+      "a": "E",
+      "ev": "Chimpanzees become less open as they grow older",
+      "why": "“Less open” nghĩa là tính cởi mở giảm đi."
+     },
+     {
+      "n": 8,
+      "q": "Its usual benefits may not appear in captive animals.",
+      "a": "B",
+      "ev": "in captivity it has no opportunity to do so, and being careful brings no extra reward",
+      "why": "Đoạn cuối nói về “conscientious people”: tính cẩn thận, chu đáo."
+     }
+    ]
+   },
+   {
+    "type": "endings",
+    "instruction": "Complete each sentence with the correct ending from the list below.",
+    "options": [
+     {
+      "k": "A",
+      "t": "the trait changes naturally with age."
+     },
+     {
+      "k": "B",
+      "t": "to avoid fighting with larger animals."
+     },
+     {
+      "k": "C",
+      "t": "different ways of living can be successful."
+     },
+     {
+      "k": "D",
+      "t": "they are kept apart from each other."
+     },
+     {
+      "k": "E",
+      "t": "they cannot use skills that would help them in the wild."
+     }
+    ],
+    "questions": [
+     {
+      "n": 9,
+      "q": "Personality differences may exist because",
+      "a": "C",
+      "ev": "A bold, aggressive animal and a calm, careful one are following different plans, and either plan can succeed",
+      "why": "“Can be successful” ứng với “can succeed”."
+     },
+     {
+      "n": 10,
+      "q": "The result for females is uncertain because",
+      "a": "A",
+      "ev": "Chimpanzees become less open as they grow older, however, so this may be an effect of age and not of personality",
+      "why": "Độ cởi mở vốn đã giảm theo tuổi nên khó tách hai yếu tố."
+     },
+     {
+      "n": 11,
+      "q": "Careful chimpanzees in zoos may gain nothing because",
+      "a": "E",
+      "ev": "in captivity it has no opportunity to do so",
+      "why": "“Cannot use” ứng với “has no opportunity to do so”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "plants",
+  "title": "Can a Plant Learn?",
+  "topic": "Science and society",
+  "src": {
+   "cite": "Gagliano M, Vyazovskiy VV, Borbély AA et al. (2020). Comment on ‘Lack of evidence for associative learning in pea plants’. eLife 9: e61141.",
+   "url": "https://doi.org/10.7554/eLife.61141",
+   "lic": "CC BY 4.0"
+  },
+  "paras": [
+   {
+    "t": "In 2016 Monica Gagliano and her colleagues made an extraordinary claim. They had grown pea seedlings in small Y-shaped mazes, in which light came from one arm and a current of air from a fan told the plants where to expect it. Later, when the light was taken away, many of the seedlings grew towards the place where the air had taught them to look for it. If this is right, plants can connect one event with another, much as a dog connects the sound of a bell with food, although they have no brain at all."
+   },
+   {
+    "t": "Unusual claims need unusually strong support, and so it was welcome news when another scientist, Kasey Markel, tried the experiment again. He found no sign of learning. It would be easy to conclude that the first result was simply a mistake. I think that would be too hasty."
+   },
+   {
+    "t": "In a reply published in 2020, the original team pointed to an important difference. In their own work, every plant grew towards the last place where it had been given light. In Markel's there was only a slight tendency to do so. If the seedlings were not responding properly to the light itself, they could hardly be expected to learn a signal for it. The reason, the team suspects, is stray light. Their own mazes stood well apart in a completely dark room, whereas Markel's shared a small cabinet, in which light could leak from one maze to the next."
+   },
+   {
+    "t": "This is a reasonable objection, but it is not a proof. It shows why the second experiment may have failed, not that the first one succeeded. The team also admits that its own seedlings showed no learning when they were tested at the wrong time of day. An effect that appears only in perfect conditions may be real, but it may equally be an accident. What is needed now is not another letter but a third experiment, designed by both sides together. Until then, anyone who tells you that plants can learn, or that they cannot, is claiming to know more than we do."
+   }
+  ],
+  "groups": [
+   {
+    "type": "ynng",
+    "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "It was useful that another scientist repeated the experiment.",
+      "a": "YES",
+      "ev": "it was welcome news when another scientist, Kasey Markel, tried the experiment again",
+      "why": "“Welcome news” cho thấy tác giả đánh giá tốt việc này."
+     },
+     {
+      "n": 2,
+      "q": "Markel's result proves that the original claim was wrong.",
+      "a": "NO",
+      "ev": "I think that would be too hasty",
+      "why": "Tác giả cho rằng kết luận như vậy là vội vàng."
+     },
+     {
+      "n": 3,
+      "q": "Seedlings of other plants would give clearer results than peas.",
+      "a": "NOT GIVEN",
+      "ev": "They had grown pea seedlings in small Y-shaped mazes",
+      "why": "Bài không nhắc tới loài cây nào khác."
+     },
+     {
+      "n": 4,
+      "q": "The two sides should work together on further research.",
+      "a": "YES",
+      "ev": "a third experiment, designed by both sides together",
+      "why": "“What is needed now” thể hiện đề nghị của tác giả."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "instruction": "Choose the correct letter, A, B, C or D.",
+    "questions": [
+     {
+      "n": 5,
+      "q": "Why does the writer mention a dog and a bell?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "to show that animals learn faster than plants"
+       },
+       {
+        "k": "B",
+        "t": "to illustrate the kind of learning that was claimed"
+       },
+       {
+        "k": "C",
+        "t": "to question whether plants need a brain"
+       },
+       {
+        "k": "D",
+        "t": "to describe an earlier experiment by the same team"
+       }
+      ],
+      "a": "B",
+      "ev": "much as a dog connects the sound of a bell with food",
+      "why": "“Much as” dùng để so sánh, giúp người đọc hình dung kiểu học mà bài nói tới."
+     },
+     {
+      "n": 6,
+      "q": "According to the original team, what was probably wrong with Markel's experiment?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "The room was completely dark."
+       },
+       {
+        "k": "B",
+        "t": "The mazes were too far apart."
+       },
+       {
+        "k": "C",
+        "t": "It was carried out at the wrong time of day."
+       },
+       {
+        "k": "D",
+        "t": "Plants were affected by light meant for others."
+       }
+      ],
+      "a": "D",
+      "ev": "light could leak from one maze to the next",
+      "why": "“Light reached plants from the wrong direction” diễn đạt lại “stray light … leak from one maze to the next”."
+     },
+     {
+      "n": 7,
+      "q": "What is the writer's conclusion?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "The question has not yet been settled."
+       },
+       {
+        "k": "B",
+        "t": "The original team has won the argument."
+       },
+       {
+        "k": "C",
+        "t": "Plants are probably unable to learn."
+       },
+       {
+        "k": "D",
+        "t": "The experiments were not worth doing."
+       }
+      ],
+      "a": "A",
+      "ev": "anyone who tells you that plants can learn, or that they cannot, is claiming to know more than we do",
+      "why": "Cả hai phía đều chưa đủ căn cứ, tức là câu hỏi vẫn còn bỏ ngỏ."
+     }
+    ]
+   },
+   {
+    "type": "endings",
+    "instruction": "Complete each sentence with the correct ending from the list below.",
+    "options": [
+     {
+      "k": "A",
+      "t": "they did not react normally to light."
+     },
+     {
+      "k": "B",
+      "t": "keep the seedlings cool."
+     },
+     {
+      "k": "C",
+      "t": "indicate where light would appear."
+     },
+     {
+      "k": "D",
+      "t": "the mazes were too small for them."
+     },
+     {
+      "k": "E",
+      "t": "it does not confirm the first result."
+     }
+    ],
+    "questions": [
+     {
+      "n": 8,
+      "q": "In the first experiment, moving air was used to",
+      "a": "C",
+      "ev": "a current of air from a fan told the plants where to expect it",
+      "why": "Sau “to” cần động từ nguyên mẫu. Gió báo trước vị trí của ánh sáng."
+     },
+     {
+      "n": 9,
+      "q": "Markel's seedlings may not have learned because",
+      "a": "A",
+      "ev": "If the seedlings were not responding properly to the light itself, they could hardly be expected to learn a signal for it",
+      "why": "“Hardly react” ứng với “not responding properly”."
+     },
+     {
+      "n": 10,
+      "q": "The writer finds the reply incomplete because",
+      "a": "E",
+      "ev": "It shows why the second experiment may have failed, not that the first one succeeded",
+      "why": "Lời đáp chỉ giải thích thí nghiệm sau, không chứng minh thí nghiệm đầu."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "food",
+  "title": "Why Food Advice Keeps Changing",
+  "topic": "Health",
+  "src": {
+   "cite": "Ottaviani JI, Sagi-Kiss V, Schroeter H, Kuhnle GGC (2024). Reliance on self-reports and estimated food composition data in nutrition research introduces significant bias that can only be addressed with biomarkers. eLife 13: e92941.",
+   "url": "https://doi.org/10.7554/eLife.92941",
+   "lic": "CC BY 4.0"
+  },
+  "paras": [
+   {
+    "t": "One month we are told that a certain food protects the heart; the next month a new study says that it does nothing, or even that it does harm. Many people respond by ignoring all such advice, and I cannot blame them. The trouble, however, lies less in the honesty of the scientists than in the quality of their measurements."
+   },
+   {
+    "t": "To study diet, researchers usually ask people what they have eaten, and then look up each item in a table that gives its contents. Both steps are shaky. People forget, and they are inclined to describe the meals they wish they had eaten. The tables are weaker still, because they give a single figure for foods that vary enormously. Two apples picked at the same time from the same tree can differ more than twofold in the amount of many nutrients. Storage, processing and cooking make further differences."
+   },
+   {
+    "t": "How much does this matter? In 2024 Javier Ottaviani and his colleagues examined data from more than 18,000 people. They looked at three substances found in food, and compared the usual method with measurements of biomarkers, chemicals that the body itself produces when it deals with a nutrient. The two approaches often disagreed. Worse, when the team chose different but perfectly possible values for the contents of the foods, the very same diet could be made to look either good or bad for health."
+   },
+   {
+    "t": "The authors recommend that biomarkers should replace guesswork. It will be objected that they are more expensive, and that they have limitations of their own. Both points are true, but a cheap measurement that gives the wrong answer is no bargain. In the meantime there is no need to panic. What I would like to see is a little modesty: headlines which say that a food may be good for you, and reports which explain how anybody knows."
+   }
+  ],
+  "groups": [
+   {
+    "type": "ynng",
+    "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "It is understandable that people pay no attention to advice about food.",
+      "a": "YES",
+      "ev": "Many people respond by ignoring all such advice, and I cannot blame them",
+      "why": "“I cannot blame them” nghĩa là tác giả thông cảm với họ."
+     },
+     {
+      "n": 2,
+      "q": "Dishonest scientists are the main reason why results conflict.",
+      "a": "NO",
+      "ev": "The trouble, however, lies less in the honesty of the scientists than in the quality of their measurements",
+      "why": "“Less in X than in Y”: nguyên nhân chính là Y (đo lường), không phải X (trung thực)."
+     },
+     {
+      "n": 3,
+      "q": "Governments should give more money to research on diet.",
+      "a": "NOT GIVEN",
+      "ev": "The authors recommend that biomarkers should replace guesswork",
+      "why": "Không có câu nào nói về tiền của chính phủ."
+     },
+     {
+      "n": 4,
+      "q": "The cost of biomarkers is a good reason for not using them.",
+      "a": "NO",
+      "ev": "a cheap measurement that gives the wrong answer is no bargain",
+      "why": "Tác giả thừa nhận chúng đắt hơn, nhưng cho rằng rẻ mà sai thì không đáng."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "instruction": "Choose the correct letter, A, B, C or D.",
+    "questions": [
+     {
+      "n": 5,
+      "q": "What does the writer say about people who are asked about their diet?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "They refuse to give exact figures."
+       },
+       {
+        "k": "B",
+        "t": "They change what they eat during the study."
+       },
+       {
+        "k": "C",
+        "t": "They may make their diet sound better than it is."
+       },
+       {
+        "k": "D",
+        "t": "They do not understand the questions."
+       }
+      ],
+      "a": "C",
+      "ev": "they are inclined to describe the meals they wish they had eaten",
+      "why": "“Better than it really is” diễn đạt lại “the meals they wish they had eaten”."
+     },
+     {
+      "n": 6,
+      "q": "What did the team show by changing the values used for foods?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "Opposite conclusions could be drawn from one diet."
+       },
+       {
+        "k": "B",
+        "t": "Most people eat too much of three substances."
+       },
+       {
+        "k": "C",
+        "t": "Tables are accurate for simple foods."
+       },
+       {
+        "k": "D",
+        "t": "Biomarkers give different results every time."
+       }
+      ],
+      "a": "A",
+      "ev": "the very same diet could be made to look either good or bad for health",
+      "why": "“Opposite conclusions” ứng với “either good or bad”."
+     },
+     {
+      "n": 7,
+      "q": "What does the writer want the media to do?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "stop reporting studies about food"
+       },
+       {
+        "k": "B",
+        "t": "warn readers about dangerous foods"
+       },
+       {
+        "k": "C",
+        "t": "publish only studies that use biomarkers"
+       },
+       {
+        "k": "D",
+        "t": "make clear how certain a finding is"
+       }
+      ],
+      "a": "D",
+      "ev": "headlines which say that a food may be good for you, and reports which explain how anybody knows",
+      "why": "Hai yêu cầu: dùng “may” (nói rõ mức độ chắc chắn) và giải thích cơ sở."
+     }
+    ]
+   },
+   {
+    "type": "sentence",
+    "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "limit": 1,
+    "questions": [
+     {
+      "n": 8,
+      "q": "The tables used by researchers supply a single {} for each food.",
+      "a": [
+       "figure"
+      ],
+      "ev": "they give a single figure for foods that vary enormously",
+      "why": "“Supply” ứng với “give”."
+     },
+     {
+      "n": 9,
+      "q": "Apples from one {} may contain very different amounts of a nutrient.",
+      "a": [
+       "tree"
+      ],
+      "ev": "Two apples picked at the same time from the same tree can differ more than twofold",
+      "why": "“One” ứng với “the same”."
+     },
+     {
+      "n": 10,
+      "q": "Biomarkers are chemicals made by the {}.",
+      "a": [
+       "body"
+      ],
+      "ev": "chemicals that the body itself produces when it deals with a nutrient",
+      "why": "Câu hỏi chuyển sang bị động, “made by” ứng với “produces”."
+     }
+    ]
+   },
+   {
+    "type": "summary",
+    "instruction": "Complete the summary using the list of words, A–H, below.",
+    "options": [
+     {
+      "k": "A",
+      "t": "match"
+     },
+     {
+      "k": "B",
+      "t": "differ"
+     },
+     {
+      "k": "C",
+      "t": "memory"
+     },
+     {
+      "k": "D",
+      "t": "honesty"
+     },
+     {
+      "k": "E",
+      "t": "improve"
+     },
+     {
+      "k": "F",
+      "t": "guessing"
+     },
+     {
+      "k": "G",
+      "t": "storage"
+     },
+     {
+      "k": "H",
+      "t": "hide"
+     }
+    ],
+    "layout": {
+     "kind": "text",
+     "title": "Problems with studies of diet",
+     "text": "Studies of diet depend partly on people's {11}, which is often poor, and partly on tables of contents. The tables are unreliable because two examples of the same food may {12} greatly. In a study of over 18,000 people, the usual method often failed to {13} measurements taken from the body. The authors want scientists to use biomarkers instead of {14}."
+    },
+    "questions": [
+     {
+      "n": 11,
+      "a": "C",
+      "ev": "People forget, and they are inclined to describe the meals they wish they had eaten",
+      "why": "“People forget” nên vấn đề nằm ở trí nhớ: “memory”."
+     },
+     {
+      "n": 12,
+      "a": "B",
+      "ev": "foods that vary enormously",
+      "why": "“Vary” cùng nghĩa với “differ”."
+     },
+     {
+      "n": 13,
+      "a": "A",
+      "ev": "The two approaches often disagreed",
+      "why": "“Disagreed” ứng với “failed to match”."
+     },
+     {
+      "n": 14,
+      "a": "F",
+      "ev": "biomarkers should replace guesswork",
+      "why": "“Replace guesswork” nghĩa là không đoán nữa: “instead of guessing”."
      }
     ]
    }

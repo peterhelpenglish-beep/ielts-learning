@@ -1,0 +1,664 @@
+{
+ "id": "04",
+ "title": "Test 4",
+ "minutes": 60,
+ "passages": [
+  {
+   "title": "By the Light of the Moon",
+   "topic": "Animals",
+   "src": {
+    "cite": "Freas CA, Narendra A, Murray T, Cheng K (2024). Polarised moonlight guides nocturnal bull ants home. eLife 13: e97615.",
+    "url": "https://doi.org/10.7554/eLife.97615",
+    "lic": "CC BY 4.0"
+   },
+   "paras": [
+    {
+     "t": "Finding the way home in the dark is a problem for any small creature, and for a bull ant it is a matter of life and death. Myrmecia midas is a large Australian ant that lives beside eucalyptus trees. About twenty minutes after sunset, the workers leave the nest, walk several metres to one of the surrounding trees and climb it to look for food. Some come back when the sky begins to grow light, but almost half return in the middle of the night, when there is no trace of the sun."
+    },
+    {
+     "t": "By day, many insects steer by the sun. They can do so even when the sun itself is behind a cloud or below the horizon, because they are able to see something that human beings cannot. Light travels in waves that normally vibrate in all directions. When sunlight passes through the upper atmosphere, however, much of it is made to vibrate in one direction only, and is then said to be polarised. Seen from the ground, polarised light forms a regular pattern across the whole sky, arranged in circles around the sun. For an animal whose eyes can detect it, this pattern is as good as a compass."
+    },
+    {
+     "t": "The moon produces a pattern of the same kind, since moonlight is only sunlight that has been reflected. The difference is in its strength: polarised moonlight is about a million times dimmer. Until recently, the only animals known to make use of it were certain dung beetles, which need to move away in a straight line with the food they have collected. No animal had been shown to use it in order to find its way home."
+    },
+    {
+     "t": "In 2024 Cody Freas and his colleagues reported an experiment with two nests of bull ants. In the evening they followed workers from the nest and caught them as they started to climb a tree. Later, when the moon was in the sky, the ants were released, and they set off towards home. When an ant had covered part of the distance, the researchers placed over it a round filter, 30 centimetres across, which stood on thin metal legs 10 centimetres above the ground. The ant could walk beneath it without being touched."
+    },
+    {
+     "t": "The filter allowed the researchers to replace the natural pattern in the sky with an artificial one, turned 45 degrees to the left or to the right. If the ants were steering by polarised moonlight, they ought to turn as well. This is just what happened. Under a full moon, ants beneath a filter that had been turned to the right changed course to the right, and the others to the left. When they came out from under the filter and saw the real sky again, they corrected their mistake within about a metre."
+    },
+    {
+     "t": "The next question was whether the ants could manage with less light. The experiment was repeated with a half moon, and with a thin crescent that gave only about a fifth of the light of a full moon. The ants still responded. On nights when there was no moon at all, on the other hand, turning the filter had no effect. This was an important check. It proved that the ants were reacting to the moonlight and not to the filter itself, or to a memory of the evening sky."
+    },
+    {
+     "t": "One detail suggests how the system works. Like many insects, bull ants keep a running record of the distance and direction they have travelled, so that at any moment they know roughly where the nest lies. Ants that were still far from home turned almost as far as the filter told them to. Those that were nearly there turned less than half as much. It seems that the closer they are to the nest, the less they rely on this record, and the more attention they give to familiar objects around them."
+    },
+    {
+     "t": "The results raise a further question. The moon does not shine all night, except when it is full. During part of each month it rises late, and at other times it sets early. The ants responded more weakly at those times of the month when the moon was absent for some of the night, perhaps because their inner record had become less exact. In cities, moreover, the night sky is now so bright that the pattern may be difficult to see. Whether this prevents ants and other night-time travellers from finding their way is something that remains to be studied."
+    }
+   ],
+   "groups": [
+    {
+     "type": "tfng",
+     "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 1,
+       "q": "All of the ants wait until morning before they return to the nest.",
+       "a": "FALSE",
+       "ev": "almost half return in the middle of the night",
+       "why": "Gần một nửa về giữa đêm, nên “all” là sai."
+      },
+      {
+       "n": 2,
+       "q": "Human beings are unable to see the pattern made by polarised light.",
+       "a": "TRUE",
+       "ev": "they are able to see something that human beings cannot",
+       "why": "“Something that human beings cannot” chính là ánh sáng phân cực được giải thích ngay sau đó."
+      },
+      {
+       "n": 3,
+       "q": "Dung beetles use polarised moonlight to find their way home.",
+       "a": "FALSE",
+       "ev": "No animal had been shown to use it in order to find its way home",
+       "why": "Bọ hung dùng nó để đi thẳng ra xa, không phải để về tổ."
+      },
+      {
+       "n": 4,
+       "q": "The two nests that were studied contained about the same number of ants.",
+       "a": "NOT GIVEN",
+       "ev": "reported an experiment with two nests of bull ants",
+       "why": "Bài không cho biết số kiến trong mỗi tổ."
+      },
+      {
+       "n": 5,
+       "q": "The ants reacted to the filter even when only a thin moon was visible.",
+       "a": "TRUE",
+       "ev": "with a thin crescent that gave only about a fifth of the light of a full moon. The ants still responded",
+       "why": "“A thin moon” ứng với “a thin crescent”."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "instruction": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+     "limit": 1,
+     "img": "img/ant.svg",
+     "alt": "An ant walking under a round disc held above the ground. 6 points to the disc, 7 to one of its supports, 8 to an arrow showing how far the pattern has been turned, 9 to the bend in the ant's path after it leaves the disc.",
+     "questions": [
+      {
+       "n": 6,
+       "q": "round {}, 30 cm across",
+       "a": [
+        "filter"
+       ],
+       "ev": "placed over it a round filter, 30 centimetres across",
+       "why": "Con số 30 cm giúp tìm đúng câu."
+      },
+      {
+       "n": 7,
+       "q": "thin metal {}",
+       "a": [
+        "legs"
+       ],
+       "ev": "stood on thin metal legs 10 centimetres above the ground",
+       "why": "Bộ phận đỡ tấm lọc."
+      },
+      {
+       "n": 8,
+       "q": "artificial pattern turned by 45 {}",
+       "a": [
+        "degrees"
+       ],
+       "ev": "turned 45 degrees to the left or to the right",
+       "why": "Sau con số cần đơn vị."
+      },
+      {
+       "n": 9,
+       "q": "ant corrects its course within about one {}",
+       "a": [
+        "metre",
+        "meter"
+       ],
+       "ev": "they corrected their mistake within about a metre",
+       "why": "“Corrects its course” ứng với “corrected their mistake”."
+      }
+     ]
+    },
+    {
+     "type": "summary",
+     "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+     "limit": 1,
+     "layout": {
+      "kind": "notes",
+      "title": "How the ants find their way",
+      "items": [
+       "They remember the {10} and direction they have travelled.",
+       "Far from the nest: they turn almost as much as the filter.",
+       "Near the nest: they turn less than {11} as much, and pay more attention to familiar {12}.",
+       "Possible problem in cities: the sky may be too {13} for the pattern to be seen."
+      ]
+     },
+     "questions": [
+      {
+       "n": 10,
+       "a": [
+        "distance"
+       ],
+       "ev": "keep a running record of the distance and direction they have travelled",
+       "why": "Hai thứ được ghi lại: khoảng cách và hướng."
+      },
+      {
+       "n": 11,
+       "a": [
+        "half"
+       ],
+       "ev": "Those that were nearly there turned less than half as much",
+       "why": "“Near the nest” ứng với “nearly there”."
+      },
+      {
+       "n": 12,
+       "a": [
+        "objects"
+       ],
+       "ev": "the more attention they give to familiar objects around them",
+       "why": "Sau “familiar” cần danh từ."
+      },
+      {
+       "n": 13,
+       "a": [
+        "bright"
+       ],
+       "ev": "the night sky is now so bright that the pattern may be difficult to see",
+       "why": "Sau “too” cần tính từ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fields in Stripes",
+   "topic": "Farming",
+   "src": {
+    "cite": "Croijmans L, Cuperus F, van Apeldoorn DF et al. (2025). Strip cropping shows promising increases in ground beetle community diversity compared to monocultures. eLife 14: e104762.",
+    "url": "https://doi.org/10.7554/eLife.104762",
+    "lic": "CC BY 4.0"
+   },
+   "paras": [
+    {
+     "k": "A",
+     "t": "Modern farming has been extraordinarily successful at producing food, and it owes much of this success to simplicity. A single crop is sown from one edge of a field to the other, so that large machines can plant, spray and harvest it without interruption. For wildlife, however, such a field is close to a desert. Insects make up about four fifths of all animal species, and their numbers are falling in many parts of the world. The spread of intensive agriculture is one of the main reasons."
+    },
+    {
+     "k": "B",
+     "t": "It has long been known that growing several crops side by side is better for insects, and often for the crops as well. Gardeners do it, and so do millions of farmers who work by hand. The obstacle is the machinery. A machine designed to harvest wheat cannot pick its way between rows of cabbages, and few farmers in wealthy countries can afford to replace it with human labour. There is also the question of time, because every crop has its own calendar, and a field that needs attention in twelve different weeks is harder to manage than one that needs it in three. Mixed planting has therefore been dismissed as something that is charming but impractical."
+    },
+    {
+     "k": "C",
+     "t": "Strip cropping is an attempt to escape from this difficulty. The field is divided into long bands, each with its own crop. The bands are wide enough for ordinary machines, yet narrow enough for insects to move from one to the next. The farmer can go on using the equipment that he or she already owns, and the order of the strips can be changed from year to year. On one of the experimental farms in the Netherlands, for example, eight different crops grow beside one another in strips six metres wide. Dutch farmers have been trying out the method since 2014, and seen from the air their land looks like a striped shirt."
+    },
+    {
+     "k": "D",
+     "t": "Do insects really benefit? To find out, a team led by Luuk Croijmans studied ground beetles, which spend most of their lives on the soil and react quickly to changes in their surroundings. They are also the farmer's friends, since many of them eat pests and the seeds of weeds. The method was simple. Small cups were sunk into the ground so that beetles running over the surface fell in. The cups were emptied at intervals during the growing season, and every beetle was identified. Over four years, on four organic farms and in 14 different crops, the team caught more than 48,000 beetles belonging to 71 species. Strips were always compared with fields of a single crop."
+    },
+    {
+     "k": "E",
+     "t": "The difference was clear. On average the striped fields contained 15 per cent more species and 30 per cent more beetles. The authors suggest that a field of stripes offers more hiding places and a wider choice of food, and that it changes less suddenly than a field which is harvested all at once. The first figure is not much smaller than the gain of about 20 per cent that is achieved when a farm changes from conventional to organic methods. As the farms in this study were organic already, the improvement came on top of that. Other studies suggest, moreover, that the amount of food produced by strip cropping is not greatly reduced. A farmer who is considering a change would no doubt want to see that confirmed."
+    },
+    {
+     "k": "F",
+     "t": "The explanation turned out to be less exciting than some had hoped. Strips did not attract rare species that are never seen on ordinary farms. Each crop has beetles of its own, and a field with six crops simply contains the beetles of all six. The insects mixed less than expected, too, for many seem unwilling to cross from one crop to another. Not every species gained, either: one large and very common beetle was actually found less often in the strips. The authors conclude that strip cropping is a useful tool, but that it cannot take the place of the wild corners, hedges and ditches on which the rarest insects depend."
+    }
+   ],
+   "groups": [
+    {
+     "type": "headings",
+     "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
+     "options": [
+      {
+       "k": "i",
+       "t": "The limits of what stripes can do"
+      },
+      {
+       "k": "ii",
+       "t": "Why a good idea is seldom used"
+      },
+      {
+       "k": "iii",
+       "t": "How beetles damage crops"
+      },
+      {
+       "k": "iv",
+       "t": "The way in which the research was carried out"
+      },
+      {
+       "k": "v",
+       "t": "The price of an efficient system"
+      },
+      {
+       "k": "vi",
+       "t": "Persuading farmers to go organic"
+      },
+      {
+       "k": "vii",
+       "t": "A compromise between machines and nature"
+      },
+      {
+       "k": "viii",
+       "t": "Measuring the improvement"
+      }
+     ],
+     "questions": [
+      {
+       "n": 14,
+       "q": "Paragraph A",
+       "a": "v",
+       "ev": "For wildlife, however, such a field is close to a desert",
+       "why": "Ý chính nằm sau “however”: hiệu quả nhưng gây hại cho côn trùng."
+      },
+      {
+       "n": 15,
+       "q": "Paragraph B",
+       "a": "ii",
+       "ev": "The obstacle is the machinery",
+       "why": "Trồng xen tốt, nhưng máy móc không làm được."
+      },
+      {
+       "n": 16,
+       "q": "Paragraph C",
+       "a": "vii",
+       "ev": "Strip cropping is an attempt to escape from this difficulty",
+       "why": "“A compromise” nghĩa là dung hoà: đủ rộng cho máy, đủ hẹp cho côn trùng."
+      },
+      {
+       "n": 17,
+       "q": "Paragraph D",
+       "a": "iv",
+       "ev": "Small cups were sunk into the ground so that beetles running over the surface fell in",
+       "why": "Cả đoạn tả đối tượng và cách làm nghiên cứu."
+      },
+      {
+       "n": 18,
+       "q": "Paragraph E",
+       "a": "viii",
+       "ev": "On average the striped fields contained 15 per cent more species and 30 per cent more beetles",
+       "why": "Đoạn đưa ra số liệu và so sánh với canh tác hữu cơ."
+      },
+      {
+       "n": 19,
+       "q": "Paragraph F",
+       "a": "i",
+       "ev": "cannot take the place of the wild corners, hedges and ditches",
+       "why": "Đoạn giải thích vì sao lợi ích có giới hạn."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "n": 20,
+       "q": "Why did the team choose to study ground beetles?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "They are easier to catch than other insects."
+        },
+        {
+         "k": "B",
+         "t": "They are in danger of dying out."
+        },
+        {
+         "k": "C",
+         "t": "They respond rapidly to their environment."
+        },
+        {
+         "k": "D",
+         "t": "They are the most common insects on farms."
+        }
+       ],
+       "a": "C",
+       "ev": "react quickly to changes in their surroundings",
+       "why": "“Respond rapidly to their environment” diễn đạt lại câu này."
+      },
+      {
+       "n": 21,
+       "q": "What does the writer say about the amount of food produced by strip cropping?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "More evidence would be welcome."
+        },
+        {
+         "k": "B",
+         "t": "It is greater than in ordinary fields."
+        },
+        {
+         "k": "C",
+         "t": "It was measured by Croijmans's team."
+        },
+        {
+         "k": "D",
+         "t": "It falls by about 15 per cent."
+        }
+       ],
+       "a": "A",
+       "ev": "A farmer who is considering a change would no doubt want to see that confirmed",
+       "why": "Có nghiên cứu cho rằng sản lượng không giảm nhiều, nhưng tác giả nói cần xác nhận thêm."
+      },
+      {
+       "n": 22,
+       "q": "What was found about the movement of beetles?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "They move from ordinary fields into striped ones."
+        },
+        {
+         "k": "B",
+         "t": "They travel further in narrow strips."
+        },
+        {
+         "k": "C",
+         "t": "They follow the machines."
+        },
+        {
+         "k": "D",
+         "t": "They tend to stay in the same crop."
+        }
+       ],
+       "a": "D",
+       "ev": "many seem unwilling to cross from one crop to another",
+       "why": "“Tend to stay in the same crop” là nói ngược lại của “unwilling to cross”."
+      }
+     ]
+    },
+    {
+     "type": "summary",
+     "instruction": "Complete the table below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+     "limit": 1,
+     "layout": {
+      "kind": "table",
+      "title": "The beetle study",
+      "head": [
+       "",
+       "Details"
+      ],
+      "rows": [
+       [
+        "Where",
+        "four organic farms, {23} crops"
+       ],
+       [
+        "Traps",
+        "small {24} in the ground"
+       ],
+       [
+        "Catch",
+        "over 48,000 beetles of {25} species"
+       ],
+       [
+        "Result",
+        "15 per cent more species and {26} per cent more beetles in striped fields"
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "n": 23,
+       "a": [
+        "14",
+        "fourteen"
+       ],
+       "ev": "on four organic farms and in 14 different crops",
+       "why": "Có nhiều con số trong câu, chú ý số đứng trước “crops”."
+      },
+      {
+       "n": 24,
+       "a": [
+        "cups"
+       ],
+       "ev": "Small cups were sunk into the ground",
+       "why": "“Traps” là lời giải thích của đề; dụng cụ trong bài là “cups”."
+      },
+      {
+       "n": 25,
+       "a": [
+        "71"
+       ],
+       "ev": "more than 48,000 beetles belonging to 71 species",
+       "why": "Hàng này hỏi số loài, không hỏi số con."
+      },
+      {
+       "n": 26,
+       "a": [
+        "30",
+        "thirty"
+       ],
+       "ev": "15 per cent more species and 30 per cent more beetles",
+       "why": "15% là số loài, 30% là số cá thể."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Science Before the Referee",
+   "topic": "Science and society",
+   "src": {
+    "cite": "Abdill RJ, Blekhman R (2019). Tracking the popularity and outcomes of all bioRxiv preprints. eLife 8: e45133.",
+    "url": "https://doi.org/10.7554/eLife.45133",
+    "lic": "CC BY 4.0"
+   },
+   "paras": [
+    {
+     "k": "A",
+     "t": "A scientist who has made a discovery does not simply announce it. The report is sent to a journal, whose editor passes it to two or three experts in the same field. They look for errors, ask for further experiments and advise the editor whether to accept it. This process, known as peer review, is slow. A year may go by, and sometimes two, before the work appears in print. In the meantime other people may be wasting their efforts on a problem that has already been solved."
+    },
+    {
+     "k": "B",
+     "t": "Physicists grew tired of waiting long ago. Since 1991 they have placed their reports on a public website as soon as they are written, and left the journals to catch up later. Such a report is called a preprint. Biologists were much more cautious. Several attempts to set up a similar service for them failed, partly because powerful organisations objected to the circulation of work that had not been checked. It was not until 2013 that a site called bioRxiv was launched and began to attract large numbers of users."
+    },
+    {
+     "k": "C",
+     "t": "How large became clear in 2019, when Richard Abdill and Ran Blekhman published an analysis of its first five years. They had written a computer program that visited the site and recorded the details of all 37,648 preprints it contained. The growth was striking. In October 2018 alone more than 2,100 new reports were added, and readers downloaded over a million copies in the same month. Brain research accounted for the largest share. A typical report was downloaded a few hundred times, mostly in its first weeks."
+    },
+    {
+     "k": "D",
+     "t": "The most interesting figures concern what happened next. Those who dislike preprints have always claimed that they are a home for work that no journal would accept. The study does not support this. About two thirds of the preprints posted before 2017 were later published in journals that use peer review, and most of these appeared within eight months or so. Nor do the reports seem to change very much on the way. An earlier comparison, made for physics, found that the final version was usually almost the same as the first."
+    },
+    {
+     "k": "E",
+     "t": "Abdill and Blekhman also noticed that preprints which had been downloaded often tended to appear in the more famous journals. It would be a mistake to read too much into this. Editors may be influenced by popularity, or good work may simply attract both readers and editors, or well-known authors may have an advantage with both. The authors themselves warn that nothing in their data shows which explanation is right, and I wish that everyone who quotes them would do the same."
+    },
+    {
+     "k": "F",
+     "t": "There remains the question of the public. A preprint is open to everybody, including people who do not understand that nobody has checked it. During an epidemic, when millions are desperate for news, that is a real danger, and a single careless report can do great harm. But the answer cannot be to hide research from view. Peer review, after all, is no guarantee of truth: false results are published in the best journals every year. What a reader needs to know about any report is how far it has been tested, and by whom. Websites that carry preprints should say so in large letters at the top of every page, and journalists should pass the warning on."
+    },
+    {
+     "k": "G",
+     "t": "Seen in this light, the preprint is not a threat to good science but a return to its original spirit. The first scientific societies met in order to hear about new work and argue over it, and they did not wait for anybody's permission. If a report can be read and criticised by a thousand people in its first month, it may well be examined more thoroughly than it would be by three experts who are short of time. Journals will continue to have a role, but it will be a different one: less that of a gatekeeper, and more that of a guide."
+    }
+   ],
+   "groups": [
+    {
+     "type": "ynng",
+     "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 27,
+       "q": "The slowness of peer review can lead to wasted effort.",
+       "a": "YES",
+       "ev": "other people may be wasting their efforts on a problem that has already been solved",
+       "why": "Tác giả nêu đây là hậu quả của việc chờ một, hai năm."
+      },
+      {
+       "n": 28,
+       "q": "The study confirms that preprints are mostly work of poor quality.",
+       "a": "NO",
+       "ev": "The study does not support this",
+       "why": "“This” chỉ lời chê rằng preprint là nơi chứa bài không tạp chí nào nhận."
+      },
+      {
+       "n": 29,
+       "q": "Too many people quote the authors' findings without proper caution.",
+       "a": "YES",
+       "ev": "I wish that everyone who quotes them would do the same",
+       "why": "“I wish … would” cho thấy hiện nay nhiều người chưa làm như vậy."
+      },
+      {
+       "n": 30,
+       "q": "Preprints should not be available to the general public.",
+       "a": "NO",
+       "ev": "the answer cannot be to hide research from view",
+       "why": "Tác giả bác bỏ việc giấu nghiên cứu khỏi công chúng."
+      },
+      {
+       "n": 31,
+       "q": "Authors should have to pay when they post a preprint.",
+       "a": "NOT GIVEN",
+       "ev": "Websites that carry preprints should say so in large letters at the top of every page",
+       "why": "Bài đề nghị ghi cảnh báo, không nói tới chuyện thu phí."
+      }
+     ]
+    },
+    {
+     "type": "endings",
+     "instruction": "Complete each sentence with the correct ending from the list below.",
+     "options": [
+      {
+       "k": "A",
+       "t": "they were opposed by influential bodies."
+      },
+      {
+       "k": "B",
+       "t": "the reports were too long to read."
+      },
+      {
+       "k": "C",
+       "t": "a large number of readers can comment on them."
+      },
+      {
+       "k": "D",
+       "t": "they were unwilling to accept long delays."
+      },
+      {
+       "k": "E",
+       "t": "journals refused to publish their work."
+      },
+      {
+       "k": "F",
+       "t": "there are several possible reasons for it."
+      }
+     ],
+     "questions": [
+      {
+       "n": 32,
+       "q": "Physicists began to use preprints because",
+       "a": "D",
+       "ev": "Physicists grew tired of waiting long ago",
+       "why": "“Unwilling to accept long delays” ứng với “grew tired of waiting”."
+      },
+      {
+       "n": 33,
+       "q": "Early preprint services for biologists did not succeed, partly because",
+       "a": "A",
+       "ev": "powerful organisations objected to the circulation of work that had not been checked",
+       "why": "“Opposed by” ứng với “objected to”."
+      },
+      {
+       "n": 34,
+       "q": "The link between downloads and famous journals is hard to explain because",
+       "a": "F",
+       "ev": "nothing in their data shows which explanation is right",
+       "why": "Có ba cách giải thích và dữ liệu không cho biết cái nào đúng."
+      },
+      {
+       "n": 35,
+       "q": "Preprints may be examined thoroughly because",
+       "a": "C",
+       "ev": "If a report can be read and criticised by a thousand people in its first month",
+       "why": "“A large number of readers” ứng với “a thousand people”."
+      }
+     ]
+    },
+    {
+     "type": "summary",
+     "instruction": "Complete the summary using the list of words, A–H, below.",
+     "options": [
+      {
+       "k": "A",
+       "t": "delay"
+      },
+      {
+       "k": "B",
+       "t": "warning"
+      },
+      {
+       "k": "C",
+       "t": "punish"
+      },
+      {
+       "k": "D",
+       "t": "mistakes"
+      },
+      {
+       "k": "E",
+       "t": "minority"
+      },
+      {
+       "k": "F",
+       "t": "advise"
+      },
+      {
+       "k": "G",
+       "t": "majority"
+      },
+      {
+       "k": "H",
+       "t": "payment"
+      }
+     ],
+     "layout": {
+      "kind": "text",
+      "title": "The case for preprints",
+      "text": "In peer review, experts read a report and look for {36}. This can cause a long {37} before the work is published. Preprints avoid the problem, and the {38} of those on bioRxiv are eventually accepted by journals. Because the public can also read them, each one should carry a clear {39}. In future, the main role of journals may be to {40} readers and not to keep reports out."
+     },
+     "questions": [
+      {
+       "n": 36,
+       "a": "D",
+       "ev": "They look for errors, ask for further experiments and advise the editor whether to accept it",
+       "why": "Các chuyên gia tìm lỗi: “mistakes” đồng nghĩa với “errors”."
+      },
+      {
+       "n": 37,
+       "a": "A",
+       "ev": "This process, known as peer review, is slow",
+       "why": "“Slow” ứng với “takes a long time”, nên danh từ hợp nghĩa là “delay”."
+      },
+      {
+       "n": 38,
+       "a": "G",
+       "ev": "About two thirds of the preprints posted before 2017 were later published in journals that use peer review",
+       "why": "“Two thirds” là phần lớn: “majority”."
+      },
+      {
+       "n": 39,
+       "a": "B",
+       "ev": "people who do not understand that nobody has checked it",
+       "why": "“Nobody has checked it” nên người đọc cần được cảnh báo: “warning”."
+      },
+      {
+       "n": 40,
+       "a": "F",
+       "ev": "less that of a gatekeeper, and more that of a guide",
+       "why": "“Guide” là người dẫn đường, giúp người đọc chọn: “advise”."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

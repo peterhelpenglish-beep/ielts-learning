@@ -1,0 +1,640 @@
+{
+ "id": "02",
+ "title": "Test 2",
+ "minutes": 60,
+ "passages": [
+  {
+   "title": "The Blight That Crossed the Ocean",
+   "topic": "History and science",
+   "src": {
+    "cite": "Yoshida K, Schuenemann VJ, Cano LM et al. (2013). The rise and fall of the Phytophthora infestans lineage that triggered the Irish potato famine. eLife 2: e00731.",
+    "url": "https://doi.org/10.7554/eLife.00731",
+    "lic": "CC0"
+   },
+   "paras": [
+    {
+     "t": "The potato came to Europe from South America soon after the Spanish conquest, and for three centuries it grew there without serious trouble. Then, in 1845, a disease that Europeans had never seen before appeared in Belgium. The leaves of infected plants turned black, the potatoes rotted, and within months whole fields had been lost. People blamed the weather, the soil and even electricity in the air. From Belgium the disease spread to neighbouring countries, and before long it had reached Great Britain and Ireland."
+    },
+    {
+     "t": "Nowhere were the consequences worse than in Ireland, where a large part of the population lived on little else but potatoes. Around a million people died in the Great Famine that followed, and another million were forced to leave the island. The population has never fully recovered: even today it is less than three quarters of what it was at the beginning of the 1840s. Farmers at the time had no means of fighting the disease. Chemical treatments, and potatoes bred to resist it, would not be available for several more decades."
+    },
+    {
+     "t": "The cause of the disaster was a microscopic organism called Phytophthora infestans. It looks like a fungus but belongs to a different group. Its original home is thought to be the Toluca Valley in Mexico, where it lives on wild relatives of the potato and exists in a great many forms. Outside Mexico, by contrast, there was very little variety until the late 1970s. For most of the twentieth century a single strain, known as US-1, was found almost everywhere that potatoes were grown. It was natural to suppose that the same strain had been responsible for the famine."
+    },
+    {
+     "t": "In 2001 that view was challenged by researchers who examined a small amount of genetic material from old plant collections. The question was finally settled in 2013 by an international team led by Kentaro Yoshida. The team made use of something that Victorian scientists had left behind without knowing how valuable it would be. In the nineteenth century, botanists regularly dried and pressed diseased leaves, attached them to sheets of paper and stored them in collections called herbaria. Leaves of potato and tomato plants gathered in Ireland, Great Britain, mainland Europe and North America from 1845 onwards were still lying in the herbaria of Munich and London."
+    },
+    {
+     "t": "The dried leaves contained broken fragments of DNA, some of it from the plant and some from the organism that had killed it. Using modern methods, the researchers were able to put together the genetic code of 11 historical samples, and they compared these with 15 modern strains. The result was a surprise to supporters of both earlier theories. The historical samples were almost identical to one another, although they had been collected over a period of some 50 years and on both sides of the Atlantic. They were not US-1, however, nor did they match any other modern strain that was examined. The team gave the newly discovered strain the name HERB-1, after the herbaria in which it had been found."
+    },
+    {
+     "t": "HERB-1 and US-1 turned out to be close relatives, rather like cousins. By comparing the number of differences between them, the researchers estimated that the two had separated only in the early nineteenth century. Since Mexico itself contained so many different forms, it seemed unlikely that two such similar strains had left it independently. The team therefore proposed that a small population of the organism had first become established somewhere outside its original home, possibly in North America, and that both strains came from there."
+    },
+    {
+     "t": "What became of HERB-1? It dominated for at least half a century and then disappeared from view. The researchers suspect that its end was connected with the arrival, early in the twentieth century, of the first potatoes bred for their resistance to disease. HERB-1 may have been unable to infect them, and US-1 took its place. It is possible, all the same, that the old strain survives in some remote region where traditional potatoes are still grown. Now that its genetic code is known, scientists can look for it."
+    },
+    {
+     "t": "The story is not only of historical interest. Late blight remains the most destructive disease of the potato, which is the world's third most important food crop. The amount lost to it every year would be enough to feed at least 80 million people. The organism adapts quickly, and new forms can appear whenever different strains meet and reproduce. Understanding how one strain rises and another falls may help plant breeders to stay a step ahead."
+    }
+   ],
+   "groups": [
+    {
+     "type": "tfng",
+     "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 1,
+       "q": "Potatoes were affected by several serious diseases during their first three centuries in Europe.",
+       "a": "FALSE",
+       "ev": "for three centuries it grew there without serious trouble",
+       "why": "“Without serious trouble” trái với “several serious diseases”."
+      },
+      {
+       "n": 2,
+       "q": "The disease was seen in Belgium before it was seen in Ireland.",
+       "a": "TRUE",
+       "ev": "From Belgium the disease spread to neighbouring countries, and before long it had reached Great Britain and Ireland",
+       "why": "Thứ tự lan truyền: Bỉ trước, sau đó mới tới Ireland."
+      },
+      {
+       "n": 3,
+       "q": "Most of the people who left Ireland during the famine went to North America.",
+       "a": "NOT GIVEN",
+       "ev": "another million were forced to leave the island",
+       "why": "Bài chỉ nói họ phải rời đi, không nói đi đâu."
+      },
+      {
+       "n": 4,
+       "q": "In the 1840s farmers were able to protect their potatoes with chemicals.",
+       "a": "FALSE",
+       "ev": "Farmers at the time had no means of fighting the disease",
+       "why": "Các biện pháp hoá học mãi vài chục năm sau mới có."
+      },
+      {
+       "n": 5,
+       "q": "Phytophthora infestans is a type of fungus.",
+       "a": "FALSE",
+       "ev": "It looks like a fungus but belongs to a different group",
+       "why": "Giống nấm nhưng không phải nấm. Đừng dừng lại ở vế đầu của câu."
+      }
+     ]
+    },
+    {
+     "type": "summary",
+     "instruction": "Complete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+     "limit": 1,
+     "layout": {
+      "kind": "notes",
+      "title": "The 2013 study",
+      "items": [
+       "Material: diseased {6} of potato and tomato plants, dried in the nineteenth century",
+       "Stored in: collections known as {7}",
+       "Compared: 11 historical samples and {8} modern strains",
+       "Finding: historical samples were almost {9}, and different from every modern strain examined"
+      ]
+     },
+     "questions": [
+      {
+       "n": 6,
+       "a": [
+        "leaves"
+       ],
+       "ev": "botanists regularly dried and pressed diseased leaves",
+       "why": "Thứ được sấy khô và ép: “leaves”."
+      },
+      {
+       "n": 7,
+       "a": [
+        "herbaria"
+       ],
+       "ev": "stored them in collections called herbaria",
+       "why": "“Collections called …” cho biết tên gọi cần điền."
+      },
+      {
+       "n": 8,
+       "a": [
+        "15",
+        "fifteen"
+       ],
+       "ev": "they compared these with 15 modern strains",
+       "why": "Đề hỏi số chủng hiện đại. 11 là số mẫu lịch sử."
+      },
+      {
+       "n": 9,
+       "a": [
+        "identical"
+       ],
+       "ev": "The historical samples were almost identical to one another",
+       "why": "Sau “almost” cần tính từ."
+      }
+     ]
+    },
+    {
+     "type": "short",
+     "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "limit": 2,
+     "questions": [
+      {
+       "n": 10,
+       "q": "In which country did Phytophthora infestans probably originate?",
+       "a": [
+        "Mexico"
+       ],
+       "ev": "Its original home is thought to be the Toluca Valley in Mexico",
+       "why": "“Probably originate” ứng với “original home is thought to be”."
+      },
+      {
+       "n": 11,
+       "q": "Which strain was common around the world for most of the twentieth century?",
+       "a": [
+        "US-1"
+       ],
+       "ev": "a single strain, known as US-1, was found almost everywhere",
+       "why": "“Common around the world” ứng với “found almost everywhere”."
+      },
+      {
+       "n": 12,
+       "q": "What new quality of early twentieth-century potatoes may have ended the dominance of HERB-1?",
+       "a": [
+        "resistance"
+       ],
+       "ev": "the first potatoes bred for their resistance to disease",
+       "why": "Câu hỏi hỏi “quality” (đặc tính), nên cần danh từ “resistance”: khả năng kháng bệnh."
+      },
+      {
+       "n": 13,
+       "q": "What must scientists know in order to search for HERB-1 today?",
+       "a": [
+        "genetic code"
+       ],
+       "ev": "Now that its genetic code is known, scientists can look for it",
+       "why": "“Now that … is known” nêu điều kiện để tìm kiếm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How Tall Is the World?",
+   "topic": "Health",
+   "src": {
+    "cite": "NCD Risk Factor Collaboration (2016). A century of trends in adult human height. eLife 5: e13410.",
+    "url": "https://doi.org/10.7554/eLife.13410",
+    "lic": "CC BY 4.0"
+   },
+   "paras": [
+    {
+     "k": "A",
+     "t": "How tall a person becomes depends largely on the parents: height is among the most strongly inherited of all human characteristics. It might be expected, then, that differences between nations are inherited as well. For the most part they are not. When the average height of a whole population rises or falls, genes can hardly be responsible, since they do not change so quickly. The explanation has to be sought in the conditions in which children grow up, above all in what they eat and how often they are ill. Two brothers separated at birth, one growing up with plenty and the other with hunger and repeated infections, would probably finish with quite different heights."
+    },
+    {
+     "k": "B",
+     "t": "This makes height a useful record of the past. An adult's height is fixed by the end of the teenage years, and it preserves traces of childhood just as the rings of a tree preserve traces of good and bad summers. Historians have long made use of the fact. Armies measured their recruits, and prisons measured their inmates, so in parts of Europe, in the United States and in Japan the figures go back as far as 250 years. Unfortunately, such records deal mainly with men, and for most of the world they do not exist at all."
+    },
+    {
+     "k": "C",
+     "t": "In 2016 a large international network of health scientists set out to fill the gaps. They brought together 1,472 studies in which more than 18.6 million people had been measured. Studies in which people had simply been asked how tall they were had to be left out, because the answers cannot be trusted. With the help of a statistical model, the network then estimated the average height of men and women in 200 countries, for every year of birth from 1896 to 1996. The figures for some countries rest on far fewer surveys than those for others, and the network is careful to say that these are less certain."
+    },
+    {
+     "k": "D",
+     "t": "The results show that nearly everybody has grown, but by no means equally. The greatest increase of all was among the women of South Korea, who gained just over 20 centimetres in a hundred years. Among men the record belongs to Iran, with an increase of 16.5 centimetres. Japanese women born in 1896 were among the shortest in the world; the Japanese then grew rapidly too, but the Chinese have now passed them. In the United States, by contrast, growth came to a halt some time ago, and the country has been overtaken by much of Europe. The tallest men in the world are now the Dutch, whose average is about 182.5 centimetres; the tallest women are found in Latvia."
+    },
+    {
+     "k": "E",
+     "t": "Not all the news was good. In parts of South Asia, adults are only slightly taller than their great-grandparents were. The women of Guatemala, who were the shortest in the world in 1896 at about 140 centimetres, are still near the bottom of the list. In some African countries the trend has even been reversed, so that people born near the end of the period were shorter than those born a generation before. The researchers connect this with the economic difficulties of the late twentieth century, when populations were rising while incomes, health services and the quality of the diet declined. The gap between the tallest and the shortest nations, about 20 centimetres a century ago, has not become any smaller."
+    },
+    {
+     "k": "F",
+     "t": "Does it matter? In several ways it does. Taller people tend to live longer, and are less likely to suffer from heart disease. Tall women have fewer problems when they give birth. There is even evidence that tall people receive more education and earn higher salaries. The picture is not entirely one-sided, since being tall increases the risk of certain cancers. But the real importance of the figures lies elsewhere. Where a population has stopped growing before it has reached a healthy height, something in the lives of its children needs to be put right. Many governments already weigh and measure small children as a matter of routine. The network recommends that teenagers and adults should be followed as well, so that a problem can be noticed before it has affected a whole generation."
+    }
+   ],
+   "groups": [
+    {
+     "type": "headings",
+     "instruction": "Choose the correct heading for each paragraph from the list of headings below.",
+     "options": [
+      {
+       "k": "i",
+       "t": "Building a worldwide collection of data"
+      },
+      {
+       "k": "ii",
+       "t": "How to encourage children to grow"
+      },
+      {
+       "k": "iii",
+       "t": "Places with little progress, or none"
+      },
+      {
+       "k": "iv",
+       "t": "A cause that lies in childhood, not in the genes"
+      },
+      {
+       "k": "v",
+       "t": "The disadvantages of being short in sport"
+      },
+      {
+       "k": "vi",
+       "t": "Reasons for taking the figures seriously"
+      },
+      {
+       "k": "vii",
+       "t": "A source of evidence about earlier times"
+      },
+      {
+       "k": "viii",
+       "t": "Growth for almost everyone, and the biggest winners"
+      }
+     ],
+     "questions": [
+      {
+       "n": 14,
+       "q": "Paragraph A",
+       "a": "iv",
+       "ev": "The explanation has to be sought in the conditions in which children grow up",
+       "why": "Đoạn bác bỏ gen và đưa ra nguyên nhân là điều kiện sống thời thơ ấu."
+      },
+      {
+       "n": 15,
+       "q": "Paragraph B",
+       "a": "vii",
+       "ev": "it preserves traces of childhood just as the rings of a tree preserve traces of good and bad summers",
+       "why": "Chiều cao như một nguồn sử liệu, kèm hạn chế của nó."
+      },
+      {
+       "n": 16,
+       "q": "Paragraph C",
+       "a": "i",
+       "ev": "They brought together 1,472 studies in which more than 18.6 million people had been measured",
+       "why": "Cả đoạn nói cách gom và chọn lọc dữ liệu."
+      },
+      {
+       "n": 17,
+       "q": "Paragraph D",
+       "a": "viii",
+       "ev": "The results show that nearly everybody has grown, but by no means equally",
+       "why": "“Winners” là những nước tăng nhiều nhất: Hàn Quốc, Iran, Hà Lan, Latvia."
+      },
+      {
+       "n": 18,
+       "q": "Paragraph E",
+       "a": "iii",
+       "ev": "Not all the news was good",
+       "why": "“Little progress, or none” ứng với tăng rất ít ở Nam Á và đảo chiều ở châu Phi."
+      },
+      {
+       "n": 19,
+       "q": "Paragraph F",
+       "a": "vi",
+       "ev": "Does it matter? In several ways it does",
+       "why": "Câu hỏi đầu đoạn cho biết ý chính: vì sao con số này đáng quan tâm."
+      }
+     ]
+    },
+    {
+     "type": "features",
+     "instruction": "Match each statement with the correct country, A–E.",
+     "options": [
+      {
+       "k": "A",
+       "t": "Iran"
+      },
+      {
+       "k": "B",
+       "t": "Latvia"
+      },
+      {
+       "k": "C",
+       "t": "the United States"
+      },
+      {
+       "k": "D",
+       "t": "the Netherlands"
+      },
+      {
+       "k": "E",
+       "t": "South Korea"
+      }
+     ],
+     "questions": [
+      {
+       "n": 20,
+       "q": "Its people were once taller than those of many countries that have now passed them.",
+       "a": "C",
+       "ev": "growth came to a halt some time ago, and the country has been overtaken by much of Europe",
+       "why": "“Have now passed them” ứng với “has been overtaken”."
+      },
+      {
+       "n": 21,
+       "q": "Its male population gained more height than that of any other country.",
+       "a": "A",
+       "ev": "Among men the record belongs to Iran",
+       "why": "“The record” nghĩa là mức tăng lớn nhất."
+      },
+      {
+       "n": 22,
+       "q": "It has the tallest women.",
+       "a": "B",
+       "ev": "the tallest women are found in Latvia",
+       "why": "Người Hà Lan là nam giới cao nhất, đừng nhầm."
+      },
+      {
+       "n": 23,
+       "q": "Its women grew by about a fifth of a metre.",
+       "a": "E",
+       "ev": "the women of South Korea, who gained just over 20 centimetres in a hundred years",
+       "why": "Một phần năm mét là 20 cm."
+      }
+     ]
+    },
+    {
+     "type": "sentence",
+     "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+     "limit": 1,
+     "questions": [
+      {
+       "n": 24,
+       "q": "Early records of height came mostly from armies and {}.",
+       "a": [
+        "prisons"
+       ],
+       "ev": "Armies measured their recruits, and prisons measured their inmates",
+       "why": "Hai nơi có ghi chép: quân đội và nhà tù."
+      },
+      {
+       "n": 25,
+       "q": "The network did not include studies in which people were only {} about their height.",
+       "a": [
+        "asked"
+       ],
+       "ev": "Studies in which people had simply been asked how tall they were had to be left out",
+       "why": "“Did not include” ứng với “left out”, “only” ứng với “simply”."
+      },
+      {
+       "n": 26,
+       "q": "One disadvantage of being tall is a greater risk of certain {}.",
+       "a": [
+        "cancers"
+       ],
+       "ev": "being tall increases the risk of certain cancers",
+       "why": "“Disadvantage” ứng với câu “The picture is not entirely one-sided”. Sau “certain” dùng danh từ số nhiều."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What Does Dishonest Science Cost?",
+   "topic": "Science and society",
+   "src": {
+    "cite": "Stern AM, Casadevall A, Steen RG, Fang FC (2014). Financial costs and personal consequences of research misconduct resulting in retracted publications. eLife 3: e02956.",
+    "url": "https://doi.org/10.7554/eLife.02956",
+    "lic": "CC BY 4.0"
+   },
+   "paras": [
+    {
+     "k": "A",
+     "t": "When a scientific paper turns out to be seriously wrong, the journal that published it can withdraw it. This is called retraction, and there is nothing shameful about it in principle. Everyone makes mistakes, and a researcher who reports an error in his or her own work deserves our respect. But many retractions have a different cause. A study of the reasons for them found that the majority were the result of misconduct: numbers had been invented, or images altered, or results that did not fit had been quietly changed. The public seldom hears of the difference, and a retraction for any reason tends to be taken as a sign of guilt."
+    },
+    {
+     "k": "B",
+     "t": "Such cases attract a great deal of attention, and it is often said that enormous sums of public money are being wasted. Until recently nobody had tried to find out whether this was true. In 2014 Andrew Stern and three colleagues did so. They examined 291 American papers in medicine and biology that had been retracted for misconduct between 1992 and 2012, and looked for the grants that had paid for them. Records of this kind are incomplete, and one grant commonly supports many papers, so the task was far from simple. In the end the team divided the value of each grant by the number of papers that it had produced."
+    },
+    {
+     "k": "C",
+     "t": "The answer was unexpected. An average retracted paper had used up about 390,000 dollars of public funds, which sounds a great deal. In the world of medical research, however, it is a modest sum, and the total for the whole period came to some 58 million dollars, a tiny fraction of one per cent of what the American health institutes had spent on research. The authors then made every assumption that would push the figure upwards. They supposed, for example, that only one case of misconduct in a hundred is ever discovered. Even so, the cost amounted to no more than about one and a half per cent of the budget."
+    },
+    {
+     "k": "D",
+     "t": "Some readers will take comfort from this. I do not, or at least not much. The calculation includes only the money that was given directly to the dishonest researchers. It leaves out the cost of the investigations that follow, which can last for years. It leaves out the time of honest scientists who tried in vain to build on results that were never real. Above all, it leaves out the patients. There have been cases in which people were given useless or harmful treatments because a doctor had trusted a false report, and no accountant can put a price on that. Nor can one put a price on the loss of confidence that follows when such cases reach the newspapers."
+    },
+    {
+     "k": "E",
+     "t": "The study also asked what happens to those who are caught. For most of them the consequences are severe. The authors used public records to follow 44 people who had held posts at universities. In the years after the official finding, the number of papers they published fell by about 92 per cent in the typical case, and their funding also declined sharply. A few, however, carried on almost as before. One may feel that this is unjust. It is worth remembering, though, that a career can be destroyed without any prison sentence or fine, and that people who know this still take the risk."
+    },
+    {
+     "k": "F",
+     "t": "Why do they? Greed is seldom the explanation, for research is not a way to become rich. A more likely one is pressure. Posts and grants are few, those who apply for them are many, and success is measured by the number of papers published in famous journals. Young researchers in particular may spend years moving from one short contract to the next, knowing that a single disappointing experiment could end their hopes. Under these conditions a small lie can look like the only way to survive. Severe punishment has its place, but on its own it will not solve the problem. As long as universities reward quantity, some people will find a way to supply it. If we want honest science, we must learn to value a careful result that nobody finds exciting as highly as a sensational one."
+    }
+   ],
+   "groups": [
+    {
+     "type": "info",
+     "instruction": "The passage has six paragraphs, A–F. Which paragraph contains the following information?",
+     "questions": [
+      {
+       "n": 27,
+       "q": "examples of costs that were not taken into account in the study",
+       "a": "D",
+       "ev": "It leaves out the cost of the investigations that follow",
+       "why": "“Not taken into account” ứng với “leaves out”, lặp lại ba lần trong đoạn."
+      },
+      {
+       "n": 28,
+       "q": "a reference to difficulties in tracing how papers were paid for",
+       "a": "B",
+       "ev": "Records of this kind are incomplete, and one grant commonly supports many papers",
+       "why": "Hai khó khăn: hồ sơ thiếu và một khoản tài trợ chia cho nhiều bài."
+      },
+      {
+       "n": 29,
+       "q": "a figure based on a deliberately extreme assumption",
+       "a": "C",
+       "ev": "They supposed, for example, that only one case of misconduct in a hundred is ever discovered",
+       "why": "“Extreme assumption”: giả định chỉ phát hiện được 1% vụ việc."
+      }
+     ]
+    },
+    {
+     "type": "ynng",
+     "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 30,
+       "q": "Scientists who admit their own mistakes should be admired.",
+       "a": "YES",
+       "ev": "a researcher who reports an error in his or her own work deserves our respect",
+       "why": "“Be admired” ứng với “deserves our respect”."
+      },
+      {
+       "n": 31,
+       "q": "The findings of the 2014 study are very reassuring.",
+       "a": "NO",
+       "ev": "Some readers will take comfort from this. I do not, or at least not much",
+       "why": "Tác giả nói rõ mình không thấy yên tâm mấy."
+      },
+      {
+       "n": 32,
+       "q": "Journals should pay for the investigation of misconduct.",
+       "a": "NOT GIVEN",
+       "ev": "It leaves out the cost of the investigations that follow",
+       "why": "Bài có nhắc chi phí điều tra nhưng không nói ai nên trả."
+      },
+      {
+       "n": 33,
+       "q": "Most people who commit misconduct hope to become wealthy.",
+       "a": "NO",
+       "ev": "Greed is seldom the explanation, for research is not a way to become rich",
+       "why": "“Seldom” trái với “most”."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "n": 34,
+       "q": "According to the passage, most retractions are caused by",
+       "opts": [
+        {
+         "k": "A",
+         "t": "honest errors by researchers."
+        },
+        {
+         "k": "B",
+         "t": "deliberate dishonesty."
+        },
+        {
+         "k": "C",
+         "t": "complaints from patients."
+        },
+        {
+         "k": "D",
+         "t": "a lack of money."
+        }
+       ],
+       "a": "B",
+       "ev": "the majority were the result of misconduct",
+       "why": "“Deliberate dishonesty” diễn đạt lại “misconduct: numbers had been invented, images altered”."
+      },
+      {
+       "n": 35,
+       "q": "What surprised people about the results of the 2014 study?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "Misconduct used such a small share of the budget."
+        },
+        {
+         "k": "B",
+         "t": "Retracted papers were so cheap to produce."
+        },
+        {
+         "k": "C",
+         "t": "So many grants could not be found."
+        },
+        {
+         "k": "D",
+         "t": "The cost was rising so quickly."
+        }
+       ],
+       "a": "A",
+       "ev": "a tiny fraction of one per cent of what the American health institutes had spent on research",
+       "why": "“Such a small share” ứng với “a tiny fraction”."
+      },
+      {
+       "n": 36,
+       "q": "What does the writer say about researchers who are found guilty?",
+       "opts": [
+        {
+         "k": "A",
+         "t": "They are usually fined."
+        },
+        {
+         "k": "B",
+         "t": "They often go to prison."
+        },
+        {
+         "k": "C",
+         "t": "They seldom know the risks."
+        },
+        {
+         "k": "D",
+         "t": "They do not all suffer to the same extent."
+        }
+       ],
+       "a": "D",
+       "ev": "A few, however, carried on almost as before",
+       "why": "Phần lớn mất sự nghiệp, một số ít thì không: tức là hậu quả không giống nhau với mọi người."
+      },
+      {
+       "n": 37,
+       "q": "In the final paragraph, the writer argues that",
+       "opts": [
+        {
+         "k": "A",
+         "t": "punishments should be made more severe."
+        },
+        {
+         "k": "B",
+         "t": "fewer papers should be published in famous journals."
+        },
+        {
+         "k": "C",
+         "t": "the way in which research is rewarded should change."
+        },
+        {
+         "k": "D",
+         "t": "universities should employ more researchers."
+        }
+       ],
+       "a": "C",
+       "ev": "we must learn to value a careful result that nobody finds exciting as highly as a sensational one",
+       "why": "Đề xuất của tác giả là thay đổi cách đánh giá thành quả, không phải tăng hình phạt."
+      }
+     ]
+    },
+    {
+     "type": "endings",
+     "instruction": "Complete each sentence with the correct ending from the list below.",
+     "options": [
+      {
+       "k": "A",
+       "t": "competition for jobs and money is intense."
+      },
+      {
+       "k": "B",
+       "t": "their work depends on false findings."
+      },
+      {
+       "k": "C",
+       "t": "they are paid too little for their articles."
+      },
+      {
+       "k": "D",
+       "t": "universities have punished them."
+      },
+      {
+       "k": "E",
+       "t": "doctors relied on reports that were untrue."
+      }
+     ],
+     "questions": [
+      {
+       "n": 38,
+       "q": "Honest scientists may lose time because",
+       "a": "B",
+       "ev": "honest scientists who tried in vain to build on results that were never real",
+       "why": "“False findings” ứng với “results that were never real”."
+      },
+      {
+       "n": 39,
+       "q": "Patients have been harmed when",
+       "a": "E",
+       "ev": "a doctor had trusted a false report",
+       "why": "“Relied on” ứng với “trusted”."
+      },
+      {
+       "n": 40,
+       "q": "Some researchers may be tempted to lie because",
+       "a": "A",
+       "ev": "Posts and grants are few, those who apply for them are many",
+       "why": "“Competition is intense” diễn đạt lại ý ít chỗ mà nhiều người."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

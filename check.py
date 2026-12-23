@@ -1,8 +1,12 @@
-"""Kiểm tra dữ liệu trước khi đăng: python3 check.py"""
-import json, re, sys
+"""Checks the content files before publishing: python3 check.py"""
+import json
+import os
+import re
+import sys
 
-TYPES = {"tfng", "ynng", "mcq", "info", "headings", "features", "endings", "sentence", "summary", "diagram", "short"}
 KEYS = {"tfng": ["TRUE", "FALSE", "NOT GIVEN"], "ynng": ["YES", "NO", "NOT GIVEN"]}
+VIETNAMESE = re.compile("[ăâđêôơưĂÂĐÊÔƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]")
+EXPLAIN = {"why", "what", "rule", "order", "steps", "errors", "cases", "signals", "tactics", "basics", "hard", "tips", "notes", "analysis"}
 err = []
 
 
@@ -10,73 +14,102 @@ def words(s):
     return len(s.split())
 
 
-def check(where, passage):
-    text = " ".join(p["t"] for p in passage["paras"])
-    letters = [p.get("k") for p in passage["paras"]]
-    nums = []
-    for g in passage["groups"]:
+def load(path):
+    return json.load(open(path, encoding="utf-8"))
+
+
+def check(where, part, types):
+    """One passage or recording with its question groups. Returns question numbers and length."""
+    texts = [p["t"] for p in part.get("paras") or part["script"]]
+    letters = [p.get("k") for p in part.get("paras", [])]
+    whole, nums = " ".join(texts), []
+    for g in part["groups"]:
         t = g["type"]
-        if t not in TYPES:
-            err.append(f"{where}: không có dạng '{t}'")
+        if t not in types:
+            err.append(f"{where}: no lesson for type '{t}'")
+        for f in [g.get("img"), part.get("audio")]:
+            if f and not os.path.exists(f):
+                err.append(f"{where}: missing file {f}")
         for q in g["questions"]:
-            at = f"{where} câu {q['n']}"
+            at = f"{where}, question {q['n']}"
             nums.append(q["n"])
-            if not any(q["ev"] in p["t"] for p in passage["paras"]):
-                err.append(f"{at}: dẫn chứng không có trong bài")
+            if not any(q["ev"] in x for x in texts):
+                err.append(f"{at}: the evidence is not in the text")
             if not q.get("why"):
-                err.append(f"{at}: thiếu giải thích")
-            if t == "summary" and json.dumps(g["layout"]).count("{%d}" % q["n"]) != 1:
-                err.append(f"{at}: thiếu hoặc thừa chỗ trống")
+                err.append(f"{at}: no explanation")
+            if g.get("layout") and json.dumps(g["layout"]).count("{%d}" % q["n"]) != 1:
+                err.append(f"{at}: the layout needs exactly one gap for it")
             if isinstance(q["a"], list):
                 for a in q["a"]:
                     if words(a) > g["limit"]:
-                        err.append(f"{at}: '{a}' quá {g['limit']} từ")
-                if not re.search(rf"\b{re.escape(q['a'][0])}\b", text, re.I):
-                    err.append(f"{at}: '{q['a'][0]}' không có trong bài")
-                if t != "summary" and q["q"].count("{}") != (0 if t == "short" else 1):
-                    err.append(f"{at}: thiếu hoặc thừa chỗ trống")
+                        err.append(f"{at}: '{a}' is longer than {g['limit']} word(s)")
+                if part.get("paras") and not re.search(rf"\b{re.escape(q['a'][0])}\b", whole, re.I):
+                    err.append(f"{at}: '{q['a'][0]}' is not in the text")
             else:
                 keys = KEYS.get(t) or (letters if t == "info" else [o["k"] for o in q.get("opts") or g["options"]])
                 if q["a"] not in keys:
-                    err.append(f"{at}: đáp án '{q['a']}' không nằm trong lựa chọn")
-                if t == "info" and q["ev"] not in passage["paras"][letters.index(q["a"])]["t"]:
-                    err.append(f"{at}: dẫn chứng không nằm ở đoạn {q['a']}")
-    return nums, words(text)
+                    err.append(f"{at}: answer '{q['a']}' is not one of the choices")
+                if t == "info" and q["ev"] not in texts[letters.index(q["a"])]:
+                    err.append(f"{at}: the evidence is not in paragraph {q['a']}")
+    if nums and nums != list(range(nums[0], nums[0] + len(nums))):
+        err.append(f"{where}: question numbers are not in sequence")
+    return nums, words(whole)
 
 
-for l in json.load(open("data/lessons.json", encoding="utf-8"))["lessons"]:
-    nums, _ = check(f"Bài học {l['id']}", l["drill"])
-    if nums != list(range(1, len(nums) + 1)):
-        err.append(f"Bài học {l['id']}: số câu không liên tục")
+def english(where, x):
+    """Everything except the explanations must be in English."""
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k not in EXPLAIN:
+                english(where, v)
+    elif isinstance(x, list):
+        for v in x:
+            english(where, v)
+    elif isinstance(x, str) and VIETNAMESE.search(x):
+        err.append(f"{where}: Vietnamese outside the explanations: {x[:60]}")
 
-bank = json.load(open("data/bank.json", encoding="utf-8"))
-sets = {}
-for p in bank:
-    nums, w = check(f"Bài luyện {p['id']}", p)
-    if nums != list(range(1, len(nums) + 1)):
-        err.append(f"Bài luyện {p['id']}: số câu không liên tục")
-    types = [g["type"] for g in p["groups"]]
-    if len(set(types)) != len(types):
-        err.append(f"Bài luyện {p['id']}: mỗi dạng chỉ được có một nhóm câu hỏi")
-    for t in types:
-        sets[t] = sets.get(t, 0) + 1
-    print(f"Bài luyện {p['id']}: {w} từ, {len(nums)} câu")
-if len({p["id"] for p in bank}) != len(bank):
-    err.append("Ngân hàng: trùng id")
-print("Số bộ mỗi dạng:", sets)
 
-for t in json.load(open("data/index.json", encoding="utf-8")):
-    test = json.load(open(t["file"], encoding="utf-8"))
-    nums, total, types = [], 0, set()
-    for i, p in enumerate(test["passages"], 1):
-        n, w = check(f"{t['title']} bài {i}", p)
-        nums += n
-        total += w
-        types |= {g["type"] for g in p["groups"]}
-        print(f"{t['title']} bài {i}: {w} từ, {len(n)} câu")
-    if nums != list(range(1, len(nums) + 1)):
-        err.append(f"{t['title']}: số câu không liên tục")
-    print(f"{t['title']}: {total} từ, {len(nums)} câu, {len(types)}/11 dạng")
+for skill in ["reading", "listening"]:
+    if not os.path.isdir(f"data/{skill}"):
+        continue
+    lessons = load(f"data/{skill}/lessons.json")
+    types = {l.get("type", l["id"]) for l in lessons["lessons"]}
+    english(f"{skill} lessons", lessons)
+    for l in lessons["lessons"]:
+        check(f"{skill} lesson {l['id']}", l["drill"], types)
+    sets, total, ids = {}, 0, set()
+    practice = load(f"data/{skill}/practice.json")
+    english(f"{skill} practice", practice)
+    for p in practice:
+        nums, w = check(f"{skill} set {p['id']}", p, types)
+        total += len(nums)
+        kinds = [g["type"] for g in p["groups"]]
+        if nums[0] != 1 or p["id"] in ids or "-" in p["id"] or len(set(kinds)) != len(kinds):
+            err.append(f"{skill} set {p['id']}: needs a unique id without '-', numbers from 1 and one group per type")
+        ids.add(p["id"])
+        for t in kinds:
+            sets[t] = sets.get(t, 0) + 1
+    print(f"{skill}: {len(types)} types, {len(practice)} practice sets, {total} questions, sets per type {sets}")
+    for t in load(f"data/{skill}/tests.json"):
+        test = load(t["file"])
+        english(f"{skill} {t['title']}", test)
+        nums, sizes, kinds = [], [], set()
+        for i, p in enumerate(test["passages"], 1):
+            n, w = check(f"{skill} {t['title']} part {i}", p, types)
+            nums += n
+            sizes.append(w)
+            kinds |= {g["type"] for g in p["groups"]}
+        if nums != list(range(1, 41)):
+            err.append(f"{skill} {t['title']}: needs questions 1 to 40")
+        print(f"  {t['title']}: {sum(sizes)} words {sizes}, {len(nums)} questions, {len(kinds)} types")
 
-print("\n".join(err) or "Dữ liệu ổn.")
+for folder, _, files in os.walk("."):
+    for f in files:
+        if f.endswith((".html", ".js", ".css", ".py")) and ".git" not in folder:
+            path = os.path.join(folder, f)
+            for i, line in enumerate(open(path, encoding="utf-8"), 1):
+                if VIETNAMESE.search(line) and "VIETNAMESE = " not in line:
+                    err.append(f"{path}:{i}: Vietnamese in code")
+
+print("\n".join(err) or "All content is valid.")
 sys.exit(bool(err))

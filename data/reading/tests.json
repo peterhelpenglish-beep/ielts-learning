@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "data/reading/test-01.json",
+  "title": "Test 1",
+  "about": "Ballooning spiders, the forgetting curve, and animals loved to death"
+ },
+ {
+  "id": "02",
+  "file": "data/reading/test-02.json",
+  "title": "Test 2",
+  "about": "The potato famine, a century of human height, and the price of dishonest science"
+ },
+ {
+  "id": "03",
+  "file": "data/reading/test-03.json",
+  "title": "Test 3",
+  "about": "Life in a jar of flour, seeds in desert rubbish, and a monkey that thrives beside us"
+ },
+ {
+  "id": "04",
+  "file": "data/reading/test-04.json",
+  "title": "Test 4",
+  "about": "Ants that steer by the moon, fields in stripes, and science before the referee"
+ }
+]

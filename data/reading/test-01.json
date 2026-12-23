@@ -1,11 +1,11 @@
 {
   "id": "01",
-  "title": "Đề 1",
+  "title": "Test 1",
   "minutes": 60,
   "passages": [
     {
       "title": "Flight Without Wings",
-      "topic": "Sinh học",
+      "topic": "Nature",
       "src": {
         "cite": "Cho M, Neubauer P, Fahrenson C, Rechenberg I (2018). An observational study of ballooning in large spiders. PLOS Biology 16(6): e2004405.",
         "url": "https://doi.org/10.1371/journal.pbio.2004405",
@@ -58,8 +58,8 @@
           "type": "diagram",
           "instruction": "Label the diagram below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
           "limit": 2,
-          "img": "data/img/spider.svg",
-          "alt": "Sơ đồ con nhện vừa cất cánh: số 8 chỉ vào tấm tơ hình rẽ quạt phía trên, số 9 chỉ vào hai sợi đậm hơn trong tấm tơ, số 10 chỉ vào sợi dây nối con nhện với bệ bên dưới.",
+          "img": "img/spider.svg",
+          "alt": "Diagram of a spider after take-off. 8 points to the fan-shaped sheet of silk above it, 9 to two heavier fibres in the sheet, 10 to the line joining the spider to the platform below.",
           "questions": [
             { "n": 8, "q": "threads spread out into a {} sheet", "a": ["triangular"], "ev": "spread out to form a triangular sheet", "why": "Trước “sheet” cần tính từ chỉ hình dạng: “triangular” (hình tam giác)." },
             { "n": 9, "q": "two fibres that are {} than the rest", "a": ["thicker", "noticeably thicker"], "ev": "they were accompanied by two noticeably thicker fibres", "why": "Có “than” nên cần so sánh hơn. Số “two” giúp bạn dò đúng chỗ trong bài." },
@@ -80,7 +80,7 @@
     },
     {
       "title": "The Man Who Measured Forgetting",
-      "topic": "Tâm lý học",
+      "topic": "Psychology",
       "src": {
         "cite": "Murre JMJ, Dros J (2015). Replication and Analysis of Ebbinghaus' Forgetting Curve. PLOS ONE 10(7): e0120644.",
         "url": "https://doi.org/10.1371/journal.pone.0120644",
@@ -150,7 +150,7 @@
     },
     {
       "title": "Loved to Death?",
-      "topic": "Môi trường",
+      "topic": "Environment",
       "src": {
         "cite": "Courchamp F, Jaric I, Albert C, Meinard Y, Ripple WJ, Chapron G (2018). The paradoxical extinction of the most charismatic animals. PLOS Biology 16(4): e2003997.",
         "url": "https://doi.org/10.1371/journal.pbio.2003997",
