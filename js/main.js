@@ -3,6 +3,8 @@ import { $, $$, app, getJSON, data, SKILLS } from './util.js';
 import { homePage, skillPage, basicsPage, lessonPage, practicePage } from './learn.js';
 import { writingPage, writingPractice, writingTests, writingLesson, writePage, writingTest, stopClock } from './writing.js';
 import { player } from './listening.js';
+import { dictationList, dictationPage } from './dictation.js';
+import { progressPage, reviewPage } from './progress.js';
 import { practiceRoom, testsPage, testPage, leaveRoom } from './exam.js';
 
 const loadSkill = async k => {
@@ -26,20 +28,24 @@ async function route() {
   player.stop();
   const [a, ...rest] = location.hash.slice(1).split('-'), id = rest.join('-');
   let skill = SKILLS[a] && a, x;
-  if (skill === 'writing' && WRITING[id]) WRITING[id]();
+  if (a === 'progress') progressPage();
+  else if (a === 'review') await reviewPage(player);
+  else if (skill === 'listening' && id === 'dictation') dictationList();
+  else if (a === 'dictation') { skill = 'listening'; dictationPage(id); }
+  else if (skill === 'writing' && WRITING[id]) WRITING[id]();
   else if (skill && PAGES[id]) PAGES[id](skill);
   else if (a === 'type' && ([skill, x] = find('lessons', id), x)) skill === 'writing' ? writingLesson(x) : lessonPage(skill, x, sound(skill));
   else if (a === 'write' && (x = data.writing.practice.find(t => t.id === id))) { skill = 'writing'; writePage(x); }
   else if (a === 'set' && ([skill, x] = find('practice', rest[0]), x)) practiceRoom(skill, x, x.groups.some(g => g.type === rest[1]) && rest[1], sound(skill));
   else if (a === 'test' && ([skill, x] = find('tests', id), x)) skill === 'writing' ? writingTest(x) : await testPage(skill, x, sound(skill));
   else homePage();
-  $$('#skills a').forEach(l => l.hash === '#' + skill ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
+  $$('#skills a').forEach(l => l.hash === '#' + (skill || a) ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
   scrollTo(0, 0);
 }
 
 try {
   [data.notes] = await Promise.all([getJSON('data/notes.vi.json'), ...Object.keys(SKILLS).map(loadSkill)]);
-  $('#skills').innerHTML = Object.entries(SKILLS).map(([k, t]) => `<a href="#${k}">${t}</a>`).join('');
+  $('#skills').innerHTML = Object.entries(SKILLS).map(([k, t]) => `<a href="#${k}">${t}</a>`).join('') + '<a href="#progress" class="wide">Progress</a>';
   addEventListener('hashchange', route);
   await route();
 } catch (e) {

@@ -52,5 +52,59 @@
  "checknote": "Đây là soát hình thức tự động, không phải chấm điểm nội dung. Hãy so với bài mẫu bên dưới, hoặc sao chép bài kèm yêu cầu nhận xét để gửi giáo viên hay công cụ AI.",
  "listening": "Học cách làm từng dạng câu hỏi, nghe bản ghi có lời thoại kèm mốc thời gian, rồi thi thử đủ 4 phần.",
  "once": "Đọc câu hỏi của phần này trước khi bấm. Bản ghi chỉ phát một lần, không tua, và đã có sẵn khoảng lặng để đọc câu hỏi.",
- "hidden": "Lời thoại hiện ra sau khi bạn kiểm tra đáp án. Nghe trước, đừng đọc trước."
+ "hidden": "Lời thoại hiện ra sau khi bạn kiểm tra đáp án. Nghe trước, đừng đọc trước.",
+ "next": {
+  "review": "Có câu sai tới hạn làm lại. Làm trước khi học bài mới, vì đây là lúc bạn sắp quên.",
+  "weak": "Bạn đang mở nhiều dạng cùng lúc. Luyện thêm dạng yếu nhất trước khi học dạng mới.",
+  "again": "Dạng này đã hết bài luyện mà chưa đạt 80%. Đọc lại phần giải mẫu, rồi làm lại các bài cũ.",
+  "lesson": "Bài học tiếp theo. Đọc phần kiến thức nền và bài giải mẫu, làm phần Try it, rồi mới làm bài tập.",
+  "test": "Các dạng đã vững. Đây là lúc thi thử có bấm giờ.",
+  "write": "Phần Reading và Listening đã xong. Viết một bài Writing có bấm giờ."
+ },
+ "levels": "**Learning**: chưa làm đủ 3 bài. **Practising**: đã làm từ 3 bài, đúng dưới 80%. **Mastered**: đã làm từ 3 bài và đúng từ 80% trở lên, tính cả đề thi thử.",
+ "mistakes": "Mỗi câu làm sai tự vào đây. Trang hỏi lại sau 1 ngày, rồi 3 ngày, rồi 7 ngày. Đúng ba lần liên tiếp thì câu đó được xoá, sai thì quay lại từ đầu.",
+ "backup": "Tiến độ chỉ nằm trên trình duyệt này. Tải về một tệp để giữ, hoặc để chuyển sang máy khác.",
+ "plan": {
+  "p": "Lịch 8 tuần, mỗi ngày khoảng 45 phút, 6 ngày một tuần. Mỗi buổi bắt đầu bằng phần ôn câu sai.",
+  "table": {
+   "head": [
+    "Tuần",
+    "Học gì",
+    "Xong khi nào"
+   ],
+   "rows": [
+    [
+     "1–2",
+     "Reading: 11 dạng, mỗi ngày một bài học và phần Practice của bài đó",
+     "Mọi dạng đều có điểm bài tập nhỏ"
+    ],
+    [
+     "3",
+     "Listening: 9 dạng, mỗi ngày một đến hai bài học",
+     "Như trên"
+    ],
+    [
+     "4–5",
+     "Luyện thêm các dạng còn yếu ở hai kỹ năng, chép chính tả 10 phút mỗi ngày",
+     "Mỗi dạng đã làm từ 3 bài và đúng từ 80%"
+    ],
+    [
+     "6",
+     "Writing Task 1 và Task 2: mỗi ngày một bài học, cách ngày viết một bài",
+     "Viết xong ít nhất 3 bài có bấm giờ"
+    ],
+    [
+     "7",
+     "Speaking: mỗi ngày một bài học, ghi âm và nghe lại",
+     "Nói được 2 phút cho 5 thẻ đề khác nhau"
+    ],
+    [
+     "8",
+     "Thi thử đủ các kỹ năng, mỗi ngày một đề, hôm sau sửa hết câu sai",
+     "Điểm hai đề gần nhất chênh nhau ít"
+    ]
+   ]
+  }
+ },
+ "dictation": "Nghe từng lượt nói rồi điền từ còn thiếu. Câu ngắn thì chép cả câu. Đây là cách nhanh nhất để tai nhận ra từ mà mắt đã biết. Nghe tối đa ba lần trước khi bấm Check."
 }

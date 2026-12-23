@@ -13,6 +13,11 @@ function play(item, at) {
   audio.playbackRate = item.state || !$('[data-rate]') ? 1 : +$('[data-rate]').value;
   audio.play().catch(() => { const s = $('.player .state'); if (s) s.textContent = 'The recording could not be played. Check your connection and try again.'; });
 }
+// Play only from one moment to another, at a given speed.
+function span(src, at, end, rate) {
+  play({ src, end }, at);
+  audio.playbackRate = rate;
+}
 function stop() { audio.pause(); now = null; }
 
 // Bring every control on the page in line with what the audio element is doing.
@@ -22,7 +27,7 @@ function paint() {
   if (!box) return;
   const { src, dur } = box.dataset, on = now?.src === src, playing = on && !audio.paused;
   const heard = box.heard?.[src], button = $('[data-play]', box);
-  const at = on ? audio.currentTime : heard === 'end' ? +dur : heard || 0;
+  const at = on ? audio.currentTime : heard === 'end' ? +dur : heard || +box.dataset.from;
   $('.at', box).textContent = `${time(at)} / ${time(+dur)}`;
   $('[data-seek]', box).value = at;
   if (box.heard) {
@@ -32,6 +37,7 @@ function paint() {
   $$('[data-at]').forEach(b => { const s = +b.dataset.at; b.classList.toggle('on', playing && at >= s && at < +b.dataset.end); });
 }
 ['play', 'pause', 'timeupdate', 'ended', 'loadedmetadata'].forEach(e => audio.addEventListener(e, () => {
+  if (now?.end && audio.currentTime >= now.end) audio.pause();
   if (now?.state) { now.state.heard[now.src] = audio.ended ? 'end' : audio.currentTime; save(); }
   paint();
 }));
@@ -45,13 +51,13 @@ document.addEventListener('click', e => {
   if ('back' in d) { if (same) audio.currentTime = Math.max(0, audio.currentTime - 5); }
   else if (d.at) same && !audio.paused && b.classList.contains('on') ? audio.pause() : play(item, +d.at);
   else if (same && !audio.paused) audio.pause();
-  else { const h = box.heard?.[item.src]; play(item, same ? null : h || 0); }
+  else { const h = box.heard?.[item.src]; play(item, same ? null : h || +box.dataset.from); }
 });
 
 export const player = {
-  stop,
+  stop, span,
   // In a mock test (state given) the recording plays once, without pausing or rewinding.
-  html: (p, state) => `<div class="player" data-src="${esc(p.audio)}" data-dur="${p.dur}"><button type="button" class="btn" data-play>Play</button>
+  html: (p, state, from) => `<div class="player" data-src="${esc(p.audio)}" data-dur="${p.dur}" data-from="${from || 0}"><button type="button" class="btn" data-play>Play</button>
     <input type="range" data-seek min="0" max="${p.dur}" step="0.5" value="0" aria-label="Position in the recording" ${state ? 'disabled' : ''}><span class="at"></span>
     ${state ? '' : `<button type="button" class="btn line" data-back>Back 5 s</button><label>Speed <select data-rate><option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option></select></label>`}
     <p class="state" role="status"></p></div>${state ? vi('p', data.notes.once, 'class="hint once"') : ''}`,

@@ -11,7 +11,7 @@ export const vi = (tag, s, attrs = '') => `<${tag} lang="vi" ${attrs}>${md(s)}</
 export const words = s => s.trim().split(/\s+/).filter(Boolean).length;
 
 const KEY = 'ielts-reading-v1';
-export let store = { lessons: {}, tests: {}, sets: {}, essays: {} };
+export let store = { lessons: {}, tests: {}, sets: {}, essays: {}, wrong: {}, dictation: {} };
 try { store = { ...store, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { }
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch { } };
 

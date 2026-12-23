@@ -66,7 +66,7 @@ export function groupHTML(skill, g, p, ans, done) {
       g.options ? ask(q) + select(q, g.options) :
       q.q.includes('{}') ? `<div>${fill(q.q, () => gap(q))}</div>` : ask(q) + textInput(q, 'free ' + cls(q)))).join('');
   }
-  return `<section class="grp"><h3>Questions ${ns[0]}–${ns.at(-1)}<small>${esc(lessonOf(skill, g.type).title)}</small></h3><p class="ins">${esc(g.instruction)}</p>${body}</section>`;
+  return `<section class="grp"><h3>${ns[1] ? `Questions ${ns[0]}–${ns.at(-1)}` : `Question ${ns[0]}`}<small>${esc(lessonOf(skill, g.type).title)}</small></h3><p class="ins">${esc(g.instruction)}</p>${body}</section>`;
 }
 
 export function onAnswer(root, ans, after) {

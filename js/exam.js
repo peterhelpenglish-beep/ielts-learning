@@ -2,20 +2,21 @@
 import { $, $$, app, back, esc, vi, store, save, getJSON, data, SKILLS, footer } from './util.js';
 import { isRight, eachQ, lessonOf, passageHTML, groupHTML, onAnswer, showEvidence } from './quiz.js';
 import { subnav } from './learn.js';
+import { recordMistakes, clock as mmss } from './progress.js';
 
 // Approximate bands by number of correct answers out of 40.
 const BANDS = {
   reading: [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5]],
   listening: [[39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5], [16, 5], [13, 4.5], [11, 4], [8, 3.5], [6, 3], [4, 2.5]]
 };
-const band = (skill, n) => (BANDS[skill].find(([min]) => n >= min) || [0, 'below 2.5'])[1];
+export const band = (skill, n) => (BANDS[skill].find(([min]) => n >= min) || [0, 'below 2.5'])[1];
 const DONE_LABEL = { reading: 'Passage', listening: 'Transcript' };
 
 let tick;
 export const leaveRoom = () => { clearInterval(tick); document.body.classList.remove('inexam'); back.hidden = true; };
 
 // Two panes side by side; on a phone, two buttons at the bottom switch between them.
-function room(skill, bar, foot) {
+export function room(skill, bar, foot) {
   leaveRoom();
   document.body.classList.add('inexam');
   app.innerHTML = `<div class="exam ${skill}" data-pane="read"><header class="bar">${bar}</header>
@@ -30,6 +31,7 @@ export function practiceRoom(skill, p, type, player) {
   const groups = p.groups.filter(g => !type || g.type === type);
   const s = store.sets[p.id] ??= { ans: {}, done: {} };
   const { el, read, ask, pane } = room(skill, `<a href="${type ? '#type-' + lessonOf(skill, type).id : `#${skill}-practice`}">Exit</a><b class="ttl">${esc(p.title)}</b>`, '');
+  let from = Date.now();
   const revealed = () => groups.every(g => s.done[g.type]);
   const source = ev => { read.innerHTML = player ? player.transcript(p, ev, revealed()) : passageHTML(p, ev); };
   ask.innerHTML = (player ? player.html(p) : '') + groups.map(g => `<form data-g="${g.type}"></form>`).join('') +
@@ -37,7 +39,7 @@ export function practiceRoom(skill, p, type, player) {
   const draw = g => {
     const d = s.done[g.type];
     $(`[data-g=${g.type}]`, ask).innerHTML = groupHTML(skill, g, p, s.ans, !!d) + (d
-      ? `<div class="score row" role="status"><b>${d[0]}/${d[1]} right</b><button class="btn line" type="button" data-again>Try again</button></div>`
+      ? `<div class="score row" role="status"><b>${d[0]}/${d[1]} right${d[2] ? ` in ${mmss(d[2])}` : ''}</b>${d[2] && !player ? `<span>Target: ${mmss(d[1] * 90)} or less</span>` : ''}<button class="btn line" type="button" data-again>Try again</button></div>`
       : '<p class="checkrow"><button class="btn">Check answers</button></p>');
   };
   source(); groups.forEach(draw);
@@ -47,8 +49,9 @@ export function practiceRoom(skill, p, type, player) {
     e.preventDefault();
     const g = groups.find(x => x.type === e.target.dataset.g);
     if (s.done[g.type]) return;
-    s.done[g.type] = [g.questions.filter(q => isRight(g, q, s.ans[q.n])).length, g.questions.length];
-    save(); draw(g); source();
+    s.done[g.type] = [g.questions.filter(q => isRight(g, q, s.ans[q.n])).length, g.questions.length, (Date.now() - from) / 1000 | 0];
+    from = Date.now();
+    recordMistakes(skill, 'set:' + p.id, [g], s.ans); draw(g); source();
     e.target.scrollIntoView({ behavior: 'smooth' });
   });
   el.addEventListener('click', e => {
@@ -99,7 +102,9 @@ function finish(t) {
     r[1]++; s.total++;
     if (isRight(g, q, s.ans[q.n])) { r[0]++; s.right++; }
   });
-  s.done = true; save(); resultPage(t);
+  s.done = true;
+  recordMistakes(t.skill, 'test:' + t.id, t.passages.flatMap(p => p.groups), s.ans);
+  resultPage(t);
 }
 
 function resultPage(t) {

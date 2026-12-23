@@ -1,16 +1,8 @@
 // Home, skill overview, foundations, lessons and the practice list.
 import { $, $$, app, back, esc, md, vi, words, store, save, data, SKILLS, table, clip, picture, footer } from './util.js';
 import { knowHTML, walkHTML, mountTry } from './guide.js';
+import { level, levelTag, nextHTML, recordMistakes } from './progress.js';
 import { isRight, eachQ, lessonOf, setsOf, passageHTML, groupHTML, onAnswer, showEvidence } from './quiz.js';
-
-const progress = (skill, l) => {
-  const type = l.type || l.id, all = setsOf(skill, type), own = store.lessons[l.id];
-  const scores = all.map(p => store.sets[p.id]?.done[type]).filter(Boolean);
-  if (own?.best != null) scores.push([own.best, own.total]);
-  const sum = i => scores.reduce((t, x) => t + x[i], 0);
-  return { done: scores.length, all: all.length + 1, pct: scores.length ? Math.round(100 * sum(0) / sum(1)) : null };
-};
-const status = p => p.pct == null ? '<span class="st">Not started</span>' : `<span class="st ${p.done === p.all ? 'full' : 'has'}">${p.done}/${p.all} sets, ${p.pct}% right</span>`;
 
 export function homePage() {
   const n = data.notes;
@@ -19,6 +11,7 @@ export function homePage() {
     <p class="q">Tea was first sold in the town in the twentieth century.</p>
     <div class="picks">${['TRUE', 'FALSE', 'NOT GIVEN'].map(k => `<button type="button" data-k="${k}">${k}</button>`).join('')}</div>
     ${vi('p', n.demo.start, 'class="say" role="status"')}</div></div></section>
+    ${[store.lessons, store.sets, store.tests].some(x => Object.keys(x).length) ? `<section class="sect cont"><div class="wrap">${nextHTML()}<p class="row startrow"><a href="#progress">See your progress</a></p></div></section>` : ''}
     <section class="sect"><div class="wrap skills">${Object.entries(SKILLS).map(([k, t]) => `<article><h2>${t}</h2>${vi('p', n[k])}${skillLinks(k)}</article>`).join('')}</div></section>${footer()}`;
   $('.demo').addEventListener('click', e => {
     const k = e.target.dataset.k;
@@ -35,7 +28,7 @@ const skillLinks = k => {
     <li><a href="#${k}-tests"><span>Mock tests</span><span class="st">${d.tests.length} full tests</span></a></li></ul>`;
 };
 
-export const subnav = (skill, on) => `<nav class="sub" aria-label="${SKILLS[skill]}">${[['', 'Learn'], ['-practice', 'Practice'], ['-tests', 'Mock tests']].map(([s, t]) =>
+export const subnav = (skill, on) => `<nav class="sub" aria-label="${SKILLS[skill]}">${[['', 'Learn'], ['-practice', 'Practice'], ...(skill === 'listening' ? [['-dictation', 'Dictation']] : []), ['-tests', 'Mock tests']].map(([s, t]) =>
   `<a href="#${skill}${s}" ${s === on ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
 
 export function skillPage(skill) {
@@ -44,7 +37,7 @@ export function skillPage(skill) {
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>${SKILLS[skill]}</h1>${vi('p', data.notes[skill], 'class="lead"')}${subnav(skill, '')}
     <p class="row startrow"><a class="btn line" href="#${skill}-basics">Read this first: foundations</a>${next ? `<a class="btn" href="#type-${next.id}">Next lesson: ${esc(next.title)}</a>` : ''}</p>
     <div class="kinds">${groups.map(gr => `<div><h2>${esc(gr)}</h2><ul>${d.lessons.filter(l => l.group === gr).map(l =>
-      `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b>${status(progress(skill, l))}</a></li>`).join('')}</ul></div>`).join('')}</div></div></section>${footer()}`;
+      `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b>${levelTag(level(skill, l))}</a></li>`).join('')}</ul></div>`).join('')}</div></div></section>${footer()}`;
 }
 
 export function basicsPage(skill) {
@@ -108,7 +101,8 @@ export function lessonPage(skill, l, player) {
     eachQ([d], (q, g) => { s.total++; if (isRight(g, q, s.ans[q.n])) s.last++; });
     s.best = Math.max(s.best ?? 0, s.last);
     s.done = true;
-    save(); draw(); source();
+    recordMistakes(skill, 'drill:' + l.id, d.groups, s.ans);
+    draw(); source();
     form.scrollIntoView({ behavior: 'smooth' });
   });
   form.addEventListener('click', e => {
