@@ -1,0 +1,234 @@
+{
+  "id": "01",
+  "title": "Đề 1",
+  "minutes": 60,
+  "passages": [
+    {
+      "title": "Flight Without Wings",
+      "topic": "Sinh học",
+      "src": {
+        "cite": "Cho M, Neubauer P, Fahrenson C, Rechenberg I (2018). An observational study of ballooning in large spiders. PLOS Biology 16(6): e2004405.",
+        "url": "https://doi.org/10.1371/journal.pbio.2004405",
+        "lic": "CC BY 4.0"
+      },
+      "paras": [
+        { "t": "Spiders have no wings, yet they are among the first animals to arrive on newly formed volcanic islands, and they have been recorded in the air at altitudes of up to 4.5 kilometres. They reach such places by a technique known as ballooning: the animal releases fine threads of silk and allows the wind to carry it away. Some of these journeys cover hundreds of kilometres." },
+        { "t": "Most ballooners are spiderlings, which leave the nest soon after hatching. Hundreds of young may emerge at the same spot, and those that remain at a crowded birth site risk being eaten by their own brothers and sisters. Adults travel by air too, although less often, and their motives are different: females may be looking for food, for a mate or for a place to found a new colony. For many years, however, the flight of larger spiders was something of a puzzle. Calculations made for one heavy species suggested that it would need an upward wind of at least nine metres per second, far stronger than the gentle breezes in which ballooning is normally seen." },
+        { "t": "To investigate, Moonsung Cho and his colleagues in Berlin spent three autumns observing crab spiders, animals three to six millimetres long that weigh up to 25 milligrams. In a city park, 14 of them were placed on a small raised platform, and their behaviour was recorded together with the speed of the wind." },
+        { "t": "The observations revealed a careful routine. The spider first climbs to an exposed point. There it raises a front leg, holding it up for between five and eight seconds, apparently in order to test the wind. This is repeated, and the animal turns until it is facing the wind. If conditions seem favourable, it stretches its legs so that it is standing on tiptoe, lifts its abdomen towards the sky and begins to produce silk. One or a few threads emerge first, followed by many more. If the wind proves unsuitable at this stage, the spider simply cuts the threads and starts again. If the pull of the air on the silk is strong enough, it lets go of the surface and rises." },
+        { "t": "Takeoff is not left entirely to chance. During these preparations the spider stays attached to the platform by a separate thread, the drag line, which serves as a safety line. After takeoff this line continued to lengthen until it was between three and five metres long, and only then did it snap. Since silk can stretch by only about 30 per cent, the researchers concluded that the animal must go on producing it after leaving the ground. Not every spider took off from tiptoe. Some dropped on the drag line to hang up to a metre or so below the platform, and released their flying silk from there. This alternative, known as rafting, was seen less often, but it was considerably more successful: 37.5 per cent of rafting attempts ended in flight, compared with just under 10 per cent of attempts made on tiptoe." },
+        { "t": "The flying silk itself was studied in a wind tunnel, where spiders were encouraged to spin in a stream of air so that their threads could be collected and measured. What the team found was unexpected. Rather than a handful of threads, each animal produced between 50 and 60. Almost all were extraordinarily thin, averaging roughly 200 nanometres in diameter, which is several hundred times finer than a human hair, and they were accompanied by two noticeably thicker fibres. The threads were about three metres long on average, and the longest exceeded six. In the air they did not twist together like a rope, but spread out to form a triangular sheet, with the spider at its lowest corner." },
+        { "t": "The extreme thinness of the silk is the key to the puzzle. An object as narrow as one of these threads experiences air very differently from a bird or an aircraft. At such a tiny scale, air behaves rather like honey, gripping the fibre as it moves past. Dozens of threads, each several metres long, together provide enough grip to hold up a body that would otherwise drop rapidly. The researchers calculated that their crab spiders could be supported by an upward current of 0.2 metres per second or even less, which is common in a light breeze. This fits well with the fact that spiders generally fly when the average wind speed is below about three metres per second." },
+        { "t": "Some questions remain. It has been proposed that electric forces in the atmosphere also help to lift the animals. Cho's team did not rule this out, but argued that the leg-raising behaviour points to moving air as the principal factor. Nor is it understood how so many fine threads can float side by side without becoming tangled. One possibility is that the threads carry a charge which keeps them apart, but this has yet to be tested." }
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            { "n": 1, "q": "Spiders have been found in the air several kilometres above the ground.", "a": "TRUE", "ev": "they have been recorded in the air at altitudes of up to 4.5 kilometres", "why": "“Several kilometres above” chính là cách nói khác của “altitudes of up to 4.5 kilometres”. Bài nói đúng điều câu hỏi nói." },
+            { "n": 2, "q": "Adult spiders balloon more frequently than young ones.", "a": "FALSE", "ev": "Adults travel by air too, although less often", "why": "Bài viết “less often” (ít hơn), câu hỏi viết “more frequently” (nhiều hơn). Hai ý ngược nhau nên là FALSE, không phải NOT GIVEN." },
+            { "n": 3, "q": "All of the spiders placed on the platform were female.", "a": "NOT GIVEN", "ev": "14 of them were placed on a small raised platform", "why": "Bài chỉ cho biết có 14 con, không nói con đực hay cái. Từ “females” ở đoạn 2 nói về nhện nói chung, không phải 14 con này." },
+            { "n": 4, "q": "The drag line breaks at the moment the spider leaves the platform.", "a": "FALSE", "ev": "After takeoff this line continued to lengthen until it was between three and five metres long, and only then did it snap", "why": "Dây còn dài thêm tới 3–5 mét rồi mới đứt (“only then did it snap”), tức là không đứt ngay lúc cất cánh." }
+          ]
+        },
+        {
+          "type": "summary",
+          "instruction": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "layout": {
+            "kind": "flow",
+            "title": "How a crab spider prepares for flight",
+            "steps": [
+              "The spider climbs to an exposed point.",
+              "It holds up a front {5} for several seconds to test the wind.",
+              "It turns to face the wind.",
+              "Standing on tiptoe, it raises its {6} and releases silk.",
+              "If the wind is wrong, it {7} the threads and begins again.",
+              "If the pull is strong enough, it lets go and rises."
+            ]
+          },
+          "questions": [
+            { "n": 5, "a": ["leg"], "ev": "it raises a front leg, holding it up for between five and eight seconds", "why": "“Holds up” = “raises … holding it up”, “several seconds” = “between five and eight seconds”. Sau “a front” cần danh từ số ít: “leg”." },
+            { "n": 6, "a": ["abdomen"], "ev": "lifts its abdomen towards the sky and begins to produce silk", "why": "“Raises” = “lifts”. “Releases silk” = “begins to produce silk”. Thứ được nâng lên là “abdomen” (phần bụng)." },
+            { "n": 7, "a": ["cuts"], "ev": "the spider simply cuts the threads and starts again", "why": "“Begins again” = “starts again”. Sau “it” cần động từ chia ngôi thứ ba: “cuts”." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "instruction": "Label the diagram below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "img": "data/img/spider.svg",
+          "alt": "Sơ đồ con nhện vừa cất cánh: số 8 chỉ vào tấm tơ hình rẽ quạt phía trên, số 9 chỉ vào hai sợi đậm hơn trong tấm tơ, số 10 chỉ vào sợi dây nối con nhện với bệ bên dưới.",
+          "questions": [
+            { "n": 8, "q": "threads spread out into a {} sheet", "a": ["triangular"], "ev": "spread out to form a triangular sheet", "why": "Trước “sheet” cần tính từ chỉ hình dạng: “triangular” (hình tam giác)." },
+            { "n": 9, "q": "two fibres that are {} than the rest", "a": ["thicker", "noticeably thicker"], "ev": "they were accompanied by two noticeably thicker fibres", "why": "Có “than” nên cần so sánh hơn. Số “two” giúp bạn dò đúng chỗ trong bài." },
+            { "n": 10, "q": "the {} joins the spider to the platform", "a": ["drag line", "safety line"], "ev": "the spider stays attached to the platform by a separate thread, the drag line, which serves as a safety line", "why": "“Joins … to” = “attached to”. Cả “drag line” và “safety line” đều chỉ sợi này và đều đủ hai từ." }
+          ]
+        },
+        {
+          "type": "short",
+          "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "questions": [
+            { "n": 11, "q": "To what substance is air compared when it moves past very thin threads?", "a": ["honey"], "ev": "At such a tiny scale, air behaves rather like honey", "why": "“Is compared to” = “behaves rather like”. Câu hỏi hỏi “substance” (chất) nên đáp án là danh từ chỉ chất: “honey”." },
+            { "n": 12, "q": "What do Cho's team consider to be the main factor in ballooning?", "a": ["moving air"], "ev": "points to moving air as the principal factor", "why": "“Main factor” = “principal factor”. Lực điện chỉ là giả thuyết của người khác, đừng chọn nhầm." },
+            { "n": 13, "q": "What might stop the threads from becoming tangled?", "a": ["charge"], "ev": "One possibility is that the threads carry a charge which keeps them apart", "why": "“Might” = “one possibility”. “Stop … becoming tangled” = “keeps them apart”." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Man Who Measured Forgetting",
+      "topic": "Tâm lý học",
+      "src": {
+        "cite": "Murre JMJ, Dros J (2015). Replication and Analysis of Ebbinghaus' Forgetting Curve. PLOS ONE 10(7): e0120644.",
+        "url": "https://doi.org/10.1371/journal.pone.0120644",
+        "lic": "CC BY 4.0"
+      },
+      "paras": [
+        { "k": "A", "t": "Everyone forgets, but until the late nineteenth century hardly anyone had tried to measure how quickly it happens. Memory was treated as something personal, which could be described but not counted. Hermann Ebbinghaus, a German scholar who began his experiments in 1879 at the age of 29, thought otherwise. He used the only subject he needed, himself, and patiently learned lists, waited, and learned them again. His results, completed in 1880 and published more fully in 1885, produced the graph that psychologists still call the forgetting curve." },
+        { "k": "B", "t": "His first problem was what to learn. Ebbinghaus experimented with musical tones, with digits and with verses from Byron's poem Don Juan, but none of these satisfied him, because some items turned out to be far easier to remember than others. A line of poetry carries meaning, rhythm and rhyme, and a learner who already knows something about the subject has an advantage. His answer was the nonsense syllable: a short combination of letters that can be pronounced but means nothing. Rows of 13 such syllables were read at a rapid, steady pace until they could be recited without a mistake. Since one syllable was as empty as the next, any difference in performance could be put down to the passage of time rather than to content." },
+        { "k": "C", "t": "The second problem was how to find knowledge that seems to have disappeared. Someone who cannot recite a list after a month may appear to have lost it completely. Ebbinghaus suspected that traces survived, and he devised an ingenious way to reveal them. Instead of asking how much could be recalled, he recorded how much less effort was needed to learn the same list a second time. Suppose that a list requires 25 repetitions at first, and only 20 on the following day. Five repetitions have been saved, so the 'savings' score is 20 per cent. A score of zero means that relearning is as hard as learning was; a score of 100 means that nothing has been forgotten. By this measure, forgetting is steep at first and then slows down. More than half of the benefit had gone within an hour, yet about a fifth was still present after 31 days." },
+        { "k": "D", "t": "The curve became famous, but it rested on the memory of one man, and it was reasonable to ask whether that man was typical. Others therefore repeated the work, with changes of their own. In 1907 Radossawljewitsch tested intervals of up to 120 days, and in 1913 Finkenbinder carried out a study in which the longest gap was just three days. Both presented the syllables more slowly than Ebbinghaus had done, which makes it difficult to set their figures beside his. A German study published in 1991 by Heller, Mack and Seitz followed the original procedure much more closely. It had two subjects, and its results were broadly similar to the original ones, but the report has never been easy to obtain." },
+        { "k": "E", "t": "In 2015 Jaap Murre and Joeri Dros, of the University of Amsterdam, published a fresh attempt. Dros, then aged 22, was both co-author and sole subject. Over a period of 75 days he devoted about 70 hours to learning and relearning 70 lists, each containing 104 nonsense syllables. These were built according to the sound patterns of Dutch, his native language, and any that came too close to real words were thrown out. A steady beat of 150 per minute controlled his reading speed. Relying on one person may look like a weakness, but the authors point out that such designs are not unusual in the study of memory." },
+        { "k": "F", "t": "The new curve looked remarkably like the old one. After 20 minutes Dros scored 47 per cent, against 58 for Ebbinghaus; after one day the two were almost level, at 32 and 34 per cent. The main exception was the longest interval. After 31 days Dros had kept only 4 per cent, possibly because so many other lists had been studied in between. Closer analysis also produced a surprise. The curve was not perfectly smooth: at the one-day point, performance was a little better than expected. Jenkins and Dallenbach had earlier connected such an effect with sleep, and modern research would lead us to expect it, but Murre and Dros stress that their own experiment cannot confirm the cause. Position mattered as well. The first two and last three syllables in a row were kept best, while those in the middle faded most." }
+      ],
+      "groups": [
+        {
+          "type": "headings",
+          "instruction": "The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [
+            { "k": "i", "t": "The search for neutral learning material" },
+            { "k": "ii", "t": "Commercial uses of memory research" },
+            { "k": "iii", "t": "A way to detect what seems to be lost" },
+            { "k": "iv", "t": "Why sleep matters more as people grow older" },
+            { "k": "v", "t": "An old result confirmed, with an unexpected detail" },
+            { "k": "vi", "t": "Turning a private experience into figures" },
+            { "k": "vii", "t": "Checks that did not always follow the original method" },
+            { "k": "viii", "t": "One learner and a demanding timetable" },
+            { "k": "ix", "t": "How poetry helps people to learn faster" }
+          ],
+          "questions": [
+            { "n": 14, "q": "Paragraph A", "a": "vi", "ev": "Memory was treated as something personal, which could be described but not counted", "why": "Ý chính: trước đây trí nhớ là chuyện riêng tư, không đo đếm được; Ebbinghaus đem nó ra đo. “Private” = “personal”, “figures” = “counted”." },
+            { "n": 15, "q": "Paragraph B", "a": "i", "ev": "His first problem was what to learn", "why": "Cả đoạn kể chuyện đi tìm thứ để học mà không món nào dễ hơn món nào (“neutral”). Bẫy là ix: thơ có xuất hiện, nhưng là thứ bị loại." },
+            { "n": 16, "q": "Paragraph C", "a": "iii", "ev": "The second problem was how to find knowledge that seems to have disappeared", "why": "“Detect” = “find”, “seems to be lost” = “seems to have disappeared”. Câu đầu đoạn nói luôn ý chính." },
+            { "n": 17, "q": "Paragraph D", "a": "vii", "ev": "Others therefore repeated the work, with changes of their own", "why": "“Checks” = làm lại để kiểm tra. “Did not always follow the original method” = “with changes of their own” (chỉ nhóm 1991 làm sát bản gốc)." },
+            { "n": 18, "q": "Paragraph E", "a": "viii", "ev": "Over a period of 75 days he devoted about 70 hours to learning and relearning 70 lists", "why": "Một người duy nhất (“sole subject”) và lịch học rất nặng: 75 ngày, 70 giờ, 70 danh sách." },
+            { "n": 19, "q": "Paragraph F", "a": "v", "ev": "The new curve looked remarkably like the old one", "why": "Nửa đầu đoạn: kết quả giống bản cũ (“confirmed”). Nửa sau: “produced a surprise” = “an unexpected detail”. Bẫy là iv: giấc ngủ chỉ được nhắc thoáng qua, và không hề có chuyện tuổi tác." }
+          ]
+        },
+        {
+          "type": "features",
+          "instruction": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher or researchers, A–F.",
+          "options": [
+            { "k": "A", "t": "Ebbinghaus" },
+            { "k": "B", "t": "Radossawljewitsch" },
+            { "k": "C", "t": "Finkenbinder" },
+            { "k": "D", "t": "Heller, Mack and Seitz" },
+            { "k": "E", "t": "Murre and Dros" },
+            { "k": "F", "t": "Jenkins and Dallenbach" }
+          ],
+          "questions": [
+            { "n": 20, "q": "They kept close to the original procedure but used more than one subject.", "a": "D", "ev": "followed the original procedure much more closely. It had two subjects", "why": "“Kept close to” = “followed … closely”; “more than one” = “two”. Murre và Dros chỉ có một người học nên không hợp." },
+            { "n": 21, "q": "This researcher examined intervals of roughly four months.", "a": "B", "ev": "In 1907 Radossawljewitsch tested intervals of up to 120 days", "why": "120 ngày ≈ 4 tháng. Đề hay đổi đơn vị như vậy; hãy đổi nhẩm khi dò số." },
+            { "n": 22, "q": "They suggested that sleep might account for a particular result.", "a": "F", "ev": "Jenkins and Dallenbach had earlier connected such an effect with sleep", "why": "“Account for” = giải thích cho. Người đưa ra ý này là Jenkins và Dallenbach; Murre và Dros chỉ nói chưa xác nhận được." },
+            { "n": 23, "q": "They rejected items that resembled actual words.", "a": "E", "ev": "any that came too close to real words were thrown out", "why": "“Rejected” = “thrown out”, “resembled actual words” = “came too close to real words”." }
+          ]
+        },
+        {
+          "type": "sentence",
+          "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "questions": [
+            { "n": 24, "q": "The graph based on Ebbinghaus's results is known as the {}.", "a": ["forgetting curve"], "ev": "produced the graph that psychologists still call the forgetting curve", "why": "“Is known as” = “still call”. Sau “the” cần danh từ." },
+            { "n": 25, "q": "Digits and verses were unsuitable because certain items were {} to memorise than others.", "a": ["easier", "far easier"], "ev": "some items turned out to be far easier to remember than others", "why": "Có “than” nên cần so sánh hơn. “Certain” = “some”, “memorise” = “remember”." },
+            { "n": 26, "q": "In both early and late positions, syllables were remembered better than those in the {} of a row.", "a": ["middle"], "ev": "while those in the middle faded most", "why": "Đầu và cuối hàng nhớ tốt, phần giữa quên nhiều nhất." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Loved to Death?",
+      "topic": "Môi trường",
+      "src": {
+        "cite": "Courchamp F, Jaric I, Albert C, Meinard Y, Ripple WJ, Chapron G (2018). The paradoxical extinction of the most charismatic animals. PLOS Biology 16(4): e2003997.",
+        "url": "https://doi.org/10.1371/journal.pbio.2003997",
+        "lic": "CC BY 4.0"
+      },
+      "paras": [
+        { "k": "A", "t": "Conservationists often complain that a handful of attractive animals receive all the attention while less appealing species disappear unnoticed. The complaint is understandable, but it contains a hidden assumption: that the favourites, at least, are safe. A paper published in 2018 by Franck Courchamp and five colleagues argues that this comfortable belief is wrong, and I find their case persuasive. The animals we claim to love most are in serious trouble, and most of us have not noticed." },
+        { "k": "B", "t": "The researchers began by establishing which animals the public finds most charismatic. They combined an online survey of more than 4,500 people, questionnaires completed by primary school pupils in three European countries, the animals shown on the websites of zoos in the world's largest cities, and those on the covers of well-known animated films. The resulting top ten were the tiger, lion, elephant, giraffe, leopard, panda, cheetah, polar bear, wolf and gorilla. No single source would have been enough. Films and zoo websites, for instance, reveal what companies and zoos believe the public likes, which is not quite the same as what the public likes. It is the agreement between different sources that makes the list trustworthy." },
+        { "k": "C", "t": "Nine of the ten were officially listed as threatened at the time. Only the grey wolf was classed as being of least concern, and even the wolf has lost about a third of its former territory. Tiger numbers stand at under 7 per cent of their historical level, and lions at under 8 per cent. The cheetah has vanished from 29 countries. The loss of habitat is partly to blame, but one of the principal causes is simply that people kill these animals, whether through illegal hunting or in conflicts over land and livestock. The panda offers a rare piece of good news: its population, though small, is growing." },
+        { "k": "D", "t": "What is striking is how few people realise this. Those who took part in the survey described these animals as endangered less often than they would have done by guessing at random. When 96 students at a leading American university were questioned, roughly one answer in two about whether a species was threatened proved to be incorrect. Only pandas, tigers and polar bears were generally recognised as being at risk, presumably because campaigns on their behalf have been so prominent." },
+        { "k": "E", "t": "Why should such ignorance exist? The authors' explanation is that we are surrounded by what they call virtual populations: the lions, elephants and giraffes that appear on toys, clothes, logos and screens. To estimate the size of this imaginary herd, they asked 42 volunteers in France to note every image of the ten animals that they came across during one week. Each volunteer saw, on average, more than four lions a day. In the course of a year, one person would therefore meet at least twice as many lions as are now living in the whole of West Africa. In 2010, moreover, about 800,000 baby toys in the shape of a giraffe were sold in France by a single brand, which is over eight times the number of giraffes left in Africa. An animal that is seen so often hardly looks like one that is about to vanish." },
+        { "k": "F", "t": "It must be admitted that the evidence is not complete. The authors have shown that the images are plentiful and that public knowledge is poor; they have not proved that the first causes the second, and they say so themselves. The volunteers all lived in one country, and people elsewhere may see more images or fewer. It might also be objected that a toy lion can teach a child to care about real ones. Perhaps it can, but affection without information is of little practical use. People do not give money, or votes, to solve a problem that they do not know exists." },
+        { "k": "G", "t": "The solution proposed is a simple one. Firms that use a threatened animal to sell their products should pay for the privilege, much as they would pay to use the face of a film star, and the money should go towards protecting the species in the wild. An earlier programme, Save Your Logo, invited companies to contribute if they wished; the authors believe that a compulsory system is now needed. There would be difficulties. A firm might insist, for example, that the creature in its logo was an imaginary one. The authors do not claim that payments would solve everything, and nor do I. Even so, the principle seems to me a fair one. A company that profits from the image of a lion has a strong interest in there still being lions. If it also told its customers how few remain, the image that now hides the problem could begin to expose it." }
+      ],
+      "groups": [
+        {
+          "type": "info",
+          "instruction": "The passage has seven paragraphs, A–G. Which paragraph contains the following information?",
+          "questions": [
+            { "n": 27, "q": "a reference to an earlier scheme that businesses were free to join", "a": "G", "ev": "An earlier programme, Save Your Logo, invited companies to contribute if they wished", "why": "“Scheme” = “programme”, “free to join” = “if they wished” (tự nguyện)." },
+            { "n": 28, "q": "an example of a threatened animal whose numbers are rising", "a": "C", "ev": "The panda offers a rare piece of good news: its population, though small, is growing", "why": "“Numbers are rising” = “population is growing”. Đoạn D cũng nhắc gấu trúc nhưng không nói về số lượng." },
+            { "n": 29, "q": "an explanation of why several types of evidence were used together", "a": "B", "ev": "No single source would have been enough", "why": "Đoạn B liệt kê bốn nguồn rồi giải thích vì sao một nguồn là chưa đủ. Đề hỏi “explanation of why”, nên phải có lý do chứ không chỉ có danh sách." }
+          ]
+        },
+        {
+          "type": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+          "questions": [
+            { "n": 30, "q": "It is a mistake to suppose that the best-loved animals are out of danger.", "a": "YES", "ev": "argues that this comfortable belief is wrong, and I find their case persuasive", "why": "Tác giả viết “I find their case persuasive” (tôi thấy thuyết phục), tức là đồng ý rằng niềm tin “chúng an toàn” là sai." },
+            { "n": 31, "q": "The list of ten animals would have been equally reliable if it had come from one source.", "a": "NO", "ev": "It is the agreement between different sources that makes the list trustworthy", "why": "Theo tác giả, chính vì nhiều nguồn khớp nhau nên danh sách mới đáng tin. Câu hỏi nói ngược lại." },
+            { "n": 32, "q": "Zoos ought to do more to inform visitors about the animals they keep.", "a": "NOT GIVEN", "ev": "Films and zoo websites, for instance, reveal what companies and zoos believe the public likes", "why": "Sở thú có được nhắc, nhưng tác giả không hề nói sở thú nên làm gì. Nghe hợp lý không có nghĩa là có trong bài." },
+            { "n": 33, "q": "Feeling affection for wild animals is enough to make people protect them.", "a": "NO", "ev": "affection without information is of little practical use", "why": "“Of little practical use” = gần như vô ích nếu thiếu hiểu biết. Trái hẳn với “is enough”." }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "questions": [
+            { "n": 34, "q": "What does the writer say about the American students?", "opts": [
+              { "k": "A", "t": "They were better informed than the other people surveyed." },
+              { "k": "B", "t": "About half of the answers they gave were wrong." },
+              { "k": "C", "t": "They had taken part in campaigns to protect animals." },
+              { "k": "D", "t": "They could not name a single threatened species." } ],
+              "a": "B", "ev": "roughly one answer in two about whether a species was threatened proved to be incorrect", "why": "“One answer in two” = một nửa, “incorrect” = “wrong”. C dùng lại từ “campaigns” để nhử; D sai vì họ nhận ra gấu trúc, hổ và gấu trắng." },
+            { "n": 35, "q": "The writer mentions baby toys in order to", "opts": [
+              { "k": "A", "t": "suggest that toys can teach children about wildlife." },
+              { "k": "B", "t": "criticise one company for misusing an animal." },
+              { "k": "C", "t": "illustrate how far images outnumber living animals." },
+              { "k": "D", "t": "show that giraffes are more popular than lions." } ],
+              "a": "C", "ev": "which is over eight times the number of giraffes left in Africa", "why": "Con số đồ chơi được đặt cạnh số hươu cao cổ thật để so sánh. A là ý ở đoạn F, không phải mục đích của ví dụ này." },
+            { "n": 36, "q": "What does the writer admit in Paragraph F?", "opts": [
+              { "k": "A", "t": "The volunteers may not have recorded images honestly." },
+              { "k": "B", "t": "Toys give children a false idea of nature." },
+              { "k": "C", "t": "The researchers tried to hide a weakness in their work." },
+              { "k": "D", "t": "A link of cause and effect has not been demonstrated." } ],
+              "a": "D", "ev": "they have not proved that the first causes the second, and they say so themselves", "why": "“Not proved … causes” = “cause and effect has not been demonstrated”. C sai vì chính nhóm nghiên cứu đã nói ra điểm yếu đó." }
+          ]
+        },
+        {
+          "type": "endings",
+          "instruction": "Complete each sentence with the correct ending, A–G, below.",
+          "options": [
+            { "k": "A", "t": "they make scarce animals appear to be common." },
+            { "k": "B", "t": "it was not considered to be under threat." },
+            { "k": "C", "t": "the law already obliges them to do so." },
+            { "k": "D", "t": "claiming that the animal it uses does not exist in nature." },
+            { "k": "E", "t": "using fewer animals in its advertisements." },
+            { "k": "F", "t": "their business gains from the survival of the species." },
+            { "k": "G", "t": "it has kept all of its original territory." }
+          ],
+          "questions": [
+            { "n": 37, "q": "The grey wolf was different from the other nine animals because", "a": "B", "ev": "Only the grey wolf was classed as being of least concern", "why": "“Of least concern” = không bị xem là đang gặp nguy. G sai: chó sói đã mất khoảng một phần ba lãnh thổ." },
+            { "n": 38, "q": "Virtual populations may mislead the public because", "a": "A", "ev": "An animal that is seen so often hardly looks like one that is about to vanish", "why": "Thấy hình ảnh quá nhiều nên tưởng con vật còn nhiều. “Scarce” = hiếm." },
+            { "n": 39, "q": "A company might try to avoid payment by", "a": "D", "ev": "A firm might insist, for example, that the creature in its logo was an imaginary one", "why": "“Imaginary” = “does not exist in nature”. Sau “by” cần V-ing nên chỉ còn D và E." },
+            { "n": 40, "q": "The writer thinks companies have good reason to contribute because", "a": "F", "ev": "A company that profits from the image of a lion has a strong interest in there still being lions", "why": "“Profits” = “business gains”; “there still being lions” = “survival of the species”. C sai: hệ thống bắt buộc mới là đề xuất." }
+          ]
+        }
+      ]
+    }
+  ]
+}
