@@ -1,0 +1,1923 @@
+{
+ "tfng": {
+  "know": [
+   {
+    "h": "Bạn đang làm công việc gì?",
+    "p": "Hãy coi mình là người kiểm tra một câu nói bằng **đúng một tài liệu**, là bài đọc. Bạn không hỏi *câu này có đúng ngoài đời không*. Bạn hỏi *tài liệu này nói gì về câu đó*. Tài liệu có thể xác nhận (TRUE), bác bỏ (FALSE), hoặc im lặng (NOT GIVEN)."
+   },
+   {
+    "h": "Phép thử tách FALSE khỏi NOT GIVEN",
+    "p": "Đây là chỗ mất điểm nhiều nhất. Đặt nhận định cạnh câu trong bài rồi hỏi: **hai câu này có thể cùng đúng một lúc không?** Không thể cùng đúng là FALSE. Vẫn có thể cùng đúng là NOT GIVEN.",
+    "table": {
+     "head": [
+      "Bài đọc",
+      "Nhận định",
+      "Cùng đúng được không?",
+      "Đáp án"
+     ],
+     "rows": [
+      [
+       "*The shop closes at six.*",
+       "*The shop closes at eight.*",
+       "Không. Một cửa hàng không đóng cửa vào hai giờ khác nhau.",
+       "FALSE"
+      ],
+      [
+       "*The shop closes at six.*",
+       "*The shop is busy in the evening.*",
+       "Có. Đóng lúc sáu giờ mà vẫn có thể đông.",
+       "NOT GIVEN"
+      ],
+      [
+       "*The shop closes at six.*",
+       "*Customers cannot shop there at seven.*",
+       "Hơn cả cùng đúng: câu một buộc câu hai phải đúng.",
+       "TRUE"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Thang mức độ",
+    "p": "Rất nhiều câu FALSE chỉ khác bài đọc ở một từ chỉ mức độ. Học thuộc thang này từ nhiều tới ít:",
+    "table": {
+     "head": [
+      "Mức",
+      "Từ hay gặp",
+      "Lưu ý"
+     ],
+     "rows": [
+      [
+       "Toàn bộ",
+       "*all, every, always, only, the whole*",
+       "chỉ cần một ngoại lệ là FALSE"
+      ],
+      [
+       "Phần lớn",
+       "*most, the majority, usually, generally*",
+       "không phải toàn bộ, nên trái với *all*"
+      ],
+      [
+       "Một phần",
+       "*some, several, many, often, sometimes*",
+       "không cho biết hơn hay kém một nửa"
+      ],
+      [
+       "Rất ít",
+       "*few, hardly any, rarely, seldom*",
+       "gần như không, nhưng vẫn có"
+      ],
+      [
+       "Không có",
+       "*no, none, never, not any*",
+       "chỉ cần một trường hợp là FALSE"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Bốn cách đề viết lại câu trong bài",
+    "p": "Đề hầu như không chép nguyên câu. Nhận ra bốn cách viết lại này thì bạn sẽ không tưởng nhầm là *bài không nói*.",
+    "table": {
+     "head": [
+      "Cách viết lại",
+      "Trong bài",
+      "Trong nhận định"
+     ],
+     "rows": [
+      [
+       "Đổi từ cùng nghĩa",
+       "*rarely visited*",
+       "*had few visitors*"
+      ],
+      [
+       "Phủ định + từ trái nghĩa",
+       "*It was not cheap.*",
+       "*It was expensive.*"
+      ],
+      [
+       "Đổi chủ động, bị động",
+       "*Smith designed the bridge.*",
+       "*The bridge was designed by Smith.*"
+      ],
+      [
+       "Đổi cách nói con số",
+       "*one in four people*",
+       "*25% of people*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "The Halden ferry began running in 1903, when the owner of a timber company needed a way to bring his workers across the river. At first it carried only people. Horses and carts were allowed on board from 1911, after the boat had been replaced by a larger one.\n\nFor most of its history the ferry made a small profit. That changed in 1964, when a road bridge opened two kilometres to the south, and within a year the number of passengers had fallen by half. The council bought the ferry in 1970 and has kept it running ever since. Today it is used mainly by cyclists, who would otherwise have to share the bridge with lorries.",
+   "items": [
+    {
+     "q": "The first ferry was too small to carry horses.",
+     "a": "NOT GIVEN",
+     "think": [
+      "**Chi tiết quyết định:** *too small*. Câu này nêu một **lý do**.",
+      "**Tìm trong bài:** *At first it carried only people. Horses and carts were allowed on board from 1911, after the boat had been replaced by a larger one.*",
+      "**So sánh:** Bài nói ban đầu chỉ chở người, sau khi đổi thuyền lớn hơn thì ngựa được lên. Bài không nói vì sao trước đó ngựa không được lên. Có thể vì thuyền nhỏ, cũng có thể vì luật.",
+      "**Phép thử:** Thuyền đầu tiên quá nhỏ, hoặc không quá nhỏ, đều không trái với bài. Vậy là NOT GIVEN.",
+      "**Bẫy:** Ta tự nối *larger* với *too small* vì nghe hợp lý. Hợp lý không phải là bằng chứng."
+     ]
+    },
+    {
+     "q": "The ferry was started by a businessman.",
+     "a": "TRUE",
+     "think": [
+      "**Chi tiết quyết định:** *started by a businessman*: ai lập ra.",
+      "**Tìm trong bài:** *The Halden ferry began running in 1903, when the owner of a timber company needed a way to bring his workers across the river.*",
+      "**So sánh:** *The owner of a timber company* là chủ một công ty gỗ, tức là một *businessman*. Ông cần cách đưa công nhân qua sông nên phà bắt đầu chạy.",
+      "**Kết luận:** Hai câu cùng ý, chỉ khác từ. TRUE."
+     ]
+    },
+    {
+     "q": "The ferry lost money for most of its history.",
+     "a": "FALSE",
+     "think": [
+      "**Chi tiết quyết định:** *lost money* và *most of its history*.",
+      "**Tìm trong bài:** *For most of its history the ferry made a small profit.*",
+      "**So sánh:** *Made a profit* là có lãi, *lost money* là lỗ. Cùng nói về *most of its history*.",
+      "**Phép thử:** Trong cùng một khoảng thời gian không thể vừa lãi vừa lỗ. FALSE."
+     ]
+    },
+    {
+     "q": "The bridge carries more cyclists than the ferry does.",
+     "a": "NOT GIVEN",
+     "think": [
+      "**Chi tiết quyết định:** *more … than*: một phép so sánh.",
+      "**Tìm trong bài:** *Today it is used mainly by cyclists, who would otherwise have to share the bridge with lorries.*",
+      "**So sánh:** Bài cho biết khách đi phà chủ yếu là người đi xe đạp. Bài không nói bao nhiêu người đi xe đạp qua cầu.",
+      "**Kết luận:** Có nhắc đủ *cyclists, ferry, bridge* nhưng không có phép so sánh. NOT GIVEN. Gặp *more than* thì bài phải so đúng hai thứ đó mới được chọn TRUE hoặc FALSE."
+     ]
+    }
+   ],
+   "end": "Trong bốn câu, câu nào cũng tìm được chỗ nói về chủ đề đó trong bài. Tìm thấy chủ đề chưa phải là tìm thấy câu trả lời. Phải tìm thấy **chi tiết quyết định**."
+  },
+  "try": {
+   "text": "The town museum opened in an old school in 1988. Entry was free until 2005, when a charge of two pounds was introduced to pay for a new roof. Most of the objects on display were given by local families.",
+   "steps": [
+    {
+     "ask": "Nhận định 1: *Visitors have always had to pay to enter the museum.* Chi tiết nào quyết định đúng sai?",
+     "choices": [
+      "*Visitors*",
+      "*always had to pay*",
+      "*the museum*"
+     ],
+     "a": 1,
+     "why": "*Always* là từ chỉ mức tuyệt đối. Chỉ cần có một thời gian vào cửa miễn phí là câu này sai."
+    },
+    {
+     "ask": "Câu nào trong bài nói về chi tiết đó?",
+     "choices": [
+      "*The town museum opened in an old school in 1988.*",
+      "*Entry was free until 2005…*",
+      "*Most of the objects on display were given by local families.*"
+     ],
+     "a": 1,
+     "why": "*Free* = không phải trả tiền, đúng chủ đề *pay*."
+    },
+    {
+     "ask": "*Always had to pay* và *free until 2005* có thể cùng đúng không?",
+     "choices": [
+      "Có thể",
+      "Không thể"
+     ],
+     "a": 1,
+     "why": "Trước 2005 miễn phí, vậy không thể nói lúc nào cũng phải trả tiền."
+    },
+    {
+     "ask": "Vậy đáp án của nhận định 1 là gì?",
+     "choices": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 1,
+     "why": "Không thể cùng đúng nên là FALSE."
+    },
+    {
+     "ask": "Nhận định 2: *The new roof cost more than the museum had expected.* Bài có nói gì về **chi phí so với dự tính** không?",
+     "choices": [
+      "Có: *two pounds*",
+      "Có: *to pay for a new roof*",
+      "Không"
+     ],
+     "a": 2,
+     "why": "Bài chỉ nói thu tiền để làm mái mới. Không có thông tin về dự tính hay chi phí thật."
+    },
+    {
+     "ask": "Đáp án của nhận định 2?",
+     "choices": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 2,
+     "why": "Mái có thể đắt hơn hoặc rẻ hơn dự tính, bài đều không phản đối. NOT GIVEN."
+    },
+    {
+     "ask": "Nhận định 3: *Local families gave the museum the majority of its exhibits.*",
+     "choices": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 0,
+     "why": "*Most of* = *the majority of*, *objects on display* = *exhibits*, và câu bị động được đổi thành chủ động. Cùng một ý."
+    }
+   ]
+  }
+ },
+ "ynng": {
+  "know": [
+   {
+    "h": "Khác True / False ở đâu?",
+    "p": "True / False kiểm tra **sự việc**. Yes / No kiểm tra **ý kiến của tác giả**. Một bài có thể chứa ý kiến của ba bốn người, nên việc đầu tiên không phải là so nghĩa, mà là hỏi: *ai đang nói câu này?*",
+    "table": {
+     "head": [
+      "Câu trong bài",
+      "Ai nói?",
+      "Dùng để chọn Yes / No được không?"
+     ],
+     "rows": [
+      [
+       "*Many teachers claim that homework is useful.*",
+       "các giáo viên",
+       "Không, trừ khi tác giả tỏ ý đồng tình"
+      ],
+      [
+       "*This claim deserves to be taken seriously.*",
+       "tác giả",
+       "Được"
+      ],
+      [
+       "*Homework, they say, builds character. It does nothing of the kind.*",
+       "câu đầu: *they*; câu sau: tác giả",
+       "Chỉ câu sau"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Tác giả bộc lộ ý kiến bằng những cách nào?",
+    "p": "Tác giả ít khi viết *I think*. Hãy học nhận ra ý kiến ẩn trong từ ngữ.",
+    "table": {
+     "head": [
+      "Cách",
+      "Ví dụ",
+      "Tác giả nghĩ gì"
+     ],
+     "rows": [
+      [
+       "Tính từ đánh giá",
+       "*a misleading figure, an elegant solution*",
+       "chê; khen"
+      ],
+      [
+       "Trạng từ thái độ",
+       "*unfortunately, surprisingly, rightly*",
+       "tiếc; thấy lạ; đồng tình"
+      ],
+      [
+       "Động từ khuyết thiếu",
+       "*should, must, need not*",
+       "nên; bắt buộc; không cần"
+      ],
+      [
+       "Câu hỏi tu từ",
+       "*Who would want to live there?*",
+       "không ai muốn"
+      ],
+      [
+       "Dấu ngoặc kép nghi ngờ",
+       "*the so-called \"experts\"*",
+       "không tin họ là chuyên gia"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Cấu trúc nhượng bộ: ý thật nằm ở vế sau",
+    "p": "Tác giả hay nhắc ý của người khác trước rồi mới nói ý mình. Vế có *but, yet, however, still* mới là ý của tác giả.",
+    "table": {
+     "head": [
+      "Phần nhượng bộ",
+      "Phần ý kiến thật"
+     ],
+     "rows": [
+      [
+       "*It is true that the plan is expensive,*",
+       "*but doing nothing would cost far more.* → ủng hộ kế hoạch"
+      ],
+      [
+       "*Critics have a point about safety.*",
+       "*Even so, a ban goes too far.* → phản đối lệnh cấm"
+      ],
+      [
+       "*Although some visitors complain,*",
+       "*the changes were long overdue.* → tán thành thay đổi"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "NO hay NOT GIVEN?",
+    "p": "Vẫn dùng phép thử *có thể cùng đúng không*, nhưng áp vào suy nghĩ: một người đang giữ quan điểm trong bài **có thể** đồng ý với câu này không? Nếu chắc chắn họ phản đối, chọn NO. Nếu bài không đủ để biết họ nghĩ gì, chọn NOT GIVEN."
+   }
+  ],
+  "walk": {
+   "text": "City councils like to announce that they are planting trees. The numbers are always impressive: ten thousand here, fifty thousand there. Officials say that these programmes will clean the air and cool the streets, and it is true that a mature tree does both. A young tree, however, does very little of either, and in the first five years of its life it needs regular water.\n\nThis is where most programmes fail. The planting is photographed; the watering is forgotten. Some environmental groups have called for the money to be spent on parks instead. I would not go that far. But a council that plants a thousand trees and looks after them has done its city a greater service than one that plants ten thousand and walks away.",
+   "items": [
+    {
+     "q": "Young trees make a large difference to the temperature of streets.",
+     "a": "NO",
+     "think": [
+      "**Ý cần kiểm tra:** cây non làm mát đường phố nhiều.",
+      "**Ai nói gì:** *Officials say* chương trình sẽ làm mát đường phố. Đó là ý của quan chức. Tác giả nói tiếp: *A young tree, however, does very little of either.*",
+      "**So sánh:** *Very little* trái với *a large difference*. *Either* chỉ hai việc: làm sạch không khí và làm mát.",
+      "**Kết luận:** NO. Nếu dừng ở câu của *officials*, bạn sẽ chọn nhầm YES."
+     ]
+    },
+    {
+     "q": "Councils should spend the money on parks rather than trees.",
+     "a": "NO",
+     "think": [
+      "**Ý cần kiểm tra:** nên chuyển tiền sang công viên.",
+      "**Ai nói gì:** *Some environmental groups have called for the money to be spent on parks instead.* Đây là ý của các nhóm môi trường.",
+      "**Tác giả đáp:** *I would not go that far.* Nghĩa là tôi không đồng ý tới mức đó.",
+      "**Kết luận:** NO. Câu ngắn ngay sau ý của người khác thường là chỗ tác giả tỏ thái độ. Luôn đọc thêm một câu."
+     ]
+    },
+    {
+     "q": "It is better to plant fewer trees and care for them properly.",
+     "a": "YES",
+     "think": [
+      "**Ý cần kiểm tra:** trồng ít mà chăm tốt thì hơn.",
+      "**Tìm trong bài:** *a council that plants a thousand trees and looks after them has done its city a greater service than one that plants ten thousand and walks away*.",
+      "**So sánh:** *A thousand* so với *ten thousand* là *fewer*; *looks after* = *care for*; *a greater service* = *better*.",
+      "**Kết luận:** YES. Tác giả không viết *I believe*, nhưng *has done a greater service* là lời đánh giá."
+     ]
+    },
+    {
+     "q": "Councils publish the number of trees in order to win elections.",
+     "a": "NOT GIVEN",
+     "think": [
+      "**Ý cần kiểm tra:** mục đích là thắng cử.",
+      "**Tìm trong bài:** *City councils like to announce…, The numbers are always impressive.* Có giọng mỉa mai về việc khoe số lượng.",
+      "**So sánh:** Tác giả không nói khoe để làm gì. Bầu cử không được nhắc.",
+      "**Kết luận:** NOT GIVEN. Giọng mỉa mai khiến ta đoán thêm, nhưng đoán không phải bằng chứng."
+     ]
+    }
+   ],
+   "end": "Trước khi so nghĩa, hãy ghi cạnh mỗi câu trong bài một chữ: **T** (tác giả) hoặc **K** (người khác). Chỉ dùng câu có chữ T."
+  },
+  "try": {
+   "text": "Several newspapers have described the new timetable as a disaster. The first week was certainly confusing, and some passengers missed connections. Yet every large change brings a difficult beginning, and the old timetable, which had hardly been altered in thirty years, served nobody well.",
+   "steps": [
+    {
+     "ask": "*The new timetable is a disaster.* Đây là ý của ai?",
+     "choices": [
+      "Tác giả",
+      "Các tờ báo"
+     ],
+     "a": 1,
+     "why": "*Several newspapers have described…* cho biết người nói là báo chí."
+    },
+    {
+     "ask": "Từ nào báo hiệu ý thật của tác giả sắp xuất hiện?",
+     "choices": [
+      "*certainly*",
+      "*Yet*",
+      "*hardly*"
+     ],
+     "a": 1,
+     "why": "*Certainly* mở phần nhượng bộ: thừa nhận tuần đầu lộn xộn. *Yet* mở phần ý kiến thật."
+    },
+    {
+     "ask": "Tác giả nghĩ gì về thời gian biểu **cũ**?",
+     "choices": [
+      "Tốt, nên giữ",
+      "Không tốt cho ai cả",
+      "Bài không nói"
+     ],
+     "a": 1,
+     "why": "*Served nobody well* = không phục vụ tốt cho ai."
+    },
+    {
+     "ask": "Nhận định: *The old timetable should have been kept.*",
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "a": 1,
+     "why": "Người cho rằng nó không tốt cho ai thì không thể đồng ý là nên giữ lại."
+    },
+    {
+     "ask": "Nhận định: *The timetable will need to be changed again next year.*",
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "a": 2,
+     "why": "Tác giả nói khởi đầu khó khăn là bình thường, nhưng không nói gì về thay đổi trong năm tới."
+    }
+   ]
+  }
+ },
+ "mcq": {
+  "know": [
+   {
+    "h": "Ba kiểu câu hỏi, ba cách đọc",
+    "p": "Xác định kiểu câu hỏi trước, vì mỗi kiểu cần đọc một lượng khác nhau.",
+    "table": {
+     "head": [
+      "Kiểu",
+      "Nhận ra nhờ",
+      "Cần đọc"
+     ],
+     "rows": [
+      [
+       "Chi tiết",
+       "*What, When, According to paragraph B…*",
+       "một hai câu quanh từ khoá"
+      ],
+      [
+       "Mục đích",
+       "*The writer mentions X in order to…*",
+       "câu chứa X **và câu ngay trước nó**: X thường là ví dụ cho câu trước"
+      ],
+      [
+       "Ý chính, thái độ",
+       "*main point, best title, the writer's view*",
+       "cả đoạn, nhất là câu đầu, câu cuối và câu sau *but*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Lựa chọn sai được tạo ra thế nào?",
+    "p": "Người ra đề không bịa bừa. Họ dùng năm công thức, biết công thức thì loại nhanh.",
+    "table": {
+     "head": [
+      "Công thức",
+      "Bài nói",
+      "Lựa chọn sai"
+     ],
+     "rows": [
+      [
+       "Đảo quan hệ",
+       "*Rain damaged the road.*",
+       "*The road caused flooding.*"
+      ],
+      [
+       "Nói quá mức",
+       "*some farmers*",
+       "*all farmers*"
+      ],
+      [
+       "Đúng nhưng không trả lời câu hỏi",
+       "hỏi *vì sao*, bài nói *khi nào*",
+       "một chi tiết có thật về thời gian"
+      ],
+      [
+       "Mượn từ trong bài, ý mới",
+       "*cheap paper, expensive ink*",
+       "*expensive paper*"
+      ],
+      [
+       "Hợp lý ngoài đời, bài không nói",
+       "—",
+       "một điều ai cũng nghĩ là đúng"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Vì sao phải tự trả lời trước?",
+    "p": "Khi đã có câu trả lời của mình, bạn chỉ còn **tìm ý giống nhất**. Khi chưa có, bạn đọc bốn lựa chọn và thấy cái nào cũng có vẻ đúng, vì cả bốn đều dùng từ trong bài."
+   },
+   {
+    "h": "Còn hai lựa chọn, làm sao quyết định?",
+    "list": [
+     "Đặt hai lựa chọn cạnh nhau, khoanh **chỗ khác nhau duy nhất**.",
+     "Quay lại bài, chỉ kiểm tra chỗ khác nhau đó.",
+     "Lựa chọn nào có một phần sai thì cả câu sai, dù phần còn lại đúng.",
+     "Lựa chọn dùng lại y nguyên nhiều từ trong bài thường đáng nghi hơn lựa chọn viết khác đi."
+    ]
+   }
+  ],
+  "walk": {
+   "text": "When the first public clock was fitted to the tower of St Anne's in 1389, it had no hands and no face. It simply rang a bell every hour. This was enough for the monks, who needed to know when to pray, but the merchants of the town soon wanted more. They paid by the hour for labour, and an hour that could only be heard, not measured, led to endless arguments with their workers.\n\nA face was added in 1412, with a single hand. Minutes did not appear for almost three hundred years, and not because nobody could build such a clock. There was no demand. Until the arrival of the railway, few people in the town had any reason to care whether it was ten past four or a quarter past.",
+   "items": [
+    {
+     "q": "Why did the merchants want a better clock?\nA  They could not hear the bell from their shops.\nB  They needed to agree on how long people had worked.\nC  They wanted to know when the monks were praying.\nD  They thought that the old clock was often wrong.",
+     "a": "B",
+     "think": [
+      "**Kiểu câu hỏi:** chi tiết, hỏi *vì sao*.",
+      "**Tự trả lời:** *They paid by the hour for labour, and an hour that could only be heard, not measured, led to endless arguments with their workers.* Họ trả lương theo giờ và cãi nhau với thợ về số giờ.",
+      "**Chọn:** B, *agree on how long people had worked*, cùng ý.",
+      "**A sai:** bài có *heard*, nhưng vấn đề là *not measured*, không phải nghe không thấy. Đây là kiểu mượn từ.",
+      "**C sai:** chuyện cầu nguyện là của thầy tu, không phải thương nhân.",
+      "**D sai:** hợp lý ngoài đời, nhưng bài không nói đồng hồ chạy sai."
+     ]
+    },
+    {
+     "q": "The writer mentions the railway in order to\nA  explain when minutes became important.\nB  show how quickly the town was growing.\nC  give an example of a new kind of clock.\nD  suggest that trains were often late.",
+     "a": "A",
+     "think": [
+      "**Kiểu câu hỏi:** mục đích, *in order to*. Đọc cả câu trước đó.",
+      "**Câu trước:** *Minutes did not appear for almost three hundred years… There was no demand.* **Câu chứa railway:** *Until the arrival of the railway, few people had any reason to care* là bốn giờ mười hay bốn giờ mười lăm.",
+      "**Tự trả lời:** Đường sắt là mốc mà từ đó người ta bắt đầu cần đến phút.",
+      "**Chọn:** A. B, C, D đều có thể đúng ngoài đời, nhưng không phải lý do tác giả nhắc đường sắt ở đây."
+     ]
+    },
+    {
+     "q": "What does the writer say about clocks with minutes?\nA  They were too expensive for the town.\nB  They could have been made earlier.\nC  They were invented by railway engineers.\nD  They were unpopular with the monks.",
+     "a": "B",
+     "think": [
+      "**Tìm trong bài:** *and not because nobody could build such a clock. There was no demand.*",
+      "**Đọc kỹ phủ định kép:** *not because nobody could build* = không phải vì không ai làm được, tức là **có người làm được**, chỉ là không ai cần.",
+      "**Chọn:** B. *Could have been made earlier* = đã có thể làm sớm hơn.",
+      "**A sai:** lý do là không có nhu cầu, không phải giá."
+     ]
+    }
+   ],
+   "end": "Cả ba câu đều đi theo cùng một trình tự: kiểu câu hỏi → tìm chỗ → tự trả lời → mới nhìn A–D. Nếu bạn làm sai, hãy xem mình đã bỏ bước nào."
+  },
+  "try": {
+   "text": "Glass bottles were once returned to the shop, washed and filled again. The system ended in the 1970s, although customers had not complained about it. Supermarkets simply found that empty bottles took up space that could be used to sell something.",
+   "steps": [
+    {
+     "ask": "Câu hỏi: *Why did shops stop taking bottles back?* Đây là kiểu câu hỏi gì?",
+     "choices": [
+      "Chi tiết: hỏi lý do",
+      "Mục đích của tác giả",
+      "Ý chính của đoạn"
+     ],
+     "a": 0,
+     "why": "*Why* hỏi lý do của một sự việc. Chỉ cần đọc chỗ nói về việc chấm dứt."
+    },
+    {
+     "ask": "Tự trả lời bằng lời của bạn trước khi xem lựa chọn. Ý nào đúng với bài?",
+     "choices": [
+      "Khách hàng phàn nàn",
+      "Chai rỗng chiếm chỗ bán hàng",
+      "Rửa chai tốn kém"
+     ],
+     "a": 1,
+     "why": "*Empty bottles took up space that could be used to sell something.*"
+    },
+    {
+     "ask": "Bây giờ chọn đáp án:",
+     "choices": [
+      "*Customers did not like the system.*",
+      "*The shops wanted the space for goods.*",
+      "*Washing bottles had become too expensive.*",
+      "*Glass was replaced by plastic.*"
+     ],
+     "a": 1,
+     "why": "*Space… to sell something* = *space for goods*."
+    },
+    {
+     "ask": "Lựa chọn *Glass was replaced by plastic* thuộc loại bẫy nào?",
+     "choices": [
+      "Đảo quan hệ",
+      "Hợp lý ngoài đời, bài không nói",
+      "Đúng nhưng không trả lời câu hỏi"
+     ],
+     "a": 1,
+     "why": "Ai cũng biết nhựa thay thuỷ tinh, nhưng đoạn này không nhắc tới nhựa."
+    },
+    {
+     "ask": "Lựa chọn *Customers did not like the system* sai vì sao?",
+     "choices": [
+      "Bài nói ngược lại: *customers had not complained*",
+      "Bài không nhắc khách hàng"
+     ],
+     "a": 0,
+     "why": "*Had not complained* = không phàn nàn. Lựa chọn này nói trái với bài."
+    }
+   ]
+  }
+ },
+ "info": {
+  "know": [
+   {
+    "h": "Đề hỏi gì?",
+    "p": "Mỗi câu gồm hai phần: **loại thông tin** (ví dụ, lý do, so sánh, dự đoán…) và **chủ đề**. Nhiều đoạn có cùng chủ đề, nhưng thường chỉ một đoạn có đúng loại thông tin đó.",
+    "table": {
+     "head": [
+      "Câu hỏi",
+      "Loại thông tin",
+      "Chủ đề"
+     ],
+     "rows": [
+      [
+       "*a comparison between two methods of fishing*",
+       "so sánh",
+       "cách đánh cá"
+      ],
+      [
+       "*an example of a failed experiment*",
+       "ví dụ",
+       "thí nghiệm thất bại"
+      ],
+      [
+       "*the reason why a species moved*",
+       "lý do",
+       "một loài di chuyển"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Mỗi loại thông tin có dấu hiệu riêng",
+    "p": "Bạn không cần đọc hiểu hết đoạn. Hãy quét tìm dấu hiệu.",
+    "table": {
+     "head": [
+      "Đề viết",
+      "Trong đoạn sẽ thấy"
+     ],
+     "rows": [
+      [
+       "*a comparison, a contrast*",
+       "*than, whereas, unlike, while, compared with*"
+      ],
+      [
+       "*an example*",
+       "*for instance, such as*, một tên riêng, một trường hợp cụ thể"
+      ],
+      [
+       "*a reason, an explanation*",
+       "*because, since, as, so that, due to*"
+      ],
+      [
+       "*a prediction*",
+       "*will, may, is expected to, by 2050*"
+      ],
+      [
+       "*a description of a process*",
+       "các động từ nối nhau: *first, then, once, finally*"
+      ],
+      [
+       "*how much, a figure*",
+       "con số, phần trăm"
+      ],
+      [
+       "*a problem, a criticism*",
+       "*however, fail, lack, unfortunately, too*"
+      ],
+      [
+       "*a suggestion*",
+       "*should, could, one answer would be*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Làm theo thứ tự nào?",
+    "p": "Đây là dạng duy nhất mà câu hỏi **không** theo thứ tự bài và không cho biết tìm ở đâu. Để dạng này làm **cuối cùng**: khi đó bạn đã đọc phần lớn bài. Trong lúc làm các dạng khác, ghi 2–3 chữ cạnh mỗi đoạn."
+   },
+   {
+    "h": "Kiểm tra hai lần trước khi ghi",
+    "list": [
+     "Đoạn này có đúng **chủ đề** không?",
+     "Có đúng **loại thông tin** không? Đọc lại danh từ đầu tiên của câu hỏi.",
+     "Nếu chỉ đúng chủ đề, tìm tiếp ở đoạn khác."
+    ]
+   }
+  ],
+  "walk": {
+   "text": "A  Salt was once so valuable that whole roads were built to carry it. The Via Salaria in Italy takes its name from the salt that moved along it, and many towns grew up where such roads met.\n\nB  There were two ways to obtain it. On warm coasts, sea water was led into shallow pools and left for the sun to dry. In cooler regions this was impossible, and people dug the salt out of the ground instead, which was slower and far more dangerous.\n\nC  Its value came from what it could do. Without refrigeration, meat and fish spoiled within days, and salt was the surest way to keep them through the winter. A navy could not leave port without it.\n\nD  Governments soon noticed that nobody could manage without salt. In France a tax on it was raised again and again, until the poor were paying a month's wages a year. The tax was hated so deeply that historians count it among the causes of the revolution of 1789.",
+   "items": [
+    {
+     "q": "a comparison between methods of production",
+     "a": "B",
+     "think": [
+      "**Loại thông tin:** so sánh. **Chủ đề:** cách làm ra muối.",
+      "**Quét tìm:** từ so sánh. Đoạn B có *two ways*, *instead*, *slower and far more dangerous*.",
+      "**Kiểm tra hai lần:** đúng chủ đề (lấy muối), đúng loại (hai cách được so với nhau). B."
+     ]
+    },
+    {
+     "q": "an example of a place named after salt",
+     "a": "A",
+     "think": [
+      "**Loại thông tin:** ví dụ có tên. **Chủ đề:** đặt tên theo muối.",
+      "**Quét tìm:** tên riêng và chữ *name*. Đoạn A: *The Via Salaria takes its name from the salt*.",
+      "**Bẫy:** đoạn D cũng có tên nơi chốn là *France*, nhưng nước Pháp không được đặt tên theo muối."
+     ]
+    },
+    {
+     "q": "the reason why salt was in demand",
+     "a": "C",
+     "think": [
+      "**Loại thông tin:** lý do. **Chủ đề:** vì sao người ta cần muối.",
+      "**Quét tìm:** đoạn C mở đầu *Its value came from what it could do*, rồi giải thích: giữ thịt cá qua mùa đông.",
+      "**Bẫy:** đoạn A nói *so valuable that…*, nhưng đó là **kết quả** của việc muối quý, không phải lý do."
+     ]
+    },
+    {
+     "q": "a reference to a political consequence",
+     "a": "D",
+     "think": [
+      "**Loại thông tin:** hậu quả. **Chủ đề:** chính trị.",
+      "**Quét tìm:** *governments, tax, revolution*. Đoạn D: thuế muối là một trong những nguyên nhân của cuộc cách mạng 1789.",
+      "**Kiểm tra:** nhìn từ phía thuế, cách mạng là hậu quả. Đúng loại. D."
+     ]
+    }
+   ],
+   "end": "Từ khoá trong đề, như *methods, production, political, consequence*, không xuất hiện trong bài. Vì vậy hãy tìm **dấu hiệu của loại thông tin**, đừng tìm đúng từ của đề."
+  },
+  "try": {
+   "text": "A  The city's first trams were pulled by horses. A horse could work for only four hours a day, so each tram needed a team of ten animals.\n\nB  Electric trams arrived in 1899. They were faster and cleaner than the horses, and within three years the last stable had been sold.\n\nC  By 1950 the trams were in trouble. Private cars filled the streets, and the council had not bought a new tram for twenty years.",
+   "steps": [
+    {
+     "ask": "Câu hỏi: *a contrast between two forms of transport*. Loại thông tin cần tìm là gì?",
+     "choices": [
+      "Lý do",
+      "Sự đối chiếu, so sánh",
+      "Dự đoán"
+     ],
+     "a": 1,
+     "why": "*Contrast* = sự khác nhau giữa hai thứ."
+    },
+    {
+     "ask": "Dấu hiệu nào giúp quét nhanh?",
+     "choices": [
+      "Con số",
+      "Từ so sánh: *-er than, whereas, unlike*",
+      "*because, so*"
+     ],
+     "a": 1,
+     "why": "So sánh thường có tính từ so sánh hơn hoặc từ nối đối lập."
+    },
+    {
+     "ask": "Đoạn nào có dấu hiệu đó?",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": 1,
+     "why": "*Faster and cleaner than the horses*: tàu điện so với tàu ngựa kéo."
+    },
+    {
+     "ask": "Câu hỏi: *an explanation of why many animals were needed*. Đoạn nào?",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": 0,
+     "why": "*A horse could work for only four hours a day, so…*: có lý do (*so*) và chủ đề là số ngựa."
+    },
+    {
+     "ask": "Câu hỏi: *a criticism of the authorities*. Đoạn nào?",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": 2,
+     "why": "*The council had not bought a new tram for twenty years* cho thấy chính quyền đã bỏ bê. *Authorities* = *the council*."
+    }
+   ]
+  }
+ },
+ "headings": {
+  "know": [
+   {
+    "h": "Tiêu đề là gì?",
+    "p": "Mỗi đoạn văn được viết ra để nói **một** điều. Tiêu đề đúng là điều đó, viết gọn lại. Tiêu đề sai thường vẫn liên quan, nhưng chỉ đúng với **một câu** trong đoạn."
+   },
+   {
+    "h": "Ba loại câu trong một đoạn",
+    "p": "Tách được ba loại câu này là bạn đã tìm ra ý chính.",
+    "table": {
+     "head": [
+      "Loại câu",
+      "Làm nhiệm vụ gì",
+      "Xử lý thế nào"
+     ],
+     "rows": [
+      [
+       "Câu chủ đề",
+       "nêu điều cả đoạn muốn nói",
+       "**Đọc kỹ.** Thường là câu đầu, hoặc câu sau *but, however*"
+      ],
+      [
+       "Câu hỗ trợ",
+       "ví dụ, số liệu, giải thích",
+       "Đọc lướt. Tiêu đề lấy từ đây thường là bẫy"
+      ],
+      [
+       "Câu chuyển tiếp",
+       "nối với đoạn trước: *These early attempts, however,…*",
+       "Bỏ qua phần nhắc lại đoạn trước"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Bốn vị trí của ý chính",
+    "table": {
+     "head": [
+      "Kiểu đoạn",
+      "Dấu hiệu",
+      "Ý chính ở đâu"
+     ],
+     "rows": [
+      [
+       "Nêu ý rồi chứng minh",
+       "câu 2 có *for example*, tên riêng, số liệu",
+       "câu 1"
+      ],
+      [
+       "Lật ngược",
+       "câu 2 hoặc 3 có *but, however, in fact*",
+       "câu sau từ đó"
+      ],
+      [
+       "Dẫn dắt rồi kết luận",
+       "câu cuối có *so, in short, this is why*",
+       "câu cuối"
+      ],
+      [
+       "Không có câu chủ đề",
+       "các câu kể nhiều việc ngang hàng",
+       "tự cộng các câu lại thành một ý"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "So hai tiêu đề gần giống nhau",
+    "p": "Khi phân vân giữa hai tiêu đề, xét **danh từ chính** của mỗi cái: *a **cause** of the problem* và *a **solution** to the problem* cùng nói về *problem* nhưng khác hẳn nhau. Các danh từ hay gặp: *cause, effect, origin, solution, comparison, criticism, development, reason, risk, benefit*."
+   }
+  ],
+  "walk": {
+   "text": "A  Visitors to the island often ask why the houses are painted such strong colours. The usual answer is that sailors wanted to recognise their own homes from the sea. It is a charming story, but the records do not support it. Until 1920 nearly every house was white, and the first colours appeared only when a boatyard began to sell its leftover paint cheaply.\n\nB  Paint was not the only thing the boatyard gave away. Its old timber became doors and floors, its ropes became fences, and the hall where the islanders still hold their weddings was built from the ribs of an unfinished ship.\n\nC  When the yard closed in 1974, a third of the island's families left within two years. The school lost half of its pupils, and the last grocer retired without finding anyone to take over. For a time it seemed that the place would simply empty.\n\nHeadings\ni  The effect of losing an employer\nii  How sailors found their way home\niii  The real origin of a local custom\niv  The many uses of waste materials\nv  A new industry arrives",
+   "items": [
+    {
+     "q": "Paragraph A",
+     "a": "iii",
+     "think": [
+      "**Đọc câu đầu:** hỏi vì sao nhà sơn màu mạnh. **Câu sau *but*:** *the records do not support it*: câu chuyện thuỷ thủ không đúng.",
+      "**Câu cuối:** màu xuất hiện khi xưởng đóng tàu bán rẻ sơn thừa. Đây mới là nguồn gốc thật.",
+      "**Tóm ý:** nguồn gốc thật của tục sơn nhà nhiều màu → iii *The real origin of a local custom*.",
+      "**Bẫy:** ii nói về thuỷ thủ tìm đường về, chỉ khớp câu 2, mà câu đó lại bị bác bỏ."
+     ]
+    },
+    {
+     "q": "Paragraph B",
+     "a": "iv",
+     "think": [
+      "**Câu đầu:** *Paint was not the only thing the boatyard gave away.* Có phần nối với đoạn A (*paint*), rồi mở ý mới: còn nhiều thứ khác.",
+      "**Phần giữa:** gỗ cũ thành cửa, dây thừng thành hàng rào, khung tàu thành hội trường. Ba ví dụ cùng chứng minh một ý.",
+      "**Tóm ý:** đồ thừa của xưởng được dùng vào nhiều việc → iv."
+     ]
+    },
+    {
+     "q": "Paragraph C",
+     "a": "i",
+     "think": [
+      "**Các câu ngang hàng:** một phần ba số gia đình rời đi, trường mất nửa học sinh, tiệm tạp hoá không có người nối nghiệp. Không câu nào bao hết.",
+      "**Tự cộng lại:** tất cả đều là hậu quả của việc xưởng đóng cửa. Xưởng là nơi tạo việc làm = *employer* → i.",
+      "**Loại v:** *a new industry arrives* ngược với nội dung."
+     ]
+    }
+   ],
+   "end": "Thứ tự làm: tóm ý bằng tiếng Việt trước, sau đó mới tìm tiêu đề. Làm ngược lại, bạn sẽ ghép theo từ giống nhau như *sailors*, và rơi vào bẫy ii."
+  },
+  "try": {
+   "text": "Bees are usually praised for their honey. Their real value to farmers, however, lies elsewhere. A field of apples visited by bees may carry three times as much fruit as one that is not, and some growers now pay for hives to be brought to their land each spring.",
+   "steps": [
+    {
+     "ask": "Câu nào là câu chủ đề?",
+     "choices": [
+      "Câu 1: *Bees are usually praised for their honey.*",
+      "Câu 2: *Their real value to farmers, however, lies elsewhere.*",
+      "Câu 3: *A field of apples…*"
+     ],
+     "a": 1,
+     "why": "*However* báo ý chính. Câu 1 chỉ nêu điều mọi người thường nghĩ."
+    },
+    {
+     "ask": "Câu 3 làm nhiệm vụ gì?",
+     "choices": [
+      "Nêu ý mới",
+      "Chứng minh câu 2 bằng số liệu và ví dụ",
+      "Nối với đoạn trước"
+     ],
+     "a": 1,
+     "why": "*Three times as much fruit* là bằng chứng cho *real value*."
+    },
+    {
+     "ask": "Tóm ý cả đoạn:",
+     "choices": [
+      "Ong cho nhiều mật",
+      "Ong có ích cho nông dân vì giúp cây đậu quả",
+      "Nuôi ong tốn kém"
+     ],
+     "a": 1,
+     "why": "Giá trị thật nằm ở việc làm tăng lượng quả."
+    },
+    {
+     "ask": "Chọn tiêu đề:",
+     "choices": [
+      "*The price of honey*",
+      "*An unexpected benefit to agriculture*",
+      "*Why growers are losing money*",
+      "*How to keep bees*"
+     ],
+     "a": 1,
+     "why": "*Lies elsewhere* = *unexpected*, *farmers* = *agriculture*, *value* = *benefit*."
+    },
+    {
+     "ask": "Vì sao *The price of honey* sai?",
+     "choices": [
+      "*Honey* chỉ có trong câu 1, và bài không nói về giá",
+      "Vì tiêu đề quá ngắn"
+     ],
+     "a": 0,
+     "why": "Tiêu đề chỉ khớp một từ của một câu, không phải ý của cả đoạn."
+    }
+   ]
+  }
+ },
+ "features": {
+  "know": [
+   {
+    "h": "Có hai kiểu đề",
+    "p": "Đọc dòng hướng dẫn để biết bạn đang làm kiểu nào.",
+    "table": {
+     "head": [
+      "Kiểu",
+      "Đề cho",
+      "Lưu ý"
+     ],
+     "rows": [
+      [
+       "Nối nhận định với người",
+       "câu nói, phát hiện + danh sách nhà nghiên cứu",
+       "một người có thể đúng cho nhiều câu, có người không dùng tới"
+      ],
+      [
+       "Nối đặc điểm với nhóm",
+       "đặc điểm + thời kỳ, loài, thành phố",
+       "thường có đề mục hoặc năm tháng giúp định vị"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Tên người được nhắc lại bằng gì?",
+    "p": "Sau lần đầu, tác giả ít khi lặp lại cả tên. Bỏ sót các từ thay thế này là bỏ sót đáp án.",
+    "table": {
+     "head": [
+      "Lần đầu",
+      "Các lần sau"
+     ],
+     "rows": [
+      [
+       "*Maria Okafor, a biologist at Leeds*",
+       "*Okafor, she, the biologist, the Leeds team, her study*"
+      ],
+      [
+       "*Two economists, Hart and Lund*",
+       "*the pair, both researchers, the former* (Hart), *the latter* (Lund)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Động từ cho biết quan hệ giữa người và ý",
+    "p": "Cùng một ý, người này **đưa ra**, người kia **bác bỏ**. Nối nhầm là vì không đọc động từ.",
+    "table": {
+     "head": [
+      "Người đó…",
+      "Động từ"
+     ],
+     "rows": [
+      [
+       "đưa ra ý",
+       "*argue, claim, suggest, propose, believe*"
+      ],
+      [
+       "chứng minh",
+       "*show, find, demonstrate, confirm*"
+      ],
+      [
+       "bác bỏ, nghi ngờ",
+       "*reject, question, doubt, challenge, dispute*"
+      ],
+      [
+       "dựa vào người khác",
+       "*build on, extend, borrow from*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Lập bảng nháp trước khi đọc nhận định",
+    "p": "Mỗi tên một dòng, mỗi dòng 3–5 chữ tiếng Việt. Bảng này mất một phút nhưng tiết kiệm nhiều lần đọc lại."
+   }
+  ],
+  "walk": {
+   "text": "Why do people yawn? In the 1980s Robert Hale proposed that the body yawns when it needs oxygen. The idea was simple and it was widely repeated, but it was never tested until Ines Duarte gave volunteers air containing extra oxygen. They yawned exactly as often as before.\n\nDuarte offered no theory of her own. That was left to Peter Lindgren, who noticed that yawning becomes rarer when a cold cloth is held against the forehead, and concluded that its purpose is to cool the brain. The most recent work has turned to a different question. Aisha Karim has filmed hundreds of families, and her recordings show that people are far more likely to catch a yawn from a relative than from a stranger.\n\nList of people\nA  Hale    B  Duarte    C  Lindgren    D  Karim",
+   "items": [
+    {
+     "q": "showed that an earlier explanation was wrong",
+     "a": "B",
+     "think": [
+      "**Lập bảng nháp:** Hale – thiếu oxy; Duarte – thử, bác bỏ; Lindgren – làm mát não; Karim – lây từ người thân.",
+      "**Đọc nhận định:** ai chứng minh lời giải thích trước đó là sai?",
+      "**Tìm trong bài:** Duarte cho người tình nguyện thở thêm oxy, *They yawned exactly as often as before.* Nếu Hale đúng thì họ phải ngáp ít đi.",
+      "**Lưu ý:** bài không có từ *wrong*. Bạn phải hiểu kết quả thí nghiệm nói lên điều gì."
+     ]
+    },
+    {
+     "q": "suggested that yawning controls temperature",
+     "a": "C",
+     "think": [
+      "**Diễn đạt lại:** ngáp điều chỉnh nhiệt độ.",
+      "**Tìm trong bảng nháp:** Lindgren – *its purpose is to cool the brain*. *Cool* = *controls temperature*.",
+      "**Bẫy:** *a cold cloth* nằm trong cùng câu, nhưng đó là cách ông quan sát, còn kết luận ở vế sau *concluded that*."
+     ]
+    },
+    {
+     "q": "studied how yawning passes between people",
+     "a": "D",
+     "think": [
+      "**Diễn đạt lại:** ngáp truyền từ người này sang người khác.",
+      "**Tìm:** Karim, *catch a yawn from a relative*. *Catch* dùng như *lây bệnh* = *passes between people*."
+     ]
+    },
+    {
+     "q": "put forward an idea without evidence",
+     "a": "A",
+     "think": [
+      "**Diễn đạt lại:** nêu ý mà không có bằng chứng.",
+      "**Tìm:** Hale *proposed*, và *it was never tested until* Duarte làm. Chưa ai kiểm tra tức là chưa có bằng chứng.",
+      "**Bẫy:** Duarte *offered no theory of her own*, có chữ *no*, nhưng cô có thí nghiệm và không có giả thuyết. Ngược hẳn với nhận định."
+     ]
+    }
+   ],
+   "end": "Câu cuối cho thấy vì sao cần bảng nháp: hai người có hai chữ *không* khác nhau. Hale có ý mà không có bằng chứng, Duarte có bằng chứng mà không có ý mới."
+  },
+  "try": {
+   "text": "Two researchers have studied how crows recognise faces. Tom Weller trapped several birds while wearing a mask, and found that they attacked the mask for years afterwards. Lucia Ferri doubts that the birds remember individuals. In her view they simply learn to fear anyone who behaves in a threatening way.",
+   "steps": [
+    {
+     "ask": "Bước đầu tiên là gì?",
+     "choices": [
+      "Đọc hết các nhận định",
+      "Khoanh tên người trong bài",
+      "Dịch cả đoạn"
+     ],
+     "a": 1,
+     "why": "Tên riêng viết hoa, dễ tìm. Ở đây có *Tom Weller* và *Lucia Ferri*."
+    },
+    {
+     "ask": "Bảng nháp của Weller nên ghi gì?",
+     "choices": [
+      "bắt quạ, đeo mặt nạ, bị nhớ nhiều năm",
+      "quạ không nhớ được ai",
+      "quạ sợ người lạ"
+     ],
+     "a": 0,
+     "why": "Đó là việc ông làm và kết quả ông tìm thấy."
+    },
+    {
+     "ask": "Động từ *doubts* cho biết Ferri…",
+     "choices": [
+      "đồng ý với Weller",
+      "nghi ngờ ý kiến của Weller",
+      "làm lại thí nghiệm của Weller"
+     ],
+     "a": 1,
+     "why": "*Doubts that the birds remember individuals* = không tin quạ nhớ từng người."
+    },
+    {
+     "ask": "Nối: *believes that behaviour matters more than identity*",
+     "choices": [
+      "Weller",
+      "Ferri"
+     ],
+     "a": 1,
+     "why": "*Anyone who behaves in a threatening way*: quan trọng là hành vi, không phải người đó là ai."
+    },
+    {
+     "ask": "Nối: *used a disguise in an experiment*",
+     "choices": [
+      "Weller",
+      "Ferri"
+     ],
+     "a": 0,
+     "why": "*While wearing a mask* = *a disguise*."
+    }
+   ]
+  }
+ },
+ "endings": {
+  "know": [
+   {
+    "h": "Đọc nửa đầu như một câu đố ngữ pháp",
+    "p": "Trước khi nghĩ tới nội dung, nhìn **từ cuối cùng** của nửa đầu. Nó cho biết nửa sau phải bắt đầu bằng gì.",
+    "table": {
+     "head": [
+      "Nửa đầu kết thúc bằng",
+      "Nửa sau phải bắt đầu bằng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "danh từ làm chủ ngữ",
+       "động từ đã chia",
+       "*The builders* → *were paid…*"
+      ],
+      [
+       "*because, although, when*",
+       "một mệnh đề (chủ ngữ + động từ)",
+       "*because* → *the river froze*"
+      ],
+      [
+       "*because of, despite, by*",
+       "danh từ hoặc V-ing",
+       "*by* → *using stone*"
+      ],
+      [
+       "*to, can, must*",
+       "động từ nguyên mẫu",
+       "*were able to* → *cross the river*"
+      ],
+      [
+       "*which, who*",
+       "động từ",
+       "*which* → *made trade easier*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Số ít hay số nhiều",
+    "p": "Chủ ngữ số nhiều không đi với *was, has, makes*. Chỉ kiểm tra điểm này đã loại được một hai lựa chọn."
+   },
+   {
+    "h": "Kiểm tra ý: ghép xong phải đúng với bài, không chỉ nghe hợp lý",
+    "p": "Người ra đề cố ý viết các nửa cuối **đều nghe hợp lý**. Sau khi loại theo ngữ pháp, bạn vẫn phải tìm câu tương ứng trong bài."
+   },
+   {
+    "h": "Quan hệ giữa hai nửa",
+    "p": "Hỏi: hai nửa nối nhau bằng quan hệ gì? *Lý do, kết quả, mục đích, đối lập, điều kiện*. Nửa cuối có thể đúng với bài nhưng sai quan hệ, ví dụ là kết quả trong khi đề cần lý do."
+   }
+  ],
+  "walk": {
+   "text": "The library at Tarn was built without a single window on its southern side. The architect, Elsa Brandt, had seen what sunlight did to old books, and she was willing to give up the view of the lake to protect them. Readers complained at first that the building was gloomy. She answered by cutting a long opening in the roof, which filled the central hall with light but let none of it reach the shelves.\n\nThe idea was soon copied. Within ten years four other libraries in the region had roof lights of the same kind. In most of them, however, the shelves were placed directly underneath, and the books faded as quickly as before.\n\nEndings\nA  because it would have damaged the collection.\nB  because the lake was too close.\nC  were unable to protect their books.\nD  was criticised for being dark.\nE  made the reading hall brighter.",
+   "items": [
+    {
+     "q": "The south wall of the library has no windows …",
+     "a": "A",
+     "think": [
+      "**Ngữ pháp:** nửa đầu đã là câu đủ (*wall has no windows*), nên nửa sau phải là mệnh đề phụ. Chỉ A và B bắt đầu bằng *because*.",
+      "**Quan hệ:** cần lý do.",
+      "**Tìm trong bài:** *had seen what sunlight did to old books… to protect them*. Lý do là ánh nắng làm hỏng sách. A.",
+      "**Bẫy:** B cũng có *lake* như trong bài. Nhưng hồ là thứ cô **từ bỏ**, không phải lý do."
+     ]
+    },
+    {
+     "q": "When it first opened, the building …",
+     "a": "D",
+     "think": [
+      "**Ngữ pháp:** *the building* số ít, cần động từ. *Were* của C bị loại. Còn D (*was*) và E (*made*).",
+      "**Tìm trong bài:** *Readers complained at first that the building was gloomy.* *Gloomy* = *dark*, *complained* = *criticised*, *at first* = *when it first opened*. D."
+     ]
+    },
+    {
+     "q": "The opening in the roof …",
+     "a": "E",
+     "think": [
+      "**Ngữ pháp:** số ít, loại *were*.",
+      "**Tìm trong bài:** *a long opening in the roof, which filled the central hall with light*. E.",
+      "**Kiểm tra lại D:** lời chê tối là chuyện trước khi có giếng trời."
+     ]
+    },
+    {
+     "q": "Most of the libraries that copied the design …",
+     "a": "C",
+     "think": [
+      "**Ngữ pháp:** *Most of the libraries* số nhiều → *were*. Chỉ có C. Bạn gần như chọn được mà chưa cần đọc bài.",
+      "**Xác nhận bằng ý:** *the books faded as quickly as before* = không bảo vệ được sách."
+     ]
+    }
+   ],
+   "end": "Bạn thấy đấy: câu 4 giải được nhờ một chữ *were*. Luôn kiểm tra ngữ pháp trước, vừa nhanh vừa chắc."
+  },
+  "try": {
+   "text": "The village of Orrin grows almost no food of its own. Its soil is thin, and the wind destroys anything taller than grass. For centuries the villagers survived by trading wool, which their sheep produced in great quantity.",
+   "steps": [
+    {
+     "ask": "Nửa đầu: *Crops are difficult to grow in Orrin because of …* Sau *because of* cần gì?",
+     "choices": [
+      "Một mệnh đề có chủ ngữ và động từ",
+      "Một danh từ hoặc cụm danh từ",
+      "Một động từ nguyên mẫu"
+     ],
+     "a": 1,
+     "why": "*Because of* + danh từ. *Because* + mệnh đề."
+    },
+    {
+     "ask": "Loại được nửa cuối nào nhờ ngữ pháp?",
+     "choices": [
+      "*the wind and the poor soil*",
+      "*the wind is strong*",
+      "*the large number of sheep*"
+     ],
+     "a": 1,
+     "why": "*The wind is strong* là mệnh đề, không đứng sau *because of* được."
+    },
+    {
+     "ask": "Hai nửa còn lại đều đúng ngữ pháp. Nửa nào đúng ý bài?",
+     "choices": [
+      "*the wind and the poor soil*",
+      "*the large number of sheep*"
+     ],
+     "a": 0,
+     "why": "*Its soil is thin, and the wind destroys anything taller than grass.* Bài có nhắc cừu, nhưng không nói cừu làm hỏng mùa màng."
+    },
+    {
+     "ask": "Nửa đầu: *In the past, the people of Orrin …* Chọn nửa cuối đúng ngữ pháp và đúng ý:",
+     "choices": [
+      "*was famous for its food.*",
+      "*exchanged wool for the things they needed.*",
+      "*bought sheep from other villages.*"
+     ],
+     "a": 1,
+     "why": "*People* là số nhiều nên loại *was*. Bài nói *trading wool*. Không có chuyện mua cừu."
+    }
+   ]
+  }
+ },
+ "sentence": {
+  "know": [
+   {
+    "h": "Hai việc phải làm cùng lúc",
+    "p": "Bạn vừa **đọc hiểu** (tìm đúng chỗ) vừa **ghép ngữ pháp** (điền vào phải thành câu đúng). Thiếu một trong hai là sai."
+   },
+   {
+    "h": "Đoán loại từ từ hai bên chỗ trống",
+    "table": {
+     "head": [
+      "Quanh chỗ trống",
+      "Cần loại từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "*a / an / the ___*",
+       "danh từ",
+       "*built with a ___*"
+      ],
+      [
+       "*___ + danh từ*",
+       "tính từ hoặc danh từ bổ nghĩa",
+       "*made of ___ glass*"
+      ],
+      [
+       "*many, several, two ___*",
+       "danh từ số nhiều",
+       "*lived with several ___*"
+      ],
+      [
+       "*is / was ___*",
+       "tính từ, danh từ hoặc V3",
+       "*the water was ___*"
+      ],
+      [
+       "*to / can / did not ___*",
+       "động từ nguyên mẫu",
+       "*in order to ___*"
+      ],
+      [
+       "*for ___ years, in ___*",
+       "con số, thời gian",
+       "*open for ___ years*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Đếm từ cho đúng",
+    "table": {
+     "head": [
+      "Trường hợp",
+      "Tính là"
+     ],
+     "rows": [
+      [
+       "*wooden boats*",
+       "2 từ"
+      ],
+      [
+       "*a wooden boat*",
+       "3 từ, vì *a* cũng tính"
+      ],
+      [
+       "*well-known*",
+       "1 từ"
+      ],
+      [
+       "*15 metres*",
+       "1 số và 1 từ"
+      ],
+      [
+       "*don't*",
+       "1 từ (nhưng đáp án rất ít khi có dạng này)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Chép nguyên văn nghĩa là gì?",
+    "p": "Giữ đúng dạng trong bài: *migrate* không đổi thành *migration*, *leaf* không đổi thành *leaves*. Nếu từ bạn tìm được không khớp ngữ pháp của câu, thì bạn đã tìm **sai chỗ** hoặc lấy thiếu từ, đừng tự sửa."
+   }
+  ],
+  "walk": {
+   "text": "Before the invention of matches, keeping a fire alive was part of every household's daily work. Families covered the hot coals with ash at night, so that they could be blown back to life in the morning. If the fire went out, a child was usually sent to a neighbour with an iron pot to borrow some.\n\nThe first matches, sold in London in 1827, were called Congreves. They worked, but they smelled of rotten eggs and threw out sparks that burned holes in clothes. A safer match, which would light only when it was rubbed on a special surface, was developed in Sweden in the 1840s.",
+   "items": [
+    {
+     "q": "At night, burning coals were protected with a layer of ______. (ONE WORD ONLY)",
+     "a": "ash",
+     "think": [
+      "**Loại từ:** sau *of* cần danh từ. Giới hạn một từ.",
+      "**Từ khoá:** *night, coals*. *Protected with a layer of* là cách nói lại của *covered with*.",
+      "**Tìm:** *Families covered the hot coals with ash at night.*",
+      "**Chép:** *ash*. Đọc lại: *protected with a layer of ash*, đúng ngữ pháp."
+     ]
+    },
+    {
+     "q": "A family whose fire had died could ask a ______ for help. (ONE WORD ONLY)",
+     "a": "neighbour",
+     "think": [
+      "**Loại từ:** sau *a* cần danh từ số ít chỉ người.",
+      "**Tìm:** *If the fire went out, a child was usually sent to a neighbour.* *Fire had died* = *went out*.",
+      "**Bẫy:** *child* cũng là người và đứng gần hơn. Nhưng đứa trẻ là người **đi** hỏi, không phải người **được** hỏi."
+     ]
+    },
+    {
+     "q": "Sparks from the first matches made holes in people's ______. (ONE WORD ONLY)",
+     "a": "clothes",
+     "think": [
+      "**Loại từ:** sau *people's* cần danh từ, là đồ vật của họ.",
+      "**Tìm:** *threw out sparks that burned holes in clothes*. *Made holes* = *burned holes*.",
+      "**Giữ nguyên dạng từ:** bài viết *clothes*, không đổi thành *clothing*.",
+      "**Bẫy:** *eggs* cũng là danh từ trong câu này, nhưng nó nói về mùi: *smelled of rotten eggs*."
+     ]
+    },
+    {
+     "q": "The Swedish match had to be rubbed on a ______ in order to light. (NO MORE THAN TWO WORDS)",
+     "a": "special surface",
+     "think": [
+      "**Tìm:** *would light only when it was rubbed on a special surface*.",
+      "**Đếm từ:** *special surface* là hai từ. *A* đã in sẵn, không viết lại.",
+      "**Chỉ viết *surface* có đúng không?** Ngữ pháp vẫn đúng, nhưng thiếu ý quan trọng. Khi giới hạn cho phép, lấy đủ cụm danh từ."
+     ]
+    }
+   ],
+   "end": "Sau khi điền, luôn đọc lại **cả câu**. Tai bạn thường nhận ra lỗi ngữ pháp nhanh hơn mắt."
+  },
+  "try": {
+   "text": "Lighthouse keepers were lonely, but they were rarely idle. The lamp had to be cleaned every morning, because a thin layer of smoke could halve the distance at which it was seen. In winter the men lived on dried fish and biscuits.",
+   "steps": [
+    {
+     "ask": "Câu: *The light could not be seen from far away if there was ______ on the lamp.* Cần loại từ gì?",
+     "choices": [
+      "Danh từ",
+      "Tính từ",
+      "Động từ"
+     ],
+     "a": 0,
+     "why": "*There was* + danh từ."
+    },
+    {
+     "ask": "Cụm nào trong bài cùng nghĩa với *could not be seen from far away*?",
+     "choices": [
+      "*were rarely idle*",
+      "*halve the distance at which it was seen*",
+      "*lived on dried fish*"
+     ],
+     "a": 1,
+     "why": "Khoảng cách nhìn thấy bị giảm một nửa = không nhìn thấy được từ xa."
+    },
+    {
+     "ask": "Giới hạn ONE WORD ONLY. Điền gì?",
+     "choices": [
+      "*layer*",
+      "*smoke*",
+      "*thin layer*"
+     ],
+     "a": 1,
+     "why": "*A thin layer of smoke*: thứ bám trên đèn là khói. *There was layer* thì sai ngữ pháp vì thiếu *a*."
+    },
+    {
+     "ask": "Câu: *In winter, keepers ate biscuits and ______.* (NO MORE THAN TWO WORDS)",
+     "choices": [
+      "*fish and biscuits*",
+      "*dried fish*",
+      "*dry fish*"
+     ],
+     "a": 1,
+     "why": "Chép nguyên văn *dried fish*. *Dry* là tự đổi dạng từ. *Biscuits* đã in sẵn trong câu."
+    }
+   ]
+  }
+ },
+ "summary": {
+  "know": [
+   {
+    "h": "Bản tóm tắt được làm ra thế nào?",
+    "p": "Người ra đề lấy **một khúc** của bài (thường 1–3 đoạn), rút gọn, thay từ cùng nghĩa, rồi xoá vài từ. Vì vậy có hai việc: tìm đúng khúc, và nhận ra câu đã bị viết lại."
+   },
+   {
+    "h": "Tìm đúng khúc trong 30 giây",
+    "list": [
+     "Đọc tiêu đề của bản tóm tắt, nếu có.",
+     "Tìm trong bản tóm tắt những thứ khó đổi: **tên riêng, năm, con số, thuật ngữ**.",
+     "Quét bài tìm chỗ có chúng. Câu đầu của bản tóm tắt ứng với đầu khúc, câu cuối ứng với cuối khúc."
+    ]
+   },
+   {
+    "h": "Hai kiểu đề, hai cách làm",
+    "table": {
+     "head": [
+      "",
+      "Điền từ trong bài",
+      "Chọn từ trong danh sách A–J"
+     ],
+     "rows": [
+      [
+       "Đáp án là",
+       "từ chép nguyên văn",
+       "từ **cùng nghĩa** với từ trong bài"
+      ],
+      [
+       "Giới hạn số từ",
+       "có",
+       "không"
+      ],
+      [
+       "Mẹo",
+       "tìm chỗ rồi chép",
+       "tìm chỗ, hiểu nghĩa, rồi tìm từ cùng nghĩa trong danh sách"
+      ],
+      [
+       "Bẫy",
+       "quá số từ",
+       "từ trong danh sách **giống hệt** từ trong bài thường là bẫy"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Dùng mạch của bản tóm tắt",
+    "p": "Bản tóm tắt là một văn bản hoàn chỉnh. Từ nối quanh chỗ trống cho biết ý cần điền: *but* → trái với vế trước; *as a result* → hậu quả; *such as* → ví dụ; *both … and* → hai thứ cùng loại."
+   }
+  ],
+  "walk": {
+   "text": "Rope was once made entirely by hand. The fibres of the hemp plant were first combed straight, then tied around the waist of a worker, who walked slowly backwards while a boy turned a wheel at the far end. The turning twisted the fibres into yarn. Several yarns were then twisted together in the opposite direction, and it was this second twist that gave the rope its strength, because each layer prevented the other from coming undone.\n\nThe length of a rope depended on the length of the building in which it was made. The ropewalk at Chatham is more than three hundred metres long, and workers in the eighteenth century are said to have walked thirty kilometres in a day without ever leaving it.\n\nMaking rope by hand\nAfter the fibres had been combed, a worker fastened them round his (1)______ and moved backwards. Meanwhile a (2)______ was turned to twist them. The yarns were combined by twisting them the other way, which made the rope (3)______. Long ropes needed a long (4)______.",
+   "items": [
+    {
+     "q": "(1)  ONE WORD from the passage",
+     "a": "waist",
+     "think": [
+      "**Tìm khúc:** *combed*, *backwards* cho biết khúc này nằm ở đoạn 1.",
+      "**Loại từ:** sau *his* cần danh từ, là một phần cơ thể hoặc vật dụng.",
+      "**Tìm:** *tied around the waist of a worker*. *Fastened round* = *tied around*. Điền *waist*."
+     ]
+    },
+    {
+     "q": "(2)  ONE WORD from the passage",
+     "a": "wheel",
+     "think": [
+      "**Từ nối:** *Meanwhile* = *while*. Hai việc xảy ra cùng lúc.",
+      "**Tìm:** *while a boy turned a wheel*. Bản tóm tắt đổi sang bị động: *a ___ was turned*, nên cần **vật bị quay**, không phải người quay.",
+      "**Bẫy:** điền *boy* thì câu thành *một cậu bé bị quay*."
+     ]
+    },
+    {
+     "q": "(3)  choose from the list: A longer  B stronger  C softer  D cheaper",
+     "a": "B stronger",
+     "think": [
+      "**Tìm:** *it was this second twist that gave the rope its strength*.",
+      "**Hiểu nghĩa:** cho sợi dây độ bền = làm dây **bền hơn**. Trong danh sách, *stronger* cùng nghĩa.",
+      "**Bẫy:** *longer* gợi tới *length* ở đoạn 2, nhưng câu này đang nói về lần xoắn thứ hai."
+     ]
+    },
+    {
+     "q": "(4)  ONE WORD from the passage",
+     "a": "building / ropewalk",
+     "think": [
+      "**Tìm:** *The length of a rope depended on the length of the building in which it was made.*",
+      "**Hiểu nghĩa:** muốn dây dài thì nhà phải dài. Điền *building*. *Ropewalk* ở câu sau là tên của loại nhà đó, cũng đúng nghĩa."
+     ]
+    }
+   ],
+   "end": "Bốn chỗ trống dùng bốn kiểu viết lại: từ cùng nghĩa, đổi sang bị động, danh từ thành tính từ, và rút gọn cả câu. Khi không tìm ra, hãy hỏi: câu này có thể đã bị đổi theo kiểu nào?"
+  },
+  "try": {
+   "text": "Seaweed has been eaten on this coast for a thousand years. It is gathered in spring at low tide, washed in fresh water, and spread on the rocks for two days. Once dry, it will keep for a year.\n\nSummary: Seaweed is collected in (1)______ and then cleaned. After (2)______ of drying on the rocks, it can be (3)______ for up to a year.",
+   "steps": [
+    {
+     "ask": "Chỗ (1) cần thông tin loại gì?",
+     "choices": [
+      "Nơi chốn hoặc thời gian",
+      "Tên một loại rong",
+      "Con số"
+     ],
+     "a": 0,
+     "why": "Sau *collected in* có thể là mùa, tháng hoặc nơi chốn."
+    },
+    {
+     "ask": "Điền (1), ONE WORD ONLY:",
+     "choices": [
+      "*tide*",
+      "*spring*",
+      "*water*"
+     ],
+     "a": 1,
+     "why": "*Gathered in spring* = *collected in spring*. *At low tide* đi với *at*, không đi với *in*."
+    },
+    {
+     "ask": "Điền (2), ONE WORD AND/OR A NUMBER:",
+     "choices": [
+      "*two days*",
+      "*a year*",
+      "*a thousand years*"
+     ],
+     "a": 0,
+     "why": "*Spread on the rocks for two days* là bước phơi khô."
+    },
+    {
+     "ask": "Chỗ (3) chọn từ danh sách: *it can be … for up to a year*",
+     "choices": [
+      "*eaten*",
+      "*stored*",
+      "*dried*"
+     ],
+     "a": 1,
+     "why": "*It will keep for a year* nghĩa là để được một năm. *Keep* ở đây = giữ được lâu không hỏng = *stored*."
+    },
+    {
+     "ask": "Vì sao *eaten* là bẫy?",
+     "choices": [
+      "Vì *eaten* có nguyên trong bài nhưng nói về chuyện khác",
+      "Vì *eaten* sai ngữ pháp"
+     ],
+     "a": 0,
+     "why": "*Has been eaten for a thousand years* nói về truyền thống ăn rong, không phải thời gian cất giữ."
+    }
+   ]
+  }
+ },
+ "diagram": {
+  "know": [
+   {
+    "h": "Hình vẽ là bản đồ dẫn tới đáp án",
+    "p": "Với dạng này bạn không cần đọc cả bài. Chỉ cần tìm **một đoạn miêu tả** vật trong hình. Dấu hiệu: đoạn có nhiều danh từ chỉ bộ phận và nhiều giới từ chỉ vị trí."
+   },
+   {
+    "h": "Từ chỉ vị trí phải thuộc",
+    "table": {
+     "head": [
+      "Vị trí",
+      "Từ tiếng Anh"
+     ],
+     "rows": [
+      [
+       "trên, dưới",
+       "*above, on top of, over / below, beneath, underneath*"
+      ],
+      [
+       "trong, ngoài",
+       "*inside, within, inner / outside, outer, surrounding*"
+      ],
+      [
+       "hai bên, ở giữa",
+       "*on either side, between, in the centre*"
+      ],
+      [
+       "gắn, nối",
+       "*attached to, fixed to, connected to, joined by*"
+      ],
+      [
+       "đầu, đáy, mép",
+       "*at the tip, at the base, along the edge*"
+      ],
+      [
+       "trước, sau",
+       "*at the front, at the rear, behind*"
+      ],
+      [
+       "đi qua",
+       "*passes through, runs along, leads to*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Từ chỉ công dụng cũng dẫn tới bộ phận",
+    "p": "Nhiều câu không nói bộ phận **nằm đâu** mà nói **làm gì**: *allows air to enter, prevents water from, holds … in place, is used to*. Nếu nhãn trên hình có ghi công dụng, tìm các cụm này."
+   },
+   {
+    "h": "Đọc nhãn như đọc câu điền từ",
+    "p": "Nhãn *metal ______* cần danh từ. Nhãn *______ valve* cần tính từ hoặc danh từ bổ nghĩa. Từ đã in trên nhãn không viết lại."
+   }
+  ],
+  "walk": {
+   "text": "The machine that Joseph Marr built to raise water was simple enough for any village to repair. At the top stood a wooden wheel, turned by a donkey walking in a circle. A chain ran over the wheel and down into the well, and clay pots were attached to it at intervals of half a metre. As the chain moved, the pots filled at the bottom and emptied themselves into a stone channel just below the wheel. From there the water flowed to the fields. A heavy lid covered the mouth of the well, with a slot cut in it for the chain to pass through; its purpose was to keep out animals and dust.\n\nDiagram labels (from top to bottom)\n1  wooden ______\n2  water collects in a stone ______\n3  ______ : keeps out animals\n4  pots made of ______",
+   "items": [
+    {
+     "q": "1  wooden ______",
+     "a": "wheel",
+     "think": [
+      "**Vị trí:** cao nhất trong hình. Tìm *at the top*.",
+      "**Tìm:** *At the top stood a wooden wheel*. *Wooden* đã in, điền *wheel*."
+     ]
+    },
+    {
+     "q": "2  water collects in a stone ______",
+     "a": "channel",
+     "think": [
+      "**Nhãn có sẵn:** *stone*. Tìm từ này trong bài.",
+      "**Tìm:** *emptied themselves into a stone channel just below the wheel*. Vị trí *just below the wheel* khớp thứ tự từ trên xuống.",
+      "**Kiểm tra:** nước chảy vào đó rồi mới ra ruộng, đúng với *collects*."
+     ]
+    },
+    {
+     "q": "3  ______ : keeps out animals",
+     "a": "lid / heavy lid",
+     "think": [
+      "**Nhãn cho công dụng**, không cho vị trí. Tìm câu nói về việc ngăn súc vật.",
+      "**Tìm:** *its purpose was to keep out animals and dust*. *Its* thay cho cái gì? Đọc ngược lên: *A heavy lid covered the mouth of the well*.",
+      "**Bẫy:** *slot* đứng gần hơn, nhưng khe hở là để dây xích đi qua, không ngăn được gì."
+     ]
+    },
+    {
+     "q": "4  pots made of ______",
+     "a": "clay",
+     "think": [
+      "**Loại từ:** sau *made of* cần tên vật liệu.",
+      "**Tìm:** *clay pots were attached to it*. *Clay pots* = *pots made of clay*."
+     ]
+    }
+   ],
+   "end": "Khi gặp *it, its, they, this* trong câu chứa đáp án, luôn đọc ngược lên để biết chúng thay cho từ nào. Câu 3 là ví dụ điển hình."
+  },
+  "try": {
+   "text": "The tent used by the herders has a frame of willow poles. A thick layer of felt is laid over the poles and tied down with ropes made of horsehair. In the centre of the roof is a round opening, through which smoke escapes from the stove directly beneath it.",
+   "steps": [
+    {
+     "ask": "Nhãn 1 nằm **bên trong cùng**, là phần khung: *frame of ______ poles*. Tìm từ khoá nào?",
+     "choices": [
+      "*frame, poles*",
+      "*roof*",
+      "*smoke*"
+     ],
+     "a": 0,
+     "why": "Hai từ này có sẵn trong nhãn và khó thay bằng từ khác."
+    },
+    {
+     "ask": "Điền nhãn 1:",
+     "choices": [
+      "*felt*",
+      "*willow*",
+      "*thick*"
+     ],
+     "a": 1,
+     "why": "*A frame of willow poles*."
+    },
+    {
+     "ask": "Nhãn 2 là lớp phủ ngoài khung. Cụm nào trong bài chỉ vị trí đó?",
+     "choices": [
+      "*laid over the poles*",
+      "*in the centre of*",
+      "*directly beneath*"
+     ],
+     "a": 0,
+     "why": "*Over the poles* = phủ lên trên các cọc."
+    },
+    {
+     "ask": "Điền nhãn 2 (ONE WORD): *layer of ______*",
+     "choices": [
+      "*ropes*",
+      "*felt*",
+      "*horsehair*"
+     ],
+     "a": 1,
+     "why": "*A thick layer of felt is laid over the poles.*"
+    },
+    {
+     "ask": "Nhãn 3 chỉ vào vật nằm ngay dưới lỗ tròn trên mái. Điền gì?",
+     "choices": [
+      "*smoke*",
+      "*stove*",
+      "*opening*"
+     ],
+     "a": 1,
+     "why": "*The stove directly beneath it*. *It* = *a round opening*. Khói thoát ra, không phải vật nằm dưới."
+    }
+   ]
+  }
+ },
+ "short": {
+  "know": [
+   {
+    "h": "Từ để hỏi quyết định loại đáp án",
+    "table": {
+     "head": [
+      "Từ hỏi",
+      "Đáp án là",
+      "Quét bài tìm"
+     ],
+     "rows": [
+      [
+       "*Who*",
+       "người, tổ chức",
+       "chữ viết hoa, nghề nghiệp"
+      ],
+      [
+       "*When, How long*",
+       "thời điểm, khoảng thời gian",
+       "con số, *century, decade, for, until*"
+      ],
+      [
+       "*Where*",
+       "nơi chốn",
+       "tên địa danh, *in, at, near*"
+      ],
+      [
+       "*What … made of*",
+       "vật liệu",
+       "*made from, built of*"
+      ],
+      [
+       "*Which + danh từ*",
+       "một thành viên của nhóm đó",
+       "danh từ cùng loại"
+      ],
+      [
+       "*How many, How much*",
+       "số lượng",
+       "con số, *dozens, half*"
+      ],
+      [
+       "*Why, For what purpose*",
+       "lý do, mục đích",
+       "*because, in order to, so that*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Biến câu hỏi thành câu trần thuật",
+    "p": "Cách này giúp bạn biết chính xác cần tìm câu nào. *What did the traders use as money?* → *The traders used ______ as money.* Sau đó tìm câu trong bài có ý này."
+   },
+   {
+    "h": "Cắt gọn đáp án",
+    "p": "Bỏ dần từ thừa cho tới khi vừa giới hạn mà vẫn đủ nghĩa.",
+    "table": {
+     "head": [
+      "Trong bài",
+      "Giới hạn",
+      "Viết"
+     ],
+     "rows": [
+      [
+       "*in a small wooden hut near the harbour*",
+       "NO MORE THAN THREE WORDS",
+       "*(a) wooden hut*"
+      ],
+      [
+       "*about two hundred and fifty*",
+       "A NUMBER",
+       "*250*"
+      ],
+      [
+       "*because of the heavy rain*",
+       "NO MORE THAN TWO WORDS",
+       "*heavy rain*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Không viết thành câu",
+    "p": "Câu hỏi *Where was it found?* → viết *river bed*, không viết *It was found in the river bed*. Vượt số từ là mất điểm dù ý đúng."
+   }
+  ],
+  "walk": {
+   "text": "In the winter of 1911 the post office in Norberg employed a dog. The village was cut off by snow for nearly four months, and the postman, Arvid Lund, was too old to ski to the railway. His dog Tassa was not. Lund sewed two canvas bags together, tied them across her back, and sent her to the station twelve kilometres away, where a porter filled the bags with letters and rewarded her with a piece of sausage.\n\nTassa made the journey three times a week until the thaw. The post office kept a record of her wages, which were paid in meat, and the page is now displayed in the national postal museum. Nobody in the village ever reported a missing letter.",
+   "items": [
+    {
+     "q": "How long was the village cut off? (NO MORE THAN THREE WORDS)",
+     "a": "nearly four months",
+     "think": [
+      "**Loại đáp án:** khoảng thời gian.",
+      "**Đổi thành câu:** *The village was cut off for ______.*",
+      "**Tìm:** *The village was cut off by snow for nearly four months.*",
+      "**Đếm từ:** *nearly four months* đúng ba từ. Viết *four months* cũng được. Viết *for nearly four months* là bốn từ, mất điểm."
+     ]
+    },
+    {
+     "q": "What were the dog's bags made of? (ONE WORD ONLY)",
+     "a": "canvas",
+     "think": [
+      "**Loại đáp án:** vật liệu.",
+      "**Tìm:** *Lund sewed two canvas bags together*. Từ đứng trước *bags* cho biết vật liệu."
+     ]
+    },
+    {
+     "q": "Who put the letters into the bags? (NO MORE THAN TWO WORDS)",
+     "a": "a porter / porter",
+     "think": [
+      "**Loại đáp án:** người.",
+      "**Các ứng viên:** Lund, Tassa, porter. Kiểm tra **động từ**: ai *put in*?",
+      "**Tìm:** *a porter filled the bags with letters*. *Filled* = *put into*.",
+      "**Bẫy:** Lund là người **may** túi, không phải người bỏ thư vào."
+     ]
+    },
+    {
+     "q": "What did the dog receive at the station? (NO MORE THAN THREE WORDS)",
+     "a": "piece of sausage",
+     "think": [
+      "**Loại đáp án:** đồ vật.",
+      "**Từ khoá đổi:** *receive* nhìn từ phía con chó, trong bài là *rewarded her with*.",
+      "**Tìm:** *a porter… rewarded her with a piece of sausage*.",
+      "**Đếm từ:** *a piece of sausage* là bốn từ. Bỏ *a*, còn đúng ba từ. Viết *sausage* cũng đủ nghĩa."
+     ]
+    },
+    {
+     "q": "Where can people see the record of the dog's pay? (NO MORE THAN THREE WORDS)",
+     "a": "national postal museum",
+     "think": [
+      "**Loại đáp án:** nơi chốn.",
+      "**Từ khoá đổi:** *pay* = *wages*, *see* = *displayed*.",
+      "**Tìm:** *the page is now displayed in the national postal museum*. Bỏ *in the*, còn đúng ba từ."
+     ]
+    }
+   ],
+   "end": "Câu 1 và câu 4 đều dễ mất điểm vì thừa một chữ *for* hoặc *a*. Đếm từ không phải bước phụ: hãy đếm ở **mọi** câu."
+  },
+  "try": {
+   "text": "The first public swimming pool in Marsden was filled with sea water, which was carried up from the harbour in barrels. It opened in 1862 and was used mostly by dock workers, for whom entry was free on Sundays.",
+   "steps": [
+    {
+     "ask": "*How was water brought to the pool?* Đáp án thuộc loại nào?",
+     "choices": [
+      "Người",
+      "Phương tiện, cách thức",
+      "Thời gian"
+     ],
+     "a": 1,
+     "why": "*How* hỏi cách thức."
+    },
+    {
+     "ask": "Câu nào trả lời?",
+     "choices": [
+      "*was filled with sea water*",
+      "*was carried up from the harbour in barrels*",
+      "*was used mostly by dock workers*"
+     ],
+     "a": 1,
+     "why": "*Brought* = *carried*."
+    },
+    {
+     "ask": "Giới hạn NO MORE THAN TWO WORDS. Viết gì?",
+     "choices": [
+      "*in barrels*",
+      "*carried in barrels*",
+      "*from the harbour*"
+     ],
+     "a": 0,
+     "why": "*In barrels* có hai từ và trả lời đúng *how*. *From the harbour* trả lời *where from*."
+    },
+    {
+     "ask": "*When could dock workers swim without paying?* Viết gì?",
+     "choices": [
+      "*1862*",
+      "*free*",
+      "*Sundays*"
+     ],
+     "a": 2,
+     "why": "*Without paying* = *free*. *Entry was free on Sundays*. 1862 là năm mở cửa."
+    }
+   ]
+  }
+ }
+}

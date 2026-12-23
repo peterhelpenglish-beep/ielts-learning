@@ -1,5 +1,6 @@
 // Home, skill overview, foundations, lessons and the practice list.
 import { $, $$, app, back, esc, md, vi, words, store, save, data, SKILLS, table, clip, picture, footer } from './util.js';
+import { knowHTML, walkHTML, mountTry } from './guide.js';
 import { isRight, eachQ, lessonOf, setsOf, passageHTML, groupHTML, onAnswer, showEvidence } from './quiz.js';
 
 const progress = (skill, l) => {
@@ -64,26 +65,31 @@ export const setLink = (p, type, label) => {
 export function lessonPage(skill, l, player) {
   const list = data[skill].lessons, i = list.indexOf(l), prev = list[i - 1], next = list[i + 1];
   const d = l.drill, x = l.example, h = l.hard, s = store.lessons[l.id] ??= { ans: {} };
-  const parts = [['p1', 'What it is'], ['p2', 'Method'], ['p3', 'Signals'], ['p4', 'Harder example'], ['p5', 'Tactics'], ['p6', 'Mistakes'], ['p7', 'Practice']];
+  const g = data[skill].guides[l.id], label = d.script ? 'Recording' : 'Passage';
+  const parts = [['p1', 'What it is'], ['p2', 'Know first'], ['p3', 'Method'], ['p4', 'Solved'], ['p5', 'Try it'], ['p6', 'Signals'], ['p7', 'Harder'], ['p8', 'Tactics'], ['p9', 'Mistakes'], ['p10', 'Practice']];
   const li = t => vi('li', t);
   app.innerHTML = shell(skill, l.id, `<header><h1>${esc(l.title)}</h1></header>
     <div class="jump">${parts.map(([k, t]) => `<button type="button" data-to="${k}">${t}</button>`).join('')}</div>
     <section class="part" id="p1"><h2>What it is</h2>${vi('p', l.what)}${table(l.cases)}
       <div class="rule"><b>Key rule</b>${vi('p', l.rule)}</div><div class="order"><b>Order of answers</b>${vi('p', l.order)}</div></section>
-    <section class="part" id="p2"><h2>Method, step by step</h2>
-      <div class="eg"><b>${d.script ? 'Recording' : 'Passage'}</b><p class="txt">${esc(x.text)}</p>${clip(x.audio)}${x.img ? picture(x.img, x.alt) : ''}<b>Question</b><p class="qq">${esc(x.q)}</p></div>
+    <section class="part" id="p2"><h2>What you need to know first</h2>${knowHTML(g)}</section>
+    <section class="part" id="p3"><h2>Method, step by step</h2>
+      <div class="eg"><b>${label}</b><p class="txt">${esc(x.text)}</p>${clip(x.audio)}${x.img ? picture(x.img, x.alt) : ''}<b>Question</b><p class="qq">${esc(x.q)}</p></div>
       <ol class="steps">${l.steps.map(([a, b]) => `<li>${vi('p', a)}${vi('p', b, 'class="ap"')}</li>`).join('')}</ol>
       <p class="ans">Answer: <b>${esc(x.a)}</b></p></section>
-    <section class="part" id="p3"><h2>Signals to look for</h2>${table(l.signals)}</section>
-    <section class="part" id="p4"><h2>A harder example</h2>
-      <div class="eg"><b>${d.script ? 'Recording' : 'Passage'}</b><p class="txt">${esc(h.text)}</p>${clip(h.audio)}${h.q ? `<b>Question</b><p class="qq">${esc(h.q)}</p>` : ''}</div>
+    <section class="part" id="p4"><h2>A full exercise, solved</h2>${walkHTML(g, label)}</section>
+    <section class="part" id="p5"><h2>Now you try, one step at a time</h2><div class="try"></div></section>
+    <section class="part" id="p6"><h2>Signals to look for</h2>${table(l.signals)}</section>
+    <section class="part" id="p7"><h2>A harder example</h2>
+      <div class="eg"><b>${label}</b><p class="txt">${esc(h.text)}</p>${clip(h.audio)}${h.q ? `<b>Question</b><p class="qq">${esc(h.q)}</p>` : ''}</div>
       <ol class="hard">${h.items.map(([a, b, c]) => `<li><p>${esc(a)}</p><b class="${b === '✗' ? 'x' : ''}">${b === '✗' ? 'Wrong' : b === '✓' ? 'Right' : esc(b)}</b>${vi('p', c)}</li>`).join('')}</ol></section>
-    <section class="part" id="p5"><h2>Timing and tactics</h2><ul>${l.tactics.map(li).join('')}</ul></section>
-    <section class="part" id="p6"><h2>Common mistakes</h2><dl class="errs">${l.errors.map(([a, b]) => `<div><dt>${vi('span', a)}</dt><dd>${vi('span', b)}</dd></div>`).join('')}</dl></section>
-    <section class="part drill" id="p7"><h2>Practice</h2><div class="cols ${player ? 'rec' : ''}"><div class="psg"></div><div>${player ? player.html(d) : ''}<form></form></div></div>
+    <section class="part" id="p8"><h2>Timing and tactics</h2><ul>${l.tactics.map(li).join('')}</ul></section>
+    <section class="part" id="p9"><h2>Common mistakes</h2><dl class="errs">${l.errors.map(([a, b]) => `<div><dt>${vi('span', a)}</dt><dd>${vi('span', b)}</dd></div>`).join('')}</dl></section>
+    <section class="part drill" id="p10"><h2>Practice</h2><div class="cols ${player ? 'rec' : ''}"><div class="psg"></div><div>${player ? player.html(d) : ''}<form></form></div></div>
       <h3 class="more">More practice of this type</h3><ul class="sets">${setsOf(skill, l.type || l.id).map(p => setLink(p, l.type || l.id, esc(p.title))).join('')}</ul></section>
     <div class="row nav2">${prev ? `<a href="#type-${prev.id}">Previous: ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#type-${next.id}">Next: ${esc(next.title)}</a>` : `<a href="#${skill}-tests">Next: mock tests</a>`}</div>`);
   $$('[data-to]').forEach(b => b.onclick = () => $('#' + b.dataset.to).scrollIntoView({ behavior: 'smooth' }));
+  mountTry($('.try'), l.id, g, label);
   player?.mount(app);
 
   const psg = $('.psg'), form = $('.drill form');

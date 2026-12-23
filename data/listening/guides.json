@@ -1,0 +1,1498 @@
+{
+ "l-form": {
+  "know": [
+   {
+    "h": "Tờ đơn cho bạn biết trước gần hết cuộc nói chuyện",
+    "p": "Mỗi dòng trên đơn ứng với một câu hỏi của nhân viên. Đọc đơn trước, bạn đoán được họ sẽ hỏi gì và theo thứ tự nào. Khi nghe, bạn chỉ còn chờ câu trả lời.",
+    "table": {
+     "head": [
+      "Trên đơn",
+      "Nhân viên thường hỏi"
+     ],
+     "rows": [
+      [
+       "*Surname*",
+       "*Can I take your name? / How do you spell that?*"
+      ],
+      [
+       "*Contact number*",
+       "*What's the best number to reach you on?*"
+      ],
+      [
+       "*Date of birth*",
+       "*And when were you born?*"
+      ],
+      [
+       "*Heard about us from*",
+       "*How did you find out about us?*"
+      ],
+      [
+       "*Special requirements*",
+       "*Is there anything else we should know?*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Chữ cái dễ nghe nhầm",
+    "p": "Luyện theo cặp. Nghe âm chính trong ngoặc.",
+    "table": {
+     "head": [
+      "Cặp",
+      "Cách phân biệt"
+     ],
+     "rows": [
+      [
+       "*A* – *E* – *I*",
+       "A đọc như *ay* trong *day*; E như *ee* trong *see*; I như *eye*"
+      ],
+      [
+       "*G* – *J*",
+       "G có âm *ee* (*jee*); J có âm *ay* (*jay*)"
+      ],
+      [
+       "*B* – *P* – *V*",
+       "B rung; P bật hơi; V răng chạm môi"
+      ],
+      [
+       "*M* – *N*",
+       "M ngậm môi khi kết thúc; N thì không"
+      ],
+      [
+       "*S* – *F*",
+       "S rít; F thổi hơi qua răng và môi"
+      ],
+      [
+       "*W*",
+       "*double-U*, đừng viết thành UU"
+      ],
+      [
+       "*Z*",
+       "người Anh đọc *zed*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Con số dễ nghe nhầm",
+    "table": {
+     "head": [
+      "Nghe",
+      "Mẹo"
+     ],
+     "rows": [
+      [
+       "*thirteen / thirty* … *nineteen / ninety*",
+       "-teen nhấn và kéo dài âm cuối; -ty nhấn âm đầu, cuối ngắn"
+      ],
+      [
+       "*oh, zero, nought*",
+       "đều là 0"
+      ],
+      [
+       "*double five, triple five*",
+       "55, 555"
+      ],
+      [
+       "*a hundred and five*",
+       "105, đừng viết 1005"
+      ],
+      [
+       "*half past six, quarter to nine*",
+       "6.30, 8.45"
+      ],
+      [
+       "*the third of May*",
+       "3 May hoặc 3rd May đều đúng"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Người nói sửa lời như thế nào?",
+    "p": "Có ba kịch bản. Trong cả ba, thông tin nói **sau** mới là đáp án.",
+    "list": [
+     "Tự sửa: *Tuesday… no, sorry, Wednesday.*",
+     "Người kia sửa: *So that's fifteen?* – *No, fifty.*",
+     "Đổi ý vì có lý do mới: *I'd like the morning class.* – *It's full.* – *The afternoon, then.*"
+    ]
+   }
+  ],
+  "walk": {
+   "text": "Assistant: Greenway Cycle Tours. How can I help?\nCaller: Hi. I'd like to book two places on the coast tour, please.\nAssistant: Lovely. Which date were you thinking of?\nCaller: Saturday the sixth of June.\nAssistant: I'm afraid that one's full. There's another the week after, on the thirteenth.\nCaller: The thirteenth's fine.\nAssistant: And your surname?\nCaller: It's Pavey. P, A, V, E, Y.\nAssistant: Thank you. Will you be bringing your own bikes?\nCaller: I've got one, but my friend would like to hire one.\nAssistant: That's fifteen pounds for the day. And the tour itself is thirty pounds each.\nCaller: Does that include lunch?\nAssistant: Not lunch, no. But there's a map for everybody, and you can keep it.",
+   "audio": "audio/w-form.mp3",
+   "items": [
+    {
+     "q": "Date of tour: ______ June",
+     "a": "13 / 13th",
+     "think": [
+      "**Đoán trước:** một con số chỉ ngày.",
+      "**Nghe:** *Saturday the sixth of June*. Khoan ghi vội, người kia chưa xác nhận.",
+      "***I'm afraid*** báo tin không tốt: ngày đó đã đầy. *Another the week after, on the thirteenth.*",
+      "**Chốt:** *The thirteenth's fine.* Ghi 13. Đây là kịch bản thứ ba: đổi ý vì có lý do mới."
+     ]
+    },
+    {
+     "q": "Surname: ______",
+     "a": "Pavey",
+     "think": [
+      "**Đoán trước:** tên sẽ được đánh vần.",
+      "**Nghe:** *P, A, V, E, Y*. Chú ý A (*ay*) rồi E (*ee*).",
+      "**Kiểm tra:** viết xong đọc lại từng chữ trong đầu."
+     ]
+    },
+    {
+     "q": "Number of bikes to hire: ______",
+     "a": "1",
+     "think": [
+      "**Đoán trước:** một con số. Dễ nghĩ là 2 vì đặt hai chỗ.",
+      "**Nghe:** *I've got one, but my friend would like to hire one.* Người gọi có xe, chỉ bạn anh ấy cần thuê.",
+      "**Bài học:** đáp án có khi phải suy ra từ cả câu, không chỉ bắt một chữ."
+     ]
+    },
+    {
+     "q": "Price of tour per person: £______",
+     "a": "30",
+     "think": [
+      "**Có hai con số:** 15 và 30.",
+      "**Nghe từ đi kèm:** *fifteen pounds for the day* là tiền thuê xe; *the tour itself is thirty pounds each* là tiền tour. *Each* = *per person*."
+     ]
+    },
+    {
+     "q": "Price includes: ______",
+     "a": "map",
+     "think": [
+      "**Đoán trước:** danh từ.",
+      "**Nghe:** hỏi *lunch* → *Not lunch, no.* Sau ***But*** là thứ có thật: *a map for everybody*."
+     ]
+    }
+   ],
+   "end": "Trong năm ô, ba ô có thông tin sai đứng trước thông tin đúng. Đó là lý do phải nghe hết lượt trả lời rồi mới ghi chắc."
+  },
+  "try": {
+   "text": "Assistant: And what time would you like to be picked up?\nCaller: Could you make it eight thirty?\nAssistant: The first bus is at nine, I'm afraid.\nCaller: OK, nine's fine. We're at the Bell Hotel.\nAssistant: In Church Street?\nCaller: No, that's the old one. It's in Station Road now.",
+   "audio": "audio/y-form.mp3",
+   "steps": [
+    {
+     "ask": "Trên đơn ghi *Pick-up time: ______*. Bạn cần nghe loại thông tin gì?",
+     "choices": [
+      "Giờ",
+      "Ngày",
+      "Địa điểm"
+     ],
+     "a": 0,
+     "why": "*Pick-up time* là giờ đón."
+    },
+    {
+     "ask": "Bấm nghe. Khách xin giờ nào trước?",
+     "choices": [
+      "8.30",
+      "9.00"
+     ],
+     "a": 0,
+     "why": "*Could you make it eight thirty?* mới chỉ là lời đề nghị."
+    },
+    {
+     "ask": "Vậy ghi giờ nào vào đơn?",
+     "choices": [
+      "8.30",
+      "9.00"
+     ],
+     "a": 1,
+     "why": "*The first bus is at nine* và khách đồng ý *nine's fine*."
+    },
+    {
+     "ask": "*Hotel address: ______ Road*. Điền gì?",
+     "choices": [
+      "*Church*",
+      "*Bell*",
+      "*Station*"
+     ],
+     "a": 2,
+     "why": "*No, that's the old one* loại *Church Street*. Đề cũng đã in sẵn *Road*."
+    },
+    {
+     "ask": "Từ nào báo cho bạn biết *Church Street* sai?",
+     "choices": [
+      "*No*",
+      "*In*",
+      "*now*"
+     ],
+     "a": 0,
+     "why": "*No* phủ nhận ngay câu hỏi của nhân viên. *Now* xác nhận địa chỉ hiện tại."
+    }
+   ]
+  }
+ },
+ "l-notes": {
+  "know": [
+   {
+    "h": "Vì sao Part 4 khó?",
+    "p": "Chỉ một người nói, liên tục khoảng năm phút, mười câu, không có khoảng nghỉ giữa chừng. Nếu bạn lạc, không ai hỏi lại để bạn bắt nhịp. Vì vậy **đề mục trên giấy là bản đồ** của bạn."
+   },
+   {
+    "h": "Chuẩn bị trong 45 giây",
+    "list": [
+     "**15 giây:** đọc tiêu đề và mọi đề mục. Bạn biết bài đi qua mấy phần.",
+     "**25 giây:** với mỗi chỗ trống, gạch một từ khoá đứng trước nó và đoán loại từ.",
+     "**5 giây:** quay lại câu đầu, sẵn sàng nghe."
+    ]
+   },
+   {
+    "h": "Cách nói trong bài và cách viết trên giấy",
+    "p": "Ghi chú luôn ngắn hơn lời nói. Tập đổi qua lại.",
+    "table": {
+     "head": [
+      "Giảng viên nói",
+      "Trên giấy ghi"
+     ],
+     "rows": [
+      [
+       "*What this meant was that people could travel much further.*",
+       "*Result: longer journeys*"
+      ],
+      [
+       "*They'd never seen anything like it before.*",
+       "*completely new*"
+      ],
+      [
+       "*The trouble was that it cost a fortune.*",
+       "*Problem: expensive*"
+      ],
+      [
+       "*It wasn't until the 1950s that…*",
+       "*started in 1950s*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Từ nối và từ yếu bị nuốt âm",
+    "p": "Khi nói nhanh, các từ ngữ pháp gần như biến mất. Bạn không cần nghe rõ chúng, chỉ cần biết trước điều đó.",
+    "table": {
+     "head": [
+      "Viết",
+      "Thường nghe như"
+     ],
+     "rows": [
+      [
+       "*kind of*",
+       "*kinda*"
+      ],
+      [
+       "*and*",
+       "*n*: *bread'n'butter*"
+      ],
+      [
+       "*it was a*",
+       "*itwuzza*"
+      ],
+      [
+       "*used to*",
+       "*yoosta*"
+      ],
+      [
+       "*not at all*",
+       "*notatall*, nối liền"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "So let's look at the history of the umbrella. The very first ones weren't made for rain at all. In ancient Egypt and China they gave shade, and because of that they were a sign of power. An ordinary person wasn't allowed to stand in the shade of one.\nNow, how did they become useful in wet weather? The Chinese had the idea of covering the paper with wax. That kept the water out, and the price was low enough for farmers to buy them.\nIn Europe, on the other hand, they were rare until the eighteenth century, and there was some resistance. In London, the people who complained loudest were the drivers of carriages. If you had an umbrella, you see, you didn't need a ride home.",
+   "audio": "audio/w-notes.mp3",
+   "items": [
+    {
+     "q": "In Egypt and China, umbrellas were a sign of ______",
+     "a": "power",
+     "think": [
+      "**Đề mục:** *Early history*. **Từ khoá:** *sign of*, cần danh từ.",
+      "**Nghe:** *they gave shade, and because of that they were a sign of power*.",
+      "**Lưu ý:** *shade* được nói trước, nhưng đó là công dụng. *Sign of* đọc nguyên văn nên câu này dễ."
+     ]
+    },
+    {
+     "q": "Paper umbrellas were covered with ______ to keep water out",
+     "a": "wax",
+     "think": [
+      "**Từ khoá:** *paper, covered, water*.",
+      "**Nghe:** *covering the paper with wax. That kept the water out.*",
+      "**Loại từ:** một chất liệu, không đếm được."
+     ]
+    },
+    {
+     "q": "They were cheap enough for ______",
+     "a": "farmers",
+     "think": [
+      "**Từ khoá:** *cheap*. Chờ một cách nói khác.",
+      "**Nghe:** *the price was low enough for farmers to buy them*. *Price was low* = *cheap*.",
+      "**Số nhiều:** nghe rõ âm /z/ cuối *farmers*."
+     ]
+    },
+    {
+     "q": "In London, the ______ of carriages were against umbrellas",
+     "a": "drivers",
+     "think": [
+      "**Đề mục mới:** *Europe*. Câu *In Europe, on the other hand* báo bài đã chuyển phần.",
+      "**Nghe:** *the people who complained loudest were the drivers of carriages*. *Complained* = *were against*.",
+      "**Hiểu lý do giúp nhớ:** có ô thì không cần thuê xe về nhà."
+     ]
+    }
+   ],
+   "end": "Mỗi câu đều có một cụm báo trước: *because of that*, *had the idea of*, *low enough for*, *the people who complained*. Hãy nghe cụm báo trước để kịp chuẩn bị ghi."
+  },
+  "try": {
+   "text": "Let's move on to the way salmon find their way home. For a long time people assumed that they used their eyes. In fact it's smell that matters. A young salmon learns the smell of its river before it leaves, and years later it follows that smell back. The greatest danger on the journey isn't fishermen, it's dams.",
+   "audio": "audio/y-notes.mp3",
+   "steps": [
+    {
+     "ask": "Ghi chú: *Salmon return home by using their sense of ______*. Cần loại từ gì?",
+     "choices": [
+      "Động từ",
+      "Danh từ chỉ một giác quan",
+      "Con số"
+     ],
+     "a": 1,
+     "why": "*Sense of* + *sight, smell, hearing…*"
+    },
+    {
+     "ask": "Bấm nghe. Người ta từng nghĩ cá dùng gì?",
+     "choices": [
+      "mắt",
+      "mũi",
+      "tai"
+     ],
+     "a": 0,
+     "why": "*People assumed that they used their eyes.* *Assumed* báo đây là ý cũ, thường sai."
+    },
+    {
+     "ask": "Cụm nào báo ý đúng sắp tới?",
+     "choices": [
+      "*For a long time*",
+      "*In fact*",
+      "*Let's move on*"
+     ],
+     "a": 1,
+     "why": "*In fact* lật lại ý trước."
+    },
+    {
+     "ask": "Điền chỗ trống:",
+     "choices": [
+      "*eyes*",
+      "*smell*",
+      "*river*"
+     ],
+     "a": 1,
+     "why": "*It's smell that matters.*"
+    },
+    {
+     "ask": "Ghi chú: *Biggest danger: ______*",
+     "choices": [
+      "*fishermen*",
+      "*dams*",
+      "*the journey*"
+     ],
+     "a": 1,
+     "why": "*Isn't A, it's B*: loại *fishermen*, lấy *dams*."
+    }
+   ]
+  }
+ },
+ "l-flow": {
+  "know": [
+   {
+    "h": "Sơ đồ là một câu chuyện có thứ tự",
+    "p": "Trước khi nghe, đọc các ô từ trên xuống và kể lại thành một câu: *Họ chọn người, phỏng vấn, chép lại, rồi so sánh.* Khi đã có câu chuyện trong đầu, bạn luôn biết mình đang ở ô nào."
+   },
+   {
+    "h": "Từ chỉ thứ tự có thể đánh lừa",
+    "p": "Không phải lúc nào điều nói trước cũng xảy ra trước.",
+    "table": {
+     "head": [
+      "Nghe thấy",
+      "Thứ tự thật"
+     ],
+     "rows": [
+      [
+       "*Before we do X, we need to do Y.*",
+       "Y rồi X"
+      ],
+      [
+       "*After doing X, we'll do Y.*",
+       "X rồi Y"
+      ],
+      [
+       "*We can't do X until Y is ready.*",
+       "Y rồi X"
+      ],
+      [
+       "*Once X is finished, Y begins.*",
+       "X rồi Y"
+      ],
+      [
+       "*X, but only when we've done Y.*",
+       "Y rồi X"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Hai người bàn bạc: khi nào thì chốt?",
+    "p": "Ở Part 3, người nói thường đưa ra vài phương án. Chỉ ghi khi nghe thấy dấu hiệu chốt.",
+    "table": {
+     "head": [
+      "Chưa chốt",
+      "Đã chốt",
+      "Bị bác"
+     ],
+     "rows": [
+      [
+       "*Maybe we could… / What about…? / I was thinking…*",
+       "*Yes, let's do that. / Good idea. / Fine.*",
+       "*I'm not sure… / Won't that take too long? / Actually…*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Động từ trong ô là từ khoá tốt nhất",
+    "p": "Danh từ thường bị xoá để làm chỗ trống, còn động từ được giữ lại nhưng đổi từ: *Collect* → *get, gather, pick up*; *Remove* → *take off, get rid of*; *Compare* → *look at the differences*."
+   }
+  ],
+  "walk": {
+   "text": "Emma: So how are we going to do this study on sleep?\nLuke: I thought we'd ask people to keep a diary.\nEmma: Good idea. For how long, a month?\nLuke: Nobody will do it for a month. Let's say ten days.\nEmma: Fine. But before they start, we have to explain it properly. Shall we make a short video?\nLuke: That takes ages. I'd rather just hold a meeting.\nEmma: OK, a meeting, then. And when we get the diaries back, we put everything into a computer.\nLuke: Yes, but we can't do that until we've taken the names off.\nEmma: Of course. Names off first, then the computer.",
+   "audio": "audio/w-flow.mp3",
+   "items": [
+    {
+     "q": "Hold a ______ to explain the study",
+     "a": "meeting",
+     "think": [
+      "**Vị trí:** ô đầu tiên, dù được bàn sau. *Before they start* đưa bước này lên trước.",
+      "**Phương án 1:** Emma: *Shall we make a short video?* Luke: *That takes ages.* Bị bác.",
+      "**Phương án 2:** *I'd rather just hold a meeting.* Emma: *OK, a meeting, then.* Đã chốt."
+     ]
+    },
+    {
+     "q": "People write a ______ for ______ days",
+     "a": "diary / 10",
+     "think": [
+      "**Chỗ đầu:** *ask people to keep a diary*, *Good idea*: chốt.",
+      "**Chỗ sau:** Emma hỏi *a month?*, Luke: *Nobody will do it for a month. Let's say ten days.* Emma: *Fine.* Ghi 10.",
+      "**Lưu ý:** đề đã in *days*, chỉ ghi số."
+     ]
+    },
+    {
+     "q": "Remove the ______ from the diaries",
+     "a": "names",
+     "think": [
+      "**Động từ đổi:** *Remove* = *take off*.",
+      "**Nghe:** *we can't do that until we've taken the names off*. Mẫu *can't do X until Y*: Y xảy ra trước.",
+      "**Xác nhận:** *Names off first, then the computer.*"
+     ]
+    },
+    {
+     "q": "Put the information into a ______",
+     "a": "computer",
+     "think": [
+      "**Nghe:** *we put everything into a computer*. Được nói **trước** bước xoá tên, nhưng xảy ra **sau**.",
+      "**Bẫy:** nếu ghi theo thứ tự nghe, bạn sẽ đảo hai ô cuối."
+     ]
+    }
+   ],
+   "end": "Ghi đáp án theo **ô**, không theo thứ tự nghe thấy. Nhìn động từ của ô để biết từ vừa nghe thuộc ô nào."
+  },
+  "try": {
+   "text": "Emma: Next we send the photos to the printer.\nLuke: Shouldn't we choose them first? We've got two hundred.\nEmma: True. Let's each pick our favourite twenty.\nLuke: Twenty's a lot. Ten each?\nEmma: All right, ten. And then we print them in black and white.\nLuke: I think colour would be better.\nEmma: Colour it is.",
+   "audio": "audio/y-flow.mp3",
+   "steps": [
+    {
+     "ask": "Bước nào xảy ra trước?",
+     "choices": [
+      "Gửi đi in",
+      "Chọn ảnh"
+     ],
+     "a": 1,
+     "why": "*Shouldn't we choose them first?* – *True.* Việc nói sau lại làm trước."
+    },
+    {
+     "ask": "Mỗi người chọn bao nhiêu ảnh?",
+     "choices": [
+      "200",
+      "20",
+      "10"
+     ],
+     "a": 2,
+     "why": "*Twenty* bị bác (*a lot*), *Ten each?* – *All right, ten.*"
+    },
+    {
+     "ask": "Câu nào là dấu hiệu đã chốt?",
+     "choices": [
+      "*Twenty's a lot.*",
+      "*All right, ten.*",
+      "*We've got two hundred.*"
+     ],
+     "a": 1,
+     "why": "*All right* = đồng ý."
+    },
+    {
+     "ask": "Ô cuối: *Print the photos in ______*",
+     "choices": [
+      "*black and white*",
+      "*colour*"
+     ],
+     "a": 1,
+     "why": "*Colour it is* là cách nói quyết định: chọn màu."
+    }
+   ]
+  }
+ },
+ "l-sentence": {
+  "know": [
+   {
+    "h": "Nghe theo cụm ý, không nghe từng chữ",
+    "p": "Bản ghi nói khoảng 150–170 từ mỗi phút. Không ai nghe kịp từng chữ rồi mới dịch. Hãy nghe theo cụm: *ai / làm gì / vì sao / khi nào*, và chỉ tập trung vào cụm chứa đáp án."
+   },
+   {
+    "h": "Đoán đáp án bằng ngữ pháp và nghĩa",
+    "table": {
+     "head": [
+      "Câu trên giấy",
+      "Đoán ngữ pháp",
+      "Đoán nghĩa"
+     ],
+     "rows": [
+      [
+       "*The bridge is closed to ___.*",
+       "danh từ",
+       "một loại xe hoặc người"
+      ],
+      [
+       "*Visitors must book ___.*",
+       "trạng từ hoặc danh từ",
+       "*online, early, a table*"
+      ],
+      [
+       "*The hotel is popular with ___.*",
+       "danh từ số nhiều",
+       "một nhóm người"
+      ],
+      [
+       "*The tour does not include ___.*",
+       "danh từ",
+       "*lunch, tickets, transport*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Phủ định và đối lập là nơi đặt bẫy",
+    "p": "Người nói gần như luôn nhắc tới thứ **không phải** đáp án ngay cạnh đáp án.",
+    "table": {
+     "head": [
+      "Mẫu câu",
+      "Đáp án nằm ở"
+     ],
+     "rows": [
+      [
+       "*not A but B*",
+       "B"
+      ],
+      [
+       "*B, not A*",
+       "B"
+      ],
+      [
+       "*A? No, B actually*",
+       "B"
+      ],
+      [
+       "*instead of A, B*",
+       "B"
+      ],
+      [
+       "*B rather than A*",
+       "B"
+      ],
+      [
+       "*It's no longer A, it's B*",
+       "B"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Nối âm khiến hai từ nghe như một",
+    "p": "Phụ âm cuối dính vào nguyên âm đầu: *an old_airport*, *pick_it_up* nghe như *pickitup*. Nếu nghe thấy một từ lạ, thử tách nó thành hai từ quen."
+   }
+  ],
+  "walk": {
+   "text": "Good morning and welcome to Lime Street Market. It's been here since eighteen sixty, but it hasn't always sold food. In the beginning this was a place where people came to buy horses. You can still see the metal rings on the walls where they were tied.\nThe roof you're looking at isn't the original one. That was destroyed, not by the war, as many people think, but by heavy snow in nineteen forty-seven.\nIf you want to see the market at its best, come early. By eleven it's full of tourists, but at six in the morning it belongs to the chefs. They come from restaurants all over the city, and they get the best fish.",
+   "audio": "audio/w-sentence.mp3",
+   "items": [
+    {
+     "q": "At first, the market sold ______.",
+     "a": "horses",
+     "think": [
+      "**Đoán:** danh từ, thứ được bán.",
+      "**Nghe:** *it hasn't always sold food. In the beginning this was a place where people came to buy horses.*",
+      "**Bẫy:** *food* đứng trước và đi với *sold*. Nhưng *hasn't always* cho biết lúc đầu không bán đồ ăn.",
+      "***At first*** = *in the beginning*."
+     ]
+    },
+    {
+     "q": "The original roof was destroyed by ______.",
+     "a": "snow / heavy snow",
+     "think": [
+      "**Đoán:** danh từ, một nguyên nhân: *fire, war, wind*…",
+      "**Nghe:** *destroyed, not by the war, as many people think, but by heavy snow*. Mẫu *not A but B*.",
+      "**Số từ:** nếu đề cho một từ, viết *snow*."
+     ]
+    },
+    {
+     "q": "Early in the morning, most of the customers are ______.",
+     "a": "chefs",
+     "think": [
+      "**Đoán:** danh từ số nhiều chỉ người.",
+      "**Nghe:** *By eleven it's full of tourists, but at six in the morning it belongs to the chefs.*",
+      "**Ghép thời gian với người:** 11 giờ – khách du lịch; 6 giờ – đầu bếp. Câu hỏi hỏi sáng sớm. *Chefs*."
+     ]
+    }
+   ],
+   "end": "Cả ba câu đều có một từ sai cùng loại đứng ngay trước từ đúng: *food – horses*, *war – snow*, *tourists – chefs*. Khi nghe được một từ khớp loại, hãy chờ thêm một nhịp."
+  },
+  "try": {
+   "text": "The gardens are open all year, but the café closes in winter. If you'd like to picnic, please don't use the grass near the lake, because the geese aren't friendly. There are tables by the old wall.",
+   "audio": "audio/y-sentence.mp3",
+   "steps": [
+    {
+     "ask": "Câu: *In winter, visitors cannot use the ______.* Đoán đáp án là gì?",
+     "choices": [
+      "Một nơi hoặc dịch vụ",
+      "Một con số",
+      "Một tính từ"
+     ],
+     "a": 0,
+     "why": "Sau *the* cần danh từ, và *use* gợi tới dịch vụ hay địa điểm."
+    },
+    {
+     "ask": "Bấm nghe. Điền gì?",
+     "choices": [
+      "*gardens*",
+      "*café*",
+      "*lake*"
+     ],
+     "a": 1,
+     "why": "*Gardens open all year* → vẫn dùng được. *But the café closes in winter.*"
+    },
+    {
+     "ask": "Câu: *Picnic tables can be found near the ______.*",
+     "choices": [
+      "*lake*",
+      "*wall*",
+      "*grass*"
+     ],
+     "a": 1,
+     "why": "*Don't use the grass near the lake* loại hồ. *Tables by the old wall.*"
+    },
+    {
+     "ask": "Câu: *Visitors should be careful of the ______ .*",
+     "choices": [
+      "*geese*",
+      "*tables*",
+      "*winter*"
+     ],
+     "a": 0,
+     "why": "*The geese aren't friendly* = nên cẩn thận với đàn ngỗng."
+    }
+   ]
+  }
+ },
+ "l-short": {
+  "know": [
+   {
+    "h": "Câu hỏi cho bạn hai thứ",
+    "p": "**Từ để hỏi** cho biết loại đáp án. **Phần còn lại** cho biết câu nào trong bản ghi chứa đáp án. Gạch chân cả hai trước khi nghe.",
+    "table": {
+     "head": [
+      "Câu hỏi",
+      "Loại đáp án",
+      "Phần cần nghe"
+     ],
+     "rows": [
+      [
+       "***What time** does the last bus leave?*",
+       "giờ",
+       "*last bus*"
+      ],
+      [
+       "***Who** designed the garden?*",
+       "người",
+       "*designed, was the work of*"
+      ],
+      [
+       "***How** should visitors pay?*",
+       "cách thức",
+       "*pay, cash, card, online*"
+      ],
+      [
+       "***What** is the main problem with the site?*",
+       "danh từ",
+       "*trouble, difficulty, too…*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Trả lời bằng cụm ngắn nhất đủ nghĩa",
+    "table": {
+     "head": [
+      "Người nói",
+      "Câu hỏi",
+      "Viết"
+     ],
+     "rows": [
+      [
+       "*You'll need to bring a pair of strong walking boots.*",
+       "*What should visitors bring?*",
+       "*walking boots*"
+      ],
+      [
+       "*It'll be about a quarter of an hour.*",
+       "*How long will it take?*",
+       "*15 minutes*"
+      ],
+      [
+       "*We ask everyone to pay online.*",
+       "*How should people pay?*",
+       "*online*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Khi đề hỏi hai thứ",
+    "p": "*Name TWO things…* thường có mỗi thứ ở một dòng. Người nói sẽ báo: *two things, first… and also…*. Thứ tự hai đáp án không quan trọng."
+   },
+   {
+    "h": "Đổi giờ, đổi số sang chữ số",
+    "p": "*Fifteen minutes* → *15 minutes*; *half past two* → *2.30*; *twenty twenty-six* → *2026*. Viết chữ số nhanh hơn và không lo sai chính tả."
+   }
+  ],
+  "walk": {
+   "text": "Welcome to the lighthouse, everybody. Before we climb up, a few practical things. There are a hundred and forty steps, and no lift, so take your time.\nYou're welcome to use your cameras at the top, but please leave your bags down here. The stairs are very narrow.\nThe light was first lit in eighteen fifty-eight, and it used oil. It was changed to electricity in the nineteen twenties. Nobody lives here now, but until nineteen eighty-two there was always a keeper, and his family lived in the white house next door. That's now a small museum. It opens at two, so you'll have time for lunch first.",
+   "audio": "audio/w-short.mp3",
+   "items": [
+    {
+     "q": "What must visitors leave at the bottom?",
+     "a": "(their) bags",
+     "think": [
+      "**Từ hỏi:** *What* → đồ vật. **Phần cần nghe:** *leave, bottom*.",
+      "**Nghe:** *You're welcome to use your cameras at the top, but please leave your bags down here.* *Down here* = *at the bottom*.",
+      "**Bẫy:** *cameras* được phép mang lên."
+     ]
+    },
+    {
+     "q": "What was the first light powered by?",
+     "a": "oil",
+     "think": [
+      "**Từ hỏi:** *What… powered by* → nguồn năng lượng.",
+      "**Nghe:** *The light was first lit in 1858, and it used oil. It was changed to electricity in the 1920s.*",
+      "**Câu hỏi hỏi *first*** nên lấy *oil*, không lấy *electricity*."
+     ]
+    },
+    {
+     "q": "What is the white house used as today?",
+     "a": "(a) museum",
+     "think": [
+      "**Từ hỏi:** *What* + *today* → công dụng hiện nay.",
+      "**Nghe:** *his family lived in the white house next door. That's now a small museum.* *Now* = *today*.",
+      "**Chú ý *That*:** nó thay cho *the white house*."
+     ]
+    },
+    {
+     "q": "What time does it open?",
+     "a": "2 / 2 o'clock / 2 p.m.",
+     "think": [
+      "**Từ hỏi:** *What time* → giờ.",
+      "**Nghe:** *It opens at two, so you'll have time for lunch first.* Ghi 2."
+     ]
+    }
+   ],
+   "end": "Bản ghi có bốn con số: 140, 1858, 1920s, 1982. Chỉ một câu hỏi cần con số. Không phải cứ nghe thấy số là đáp án."
+  },
+  "try": {
+   "text": "The boat trip takes about forty minutes. We usually see seals, and if we're lucky, a dolphin or two. It can be cold out there, so there are blankets under your seats. Tickets are sold on the boat, but we only take cards.",
+   "audio": "audio/y-short.mp3",
+   "steps": [
+    {
+     "ask": "*What can passengers find under their seats?* Đáp án loại gì?",
+     "choices": [
+      "Đồ vật",
+      "Con vật",
+      "Con số"
+     ],
+     "a": 0,
+     "why": "*What… find under their seats* hỏi đồ vật."
+    },
+    {
+     "ask": "Bấm nghe rồi chọn:",
+     "choices": [
+      "*seals*",
+      "*blankets*",
+      "*tickets*"
+     ],
+     "a": 1,
+     "why": "*There are blankets under your seats.*"
+    },
+    {
+     "ask": "*How long is the trip?* Viết thế nào là tốt nhất?",
+     "choices": [
+      "*about forty minutes long*",
+      "*40 minutes*",
+      "*40*"
+     ],
+     "a": 1,
+     "why": "Có cả số và đơn vị, ngắn và không lo sai chính tả."
+    },
+    {
+     "ask": "*How can people pay for their tickets?*",
+     "choices": [
+      "*on the boat*",
+      "*by card*",
+      "*in cash*"
+     ],
+     "a": 1,
+     "why": "*How* hỏi cách trả. *On the boat* trả lời *where*. *We only take cards.*"
+    }
+   ]
+  }
+ },
+ "l-mcq": {
+  "know": [
+   {
+    "h": "Vì sao nghe hiểu mà vẫn chọn sai?",
+    "p": "Vì cả ba lựa chọn đều được nhắc tới. Đề không kiểm tra bạn có nghe thấy từ đó không, mà kiểm tra bạn có biết **người nói nghĩ gì về nó** không."
+   },
+   {
+    "h": "Rút gọn lựa chọn trước khi nghe",
+    "p": "Bạn không thể vừa nghe vừa đọc ba câu dài. Trong thời gian chờ, tóm mỗi lựa chọn bằng 1–2 chữ, tiếng Việt cũng được.",
+    "table": {
+     "head": [
+      "Lựa chọn",
+      "Tóm lại"
+     ],
+     "rows": [
+      [
+       "*It was cheaper than the other flats.*",
+       "rẻ"
+      ],
+      [
+       "*It was close to her work.*",
+       "gần chỗ làm"
+      ],
+      [
+       "*It had been recently repaired.*",
+       "mới sửa"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Người nói loại lựa chọn sai bằng cách nào?",
+    "table": {
+     "head": [
+      "Cách loại",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Phủ định thẳng",
+       "*It certainly wasn't the price.*"
+      ],
+      [
+       "Dự định không thành",
+       "*I'd hoped to be near work, but…*"
+      ],
+      [
+       "Chuyện của người khác",
+       "*My brother chose his for the garden.*"
+      ],
+      [
+       "Thừa nhận nhưng không phải lý do chính",
+       "*The view's nice too, of course, but what decided it was…*"
+      ],
+      [
+       "Quá khứ",
+       "*It used to have a great café.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Ba kiểu câu hỏi trong Listening",
+    "table": {
+     "head": [
+      "Kiểu",
+      "Nghe gì"
+     ],
+     "rows": [
+      [
+       "Lý do: *Why did…?*",
+       "*because, so that, the reason was, that's why*"
+      ],
+      [
+       "Ý kiến: *What does she think…?*",
+       "tính từ khen chê, giọng nói, *to be honest, I must say*"
+      ],
+      [
+       "Hoàn thành câu: *The museum is unusual because…*",
+       "nghe đúng phần sau từ khoá, ghép vào phải thành câu đúng"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "Interviewer: Rosa, you left a job in a bank to run a bookshop in a very small town. Everyone must have thought you were mad.\nRosa: They did! My parents were worried about the money, and they were right, there isn't much. But that wasn't something I lost sleep over. What I really wasn't sure about was the winter. The town's so quiet from November to March.\nInterviewer: And how did you solve that?\nRosa: Well, I thought about selling online, like everyone else, but I'd just be sitting in front of a screen again. So I started evening classes in the shop. People come to learn drawing, or Spanish, and of course they look at the books.\nInterviewer: Do you have any regrets?\nRosa: Not about leaving. I do wish I'd talked to other shop owners first. I made mistakes in the first year that any of them could have warned me about.",
+   "audio": "audio/w-mcq.mp3",
+   "items": [
+    {
+     "q": "What worried Rosa before she opened the shop?\nA  the lack of money\nB  the quiet months\nC  her parents' opinion",
+     "a": "B",
+     "think": [
+      "**Tóm lựa chọn:** A tiền, B tháng vắng, C ý cha mẹ.",
+      "**A bị loại:** cha mẹ lo về tiền, còn cô nói *that wasn't something I lost sleep over* = không lo lắng về nó.",
+      "**B đúng:** *What I really wasn't sure about was the winter. The town's so quiet.* Mẫu *What I really… was* luôn chứa ý chính.",
+      "**C bị loại:** cô kể cha mẹ lo, nhưng không nói mình lo vì ý kiến của họ."
+     ]
+    },
+    {
+     "q": "How does she get customers in winter?\nA  by selling books on the internet\nB  by giving Spanish books away\nC  by offering courses",
+     "a": "C",
+     "think": [
+      "**A bị loại:** *I thought about selling online… but*. Dự định không thực hiện.",
+      "**C đúng:** *So I started evening classes.* *Classes* = *courses*.",
+      "**B bị loại:** mượn từ *Spanish*, nhưng đó là môn học, không phải sách tặng."
+     ]
+    },
+    {
+     "q": "What does Rosa wish she had done?\nA  stayed at the bank\nB  asked for advice\nC  opened the shop earlier",
+     "a": "B",
+     "think": [
+      "**A bị loại:** *Not about leaving* = không tiếc vì đã rời ngân hàng.",
+      "**B đúng:** *I do wish I'd talked to other shop owners first.* Nói chuyện với người đi trước để được *warned* = xin lời khuyên.",
+      "**C bị loại:** không được nhắc. Nghe *first* và *first year* dễ tưởng là chuyện thời gian."
+     ]
+    }
+   ],
+   "end": "Sau khi chọn, tự nói được **vì sao hai ý kia sai** thì mới chắc. Nếu chỉ nói được vì sao ý mình chọn đúng, bạn có thể đã rơi vào bẫy."
+  },
+  "try": {
+   "text": "Interviewer: So why did you choose this course and not the one in London?\nRosa: Everyone assumes it was the fees, but they're almost the same. I did like the buildings here. In the end, though, it was the teachers. They answered all my questions, even before I'd applied.",
+   "audio": "audio/y-mcq.mp3",
+   "steps": [
+    {
+     "ask": "Câu hỏi: *Why did the woman choose this course?* Tóm ba lựa chọn: A *lower fees*, B *attractive buildings*, C *helpful staff*.",
+     "choices": [
+      "A học phí, B toà nhà, C giáo viên giúp đỡ",
+      "A học phí, B thư viện, C bạn bè"
+     ],
+     "a": 0,
+     "why": "*Staff* = giáo viên, nhân viên. Tóm ngắn để rảnh tai nghe."
+    },
+    {
+     "ask": "Bấm nghe. Lựa chọn A bị loại bởi câu nào?",
+     "choices": [
+      "*Everyone assumes it was the fees, but they're almost the same.*",
+      "*They answered all my questions.*"
+     ],
+     "a": 0,
+     "why": "*Everyone assumes… but* = mọi người tưởng vậy, thật ra không phải."
+    },
+    {
+     "ask": "Lựa chọn B thuộc loại nào?",
+     "choices": [
+      "Hoàn toàn sai",
+      "Có thật, nhưng không phải lý do chính"
+     ],
+     "a": 1,
+     "why": "*I did like the buildings* là thật. *In the end, though* cho biết lý do quyết định ở sau."
+    },
+    {
+     "ask": "Đáp án là:",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": 2,
+     "why": "*It was the teachers. They answered all my questions* = *helpful staff*."
+    }
+   ]
+  }
+ },
+ "l-two": {
+  "know": [
+   {
+    "h": "Hai đáp án, mỗi đáp án một điểm",
+    "p": "Đề ghi *Questions 21 and 22: Choose TWO letters*. Bạn chọn hai chữ cái, đúng chữ nào được điểm chữ đó. Thứ tự không quan trọng."
+   },
+   {
+    "h": "Đọc năm lựa chọn trong 20 giây",
+    "p": "Mỗi lựa chọn chỉ gạch **một** chữ khác biệt nhất.",
+    "table": {
+     "head": [
+      "Lựa chọn",
+      "Gạch"
+     ],
+     "rows": [
+      [
+       "*The rooms were too **small**.*",
+       "nhỏ"
+      ],
+      [
+       "*The staff were **unfriendly**.*",
+       "nhân viên"
+      ],
+      [
+       "*There was too much **noise**.*",
+       "ồn"
+      ],
+      [
+       "*The **food** was poor.*",
+       "đồ ăn"
+      ],
+      [
+       "*It was difficult to **find**.*",
+       "khó tìm"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Dùng bảng ✓ ✗ ?",
+    "p": "Ghi ngay cạnh mỗi lựa chọn khi nghe tới: **✓** đúng, **✗** bị loại, **?** nghe thấy mà chưa chắc. Cuối đoạn, nếu có hai ✓ thì xong. Nếu chỉ có một ✓, chọn trong các ý có dấu **?**, đừng chọn ý đã ✗."
+   },
+   {
+    "h": "Đề hỏi *both* hoặc *agree*",
+    "p": "Lúc này cần **hai tiếng nói**. Một người nêu, người kia phải tán thành.",
+    "table": {
+     "head": [
+      "Tán thành",
+      "Không tán thành"
+     ],
+     "rows": [
+      [
+       "*Absolutely. / So did I. / Me too. / Exactly.*",
+       "*Did you? / I wouldn't say that. / Hmm, maybe.*"
+      ],
+      [
+       "*I couldn't agree more.*",
+       "*It didn't bother me.*"
+      ],
+      [
+       "*Neither did I.* (cùng phủ định)",
+       "*That's one way of looking at it.*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "Tina: So, what did you think of the campsite?\nMarco: I'd go back tomorrow! Did you see those stars? You don't get a sky like that in town.\nTina: It was amazing. I've never seen so many. The showers, though. They were freezing.\nMarco: Were they? Mine was all right. But I'll tell you what I did like, not having any internet. I actually read a whole book.\nTina: Oh, me too. I didn't miss my phone at all. I'm not so sure about the shop. It was handy, I suppose.\nMarco: Handy? Four pounds for a loaf of bread!",
+   "audio": "audio/w-two.mp3",
+   "items": [
+    {
+     "q": "Which TWO things did both of them enjoy?\nA  the night sky\nB  the washing facilities\nC  being offline\nD  the campsite shop\nE  the other campers",
+     "a": "A, C",
+     "think": [
+      "**Từ quan trọng trong đề:** *both*. Cần hai người cùng thích.",
+      "**A ✓:** Marco *Did you see those stars?* Tina *It was amazing.* Hai tiếng nói.",
+      "**B ✗:** Tina chê *freezing*; Marco thấy *all right*. Không ai *enjoy*.",
+      "**C ✓:** Marco thích *not having any internet*; Tina *Oh, me too*. *Being offline* = không có mạng.",
+      "**D ✗:** Tina *handy, I suppose* (khen yếu), Marco chê giá.",
+      "**E:** không nhắc tới. Luôn có thể có một ý không ai nói."
+     ]
+    }
+   ],
+   "end": "Với câu hỏi *both*, đừng ghi ✓ khi mới nghe một người. Ghi **?** rồi chờ phản hồi của người kia."
+  },
+  "try": {
+   "text": "Tina: We need to change a few things before next year's sale. The posters were lovely, so let's use them again.\nMarco: Agreed. But it was far too short. People were still arriving when we closed.\nTina: Yes, two hours isn't enough. And we need more tables.\nMarco: Do we? Half of them were empty.\nTina: Were they? Well, a bigger sign outside, then. Nobody knew where to go.\nMarco: That's true. My own mother drove past it.",
+   "audio": "audio/y-two.mp3",
+   "steps": [
+    {
+     "ask": "Đề: *Which TWO changes do they agree on?* Từ nào phải chú ý nhất?",
+     "choices": [
+      "*changes* và *agree*",
+      "*TWO*"
+     ],
+     "a": 0,
+     "why": "Phải là **thay đổi**, và **cả hai** đồng ý."
+    },
+    {
+     "ask": "Bấm nghe. *New posters* là ✓ hay ✗?",
+     "choices": [
+      "✓",
+      "✗"
+     ],
+     "a": 1,
+     "why": "Họ thích tờ quảng cáo cũ và dùng lại, nên không có thay đổi."
+    },
+    {
+     "ask": "*A longer sale* là ✓ hay ✗?",
+     "choices": [
+      "✓",
+      "✗"
+     ],
+     "a": 0,
+     "why": "Marco: *far too short*. Tina: *Yes, two hours isn't enough.* Hai người đồng ý."
+    },
+    {
+     "ask": "*More tables* là ✓ hay ✗?",
+     "choices": [
+      "✓",
+      "✗"
+     ],
+     "a": 1,
+     "why": "Tina đề nghị, Marco phản đối: *Do we? Half of them were empty.*"
+    },
+    {
+     "ask": "Ý thứ hai được cả hai đồng ý là gì?",
+     "choices": [
+      "*a larger sign*",
+      "*a new place*",
+      "*free parking*"
+     ],
+     "a": 0,
+     "why": "*A bigger sign outside* – *That's true.*"
+    }
+   ]
+  }
+ },
+ "l-match": {
+  "know": [
+   {
+    "h": "Bạn đang nối hai danh sách",
+    "p": "Danh sách **đánh số** (1, 2, 3) được nhắc đúng thứ tự và giữ nguyên tên. Danh sách **chữ cái** (A, B, C) thì xáo trộn và bị nói bằng từ khác. Vì vậy: *chờ* danh sách số, *đoán trước* danh sách chữ."
+   },
+   {
+    "h": "Với mỗi chữ cái, nghĩ sẵn hai cách nói khác",
+    "p": "Việc này làm trong 30 giây chờ, và là phần quan trọng nhất của dạng này.",
+    "table": {
+     "head": [
+      "Trong bảng",
+      "Có thể nghe thấy"
+     ],
+     "rows": [
+      [
+       "*It is too expensive*",
+       "*costs a fortune, not worth the money, I can't afford*"
+      ],
+      [
+       "*It needs more staff*",
+       "*there's only one person, you wait for ages*"
+      ],
+      [
+       "*It is easy to use*",
+       "*anyone could do it, simple, no training needed*"
+      ],
+      [
+       "*It has recently changed*",
+       "*it used to be, since last year, the new…*"
+      ],
+      [
+       "*It is suitable for beginners*",
+       "*even if you've never tried it, you don't need any experience*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Người nói đổi đối tượng khi nào?",
+    "p": "Nghe các cụm báo sang mục mới: *What about…? / As for… / Then there's… / Moving on to… / And the last one…*. Nghe thấy là bỏ mục cũ, mắt chuyển sang số kế tiếp."
+   },
+   {
+    "h": "Phân biệt chi tiết và nhận xét",
+    "p": "Mỗi mục thường có 2–3 chi tiết, nhưng chỉ một chi tiết nằm trong bảng. Nếu một chi tiết không khớp chữ cái nào, bỏ qua và nghe tiếp, đừng cố ghép."
+   }
+  ],
+  "walk": {
+   "text": "Student: I'd like to learn to swim properly, and I've got a list of four pools. Do you know any of them?\nAdviser: All of them! City Pool, well, it's cheap, but it's always packed. You'll be sharing a lane with ten other people.\nStudent: Hmm. What about Oakfield?\nAdviser: That's a lovely one, and the teachers are first class. The trouble is getting there. There's no bus, and it's a long walk.\nStudent: And the Lido?\nAdviser: It's outdoors, you know. Fine in July, but they shut the doors at the end of September.\nStudent: Oh, that's no good. Then there's the university pool.\nAdviser: Now that's the one I'd choose. It isn't the biggest, but they run a class just for adults who've never learned.",
+   "audio": "audio/w-match.mp3",
+   "items": [
+    {
+     "q": "1  City Pool    2  Oakfield    3  the Lido    4  university pool\n\nA  is open for part of the year\nB  is difficult to reach\nC  is too expensive\nD  is crowded\nE  has lessons for beginners",
+     "a": "1 D, 2 B, 3 A, 4 E",
+     "think": [
+      "**Chuẩn bị:** A mở một phần năm = đóng mùa đông; B khó tới = không có xe buýt; C đắt; D đông = *packed, busy*; E lớp cho người mới = *never learned*.",
+      "**1 City Pool:** *it's cheap* ngược với C. *Always packed, sharing a lane with ten other people* = D.",
+      "**2 Oakfield:** *teachers are first class* không khớp chữ nào, dễ nối nhầm vào E. *The trouble is getting there. There's no bus* = B.",
+      "**3 the Lido:** *outdoors* không có trong bảng. *They shut the doors at the end of September* = A.",
+      "**4 university pool:** *a class just for adults who've never learned* = E. C là ý thừa."
+     ]
+    }
+   ],
+   "end": "Để ý bẫy ở mục 2: *teachers* gợi tới *lessons* trong E. Nhưng E cần *for beginners*, mà ở đây không ai nói vậy. Phải khớp **cả ý**, không chỉ một từ."
+  },
+  "try": {
+   "text": "Student: And which cafés near the college are good for working?\nAdviser: Bean Street has the best coffee, but the music's so loud you can't think. The Corner House is quiet, though you'll need to buy something every hour or they'll ask you to leave. I go to Milo's. It's open until midnight.",
+   "audio": "audio/y-match.mp3",
+   "steps": [
+    {
+     "ask": "Bảng: A *noisy*, B *open late*, C *has a rule for customers*. Nghĩ sẵn cách nói khác cho A:",
+     "choices": [
+      "*you can't hear yourself think*",
+      "*it closes at five*",
+      "*the coffee's excellent*"
+     ],
+     "a": 0,
+     "why": "*Noisy* = ồn tới mức không nghĩ được."
+    },
+    {
+     "ask": "Bấm nghe. *Bean Street* nối với?",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": 0,
+     "why": "*The music's so loud you can't think.* Cà phê ngon là chi tiết không có trong bảng."
+    },
+    {
+     "ask": "*The Corner House* nối với?",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": 2,
+     "why": "*You'll need to buy something every hour* là một quy định với khách."
+    },
+    {
+     "ask": "*Milo's* nối với?",
+     "choices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": 1,
+     "why": "*Open until midnight* = *open late*."
+    }
+   ]
+  }
+ },
+ "l-map": {
+  "know": [
+   {
+    "h": "Ba câu hỏi trước khi nghe",
+    "list": [
+     "**Mình đứng ở đâu?** Tìm *entrance, You are here, car park*.",
+     "**Có mốc nào ghi tên sẵn?** Người nói sẽ dùng chúng để chỉ đường.",
+     "**Các chữ cái nằm ở đâu?** Nói thầm: *A góc trái phía trên, B cạnh hồ, C đối diện quán.*"
+    ]
+   },
+   {
+    "h": "Từ chỉ đường phải thuộc",
+    "table": {
+     "head": [
+      "Nghe thấy",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "*go straight on / carry on / keep going*",
+       "đi thẳng"
+      ],
+      [
+       "*turn left / take a left / bear left*",
+       "rẽ trái; chếch trái"
+      ],
+      [
+       "*take the second turning on the right*",
+       "rẽ phải ở ngã thứ hai"
+      ],
+      [
+       "*go past / walk past*",
+       "đi qua, chưa dừng ở đó"
+      ],
+      [
+       "*at the crossroads / junction / roundabout*",
+       "ngã tư; ngã ba, ngã rẽ; vòng xoay"
+      ],
+      [
+       "*at the far end / at the very top*",
+       "tận cuối; tận trên cùng"
+      ],
+      [
+       "*on your left as you go in*",
+       "bên trái khi bước vào"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Từ chỉ vị trí phải thuộc",
+    "table": {
+     "head": [
+      "Nghe thấy",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "*next to, beside, right by*",
+       "ngay cạnh"
+      ],
+      [
+       "*opposite, across from, facing*",
+       "đối diện"
+      ],
+      [
+       "*between A and B*",
+       "ở giữa"
+      ],
+      [
+       "*behind, at the back of*",
+       "phía sau"
+      ],
+      [
+       "*on the corner of*",
+       "ở góc đường"
+      ],
+      [
+       "*just before / just after*",
+       "ngay trước; ngay sau"
+      ],
+      [
+       "*to the north of*",
+       "phía bắc của"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Trái, phải thay đổi theo hướng đi",
+    "p": "Đi từ dưới lên trên tờ giấy, trái phải giống tay bạn. Đi từ trên xuống thì **ngược lại**. Đi sang phải (hướng đông) thì bên trái là phía trên. Khi luyện, hãy xoay tờ giấy; khi thi, tưởng tượng mình đang đi.",
+    "table": {
+     "head": [
+      "Hướng đi",
+      "Bên trái là",
+      "Bên phải là"
+     ],
+     "rows": [
+      [
+       "lên (bắc)",
+       "tây",
+       "đông"
+      ],
+      [
+       "xuống (nam)",
+       "đông",
+       "tây"
+      ],
+      [
+       "sang phải (đông)",
+       "bắc",
+       "nam"
+      ],
+      [
+       "sang trái (tây)",
+       "nam",
+       "bắc"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "Welcome to Hill Park. We're standing by the gate, at the bottom of the plan. Walk up the path towards the fountain. Before you get to it, there's a building on your left. That's the glass house, and it's full of plants from warm countries.\nAt the fountain, turn right. Follow that path, and on your left, on the north side, you'll see the playground.\nIf you'd like to see the roses, come back to the fountain and take the opposite direction. The rose garden's to the north of that path, so on your right as you walk.\nAnd at the very top of the park, where the main path ends, there's an old bell tower.",
+   "audio": "audio/w-map.mp3",
+   "img": "img/plan-park.svg",
+   "alt": "Plan of a park. The gate is at the bottom. Two paths cross at a fountain in the centre. A is at the north end, B south-west, C north-west, D north-east and E south-east.",
+   "items": [
+    {
+     "q": "glass house",
+     "a": "B",
+     "think": [
+      "**Xuất phát:** *the gate, at the bottom*. Đi lên.",
+      "**Nghe:** *Before you get to it, there's a building on your left.* Chưa tới đài phun nước, đi lên nên trái là tây.",
+      "**Trên hình:** dưới đài phun nước, bên trái là B. E ở bên phải."
+     ]
+    },
+    {
+     "q": "playground",
+     "a": "D",
+     "think": [
+      "**Nghe:** *At the fountain, turn right.* Giờ đi về phía đông.",
+      "***On your left, on the north side***: đi về đông thì bên trái là bắc.",
+      "**Trên hình:** phía đông, trên con đường ngang: D."
+     ]
+    },
+    {
+     "q": "rose garden",
+     "a": "C",
+     "think": [
+      "**Nghe:** *come back to the fountain and take the opposite direction*: đi về phía tây.",
+      "***To the north of that path, on your right as you walk***: đi về tây thì bên phải là bắc.",
+      "**Trên hình:** phía tây, trên con đường ngang: C."
+     ]
+    },
+    {
+     "q": "bell tower",
+     "a": "A",
+     "think": [
+      "**Nghe:** *at the very top of the park, where the main path ends*.",
+      "**Trên hình:** cuối đường chính, phía trên cùng: A."
+     ]
+    }
+   ],
+   "end": "Ở câu 2 và 3, sân chơi ở **bên trái**, vườn hồng ở **bên phải**, nhưng cả hai đều ở phía bắc. Lý do: hướng đi ngược nhau. Đây là chỗ sai nhiều nhất của dạng này."
+  },
+  "try": {
+   "text": "From the fountain, walk back down towards the gate. The toilets are on your left. The bus stop isn't inside the park, it's just outside the gate.",
+   "audio": "audio/y-map.mp3",
+   "img": "img/plan-park.svg",
+   "alt": "Plan of a park. The gate is at the bottom. Two paths cross at a fountain in the centre. A is at the north end, B south-west, C north-west, D north-east and E south-east.",
+   "steps": [
+    {
+     "ask": "Bạn đang đứng ở đâu khi bắt đầu nghe câu này?",
+     "choices": [
+      "Ở cổng",
+      "Ở đài phun nước"
+     ],
+     "a": 1,
+     "why": "*From the fountain*: điểm xuất phát đã đổi."
+    },
+    {
+     "ask": "*Walk back down towards the gate*: bạn đi về hướng nào?",
+     "choices": [
+      "Lên phía bắc",
+      "Xuống phía nam"
+     ],
+     "a": 1,
+     "why": "Cổng ở dưới cùng của hình."
+    },
+    {
+     "ask": "Khi đi xuống phía nam, bên trái của bạn là hướng nào?",
+     "choices": [
+      "Tây",
+      "Đông"
+     ],
+     "a": 1,
+     "why": "Quay mặt về nam thì tay trái chỉ về đông."
+    },
+    {
+     "ask": "Vậy nhà vệ sinh là ô nào?",
+     "choices": [
+      "B",
+      "E",
+      "D"
+     ],
+     "a": 1,
+     "why": "Dưới đài phun nước, phía đông: E. Chọn B là quên đổi trái phải."
+    }
+   ]
+  }
+ }
+}

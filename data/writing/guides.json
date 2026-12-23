@@ -1,0 +1,2358 @@
+{
+ "t1-line": {
+  "know": [
+   {
+    "h": "Năm yếu tố của một câu tả biểu đồ đường",
+    "p": "Câu tả số liệu nào cũng ráp từ năm mảnh. Nắm được năm mảnh, bạn viết được mọi câu.",
+    "table": {
+     "head": [
+      "Mảnh",
+      "Câu 1",
+      "Câu 2"
+     ],
+     "rows": [
+      [
+       "Cái gì",
+       "*The number of visitors*",
+       "*Sales of tea*"
+      ],
+      [
+       "Thay đổi thế nào",
+       "*rose*",
+       "*fell*"
+      ],
+      [
+       "Mức độ",
+       "*sharply*",
+       "*slightly*"
+      ],
+      [
+       "Bao nhiêu",
+       "*from 200 to 600*",
+       "*by 5%*"
+      ],
+      [
+       "Khi nào",
+       "*between 2000 and 2005.*",
+       "*over the next ten years.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Một ý, hai mẫu câu",
+    "p": "Dùng xen kẽ hai mẫu này là bài đã có đa dạng ngữ pháp mà không cần câu phức tạp.",
+    "table": {
+     "head": [
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Động từ + trạng từ",
+       "*The price **increased gradually**.*"
+      ],
+      [
+       "*There was a* + tính từ + danh từ + *in*",
+       "*There was **a gradual increase in** the price.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Giới từ quyết định nghĩa của con số",
+    "table": {
+     "head": [
+      "Giới từ",
+      "Nghĩa",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "*to*",
+       "tới mức",
+       "*rose to 50* (giờ là 50)"
+      ],
+      [
+       "*by*",
+       "chênh lệch",
+       "*rose by 50* (thêm 50)"
+      ],
+      [
+       "*from … to*",
+       "điểm đầu, điểm cuối",
+       "*fell from 80 to 50*"
+      ],
+      [
+       "*at*",
+       "đứng ở mức",
+       "*stood at 50, remained at 50*"
+      ],
+      [
+       "*of*",
+       "sau danh từ",
+       "*an increase of 50*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Thì của động từ",
+    "table": {
+     "head": [
+      "Thời gian trên trục",
+      "Dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "đã kết thúc: 1990–2010",
+       "quá khứ đơn",
+       "*rose, fell*"
+      ],
+      [
+       "tới hiện tại",
+       "hiện tại hoàn thành",
+       "*has risen since 2010*"
+      ],
+      [
+       "dự báo: 2030, 2050",
+       "*is expected to, is projected to, will*",
+       "*is expected to reach 60*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Chọn số nào để viết?",
+    "p": "Biểu đồ 3 đường × 5 mốc có 15 con số. Bạn chỉ cần khoảng 6–8: **điểm đầu và điểm cuối** của mỗi đường, **đỉnh hoặc đáy**, và **chỗ cắt nhau**."
+   }
+  ],
+  "walk": {
+   "text": "The graph below shows the number of three kinds of book sold by one shop between 2005 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "visual": {
+    "kind": "line",
+    "title": "Books sold (thousands)",
+    "x": [
+     "2005",
+     "2010",
+     "2015",
+     "2020"
+    ],
+    "series": [
+     {
+      "name": "Novels",
+      "v": [
+       40,
+       35,
+       29,
+       25
+      ]
+     },
+     {
+      "name": "Children's books",
+      "v": [
+       20,
+       28,
+       38,
+       45
+      ]
+     },
+     {
+      "name": "Travel books",
+      "v": [
+       12,
+       12,
+       10,
+       8
+      ]
+     }
+    ]
+   },
+   "items": [
+    {
+     "q": "Look before you write",
+     "a": "",
+     "think": [
+      "**Trục ngang:** 2005–2020, đã qua → quá khứ đơn. **Trục dọc:** nghìn cuốn.",
+      "**Nhìn hình dáng từng đường:** Novels giảm; Children's tăng; Travel gần như phẳng rồi giảm nhẹ.",
+      "**Điểm đặc biệt:** Children's vượt Novels ở khoảng giữa 2010 và 2015."
+     ]
+    },
+    {
+     "q": "Write the introduction",
+     "a": "The line graph compares sales of novels, children's books and travel books in one shop over a fifteen-year period.",
+     "think": [
+      "Viết lại đề, không chép. *Shows* → *compares*; *between 2005 and 2020* → *over a fifteen-year period*; *three kinds of book* → gọi tên ba loại.",
+      "Một câu là đủ. Phần này không có ý riêng của bạn."
+     ]
+    },
+    {
+     "q": "Write the overview",
+     "a": "Overall, novels lost their leading position to children's books, whose sales more than doubled, while travel books remained the least popular category throughout.",
+     "think": [
+      "Hỏi: *nếu chỉ được nói hai điều về hình này, tôi nói gì?* Điều thứ nhất: ngôi đầu đổi chủ. Điều thứ hai: sách du lịch luôn thấp nhất.",
+      "Không đưa số liệu cụ thể vào overview. *More than doubled* là nhận xét chung nên được."
+     ]
+    },
+    {
+     "q": "Body 1: the two lines that cross",
+     "a": "In 2005, novels were the best-selling type, at 40,000 copies, twice as many as children's books. Their sales then fell steadily, reaching 25,000 by 2020. Children's books moved in the opposite direction, rising from 20,000 to 45,000 and overtaking novels between 2010 and 2015.",
+     "think": [
+      "Gom Novels và Children's vì chúng **liên quan** nhau: một xuống, một lên, rồi cắt nhau.",
+      "Câu 1: điểm đầu + so sánh (*twice as many as*). Câu 2: đường giảm tới điểm cuối. Câu 3: đường tăng + chỗ cắt.",
+      "Đếm số đã dùng: 40, 25, 20, 45. Bỏ các số ở 2010 và 2015 vì không tạo thêm ý."
+     ]
+    },
+    {
+     "q": "Body 2: the remaining line",
+     "a": "Travel books showed much less change. About 12,000 were sold in each of the first two years shown, but the figure dipped slightly to 8,000 by the end of the period, less than a fifth of the number of children's books sold in that year.",
+     "think": [
+      "Đường ít thay đổi chỉ cần hai câu. Kết thúc bằng **so sánh với đường khác** để không liệt kê đơn lẻ.",
+      "Kiểm tra: 8 / 45 ≈ 18%, vậy *less than a fifth* là đúng. Luôn tính lại trước khi viết phép so sánh."
+     ]
+    }
+   ],
+   "end": "Cả bài khoảng 150–170 từ, chỉ gồm bốn đoạn. Thứ tự làm là nhìn → chọn → nhóm → viết. Người mới thường nhảy thẳng vào viết từ đường đầu tiên, nên bài thành bản liệt kê."
+  },
+  "try": {
+   "text": "Number of visitors to a castle (thousands): 2010: 30; 2012: 28; 2014: 55; 2016: 80; 2018: 82; 2020: 81",
+   "steps": [
+    {
+     "ask": "Giai đoạn 2012–2016 nên tả bằng cụm nào?",
+     "choices": [
+      "*fell slightly*",
+      "*rose sharply*",
+      "*remained stable*"
+     ],
+     "a": 1,
+     "why": "Từ 28 lên 80, gần gấp ba trong bốn năm."
+    },
+    {
+     "ask": "Câu nào đúng về giai đoạn 2010–2012?",
+     "choices": [
+      "*The number fell by 28,000.*",
+      "*The number fell to 28,000.*",
+      "*The number fell at 28,000.*"
+     ],
+     "a": 1,
+     "why": "28 là mức mới nên dùng *to*. Mức chênh là 2 nghìn: *fell by 2,000*."
+    },
+    {
+     "ask": "Giai đoạn 2016–2020 tả thế nào?",
+     "choices": [
+      "*levelled off at around 80,000*",
+      "*reached a low of 80,000*",
+      "*doubled to 80,000*"
+     ],
+     "a": 0,
+     "why": "80, 82, 81: gần như đi ngang. *Level off* = chững lại sau khi tăng."
+    },
+    {
+     "ask": "Câu nào là overview tốt?",
+     "choices": [
+      "*Overall, there were 30,000 visitors in 2010 and 81,000 in 2020.*",
+      "*Overall, visitor numbers rose considerably, with nearly all of the growth taking place in the middle of the period.*",
+      "*Overall, castles are very interesting places to visit.*"
+     ],
+     "a": 1,
+     "why": "Nêu xu hướng chung và điểm nổi bật, không đọc số, không nêu ý kiến cá nhân."
+    },
+    {
+     "ask": "Viết lại *The number of visitors rose sharply* bằng danh từ:",
+     "choices": [
+      "*There was a sharp rise in the number of visitors.*",
+      "*There was a sharply rise of visitors.*",
+      "*It was a sharp rising in visitors.*"
+     ],
+     "a": 0,
+     "why": "*A* + tính từ + danh từ + *in*. *Sharply* là trạng từ, không đứng trước danh từ."
+    }
+   ]
+  }
+ },
+ "t1-bar": {
+  "know": [
+   {
+    "h": "Biểu đồ cột có hai loại",
+    "p": "Nhìn trục ngang trước khi nghĩ tới từ vựng. Dùng nhầm loại là lỗi nặng nhất của dạng này.",
+    "table": {
+     "head": [
+      "Trục ngang",
+      "Viết về",
+      "Động từ"
+     ],
+     "rows": [
+      [
+       "năm tháng",
+       "thay đổi theo thời gian",
+       "*rose, fell* (như biểu đồ đường)"
+      ],
+      [
+       "nước, thành phố, nhóm người",
+       "so sánh, xếp hạng tại **một** thời điểm",
+       "*had, was, accounted for, stood at*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Ba bậc so sánh",
+    "table": {
+     "head": [
+      "Bậc",
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Bằng",
+       "*as … as*",
+       "*Trains were as popular as buses.*"
+      ],
+      [
+       "Hơn",
+       "*-er than, more … than*",
+       "*Trains were more popular than buses.*"
+      ],
+      [
+       "Nhất",
+       "*the -est, the most*",
+       "*Trains were the most popular choice.*"
+      ],
+      [
+       "Nhì, ba",
+       "*the second most …*",
+       "*Buses were the second most popular choice.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Làm phép so sánh chính xác hơn",
+    "p": "Chỉ viết *higher than* thì bài nhạt. Thêm mức độ hoặc bội số.",
+    "table": {
+     "head": [
+      "Chênh lệch",
+      "Từ"
+     ],
+     "rows": [
+      [
+       "rất nhiều",
+       "*far, much, considerably higher*"
+      ],
+      [
+       "một chút",
+       "*slightly, marginally higher*"
+      ],
+      [
+       "gấp đôi, gấp ba",
+       "*twice, three times as high as*"
+      ],
+      [
+       "một nửa",
+       "*half as many as, half the figure for*"
+      ],
+      [
+       "gần bằng",
+       "*almost as high as, just below*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Lỗi so sánh khập khiễng",
+    "p": "So số liệu với số liệu, không so số liệu với thành phố.",
+    "table": {
+     "head": [
+      "Sai",
+      "Đúng"
+     ],
+     "rows": [
+      [
+       "*The figure for Rome was higher than Paris.*",
+       "*The figure for Rome was higher than **that for** Paris.*"
+      ],
+      [
+       "*The prices in Rome were lower than Paris.*",
+       "*The prices in Rome were lower than **those in** Paris.*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "The chart below shows the percentage of adults in four countries who visited a library and a cinema at least once in 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "visual": {
+    "kind": "bar",
+    "title": "Adults who went at least once, 2022 (%)",
+    "x": [
+     "Norland",
+     "Westria",
+     "Sudland",
+     "Estia"
+    ],
+    "series": [
+     {
+      "name": "Cinema",
+      "v": [
+       70,
+       60,
+       50,
+       35
+      ]
+     },
+     {
+      "name": "Library",
+      "v": [
+       45,
+       20,
+       40,
+       55
+      ]
+     }
+    ]
+   },
+   "items": [
+    {
+     "q": "Look before you write",
+     "a": "",
+     "think": [
+      "**Trục ngang** là các nước → so sánh, không dùng *rose, fell*.",
+      "**Tìm cực trị:** rạp phim cao nhất ở Norland (70), thấp nhất ở Estia (35). Thư viện cao nhất ở Estia (55), thấp nhất ở Westria (20).",
+      "**Tìm ngoại lệ:** ba nước đi xem phim nhiều hơn, riêng Estia thì ngược lại. Ngoại lệ luôn đáng đưa vào overview."
+     ]
+    },
+    {
+     "q": "Write the overview",
+     "a": "Overall, the cinema attracted more people than the library in three of the four countries, and Estia was the only exception.",
+     "think": [
+      "Một câu gồm quy luật chung và ngoại lệ. Không cần số."
+     ]
+    },
+    {
+     "q": "Choose how to group",
+     "a": "",
+     "think": [
+      "**Cách 1:** đoạn 1 về rạp phim, đoạn 2 về thư viện. **Cách 2:** đoạn 1 về các nước theo quy luật, đoạn 2 về Estia.",
+      "Chọn cách 2 vì nó làm rõ ý trong overview. Không có cách nào duy nhất đúng, nhưng mỗi đoạn phải có **một lý do để gom**."
+     ]
+    },
+    {
+     "q": "Body 1",
+     "a": "The contrast was sharpest in Westria, where 60% of adults saw a film but only 20% used a library, a third of that figure. Norland had the most enthusiastic film-goers, at 70%, although libraries there also drew a respectable 45%. In Sudland the two activities were closer, at 50% and 40% respectively.",
+     "think": [
+      "Sắp xếp theo mức chênh lệch từ lớn tới nhỏ, không theo thứ tự trên hình.",
+      "*Where* nối địa điểm với chi tiết, tạo câu phức một cách tự nhiên.",
+      "*Respectively*: 50 là rạp phim, 40 là thư viện, đúng thứ tự vừa nhắc."
+     ]
+    },
+    {
+     "q": "Body 2",
+     "a": "Estia presented a very different picture. More than half of its adults (55%) visited a library, the highest proportion of all, while just 35% went to the cinema, which was half the figure for Norland.",
+     "think": [
+      "*Presented a very different picture* chuyển đoạn. Hai số đều kèm một phép so sánh: *the highest of all*, *half the figure for Norland* (35/70)."
+     ]
+    }
+   ],
+   "end": "Bài không có một động từ *increase* nào, vì chỉ có một năm. Nếu bạn thấy mình viết *rose* trong bài so sánh các nước, dừng lại và xem trục ngang."
+  },
+  "try": {
+   "text": "Average price of a coffee in 2023 (dollars): Alba 6.0; Brisa 3.0; Corin 2.9; Doran 1.5",
+   "steps": [
+    {
+     "ask": "Câu nào phù hợp với số liệu này?",
+     "choices": [
+      "*The price of coffee fell from Alba to Doran.*",
+      "*Coffee was most expensive in Alba.*"
+     ],
+     "a": 1,
+     "why": "Các thành phố không phải các mốc thời gian, nên không có chuyện *fell*."
+    },
+    {
+     "ask": "So sánh Alba và Brisa:",
+     "choices": [
+      "*Coffee in Alba cost twice as much as in Brisa.*",
+      "*Coffee in Alba cost two times more expensive Brisa.*",
+      "*Alba was twice than Brisa.*"
+     ],
+     "a": 0,
+     "why": "*Twice as much as*. 6.0 gấp đôi 3.0."
+    },
+    {
+     "ask": "So sánh Brisa và Corin:",
+     "choices": [
+      "*considerably higher*",
+      "*almost identical*",
+      "*half as high*"
+     ],
+     "a": 1,
+     "why": "3.0 và 2.9 chỉ chênh 0.1."
+    },
+    {
+     "ask": "Câu nào đúng ngữ pháp?",
+     "choices": [
+      "*The price in Doran was lower than Brisa.*",
+      "*The price in Doran was lower than that in Brisa.*"
+     ],
+     "a": 1,
+     "why": "So giá với giá: *that in Brisa* = *the price in Brisa*."
+    },
+    {
+     "ask": "Overview nào tốt nhất?",
+     "choices": [
+      "*Overall, Alba was by far the most expensive city, whereas a coffee in Doran cost only a fraction as much.*",
+      "*Overall, coffee cost $6.0, $3.0, $2.9 and $1.5.*"
+     ],
+     "a": 0,
+     "why": "Nêu hai đầu của bảng xếp hạng và nhận xét mức chênh, không đọc lại bốn con số."
+    }
+   ]
+  }
+ },
+ "t1-pie": {
+  "know": [
+   {
+    "h": "Biểu đồ tròn nói về phần, không nói về số lượng",
+    "p": "*40%* cho biết phần chiếm trong tổng, không cho biết nhiều hay ít về số tuyệt đối. Tổng năm 2020 có thể lớn gấp đôi năm 1990. Vì vậy viết *the proportion of spending on food fell*, đừng viết *people bought less food*."
+   },
+   {
+    "h": "Danh từ chỉ phần",
+    "table": {
+     "head": [
+      "Từ",
+      "Dùng với",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "*percentage, proportion*",
+       "mọi danh từ",
+       "*the proportion of water used at home*"
+      ],
+      [
+       "*share*",
+       "tiền, thị trường, tổng",
+       "*the share spent on rent*"
+      ],
+      [
+       "*number*",
+       "danh từ đếm được, **không** dùng với %",
+       "*the number of cars* (chỉ khi có số lượng)"
+      ],
+      [
+       "*amount*",
+       "danh từ không đếm được, **không** dùng với %",
+       "*the amount of water* (chỉ khi có lít, tấn)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Đổi phần trăm sang phân số",
+    "table": {
+     "head": [
+      "Phần trăm",
+      "Cách nói"
+     ],
+     "rows": [
+      [
+       "75%",
+       "*three quarters*"
+      ],
+      [
+       "66%",
+       "*two thirds*"
+      ],
+      [
+       "51–55%",
+       "*just over half*"
+      ],
+      [
+       "48–49%",
+       "*almost half*"
+      ],
+      [
+       "33%",
+       "*a third*"
+      ],
+      [
+       "25%",
+       "*a quarter*"
+      ],
+      [
+       "20%",
+       "*a fifth, one in five*"
+      ],
+      [
+       "10%",
+       "*a tenth, one in ten*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Câu *make up*, *account for*",
+    "p": "*Food accounted for 35% of spending.* Chủ ngữ là phần, tân ngữ là tỷ lệ của tổng. Không viết *35% accounted for food*."
+   }
+  ],
+  "walk": {
+   "text": "The charts below show how electricity was used in the homes of one country in 1980 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "visual": {
+    "kind": "pie",
+    "title": "Use of electricity at home (%)",
+    "pies": [
+     {
+      "name": "1980",
+      "v": [
+       50,
+       25,
+       20,
+       5
+      ]
+     },
+     {
+      "name": "2020",
+      "v": [
+       30,
+       22,
+       18,
+       30
+      ]
+     }
+    ],
+    "labels": [
+     "Heating",
+     "Lighting",
+     "Cooking",
+     "Electronics"
+    ]
+   },
+   "items": [
+    {
+     "q": "Look before you write",
+     "a": "",
+     "think": [
+      "**Hai hình khác nhau ở** thời gian → viết về thay đổi, dùng quá khứ đơn.",
+      "**Phần lớn nhất:** 1980 là Heating (50), 2020 vẫn là Heating nhưng còn 30.",
+      "**Thay đổi nhiều nhất:** Electronics 5 → 30, gấp sáu. Heating giảm 20 điểm.",
+      "**Gần như không đổi:** Cooking 20 → 18."
+     ]
+    },
+    {
+     "q": "Write the overview",
+     "a": "Overall, heating took a much smaller share of household electricity in 2020 than in 1980, whereas electronic devices went from being the least important use to being one of the two largest.",
+     "think": [
+      "Hai thay đổi lớn nhất, ngược chiều nhau, nối bằng *whereas*."
+     ]
+    },
+    {
+     "q": "Body 1: the shares that fell",
+     "a": "In 1980, half of all the electricity used at home went on heating, but this proportion had dropped to 30% forty years later. Lighting also became less significant, its share falling from a quarter to 22%, while the figure for cooking was almost unchanged, at roughly a fifth in both years.",
+     "think": [
+      "Ba phần giảm gom một đoạn, xếp từ giảm nhiều tới giảm ít.",
+      "Đổi cách nói: *half, 30%, a quarter, roughly a fifth*. Bốn con số, bốn cách viết.",
+      "*Its share falling*: mệnh đề rút gọn, giúp nối hai ý mà không cần *and*."
+     ]
+    },
+    {
+     "q": "Body 2: the share that grew",
+     "a": "The most striking change was in electronics. Computers, televisions and similar devices made up just 5% of consumption in 1980; by 2020 they were responsible for 30%, the same proportion as heating.",
+     "think": [
+      "Phần thay đổi lớn nhất xứng đáng một đoạn riêng.",
+      "Kết bằng so sánh: năm 2020 bằng với Heating."
+     ]
+    },
+    {
+     "q": "Check the wording",
+     "a": "",
+     "think": [
+      "Không câu nào nói *people used less electricity for heating*. Biểu đồ chỉ cho biết tỷ lệ.",
+      "Cộng thử mỗi hình: 50 + 25 + 20 + 5 = 100; 30 + 22 + 18 + 30 = 100. Đọc nhầm số sẽ lộ ra ở bước này."
+     ]
+    }
+   ],
+   "end": "Dù phần Heating giảm, ta không biết lượng điện sưởi thật tăng hay giảm. Người chấm để ý sự chính xác này."
+  },
+  "try": {
+   "text": "How students travel to a college: 2000: bus 60%, car 25%, bicycle 15%. 2020: bus 40%, car 24%, bicycle 36%",
+   "steps": [
+    {
+     "ask": "Hai hình này so sánh điều gì?",
+     "choices": [
+      "Hai trường khác nhau",
+      "Hai thời điểm",
+      "Hai nhóm sinh viên"
+     ],
+     "a": 1,
+     "why": "2000 và 2020."
+    },
+    {
+     "ask": "Câu nào chính xác?",
+     "choices": [
+      "*Fewer students travelled by bus in 2020.*",
+      "*The proportion of students travelling by bus fell to 40%.*"
+     ],
+     "a": 1,
+     "why": "Ta chỉ biết tỷ lệ. Nếu trường đông gấp đôi, số người đi xe buýt có thể còn tăng."
+    },
+    {
+     "ask": "36% viết lại thế nào là gần đúng nhất?",
+     "choices": [
+      "*just over a third*",
+      "*almost half*",
+      "*a quarter*"
+     ],
+     "a": 0,
+     "why": "Một phần ba là 33%."
+    },
+    {
+     "ask": "Tả sự thay đổi của *bicycle*:",
+     "choices": [
+      "*more than doubled*",
+      "*remained stable*",
+      "*halved*"
+     ],
+     "a": 0,
+     "why": "15 → 36, hơn gấp đôi."
+    },
+    {
+     "ask": "Overview nào tốt nhất?",
+     "choices": [
+      "*Overall, the bus remained the most common choice, but cycling gained considerably at its expense.*",
+      "*Overall, 60% used the bus in 2000 and 40% in 2020.*",
+      "*Overall, cycling is healthier than driving.*"
+     ],
+     "a": 0,
+     "why": "Có điều giữ nguyên (xe buýt vẫn đứng đầu) và điều thay đổi (xe đạp tăng). *At its expense* = lấy mất phần của nó."
+    }
+   ]
+  }
+ },
+ "t1-table": {
+  "know": [
+   {
+    "h": "Bảng số là bài kiểm tra khả năng bỏ bớt",
+    "p": "Bảng 4 hàng × 4 cột có 16 số. Viết cả 16 là bài hỏng, vì người đọc không thấy đâu là ý chính. Mục tiêu: 7–9 số, mỗi số phục vụ một nhận xét."
+   },
+   {
+    "h": "Quy trình lọc số",
+    "list": [
+     "Khoanh **số lớn nhất và nhỏ nhất** của mỗi cột.",
+     "So cột đầu và cột cuối theo thời gian: hàng nào **đổi nhiều nhất**, hàng nào **không đổi**?",
+     "Tìm **quan hệ** giữa hai cột: giá cao thì khách ít? nước giàu thì con ít?",
+     "Những số chưa được khoanh: bỏ."
+    ]
+   },
+   {
+    "h": "Làm tròn để dễ đọc",
+    "table": {
+     "head": [
+      "Số thật",
+      "Viết"
+     ],
+     "rows": [
+      [
+       "*198*",
+       "*almost 200, just under 200*"
+      ],
+      [
+       "*203*",
+       "*just over 200*"
+      ],
+      [
+       "*49.6%*",
+       "*about half, nearly 50%*"
+      ],
+      [
+       "*1,512*",
+       "*around 1,500*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Tránh lặp *the number of*",
+    "p": "Sau lần nhắc đầu, thay bằng *the figure, the total, that of, those of*, hoặc đổi chủ ngữ: *The museum welcomed 200,000 people.*"
+   },
+   {
+    "h": "Trình tự câu trong một đoạn",
+    "p": "Câu 1: nhận xét chung của đoạn. Câu 2–3: số chứng minh. Câu 4: so sánh hoặc ngoại lệ. Có câu 1 thì đoạn văn không còn là danh sách."
+   }
+  ],
+  "walk": {
+   "text": "The table below gives information about four hotels in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "visual": {
+    "kind": "table",
+    "title": "Four hotels, 2023",
+    "head": [
+     "Hotel",
+     "Rooms",
+     "Price per night",
+     "Guest rating (out of 10)"
+    ],
+    "rows": [
+     [
+      "Mill",
+      "12",
+      "$210",
+      "9.4"
+     ],
+     [
+      "Garden",
+      "35",
+      "$115",
+      "8.9"
+     ],
+     [
+      "Station",
+      "110",
+      "$60",
+      "7.5"
+     ],
+     [
+      "Grand",
+      "240",
+      "$140",
+      "6.8"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Filter the numbers",
+     "a": "",
+     "think": [
+      "**Rooms:** lớn nhất Grand 240, nhỏ nhất Mill 12.",
+      "**Price:** cao nhất Mill 210, thấp nhất Station 60.",
+      "**Rating:** cao nhất Mill 9.4, thấp nhất Grand 6.8.",
+      "**Quan hệ:** khách sạn càng nhỏ thì điểm càng cao: Mill 12 phòng 9.4, Garden 35 phòng 8.9, Station 110 phòng 7.5, Grand 240 phòng 6.8. Quan hệ này là điều đáng viết nhất."
+     ]
+    },
+    {
+     "q": "Write the introduction",
+     "a": "The table compares four hotels in terms of their size, the price of a room and the rating given by guests in 2023.",
+     "think": [
+      "*In terms of* rất tiện cho bảng có nhiều cột: liệt kê được các tiêu chí trong một câu."
+     ]
+    },
+    {
+     "q": "Write the overview",
+     "a": "Overall, the smaller hotels were rated more highly than the larger ones, and the most expensive hotel was also the one that guests liked best.",
+     "think": [
+      "Nêu **quan hệ** giữa các cột. Người chấm đánh giá cao điều này hơn việc liệt kê cao nhất, thấp nhất."
+     ]
+    },
+    {
+     "q": "Body 1: the small hotels",
+     "a": "The Mill, with only 12 rooms, received the highest score (9.4 out of 10) in spite of charging $210 a night, far more than any of its competitors. The Garden, which was slightly larger, was almost as popular, at 8.9, but cost little more than half as much.",
+     "think": [
+      "Gom theo kích cỡ, đúng với overview.",
+      "*In spite of charging* nối giá cao với điểm cao, cho thấy sự bất ngờ.",
+      "Kiểm tra: 115 / 210 = 55%, *little more than half as much* đúng."
+     ]
+    },
+    {
+     "q": "Body 2: the large hotels",
+     "a": "The two bigger hotels scored less well. The Station, with 110 rooms, was the cheapest place to stay, at $60, yet it managed a rating of 7.5. The Grand had more than twice as many rooms and charged $140, but its guests were the least satisfied of all.",
+     "think": [
+      "Câu 1 là nhận xét chung. *Yet* và *but* tạo quan hệ.",
+      "Không ghi 240 và 6.8 vì *more than twice as many* và *the least satisfied* đã đủ. Bỏ bớt số là chủ ý."
+     ]
+    }
+   ],
+   "end": "Bài dùng 8 trên 12 số nhưng không câu nào chỉ có số. Mỗi con số đều nằm trong một phép so sánh."
+  },
+  "try": {
+   "text": "Hours per week: Country A: work 48, sport 1. Country B: work 40, sport 3. Country C: work 35, sport 6. Country D: work 36, sport 6",
+   "steps": [
+    {
+     "ask": "Quan hệ nào giữa hai cột?",
+     "choices": [
+      "Làm nhiều giờ hơn thì chơi thể thao nhiều hơn",
+      "Làm nhiều giờ hơn thì chơi thể thao ít hơn",
+      "Không có quan hệ"
+     ],
+     "a": 1,
+     "why": "48 giờ – 1 giờ; 35 giờ – 6 giờ."
+    },
+    {
+     "ask": "Overview nào diễn đạt quan hệ đó?",
+     "choices": [
+      "*Overall, people in A work 48 hours.*",
+      "*Overall, the longer the working week, the less time people spent on sport.*"
+     ],
+     "a": 1,
+     "why": "*The + so sánh hơn, the + so sánh hơn*: mẫu câu rất hợp để nói quan hệ."
+    },
+    {
+     "ask": "Hai nước nào nên gom vào một câu?",
+     "choices": [
+      "A và C",
+      "C và D",
+      "A và D"
+     ],
+     "a": 1,
+     "why": "C và D gần như giống nhau: 35–36 giờ làm, 6 giờ thể thao."
+    },
+    {
+     "ask": "Câu nào gom C và D tốt?",
+     "choices": [
+      "*C worked 35 hours and did 6 hours of sport. D worked 36 hours and did 6 hours of sport.*",
+      "*In both C and D, people worked around 35 hours a week and spent six on sport.*"
+     ],
+     "a": 1,
+     "why": "Một câu thay cho hai, có *both* và *around* để làm tròn."
+    },
+    {
+     "ask": "So sánh A với C về thể thao:",
+     "choices": [
+      "*People in C did six times as much sport as those in A.*",
+      "*People in C did sport six times than A.*"
+     ],
+     "a": 0,
+     "why": "*Six times as much … as*, và *those in A* để so người với người."
+    }
+   ]
+  }
+ },
+ "t1-process": {
+  "know": [
+   {
+    "h": "Thể bị động: công cụ chính của dạng này",
+    "p": "Trong một quy trình, ta quan tâm **việc được làm**, không quan tâm **ai làm**. Bị động đưa vật lên làm chủ ngữ.",
+    "table": {
+     "head": [
+      "",
+      "Công thức",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Số ít",
+       "*is* + V3",
+       "*The milk **is heated**.*"
+      ],
+      [
+       "Số nhiều",
+       "*are* + V3",
+       "*The beans **are dried**.*"
+      ],
+      [
+       "Máy móc tự làm",
+       "chủ động",
+       "*The machine **presses** the paper.*"
+      ],
+      [
+       "Hiện tượng tự nhiên",
+       "chủ động",
+       "*Water **evaporates**. The seed **grows**.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "V3 bất quy tắc hay gặp trong quy trình",
+    "table": {
+     "head": [
+      "Nguyên mẫu",
+      "V3",
+      "Nguyên mẫu",
+      "V3"
+     ],
+     "rows": [
+      [
+       "*cut*",
+       "*cut*",
+       "*grind*",
+       "*ground*"
+      ],
+      [
+       "*put*",
+       "*put*",
+       "*send*",
+       "*sent*"
+      ],
+      [
+       "*take*",
+       "*taken*",
+       "*make*",
+       "*made*"
+      ],
+      [
+       "*spread*",
+       "*spread*",
+       "*freeze*",
+       "*frozen*"
+      ],
+      [
+       "*leave*",
+       "*left*",
+       "*sew*",
+       "*sewn*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Nối bước mà không lặp *then*",
+    "table": {
+     "head": [
+      "Cách",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Trạng từ đầu câu",
+       "*Next, … / Following this, … / At this point, …*"
+      ],
+      [
+       "*Once, after, before* + mệnh đề",
+       "*Once the clay is dry, it is painted.*"
+      ],
+      [
+       "*Having been* + V3",
+       "*Having been washed, the leaves are dried.*"
+      ],
+      [
+       "*which* + bước tiếp",
+       "*It is cut into strips, which are then rolled.*"
+      ],
+      [
+       "*where*",
+       "*It goes to a factory, where it is sorted.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Overview của quy trình gồm gì?",
+    "list": [
+     "Có **bao nhiêu giai đoạn** chính.",
+     "**Bắt đầu** bằng gì và **kết thúc** bằng gì.",
+     "Quy trình **thẳng** hay **tuần hoàn**; làm bằng tay hay máy."
+    ]
+   }
+  ],
+  "walk": {
+   "text": "The diagram below shows how paper is made from wood. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "visual": {
+    "kind": "process",
+    "title": "From wood to paper",
+    "steps": [
+     "Trees are felled and taken to a mill",
+     "A machine removes the bark",
+     "The wood is chopped into chips",
+     "Chips are boiled with water and chemicals: pulp",
+     "Pulp is washed and bleached",
+     "Pulp is spread on a screen, pressed by rollers, dried with hot air",
+     "Paper is wound onto large rolls"
+    ]
+   },
+   "items": [
+    {
+     "q": "Look before you write",
+     "a": "",
+     "think": [
+      "**Điểm đầu:** cây bị đốn. **Điểm cuối:** cuộn giấy. Bảy bước, quy trình thẳng.",
+      "**Chia hai giai đoạn:** bước 1–4 biến gỗ thành bột; bước 5–7 biến bột thành giấy.",
+      "**Ai làm:** không quan trọng → bị động, hiện tại đơn."
+     ]
+    },
+    {
+     "q": "Introduction and overview",
+     "a": "The diagram illustrates how wood is turned into paper. Overall, there are seven stages, which fall into two parts: the wood is first reduced to a wet pulp, and this is then pressed and dried to form large rolls.",
+     "think": [
+      "*Shows how paper is made from wood* → *illustrates how wood is turned into paper*: đảo hai vế.",
+      "Overview nêu số bước, hai phần, điểm cuối."
+     ]
+    },
+    {
+     "q": "Body 1: from tree to pulp",
+     "a": "In the first part, trees are cut down and taken to a mill, where the bark is removed by a machine. The bare wood is chopped into small chips, which are then boiled with water and chemicals until they break down into pulp.",
+     "think": [
+      "Bốn bước trong hai câu nhờ *and, where, which*.",
+      "*By a machine* chỉ thêm khi hình có vẽ máy.",
+      "*Until* cho biết khi nào thì dừng bước đó."
+     ]
+    },
+    {
+     "q": "Body 2: from pulp to paper",
+     "a": "Once the pulp has been washed and bleached, it is spread over a moving screen so that the water can drain away. The thin sheet that remains is pressed between heavy rollers and dried with hot air. Finally, the finished paper is wound onto large rolls, ready to be sent to customers.",
+     "think": [
+      "*Once … has been washed*: xong một bước mới tới bước sau.",
+      "*So that*: mục đích. *Finally*: chỉ dùng cho bước cuối cùng.",
+      "Động từ đổi liên tục: *spread, pressed, dried, wound*. Không lặp *made*."
+     ]
+    },
+    {
+     "q": "Check",
+     "a": "",
+     "think": [
+      "Đếm lại: đủ bảy bước chưa? Bỏ sót một bước là mất điểm nội dung.",
+      "Mỗi động từ: chủ ngữ số ít đi với *is*, số nhiều với *are*? *Trees are, wood is, chips are, pulp is.*"
+     ]
+    }
+   ],
+   "end": "Dạng này không cần ý tưởng và không có số liệu. Chỉ cần đủ bước, đúng bị động, nối tự nhiên. Vì vậy nó là dạng dễ lấy điểm nhất nếu bạn luyện đủ."
+  },
+  "try": {
+   "text": "Making strawberry jam: 1 wash the fruit; 2 remove the stems; 3 boil the fruit with sugar for 20 minutes; 4 pour the jam into clean jars; 5 close the jars while hot",
+   "steps": [
+    {
+     "ask": "Chuyển bước 1 sang bị động:",
+     "choices": [
+      "*The fruit washes.*",
+      "*The fruit is washed.*",
+      "*The fruit is washing.*"
+     ],
+     "a": 1,
+     "why": "*Fruit* không đếm được → *is* + V3."
+    },
+    {
+     "ask": "Nối bước 1 và 2:",
+     "choices": [
+      "*Once the fruit has been washed, the stems are removed.*",
+      "*The fruit is washed, the stems are removed.*",
+      "*Washing the fruit, then removed the stems.*"
+     ],
+     "a": 0,
+     "why": "Câu hai nối hai mệnh đề bằng dấu phẩy, sai ngữ pháp. Câu ba thiếu động từ chính."
+    },
+    {
+     "ask": "Bước 3:",
+     "choices": [
+      "*It is then boiled with sugar for 20 minutes.*",
+      "*They are boil with sugar 20 minutes.*"
+     ],
+     "a": 0,
+     "why": "*Is* + *boiled* (V3) + *for* + khoảng thời gian."
+    },
+    {
+     "ask": "Bước 4 và 5 trong một câu:",
+     "choices": [
+      "*The jam is poured into clean jars, which are closed while they are still hot.*",
+      "*The jam is poured into clean jars, they are closed hot.*"
+     ],
+     "a": 0,
+     "why": "*Which* thay cho *jars* và nối đúng ngữ pháp."
+    },
+    {
+     "ask": "Overview nào tốt nhất?",
+     "choices": [
+      "*Overall, making jam is easy and delicious.*",
+      "*Overall, the process has five stages, beginning with the preparation of the fruit and ending with the sealing of the jars.*"
+     ],
+     "a": 1,
+     "why": "Có số bước, điểm đầu, điểm cuối. Không nêu cảm nghĩ."
+    }
+   ]
+  }
+ },
+ "t1-map": {
+  "know": [
+   {
+    "h": "Mỗi câu trả lời ba câu hỏi",
+    "p": "**Cái gì? Thay đổi thế nào? Ở đâu?** Thiếu *ở đâu* là lỗi phổ biến nhất.",
+    "table": {
+     "head": [
+      "Cái gì",
+      "Thay đổi thế nào",
+      "Ở đâu"
+     ],
+     "rows": [
+      [
+       "*A car park*",
+       "*has been built*",
+       "*to the west of the station.*"
+      ],
+      [
+       "*The farmland*",
+       "*has been replaced by housing*",
+       "*in the north of the town.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Từ vựng theo loại thay đổi",
+    "table": {
+     "head": [
+      "Loại",
+      "Động từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Mới có",
+       "*be built, be added, be constructed, appear*",
+       "*A school has been added.*"
+      ],
+      [
+       "Mất đi",
+       "*be demolished, be removed, disappear*",
+       "*The factory has been demolished.*"
+      ],
+      [
+       "Cây cối mất đi",
+       "*be cleared, be cut down*",
+       "*The woods have been cleared.*"
+      ],
+      [
+       "Đổi chức năng",
+       "*be converted into, be turned into*",
+       "*The barn has been converted into a café.*"
+      ],
+      [
+       "Đổi chỗ",
+       "*be relocated to, be moved to*",
+       "*The bus stop has been moved to the north side.*"
+      ],
+      [
+       "To ra, nhỏ lại",
+       "*be extended, be widened / be reduced in size*",
+       "*The road has been widened.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Từ chỉ vị trí",
+    "table": {
+     "head": [
+      "Kiểu",
+      "Cách nói"
+     ],
+     "rows": [
+      [
+       "theo hướng",
+       "*in the north of the town* (bên trong); *to the north of the town* (bên ngoài)"
+      ],
+      [
+       "theo mốc",
+       "*next to, opposite, between, on the corner of*"
+      ],
+      [
+       "theo đường",
+       "*along the river, on the southern side of the road*"
+      ],
+      [
+       "góc, giữa",
+       "*in the north-eastern corner, in the centre*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Chọn thì",
+    "table": {
+     "head": [
+      "Hai bản đồ",
+      "Thì",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "1990 và 2010",
+       "quá khứ đơn",
+       "*The farm was replaced by a hotel.*"
+      ],
+      [
+       "1990 và today",
+       "hiện tại hoàn thành",
+       "*The farm has been replaced by a hotel.*"
+      ],
+      [
+       "now và planned",
+       "*will be, is going to be*",
+       "*The farm will be replaced by a hotel.*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "The plans below show the ground floor of a house in 1990 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n1990: The front door is in the south wall. There is a small kitchen in the north-west corner, a dining room in the north-east corner, a living room in the south-east and a garage in the south-west. There is a wall between the kitchen and the dining room.\n\nToday: The front door is in the same place. The wall between the kitchen and the dining room has gone, so that there is one large room along the north side, with glass doors to the garden. The garage is an office. The living room is the same.",
+   "items": [
+    {
+     "q": "Mark the changes",
+     "a": "",
+     "think": [
+      "Ghi cạnh từng nơi: **mới, mất, đổi, giữ**.",
+      "Tường giữa bếp và phòng ăn: **mất**. Cửa kính ra vườn: **mới**. Garage: **đổi** thành phòng làm việc. Phòng khách, cửa trước: **giữ**.",
+      "Có *today* → hiện tại hoàn thành."
+     ]
+    },
+    {
+     "q": "Write the overview",
+     "a": "Overall, the house has become more open at the back, and the space once used for a car now serves as a place to work, while the rest of the layout is unchanged.",
+     "think": [
+      "Không liệt kê. Gom các thay đổi thành **hướng thay đổi chung**: mở rộng phía sau, đổi công dụng. Nhắc cả phần giữ nguyên."
+     ]
+    },
+    {
+     "q": "Body 1: the north side",
+     "a": "The greatest changes have taken place on the north side. In 1990 this area was divided into a small kitchen in the north-western corner and a dining room to the east of it. The wall separating them has since been removed to create a single large room, and glass doors have been added, giving direct access to the garden.",
+     "think": [
+      "Gom theo **vị trí**. Tả lúc trước rồi mới tới thay đổi.",
+      "Quá khứ cho 1990 (*was divided*), hiện tại hoàn thành cho thay đổi (*has been removed*).",
+      "*To create*: mục đích hoặc kết quả. *Giving*: nối ý mà không cần câu mới."
+     ]
+    },
+    {
+     "q": "Body 2: the south side",
+     "a": "On the south side, the garage in the western corner has been converted into an office. The living room opposite, however, looks exactly as it did in 1990, and the front door is still in the centre of the southern wall.",
+     "think": [
+      "*Converted into*: đổi chức năng, không phải xây mới.",
+      "Dành một câu cho phần không đổi: *looks exactly as it did, is still*."
+     ]
+    },
+    {
+     "q": "Check",
+     "a": "",
+     "think": [
+      "Mỗi thay đổi đã có vị trí chưa? *North side, north-western corner, to the east of it, western corner.*",
+      "Có câu nào nói **lý do** thay đổi không, như *because the family grew*? Hình không cho biết, nên không viết."
+     ]
+    }
+   ],
+   "end": "Đừng tả bản đồ thứ nhất xong rồi tả bản đồ thứ hai. Người đọc muốn thấy **sự thay đổi**, nên mỗi câu phải nối cũ với mới."
+  },
+  "try": {
+   "text": "A park in 2000: a pond in the centre, tennis courts in the north-east, trees along the southern edge. The same park today: the pond is larger, there is a playground in the north-east, and the trees are still there.",
+   "steps": [
+    {
+     "ask": "Dùng thì nào cho các thay đổi?",
+     "choices": [
+      "Quá khứ đơn",
+      "Hiện tại hoàn thành",
+      "Tương lai"
+     ],
+     "a": 1,
+     "why": "So 2000 với *today*."
+    },
+    {
+     "ask": "Tả cái ao:",
+     "choices": [
+      "*The pond has been enlarged.*",
+      "*The pond has been built.*",
+      "*The pond has been moved.*"
+     ],
+     "a": 0,
+     "why": "Ao đã có sẵn, nay to hơn: *enlarged*."
+    },
+    {
+     "ask": "Tả sân tennis và sân chơi:",
+     "choices": [
+      "*A playground has replaced the tennis courts in the north-eastern corner.*",
+      "*There are tennis courts. There is a playground.*"
+     ],
+     "a": 0,
+     "why": "Nối cái cũ với cái mới và có vị trí."
+    },
+    {
+     "ask": "Hàng cây thì viết thế nào?",
+     "choices": [
+      "Không cần nhắc",
+      "*The trees along the southern edge have been kept.*",
+      "*Trees have been planted along the southern edge.*"
+     ],
+     "a": 1,
+     "why": "Nên nhắc phần không đổi. *Have been planted* là mới trồng, sai sự thật."
+    },
+    {
+     "ask": "Câu nào **không** nên có trong bài?",
+     "choices": [
+      "*The playground was built because local families asked for it.*",
+      "*The pond, which is still in the centre, is now considerably larger.*"
+     ],
+     "a": 0,
+     "why": "Đó là lý do bạn tự nghĩ ra. Task 1 chỉ viết điều nhìn thấy."
+    }
+   ]
+  }
+ },
+ "t2-opinion": {
+  "know": [
+   {
+    "h": "Đọc đề: tìm chủ đề, ý kiến và giới hạn",
+    "p": "Đề Task 2 có ba lớp. Bỏ sót lớp giới hạn là lạc đề.",
+    "table": {
+     "head": [
+      "Đề",
+      "Chủ đề",
+      "Ý kiến",
+      "Giới hạn"
+     ],
+     "rows": [
+      [
+       "*All university education should be free for everyone.*",
+       "học phí đại học",
+       "nên miễn phí",
+       "*all, everyone*: tất cả, cho mọi người"
+      ],
+      [
+       "*Children under twelve should not have their own phones.*",
+       "trẻ em và điện thoại",
+       "không nên có",
+       "*under twelve*, *their own*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Chọn lập trường: ba lựa chọn, đều được điểm",
+    "table": {
+     "head": [
+      "Lập trường",
+      "Mở bài viết",
+      "Rủi ro"
+     ],
+     "rows": [
+      [
+       "Đồng ý hoàn toàn",
+       "*I completely agree.*",
+       "thiếu chiều sâu nếu không nhắc phản biện"
+      ],
+      [
+       "Không đồng ý",
+       "*I disagree with this view.*",
+       "như trên"
+      ],
+      [
+       "Đồng ý một phần",
+       "*I agree that …, but not that …*",
+       "dễ mơ hồ. Phải nói rõ đồng ý phần nào, không đồng ý phần nào"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Công thức một đoạn thân bài",
+    "p": "Đoạn văn tốt không cần nhiều ý. Nó cần **một** ý được đào sâu qua bốn tầng.",
+    "table": {
+     "head": [
+      "Tầng",
+      "Trả lời câu hỏi",
+      "Ví dụ (chủ đề: học nhạc)"
+     ],
+     "rows": [
+      [
+       "1. Ý chính",
+       "*Tôi muốn nói gì?*",
+       "*Learning an instrument teaches children to be patient.*"
+      ],
+      [
+       "2. Giải thích",
+       "*Vì sao? Như thế nào?*",
+       "*Progress is slow, and a piece can take months to master.*"
+      ],
+      [
+       "3. Ví dụ",
+       "*Cụ thể là ai, khi nào?*",
+       "*A child who practises the violin for ten minutes a day may hear no improvement for weeks, and then suddenly play a whole tune.*"
+      ],
+      [
+       "4. Kết quả",
+       "*Vậy thì sao?*",
+       "*The habit of continuing without an immediate reward is useful later, both at school and at work.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Tìm ý trong hai phút",
+    "p": "Khi bí, đi qua năm góc nhìn: **tiền, sức khoẻ, thời gian, giáo dục, xã hội**. Hỏi: *việc này ảnh hưởng thế nào tới từng góc?* Chọn hai ý bạn nêu được ví dụ cụ thể nhất, không chọn hai ý nghe to tát nhất."
+   }
+  ],
+  "walk": {
+   "text": "Some people believe that children should not be given homework in primary school. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "items": [
+    {
+     "q": "Analyse the question",
+     "a": "",
+     "think": [
+      "**Chủ đề:** bài tập về nhà. **Ý kiến:** không nên giao. **Giới hạn:** *primary school*, tiểu học. Viết về học sinh cấp ba là lạc đề.",
+      "**Dạng:** *To what extent do you agree or disagree?* → cần lập trường rõ."
+     ]
+    },
+    {
+     "q": "Find ideas and take a position",
+     "a": "",
+     "think": [
+      "**Đi qua năm góc:** sức khoẻ – trẻ mệt, thiếu ngủ; thời gian – mất giờ chơi với gia đình; giáo dục – ít tác dụng ở tuổi nhỏ; xã hội – nhà có cha mẹ rảnh thì lợi hơn; tiền – không rõ.",
+      "**Chọn hai ý phát triển được:** trẻ cần thời gian chơi; bài tập làm tăng khoảng cách giữa các gia đình.",
+      "**Phản biện sẽ nhắc:** bài tập tạo thói quen học.",
+      "**Lập trường:** đồng ý, trừ việc đọc sách."
+     ]
+    },
+    {
+     "q": "Write the introduction",
+     "a": "Many primary schools send children home every day with exercises to complete. I agree that this practice should end, with the single exception of reading.",
+     "think": [
+      "Câu 1: giới thiệu bằng một sự việc cụ thể, không mở bằng *Nowadays, education is very important*.",
+      "Câu 2: lập trường, kèm giới hạn (*with the single exception of reading*). Người đọc biết ngay bài sẽ đi đâu."
+     ]
+    },
+    {
+     "q": "Build body 1, one layer at a time",
+     "a": "The main reason is that young children need their free time. (why) A child of seven who has spent six hours in a classroom learns different things from an afternoon of play: how to share, how to settle an argument and how to invent a game out of nothing. (example) When my nephew's school stopped setting homework, he began to spend his afternoons building things with the boy next door. (result) Skills of this kind are hard to teach in lessons, and homework takes away the hours in which they grow.",
+     "think": [
+      "Câu đầu nêu ý chính bằng lời đơn giản.",
+      "Tầng giải thích: chơi dạy được gì? Kể ba điều cụ thể.",
+      "Tầng ví dụ: một trường hợp nhỏ, tin được. Không cần bịa số liệu nghiên cứu.",
+      "Tầng kết quả: quay lại bài tập về nhà, nối với đề bài.",
+      "Các chữ trong ngoặc chỉ để bạn thấy bốn tầng, khi viết thì bỏ đi."
+     ]
+    },
+    {
+     "q": "Body 2: the other side, then your answer",
+     "a": "It is often said that homework creates good study habits. This may be true at fourteen, but at seven it is usually the parents who do the organising. Children whose parents are at home and speak the language of the school receive help; the others receive a bad mark. Homework, in other words, tends to reward the family rather than the child. Reading is different, because a book can be enjoyed at any level and needs no marking.",
+     "think": [
+      "Nêu phản biện công bằng (*It is often said that*), rồi trả lời (*This may be true…, but*).",
+      "Ý thứ hai của bạn (khoảng cách giữa các gia đình) nằm luôn trong câu trả lời.",
+      "Câu cuối giải thích ngoại lệ đã hứa ở mở bài. Hứa gì ở mở bài thì phải trả ở thân bài."
+     ]
+    },
+    {
+     "q": "Write the conclusion",
+     "a": "In conclusion, primary school children gain more from play than from worksheets, and homework is unfair to those who cannot get help with it. Apart from reading, I would leave it until secondary school.",
+     "think": [
+      "Nhắc lại lập trường và hai lý do bằng từ khác. Không thêm ý mới."
+     ]
+    }
+   ],
+   "end": "Bước 2 chỉ mất ba phút nhưng quyết định cả bài. Nếu bạn viết giữa chừng thì hết ý, nguyên nhân gần như luôn là bỏ qua bước này."
+  },
+  "try": {
+   "text": "Everyone should have to learn to swim. To what extent do you agree or disagree?",
+   "steps": [
+    {
+     "ask": "Từ nào là **giới hạn** dễ bị bỏ sót nhất?",
+     "choices": [
+      "*swim*",
+      "*Everyone* và *have to*",
+      "*learn*"
+     ],
+     "a": 1,
+     "why": "*Everyone*: mọi người, *have to*: bắt buộc. Viết *bơi tốt cho sức khoẻ* chưa trả lời được vì sao phải **bắt buộc**."
+    },
+    {
+     "ask": "Câu mở bài nào có lập trường rõ?",
+     "choices": [
+      "*Swimming is a very popular sport in the modern world.*",
+      "*I agree that swimming should be taught to all children, but I do not think adults should be forced to learn.*",
+      "*There are many different opinions about this topic.*"
+     ],
+     "a": 1,
+     "why": "Nói rõ đồng ý phần nào, không đồng ý phần nào."
+    },
+    {
+     "ask": "Ý chính: *Being able to swim saves lives.* Tầng tiếp theo là giải thích. Câu nào làm việc đó?",
+     "choices": [
+      "*Swimming is also good for the heart.*",
+      "*Many people drown only a few metres from safety because they panic when they cannot feel the bottom.*",
+      "*In conclusion, everyone should swim.*"
+     ],
+     "a": 1,
+     "why": "Trả lời *vì sao* biết bơi cứu được mạng. Câu đầu nhảy sang ý khác (sức khoẻ)."
+    },
+    {
+     "ask": "Câu nào là ví dụ tốt?",
+     "choices": [
+      "*For example, swimming is useful in many situations.*",
+      "*In my home town, which lies on a river, the primary schools have taught swimming for ten years, and parents worry far less when the water rises.*"
+     ],
+     "a": 1,
+     "why": "Có nơi chốn, có người, có kết quả. Câu đầu chỉ lặp lại ý chính."
+    },
+    {
+     "ask": "Câu nào trả lời phản biện *Some areas have no pool*?",
+     "choices": [
+      "*This is a problem, but lessons could be given in a safe part of a lake or river, as they once were.*",
+      "*However, pools are fun.*"
+     ],
+     "a": 0,
+     "why": "Thừa nhận khó khăn rồi đưa cách giải quyết."
+    }
+   ]
+  }
+ },
+ "t2-discuss": {
+  "know": [
+   {
+    "h": "Đếm nhiệm vụ trong đề",
+    "p": "*Discuss both these views and give your own opinion* có **ba** nhiệm vụ. Bài thiếu ý kiến riêng, hoặc chỉ bàn một bên, bị giới hạn điểm dù tiếng Anh hay."
+   },
+   {
+    "h": "Ai đang nói? Giữ cho người đọc không lẫn",
+    "table": {
+     "head": [
+      "Khi nêu ý người khác",
+      "Khi nêu ý mình"
+     ],
+     "rows": [
+      [
+       "*Those who support … argue that*",
+       "*In my view,*"
+      ],
+      [
+       "*For these people,*",
+       "*I would argue that*"
+      ],
+      [
+       "*Opponents point out that*",
+       "*My own opinion is closer to*"
+      ],
+      [
+       "*The case for … rests on*",
+       "*I find this argument more convincing because*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Trình bày công bằng cả hai bên",
+    "p": "Với bên bạn **không** đồng ý, hãy viết lý do mà chính họ sẽ gật đầu. Nếu bạn viết *Some people foolishly think…*, bài mất tính thảo luận."
+   },
+   {
+    "h": "Đặt ý kiến riêng ở đâu?",
+    "list": [
+     "Mở bài: một câu ngắn cho biết bạn nghiêng về bên nào.",
+     "Cuối Body 2, hoặc một đoạn riêng: giải thích **vì sao** bên đó thuyết phục hơn.",
+     "Kết bài: nhắc lại."
+    ]
+   },
+   {
+    "h": "Công thức một đoạn thân bài",
+    "p": "Đoạn văn tốt không cần nhiều ý. Nó cần **một** ý được đào sâu qua bốn tầng.",
+    "table": {
+     "head": [
+      "Tầng",
+      "Trả lời câu hỏi",
+      "Ví dụ (chủ đề: học nhạc)"
+     ],
+     "rows": [
+      [
+       "1. Ý chính",
+       "*Tôi muốn nói gì?*",
+       "*Learning an instrument teaches children to be patient.*"
+      ],
+      [
+       "2. Giải thích",
+       "*Vì sao? Như thế nào?*",
+       "*Progress is slow, and a piece can take months to master.*"
+      ],
+      [
+       "3. Ví dụ",
+       "*Cụ thể là ai, khi nào?*",
+       "*A child who practises the violin for ten minutes a day may hear no improvement for weeks, and then suddenly play a whole tune.*"
+      ],
+      [
+       "4. Kết quả",
+       "*Vậy thì sao?*",
+       "*The habit of continuing without an immediate reward is useful later, both at school and at work.*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "Some people think that it is better to live in a big city, while others prefer life in the countryside. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "items": [
+    {
+     "q": "Write each view in one sentence",
+     "a": "",
+     "think": [
+      "**Bên A – thành phố:** nhiều việc làm, dịch vụ gần. **Bên B – nông thôn:** rẻ hơn, yên hơn, quen biết nhau.",
+      "**Ý mình:** tuỳ giai đoạn cuộc đời: trẻ thì thành phố, có con thì nông thôn. Đây là cách dung hoà **có nội dung**, khác với *both are good*."
+     ]
+    },
+    {
+     "q": "Introduction",
+     "a": "Whether to live in a city or in the countryside is a decision that most people face at least once. There are good reasons for either choice, and I believe that the better one depends on a person's stage of life.",
+     "think": [
+      "Câu 1 giới thiệu cuộc tranh luận. Câu 2 nêu hai bên và lập trường, ngắn gọn."
+     ]
+    },
+    {
+     "q": "Body 1: view A",
+     "a": "Those who prefer the city usually begin with work. Large companies, hospitals and universities are concentrated there, so a young doctor or designer can change jobs without moving house. Daily life is also more convenient. A person who falls ill at midnight, or who feels like seeing a film on a Tuesday, does not have to plan the journey.",
+     "think": [
+      "*Those who prefer the city* cho biết ý của ai.",
+      "Hai lý do, mỗi lý do có một hình ảnh cụ thể: bác sĩ trẻ đổi việc; ốm lúc nửa đêm."
+     ]
+    },
+    {
+     "q": "Body 2: view B",
+     "a": "Supporters of country life reply that convenience has a price. The rent for one room in a capital city may pay for a whole house in a village, and the air is cleaner and the nights are dark. They also value the fact that people know one another. A child can walk to school past six houses in which somebody would open the door if something went wrong.",
+     "think": [
+      "*Reply that* nối với đoạn trước, tạo cảm giác hai bên đang đối thoại.",
+      "Ví dụ đứa trẻ đi học làm rõ ý trừu tượng *people know one another*."
+     ]
+    },
+    {
+     "q": "Your own opinion",
+     "a": "In my view, neither side is wrong, but each is describing a different age. The city offers most to people in their twenties, who need experience and company more than space. Once there are children to raise, or once a career can be continued from home, quiet and safety begin to matter more than cinemas.",
+     "think": [
+      "*Each is describing a different age* là ý riêng, không chỉ chọn một bên.",
+      "Có giải thích vì sao: nhu cầu thay đổi theo tuổi."
+     ]
+    },
+    {
+     "q": "Conclusion",
+     "a": "In conclusion, cities give people opportunities and the countryside gives them space and neighbours. I would choose the first at twenty-five and the second at forty.",
+     "think": [
+      "Tóm hai bên trong một câu, nêu lại ý mình trong một câu."
+     ]
+    }
+   ],
+   "end": "Bài có ba phần thân ngắn thay vì hai đoạn dài. Cả hai cách đều được, miễn là người đọc tìm thấy đủ ba nhiệm vụ."
+  },
+  "try": {
+   "text": "Some people believe that zoos are cruel and should be closed. Others think that they are useful. Discuss both these views and give your own opinion.",
+   "steps": [
+    {
+     "ask": "Đề này có mấy nhiệm vụ?",
+     "choices": [
+      "1",
+      "2",
+      "3"
+     ],
+     "a": 2,
+     "why": "Bàn bên A, bàn bên B, nêu ý mình."
+    },
+    {
+     "ask": "Câu nào mở đoạn cho bên **muốn đóng cửa** sở thú?",
+     "choices": [
+      "*Zoos are cruel.*",
+      "*Those who want zoos to close argue that no cage can replace a natural habitat.*",
+      "*I hate zoos because animals are sad.*"
+     ],
+     "a": 1,
+     "why": "Cho biết ý của ai và lý do gì. Câu một nghe như ý của bạn."
+    },
+    {
+     "ask": "Câu nào trình bày bên kia **công bằng**?",
+     "choices": [
+      "*Others wrongly think zoos are useful.*",
+      "*Defenders of zoos point out that several species survive today only because they were bred there.*"
+     ],
+     "a": 1,
+     "why": "Nêu lý do mạnh nhất của họ, không chê."
+    },
+    {
+     "ask": "Câu nào là ý kiến riêng có nội dung?",
+     "choices": [
+      "*In my opinion, both views have good and bad points.*",
+      "*I believe that zoos are justified when they breed endangered animals, but not when they exist only to entertain.*"
+     ],
+     "a": 1,
+     "why": "Đưa ra tiêu chí rõ ràng. Câu đầu không nói gì cả."
+    },
+    {
+     "ask": "Ý kiến riêng nên xuất hiện ở đâu?",
+     "choices": [
+      "Chỉ ở kết bài",
+      "Mở bài, thân bài và kết bài"
+     ],
+     "a": 1,
+     "why": "Lập trường nhất quán suốt bài là một tiêu chí chấm điểm."
+    }
+   ]
+  }
+ },
+ "t2-adv": {
+  "know": [
+   {
+    "h": "Hai câu hỏi khác nhau, hai bài khác nhau",
+    "table": {
+     "head": [
+      "Câu hỏi",
+      "Phải làm",
+      "Có cần ý kiến riêng?"
+     ],
+     "rows": [
+      [
+       "*What are the advantages and disadvantages?*",
+       "trình bày hai mặt",
+       "không bắt buộc"
+      ],
+      [
+       "*Do the advantages outweigh the disadvantages?*",
+       "trình bày hai mặt **và so nặng nhẹ**",
+       "bắt buộc"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "*Outweigh* nghĩa là gì?",
+    "p": "*Weigh* là cân. *Outweigh* là nặng hơn trên cân. Vì vậy **đếm số ý không trả lời được câu hỏi**: ba lợi ích nhỏ vẫn có thể nhẹ hơn một tác hại lớn. Bạn phải nói vì sao một bên nặng hơn."
+   },
+   {
+    "h": "Bốn cái cân để so nặng nhẹ",
+    "table": {
+     "head": [
+      "Cân bằng",
+      "Câu mẫu"
+     ],
+     "rows": [
+      [
+       "Số người bị ảnh hưởng",
+       "*The benefits reach millions, whereas the harm is limited to a few.*"
+      ],
+      [
+       "Thời gian",
+       "*The cost is paid once, but the advantage lasts for decades.*"
+      ],
+      [
+       "Có sửa được không",
+       "*Lost jobs can be replaced; a lost forest cannot.*"
+      ],
+      [
+       "Có tránh được không",
+       "*Most of these problems can be avoided with simple rules.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Công thức một đoạn thân bài",
+    "p": "Đoạn văn tốt không cần nhiều ý. Nó cần **một** ý được đào sâu qua bốn tầng.",
+    "table": {
+     "head": [
+      "Tầng",
+      "Trả lời câu hỏi",
+      "Ví dụ (chủ đề: học nhạc)"
+     ],
+     "rows": [
+      [
+       "1. Ý chính",
+       "*Tôi muốn nói gì?*",
+       "*Learning an instrument teaches children to be patient.*"
+      ],
+      [
+       "2. Giải thích",
+       "*Vì sao? Như thế nào?*",
+       "*Progress is slow, and a piece can take months to master.*"
+      ],
+      [
+       "3. Ví dụ",
+       "*Cụ thể là ai, khi nào?*",
+       "*A child who practises the violin for ten minutes a day may hear no improvement for weeks, and then suddenly play a whole tune.*"
+      ],
+      [
+       "4. Kết quả",
+       "*Vậy thì sao?*",
+       "*The habit of continuing without an immediate reward is useful later, both at school and at work.*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "In many countries, people are choosing to work part-time instead of full-time. Do the advantages of this trend outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "items": [
+    {
+     "q": "Identify the question",
+     "a": "",
+     "think": [
+      "*Do … outweigh …?* → phải có kết luận bên nào nặng hơn, ngay từ mở bài."
+     ]
+    },
+    {
+     "q": "List, then choose",
+     "a": "",
+     "think": [
+      "**Lợi:** có thời gian cho con và sức khoẻ; một việc chia cho hai người, thêm người có việc; đỡ kiệt sức.",
+      "**Hại:** thu nhập thấp; lương hưu ít; khó thăng tiến.",
+      "**Cân:** cái hại về tiền **tự người đó chọn và có thể quay lại làm toàn thời gian**, còn thời gian với con nhỏ thì không lấy lại được. → Lợi nặng hơn, với người đủ sống.",
+      "Đã có tiêu chí cân (*có sửa được không*), giờ mới viết."
+     ]
+    },
+    {
+     "q": "Introduction",
+     "a": "A growing number of employees are giving up a full salary in exchange for shorter hours. Although this choice carries real financial risks, I believe that for most of those who make it the benefits are greater.",
+     "think": [
+      "*Although* + bên yếu, mệnh đề chính + bên mạnh. Một câu trả lời luôn câu hỏi."
+     ]
+    },
+    {
+     "q": "Body 1: the weaker side",
+     "a": "The most obvious drawback is money. Someone who works three days a week earns less not only now but also in old age, because pensions usually depend on past income. Part-time staff are often passed over for promotion as well, since managers tend to assume that they are less committed. For a person on a low wage, these losses may make the choice impossible.",
+     "think": [
+      "Bên yếu viết trước. Có lý do cho từng ý: *because pensions depend on…*, *since managers assume…*.",
+      "Câu cuối thu hẹp phạm vi: vấn đề nặng nhất với người thu nhập thấp. Việc này giúp phần cân sau đó."
+     ]
+    },
+    {
+     "q": "Body 2: the stronger side and the weighing",
+     "a": "On the other hand, part-time work returns something that a salary cannot buy. Parents who are at home when school finishes see their children grow up, and people who care for an elderly relative can do so without leaving their profession. These gains also differ in kind from the losses. A lower income can be corrected by returning to full-time work a few years later, whereas a child's early years happen only once. That is why I consider the advantages more important.",
+     "think": [
+      "Hai lợi ích có người cụ thể.",
+      "***These gains also differ in kind from the losses*** mở phần cân. Đây là câu mà phần lớn bài thi thiếu.",
+      "Cân bằng tiêu chí *có sửa được không*."
+     ]
+    },
+    {
+     "q": "Conclusion",
+     "a": "In conclusion, working part-time reduces a person's income and may slow a career, but it gives back time that cannot be recovered later. For those who can afford it, the exchange is a good one.",
+     "think": [
+      "Nhắc lại lập trường và lý do cân. *For those who can afford it* giữ đúng giới hạn đã nêu."
+     ]
+    }
+   ],
+   "end": "Nếu bạn xoá phần *These gains also differ in kind…*, bài vẫn hay nhưng không trả lời câu hỏi *outweigh*. Kiểm tra xem bài mình có câu tương tự chưa."
+  },
+  "try": {
+   "text": "More and more towns are closing their centres to cars. Do the advantages of this outweigh the disadvantages?",
+   "steps": [
+    {
+     "ask": "Bài này bắt buộc phải có gì?",
+     "choices": [
+      "Đúng ba lợi ích và ba tác hại",
+      "Câu trả lời bên nào nặng hơn và vì sao"
+     ],
+     "a": 1,
+     "why": "*Outweigh* đòi kết luận có lý do."
+    },
+    {
+     "ask": "Câu mở bài nào tốt nhất?",
+     "choices": [
+      "*This essay will discuss advantages and disadvantages.*",
+      "*Although shops may lose some customers at first, I believe that car-free centres bring greater benefits.*"
+     ],
+     "a": 1,
+     "why": "Trả lời câu hỏi ngay, có cả hai bên."
+    },
+    {
+     "ask": "Câu nào là **phần cân**?",
+     "choices": [
+      "*The air becomes cleaner.*",
+      "*Shops that lose drivers can win walkers within a year or two, whereas the damage that traffic does to people's lungs is permanent.*",
+      "*There are three advantages and two disadvantages.*"
+     ],
+     "a": 1,
+     "why": "So hai bên bằng tiêu chí *có sửa được không*. Câu ba chỉ đếm."
+    },
+    {
+     "ask": "Đặt bên nào ở Body 1?",
+     "choices": [
+      "Bên yếu hơn",
+      "Bên mạnh hơn"
+     ],
+     "a": 0,
+     "why": "Để bên mạnh ở cuối, gần kết luận, bài thuyết phục hơn."
+    },
+    {
+     "ask": "Lỗi trong *There are many advantages such as less pollution, less noise, more trees, more shops and more tourists* là gì?",
+     "choices": [
+      "Sai ngữ pháp",
+      "Liệt kê nhiều ý mà không phát triển ý nào"
+     ],
+     "a": 1,
+     "why": "Chọn một hai ý và đi qua bốn tầng."
+    }
+   ]
+  }
+ },
+ "t2-problem": {
+  "know": [
+   {
+    "h": "Giải pháp phải chữa đúng nguyên nhân",
+    "p": "Coi bài viết như khám bệnh: nguyên nhân là chẩn đoán, giải pháp là thuốc. Thuốc phải đúng bệnh.",
+    "table": {
+     "head": [
+      "Nguyên nhân",
+      "Giải pháp không khớp",
+      "Giải pháp khớp"
+     ],
+     "rows": [
+      [
+       "xe buýt quá ít",
+       "phạt người đi ô tô",
+       "tăng số chuyến buýt vào giờ đi làm"
+      ],
+      [
+       "đồ ăn lành mạnh đắt",
+       "dạy nấu ăn",
+       "giảm thuế cho rau quả"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Giải pháp cụ thể có ba phần",
+    "table": {
+     "head": [
+      "Phần",
+      "Yếu",
+      "Tốt"
+     ],
+     "rows": [
+      [
+       "Ai làm",
+       "*People should…*",
+       "*City councils should…*"
+      ],
+      [
+       "Làm gì",
+       "*…solve the problem.*",
+       "*…run buses every ten minutes at busy times…*"
+      ],
+      [
+       "Kết quả",
+       "(thiếu)",
+       "*…so that leaving the car at home does not mean arriving late.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Đọc đề: ba biến thể",
+    "table": {
+     "head": [
+      "Đề hỏi",
+      "Body 1",
+      "Body 2"
+     ],
+     "rows": [
+      [
+       "*causes* và *solutions*",
+       "nguyên nhân",
+       "giải pháp"
+      ],
+      [
+       "*problems* và *solutions*",
+       "hậu quả, vấn đề",
+       "giải pháp"
+      ],
+      [
+       "*causes* và *effects*",
+       "nguyên nhân",
+       "hậu quả (**không** cần giải pháp)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Diễn đạt nguyên nhân và kết quả",
+    "table": {
+     "head": [
+      "Hướng",
+      "Cách nói"
+     ],
+     "rows": [
+      [
+       "Nguyên nhân → kết quả",
+       "*leads to, results in, causes, means that, as a result*"
+      ],
+      [
+       "Kết quả → nguyên nhân",
+       "*is caused by, results from, is due to, stems from, because of*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "In many cities, traffic is becoming slower and heavier every year. What are the causes of this, and what can be done about it? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "items": [
+    {
+     "q": "Read the question",
+     "a": "",
+     "think": [
+      "*Causes* và *what can be done* → Body 1 nguyên nhân, Body 2 giải pháp. **Giới hạn:** *cities*, *every year*: đang tăng, nên nguyên nhân phải giải thích được vì sao **ngày càng** tệ."
+     ]
+    },
+    {
+     "q": "Pair causes with solutions",
+     "a": "",
+     "think": [
+      "**Nguyên nhân 1:** nhà ở trung tâm đắt nên người ta dọn ra xa, đi làm bằng xe. → **Giải pháp 1:** xây tuyến tàu, xe buýt tới khu mới trước khi bán nhà.",
+      "**Nguyên nhân 2:** mua hàng online khiến xe giao hàng tăng. → **Giải pháp 2:** điểm nhận hàng chung trong khu phố.",
+      "Hai cặp là đủ. Có cặp rồi thì hai đoạn tự khớp nhau."
+     ]
+    },
+    {
+     "q": "Introduction",
+     "a": "In most large cities, a journey that took twenty minutes a decade ago now takes twice as long. This is mainly the result of longer commutes and of the growth in home deliveries, and both can be tackled if cities plan further ahead.",
+     "think": [
+      "Câu 1 mô tả hiện tượng bằng hình ảnh cụ thể. Câu 2 trả lời **cả hai** câu hỏi trong một dòng."
+     ]
+    },
+    {
+     "q": "Body 1: causes",
+     "a": "The first cause is the distance between homes and jobs. As rents in the centre rise, families move to new estates on the edge of the city, where there is often no railway and only an occasional bus. They have little choice but to drive. The second is the way we shop. An evening's online orders for one street may be brought by five different vans, each of which stops, blocks a lane and moves on.",
+     "think": [
+      "Mỗi nguyên nhân đi theo chuỗi: *giá thuê tăng → dọn ra xa → không có tàu → phải lái xe*. Chuỗi rõ thì không cần nhiều ý.",
+      "*Five different vans* là hình ảnh giúp người đọc thấy ngay vấn đề."
+     ]
+    },
+    {
+     "q": "Body 2: matching solutions",
+     "a": "To deal with the first problem, governments should not allow a large estate to be built until a tram or a frequent bus service reaches it. People form their travel habits in the first weeks in a new home, and those who never needed a second car are unlikely to buy one. As for deliveries, councils could provide shared collection points in every neighbourhood. If parcels were left in a locker at the corner shop, one van could do the work of five.",
+     "think": [
+      "***To deal with the first problem*** và ***As for deliveries*** nối thẳng về hai nguyên nhân.",
+      "Đủ ba phần: ai (*governments, councils*), làm gì (*not allow… until…, provide…*), kết quả (*one van could do the work of five*)."
+     ]
+    },
+    {
+     "q": "Conclusion",
+     "a": "In conclusion, traffic grows because people live far from their work and shop from their sofas. Public transport that arrives before the residents do, and deliveries that are combined, would remove many vehicles from the road.",
+     "think": [
+      "Nhắc lại hai cặp. Không thêm giải pháp thứ ba."
+     ]
+    }
+   ],
+   "end": "Kiểm tra nhanh: gạch một nguyên nhân ở Body 1. Có tìm được giải pháp của nó ở Body 2 không? Không có thì hoặc thêm giải pháp, hoặc bỏ nguyên nhân đó."
+  },
+  "try": {
+   "text": "Many young adults have very little idea of how to manage money. What are the causes, and what can be done?",
+   "steps": [
+    {
+     "ask": "Nguyên nhân: *Schools do not teach the subject.* Giải pháp nào khớp?",
+     "choices": [
+      "*Banks should close earlier.*",
+      "*Schools could replace one mathematics lesson a week with practical work on budgets and loans.*",
+      "*Young people should earn more.*"
+     ],
+     "a": 1,
+     "why": "Nguyên nhân ở trường thì giải pháp cũng ở trường."
+    },
+    {
+     "ask": "Nguyên nhân thứ hai: *Buying on credit has become too easy.* Giải pháp?",
+     "choices": [
+      "*The law could require shops to show the total cost of a loan before the customer agrees to it.*",
+      "*Parents should be stricter.*"
+     ],
+     "a": 0,
+     "why": "Chữa đúng chỗ: người mua không thấy tổng số tiền phải trả."
+    },
+    {
+     "ask": "Giải pháp *The government should do something about this* thiếu gì?",
+     "choices": [
+      "Thiếu *ai làm*",
+      "Thiếu *làm gì* và *kết quả*"
+     ],
+     "a": 1,
+     "why": "*Do something* không cho biết việc cụ thể."
+    },
+    {
+     "ask": "Đề hỏi *causes* và *what can be done*. Có cần viết một đoạn về **hậu quả** của việc không biết quản lý tiền không?",
+     "choices": [
+      "Có",
+      "Không"
+     ],
+     "a": 1,
+     "why": "Đề không hỏi *effects*. Viết thêm là tốn thời gian và lạc đề."
+    },
+    {
+     "ask": "Câu nào nối hai đoạn tốt nhất?",
+     "choices": [
+      "*Moreover, there are solutions.*",
+      "*Since the problem begins at school, that is where the answer should begin too.*"
+     ],
+     "a": 1,
+     "why": "Nối giải pháp với nguyên nhân vừa nêu."
+    }
+   ]
+  }
+ },
+ "t2-two": {
+  "know": [
+   {
+    "h": "Hai câu hỏi, hai đoạn, không câu nào được bỏ",
+    "p": "Đánh số câu hỏi trong đề. Body 1 trả lời câu 1, Body 2 trả lời câu 2. Đừng trộn."
+   },
+   {
+    "h": "Các cặp câu hỏi hay gặp",
+    "table": {
+     "head": [
+      "Câu 1",
+      "Câu 2",
+      "Lưu ý"
+     ],
+     "rows": [
+      [
+       "*Why is this happening?*",
+       "*Is this a positive or negative development?*",
+       "Câu 2 cần lập trường rõ"
+      ],
+      [
+       "*What are the reasons?*",
+       "*Should governments…?*",
+       "Câu 2 trả lời *nên* hoặc *không nên*, kèm lý do"
+      ],
+      [
+       "*How has this changed?*",
+       "*Do you think it will continue?*",
+       "Câu 2 cần dự đoán: *is likely to, will probably*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Trả lời thẳng ở câu đầu đoạn",
+    "p": "Người chấm đọc câu đầu mỗi đoạn để xem bạn có trả lời không.",
+    "table": {
+     "head": [
+      "Câu hỏi",
+      "Câu đầu đoạn yếu",
+      "Câu đầu đoạn tốt"
+     ],
+     "rows": [
+      [
+       "*Why do people read less?*",
+       "*Reading is an important habit.*",
+       "*People read less mainly because their free time now comes in short pieces.*"
+      ],
+      [
+       "*Is this positive or negative?*",
+       "*There are many opinions.*",
+       "*On the whole, I see this as a negative development.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Công thức một đoạn thân bài",
+    "p": "Đoạn văn tốt không cần nhiều ý. Nó cần **một** ý được đào sâu qua bốn tầng.",
+    "table": {
+     "head": [
+      "Tầng",
+      "Trả lời câu hỏi",
+      "Ví dụ (chủ đề: học nhạc)"
+     ],
+     "rows": [
+      [
+       "1. Ý chính",
+       "*Tôi muốn nói gì?*",
+       "*Learning an instrument teaches children to be patient.*"
+      ],
+      [
+       "2. Giải thích",
+       "*Vì sao? Như thế nào?*",
+       "*Progress is slow, and a piece can take months to master.*"
+      ],
+      [
+       "3. Ví dụ",
+       "*Cụ thể là ai, khi nào?*",
+       "*A child who practises the violin for ten minutes a day may hear no improvement for weeks, and then suddenly play a whole tune.*"
+      ],
+      [
+       "4. Kết quả",
+       "*Vậy thì sao?*",
+       "*The habit of continuing without an immediate reward is useful later, both at school and at work.*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "In some countries, many people now choose to have only one child. Why is this happening? Do you think it is a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "items": [
+    {
+     "q": "Number the questions",
+     "a": "",
+     "think": [
+      "**Câu 1:** *Why?* → lý do. **Câu 2:** *Positive or negative?* → lập trường.",
+      "**Giới hạn:** *choose*, *only one child*: tự chọn, không phải bị ép."
+     ]
+    },
+    {
+     "q": "Answer each in one line",
+     "a": "",
+     "think": [
+      "**Câu 1:** vì nuôi con tốn kém và người ta có con muộn.",
+      "**Câu 2:** tốt cho từng gia đình, nhưng xấu cho xã hội về lâu dài → nhìn chung là tiêu cực."
+     ]
+    },
+    {
+     "q": "Introduction",
+     "a": "Families with a single child, once unusual, are now common in many countries. This is largely a matter of cost and of age, and although it can suit individual parents, I regard it as a worrying development for society.",
+     "think": [
+      "Câu 2 trả lời cả hai câu hỏi: *a matter of cost and of age* cho câu 1, *worrying development* cho câu 2."
+     ]
+    },
+    {
+     "q": "Body 1: why",
+     "a": "The main reason is that raising a child has become extremely expensive. In a large city, a second child may mean a bigger flat and another set of school fees, and many couples decide that they would rather do one thing well than two things badly. Age also plays a part. People now study longer and marry later, and a woman who has her first baby at thirty-seven has little time left to think about another.",
+     "think": [
+      "Câu đầu trả lời thẳng *why*.",
+      "Hai lý do, mỗi lý do có một tình huống cụ thể."
+     ]
+    },
+    {
+     "q": "Body 2: positive or negative",
+     "a": "For the parents themselves, the choice may be a happy one, since they have more time and money for the child they have. For society, however, I believe the effect is negative. If most couples have one child, each generation is half the size of the last, and a shrinking number of workers must support a growing number of retired people. The only child feels this too: at fifty, he or she may be looking after two elderly parents alone.",
+     "think": [
+      "Thừa nhận mặt tốt trong một câu, rồi nêu lập trường.",
+      "*Each generation is half the size of the last*: lập luận bằng phép tính đơn giản, không cần số liệu nghiên cứu.",
+      "Câu cuối đưa vấn đề xã hội về một người cụ thể."
+     ]
+    },
+    {
+     "q": "Conclusion",
+     "a": "In conclusion, high costs and late marriages explain why so many people stop at one child. The decision is understandable, but if it becomes the rule, the old will outnumber the young, and that is a problem no family can solve on its own.",
+     "think": [
+      "Một câu cho mỗi câu hỏi."
+     ]
+    }
+   ],
+   "end": "So mở bài và kết bài: cả hai đều có đủ hai câu trả lời. Đó là cách kiểm tra nhanh nhất cho dạng này."
+  },
+  "try": {
+   "text": "In many cities, fewer people know their neighbours. Why is this? How could the situation be improved?",
+   "steps": [
+    {
+     "ask": "Body 1 phải trả lời điều gì?",
+     "choices": [
+      "Vì sao người ta ít quen hàng xóm",
+      "Làm sao cải thiện",
+      "Hàng xóm quan trọng thế nào"
+     ],
+     "a": 0,
+     "why": "Câu hỏi thứ nhất là *Why is this?*"
+    },
+    {
+     "ask": "Câu đầu Body 1 nào tốt nhất?",
+     "choices": [
+      "*Neighbours are very important in our lives.*",
+      "*One reason is that people move house far more often than they used to.*"
+     ],
+     "a": 1,
+     "why": "Trả lời thẳng *why*."
+    },
+    {
+     "ask": "Tầng tiếp theo, giải thích:",
+     "choices": [
+      "*Someone who expects to leave within a year has little reason to learn the names of the people next door.*",
+      "*Another reason is television.*"
+     ],
+     "a": 0,
+     "why": "Cho biết vì sao dọn nhà nhiều lại khiến ít quen nhau. Câu hai nhảy sang ý khác khi ý đầu chưa xong."
+    },
+    {
+     "ask": "Câu nào trả lời câu hỏi thứ hai một cách cụ thể?",
+     "choices": [
+      "*People should be friendlier.*",
+      "*Councils could close one street for an afternoon each summer, so that residents have an excuse to meet.*"
+     ],
+     "a": 1,
+     "why": "Có ai làm, làm gì, để làm gì."
+    },
+    {
+     "ask": "Mở bài nên có gì?",
+     "choices": [
+      "Câu trả lời ngắn cho **cả hai** câu hỏi",
+      "Chỉ lặp lại đề"
+     ],
+     "a": 0,
+     "why": "Người đọc thấy ngay bạn đã hiểu đủ đề."
+    }
+   ]
+  }
+ }
+}

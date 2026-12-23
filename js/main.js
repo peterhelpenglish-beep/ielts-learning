@@ -6,8 +6,8 @@ import { player } from './listening.js';
 import { practiceRoom, testsPage, testPage, leaveRoom } from './exam.js';
 
 const loadSkill = async k => {
-  const [l, practice, tests] = await Promise.all(['lessons', 'practice', 'tests'].map(f => getJSON(`data/${k}/${f}.json`)));
-  data[k] = { ...l, practice, tests };
+  const [l, practice, tests, guides] = await Promise.all(['lessons', 'practice', 'tests', 'guides'].map(f => getJSON(`data/${k}/${f}.json`)));
+  data[k] = { ...l, practice, tests, guides };
 };
 const find = (list, id) => {
   for (const k of Object.keys(SKILLS)) {

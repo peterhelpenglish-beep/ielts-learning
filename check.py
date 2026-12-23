@@ -6,7 +6,8 @@ import sys
 
 KEYS = {"tfng": ["TRUE", "FALSE", "NOT GIVEN"], "ynng": ["YES", "NO", "NOT GIVEN"]}
 VIETNAMESE = re.compile("[ăâđêôơưĂÂĐÊÔƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]")
-EXPLAIN = {"why", "what", "rule", "order", "steps", "errors", "cases", "signals", "tactics", "basics", "hard", "tips", "notes", "analysis"}
+EXPLAIN = {"why", "what", "rule", "order", "steps", "errors", "cases", "signals", "tactics", "basics", "hard", "tips", "notes", "analysis",
+           "know", "think", "end", "ask", "choices"}
 err = []
 
 
@@ -126,6 +127,22 @@ if os.path.isdir("data/writing"):
             if i not in tasks:
                 err.append(f"writing {t['title']}: unknown task {i}")
     print(f"writing: {len(types)} lessons, {len(tasks)} tasks with model answers, {len(w['tests'])} tests")
+
+for skill in ["reading", "listening", "writing"]:
+    guides = load(f"data/{skill}/guides.json")
+    english(f"{skill} guides", guides)
+    for l in load(f"data/{skill}/lessons.json")["lessons"]:
+        g = guides.get(l["id"])
+        if not g or len(g["know"]) < 3 or not g["walk"]["items"] or len(g["try"]["steps"]) < 4:
+            err.append(f"{skill} guide {l['id']}: missing or too thin")
+            continue
+        for s in g["try"]["steps"]:
+            if not 0 <= s["a"] < len(s["choices"]) or not s["why"]:
+                err.append(f"{skill} guide {l['id']}: a step has no valid answer or reason")
+        for f in [g[k].get(x) for k in ["walk", "try"] for x in ["audio", "img"]]:
+            if f and not os.path.exists(f):
+                err.append(f"{skill} guide {l['id']}: missing file {f}")
+    print(f"{skill}: {len(guides)} guides, {sum(len(g['try']['steps']) for g in guides.values())} guided steps")
 
 for folder, _, files in os.walk("."):
     for f in files:
