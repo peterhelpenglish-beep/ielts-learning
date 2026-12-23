@@ -10,28 +10,76 @@
     "model": "I live in a flat, on the fourth floor of quite an old building. It's not very big, but it gets a lot of light, so I'm happy there.",
     "note": "Trả lời thẳng (*a flat*), thêm một chi tiết, thêm một cảm nhận có lý do.",
     "audio": "audio/s-home-1q.mp3",
-    "modelAudio": "audio/s-home-1m.mp3"
+    "modelAudio": "audio/s-home-1m.mp3",
+    "lines": [
+     {
+      "t": "I live in a flat, on the fourth floor of quite an old building.",
+      "at": 0.2
+     },
+     {
+      "t": "It's not very big, but it gets a lot of light, so I'm happy there.",
+      "at": 4.4
+     }
+    ],
+    "dur": 9.1
    },
    {
     "q": "What is your favourite room?",
     "model": "Definitely the kitchen. It's where everyone ends up in the evening, and we talk while somebody's cooking. The living room's bigger, but we hardly ever use it.",
     "note": "*Definitely* thay cho *My favourite room is*. So sánh với phòng khách để kéo dài tự nhiên.",
     "audio": "audio/s-home-2q.mp3",
-    "modelAudio": "audio/s-home-2m.mp3"
+    "modelAudio": "audio/s-home-2m.mp3",
+    "lines": [
+     {
+      "t": "Definitely the kitchen. It's where everyone ends up in the evening, and we talk while somebody's cooking.",
+      "at": 0.2
+     },
+     {
+      "t": "The living room's bigger, but we hardly ever use it.",
+      "at": 7.3
+     }
+    ],
+    "dur": 11.0
    },
    {
     "q": "What would you like to change about your home?",
     "model": "I'd love to have a balcony. At the moment there's nowhere to sit outside, and in summer you really notice it. Even a tiny one would do.",
     "note": "*What would you like* → *I'd love to*. Có lý do và một câu kết ngắn.",
     "audio": "audio/s-home-3q.mp3",
-    "modelAudio": "audio/s-home-3m.mp3"
+    "modelAudio": "audio/s-home-3m.mp3",
+    "lines": [
+     {
+      "t": "I'd love to have a balcony.",
+      "at": 0.2
+     },
+     {
+      "t": "At the moment there's nowhere to sit outside, and in summer you really notice it.",
+      "at": 2.5
+     },
+     {
+      "t": "Even a tiny one would do.",
+      "at": 8.1
+     }
+    ],
+    "dur": 10.6
    },
    {
     "q": "Do you plan to live there for a long time?",
     "model": "Probably not, no. We're expecting to need more space in a year or two, so we've started looking around. But I'll miss the neighbours.",
     "note": "*Probably not, no* nghe tự nhiên hơn *No, I don't*. Dùng *we're expecting to*, *we've started*.",
     "audio": "audio/s-home-4q.mp3",
-    "modelAudio": "audio/s-home-4m.mp3"
+    "modelAudio": "audio/s-home-4m.mp3",
+    "lines": [
+     {
+      "t": "Probably not, no. We're expecting to need more space in a year or two, so we've started looking around.",
+      "at": 0.2
+     },
+     {
+      "t": "But I'll miss the neighbours.",
+      "at": 7.9
+     }
+    ],
+    "dur": 10.0
    }
   ]
  },
@@ -46,28 +94,72 @@
     "model": "I work. I'm in marketing, for a small company that sells furniture. I've been there for about three years now.",
     "note": "Hiện tại hoàn thành (*I've been there for…*) xuất hiện tự nhiên khi nói về công việc.",
     "audio": "audio/s-work-1q.mp3",
-    "modelAudio": "audio/s-work-1m.mp3"
+    "modelAudio": "audio/s-work-1m.mp3",
+    "lines": [
+     {
+      "t": "I work. I'm in marketing, for a small company that sells furniture.",
+      "at": 0.2
+     },
+     {
+      "t": "I've been there for about three years now.",
+      "at": 5.1
+     }
+    ],
+    "dur": 8.1
    },
    {
     "q": "What do you like about your job?",
     "model": "The variety, I'd say. One day I'm writing something for the website, and the next I'm at a trade fair talking to customers. I'd get bored doing the same thing every day.",
     "note": "Một từ khoá (*variety*), rồi hai ví dụ cụ thể.",
     "audio": "audio/s-work-2q.mp3",
-    "modelAudio": "audio/s-work-2m.mp3"
+    "modelAudio": "audio/s-work-2m.mp3",
+    "lines": [
+     {
+      "t": "The variety, I'd say. One day I'm writing something for the website, and the next I'm at a trade fair talking to customers.",
+      "at": 0.2
+     },
+     {
+      "t": "I'd get bored doing the same thing every day.",
+      "at": 8.3
+     }
+    ],
+    "dur": 11.6
    },
    {
     "q": "Is there anything you don't like about it?",
     "model": "Well, there are a lot of meetings, and most of them could have been an email! Apart from that, I can't really complain.",
     "note": "Hài hước nhẹ là được. *Apart from that* đóng câu trả lời gọn.",
     "audio": "audio/s-work-3q.mp3",
-    "modelAudio": "audio/s-work-3m.mp3"
+    "modelAudio": "audio/s-work-3m.mp3",
+    "lines": [
+     {
+      "t": "Well, there are a lot of meetings, and most of them could have been an email!",
+      "at": 0.2
+     },
+     {
+      "t": "Apart from that, I can't really complain.",
+      "at": 4.5
+     }
+    ],
+    "dur": 7.8
    },
    {
     "q": "Would you like to do a different job in the future?",
     "model": "Maybe one day. I've always wanted to run something of my own, a little café perhaps. But I'd need to save up first, so it won't be any time soon.",
     "note": "Trả lời về tương lai với *I've always wanted to*, *I'd need to*, *it won't be*.",
     "audio": "audio/s-work-4q.mp3",
-    "modelAudio": "audio/s-work-4m.mp3"
+    "modelAudio": "audio/s-work-4m.mp3",
+    "lines": [
+     {
+      "t": "Maybe one day. I've always wanted to run something of my own, a little café perhaps.",
+      "at": 0.2
+     },
+     {
+      "t": "But I'd need to save up first, so it won't be any time soon.",
+      "at": 6.0
+     }
+    ],
+    "dur": 10.0
    }
   ]
  },
@@ -82,28 +174,76 @@
     "model": "I'm a big fan of anything spicy. I grew up with it, so other food can taste a bit plain to me. If I had to choose one dish, it'd be noodle soup.",
     "note": "*If I had to choose… it'd be*: câu điều kiện loại 2, dùng được cho mọi câu hỏi về sở thích.",
     "audio": "audio/s-food-1q.mp3",
-    "modelAudio": "audio/s-food-1m.mp3"
+    "modelAudio": "audio/s-food-1m.mp3",
+    "lines": [
+     {
+      "t": "I'm a big fan of anything spicy.",
+      "at": 0.2
+     },
+     {
+      "t": "I grew up with it, so other food can taste a bit plain to me.",
+      "at": 3.1
+     },
+     {
+      "t": "If I had to choose one dish, it'd be noodle soup.",
+      "at": 7.5
+     }
+    ],
+    "dur": 11.5
    },
    {
     "q": "Do you often cook at home?",
     "model": "Not as often as I should. On weekdays I get home late, so we usually have something quick. At weekends I do cook properly, and I quite enjoy it.",
     "note": "*Not as often as I should*: trả lời tần suất rất tự nhiên. *I do cook* nhấn mạnh sự đối lập.",
     "audio": "audio/s-food-2q.mp3",
-    "modelAudio": "audio/s-food-2m.mp3"
+    "modelAudio": "audio/s-food-2m.mp3",
+    "lines": [
+     {
+      "t": "Not as often as I should.",
+      "at": 0.2
+     },
+     {
+      "t": "On weekdays I get home late, so we usually have something quick.",
+      "at": 2.5
+     },
+     {
+      "t": "At weekends I do cook properly, and I quite enjoy it.",
+      "at": 7.0
+     }
+    ],
+    "dur": 11.5
    },
    {
     "q": "Who taught you to cook?",
     "model": "My grandmother, mostly. She never measured anything, she'd just say 'a bit more', so it took me years to get her recipes right.",
     "note": "Dùng quá khứ và *she'd just say* để kể một thói quen.",
     "audio": "audio/s-food-3q.mp3",
-    "modelAudio": "audio/s-food-3m.mp3"
+    "modelAudio": "audio/s-food-3m.mp3",
+    "lines": [
+     {
+      "t": "My grandmother, mostly. She never measured anything, she'd just say 'a bit more', so it took me years to get her recipes right.",
+      "at": 0.2
+     }
+    ],
+    "dur": 8.9
    },
    {
     "q": "Is there any food you didn't like as a child?",
     "model": "Yes, mushrooms! I used to hide them under my plate. The funny thing is that I love them now.",
     "note": "*Used to* cho thói quen cũ. *The funny thing is that* dẫn tới sự thay đổi.",
     "audio": "audio/s-food-4q.mp3",
-    "modelAudio": "audio/s-food-4m.mp3"
+    "modelAudio": "audio/s-food-4m.mp3",
+    "lines": [
+     {
+      "t": "Yes, mushrooms! I used to hide them under my plate.",
+      "at": 0.2
+     },
+     {
+      "t": "The funny thing is that I love them now.",
+      "at": 4.9
+     }
+    ],
+    "dur": 8.4
    }
   ]
  },
@@ -118,28 +258,68 @@
     "model": "It depends on the season. We've really only got two, a dry one and a wet one, and in the wet one it rains every afternoon, almost like clockwork.",
     "note": "*It depends on* mở câu trả lời khi có nhiều trường hợp. Tập nhấn: *DRY one, WET one*.",
     "audio": "audio/s-weather-1q.mp3",
-    "modelAudio": "audio/s-weather-1m.mp3"
+    "modelAudio": "audio/s-weather-1m.mp3",
+    "lines": [
+     {
+      "t": "It depends on the season.",
+      "at": 0.2
+     },
+     {
+      "t": "We've really only got two, a dry one and a wet one, and in the wet one it rains every afternoon, almost like clockwork.",
+      "at": 2.2
+     }
+    ],
+    "dur": 9.6
    },
    {
     "q": "Do you prefer hot or cold weather?",
     "model": "Cold, without a doubt. You can always put on another jumper, but when it's thirty-eight degrees there's nothing you can do.",
     "note": "So sánh hai bên để giải thích lựa chọn. Tập nối âm: *put_on_another*.",
     "audio": "audio/s-weather-2q.mp3",
-    "modelAudio": "audio/s-weather-2m.mp3"
+    "modelAudio": "audio/s-weather-2m.mp3",
+    "lines": [
+     {
+      "t": "Cold, without a doubt. You can always put on another jumper, but when it's thirty-eight degrees there's nothing you can do.",
+      "at": 0.2
+     }
+    ],
+    "dur": 7.4
    },
    {
     "q": "Does the weather affect your mood?",
     "model": "I think it does, yes. After three or four grey days I get a bit quiet, and then the sun comes out and I suddenly want to phone everybody.",
     "note": "Có ví dụ cụ thể thay vì nói *It affects me a lot*.",
     "audio": "audio/s-weather-3q.mp3",
-    "modelAudio": "audio/s-weather-3m.mp3"
+    "modelAudio": "audio/s-weather-3m.mp3",
+    "lines": [
+     {
+      "t": "I think it does, yes.",
+      "at": 0.2
+     },
+     {
+      "t": "After three or four grey days I get a bit quiet, and then the sun comes out and I suddenly want to phone everybody.",
+      "at": 2.2
+     }
+    ],
+    "dur": 9.1
    },
    {
     "q": "What do you do on rainy days?",
     "model": "If it's the weekend, I stay in, make a big pot of tea and read. If it's a working day, I just get wet!",
     "note": "Tách hai trường hợp bằng *If…*. Câu cuối ngắn, xuống giọng để kết.",
     "audio": "audio/s-weather-4q.mp3",
-    "modelAudio": "audio/s-weather-4m.mp3"
+    "modelAudio": "audio/s-weather-4m.mp3",
+    "lines": [
+     {
+      "t": "If it's the weekend, I stay in, make a big pot of tea and read.",
+      "at": 0.2
+     },
+     {
+      "t": "If it's a working day, I just get wet!",
+      "at": 4.5
+     }
+    ],
+    "dur": 7.6
    }
   ]
  },
@@ -154,28 +334,76 @@
     "model": "Far too often. I pick it up without even thinking. I've started leaving it in another room when I'm eating.",
     "note": "*Far too often* mạnh hơn *very often*. Thêm hành động gần đây với *I've started*.",
     "audio": "audio/s-phone-1q.mp3",
-    "modelAudio": "audio/s-phone-1m.mp3"
+    "modelAudio": "audio/s-phone-1m.mp3",
+    "lines": [
+     {
+      "t": "Far too often. I pick it up without even thinking.",
+      "at": 0.2
+     },
+     {
+      "t": "I've started leaving it in another room when I'm eating.",
+      "at": 4.4
+     }
+    ],
+    "dur": 8.5
    },
    {
     "q": "What do you use it for most?",
     "model": "Messages, mainly, and maps, because I've got no sense of direction at all. I don't really play games on it.",
     "note": "Liệt kê có lý do. Thêm một điều **không** làm để kéo dài.",
     "audio": "audio/s-phone-2q.mp3",
-    "modelAudio": "audio/s-phone-2m.mp3"
+    "modelAudio": "audio/s-phone-2m.mp3",
+    "lines": [
+     {
+      "t": "Messages, mainly, and maps, because I've got no sense of direction at all.",
+      "at": 0.2
+     },
+     {
+      "t": "I don't really play games on it.",
+      "at": 5.8
+     }
+    ],
+    "dur": 8.3
    },
    {
     "q": "Do you prefer calling or sending messages?",
     "model": "Messages for anything practical, because the other person can answer when it suits them. But if it's important, I'd rather hear their voice.",
     "note": "Chia theo tình huống thay vì chọn một bên.",
     "audio": "audio/s-phone-3q.mp3",
-    "modelAudio": "audio/s-phone-3m.mp3"
+    "modelAudio": "audio/s-phone-3m.mp3",
+    "lines": [
+     {
+      "t": "Messages for anything practical, because the other person can answer when it suits them.",
+      "at": 0.2
+     },
+     {
+      "t": "But if it's important, I'd rather hear their voice.",
+      "at": 6.3
+     }
+    ],
+    "dur": 9.8
    },
    {
     "q": "Could you live without your phone for a week?",
     "model": "I'd like to say yes, but honestly, I doubt it. My bank, my tickets, my calendar, it's all in there. Two days, maybe.",
     "note": "*I doubt it* là cách nói *không chắc* rất tự nhiên.",
     "audio": "audio/s-phone-4q.mp3",
-    "modelAudio": "audio/s-phone-4m.mp3"
+    "modelAudio": "audio/s-phone-4m.mp3",
+    "lines": [
+     {
+      "t": "I'd like to say yes, but honestly, I doubt it.",
+      "at": 0.2
+     },
+     {
+      "t": "My bank, my tickets, my calendar, it's all in there.",
+      "at": 3.9
+     },
+     {
+      "t": "Two days, maybe.",
+      "at": 7.9
+     }
+    ],
+    "dur": 10.2
    }
   ]
  },
@@ -201,7 +429,74 @@
      "Kết bằng hình ảnh quay lại đầu câu chuyện. Không cần nói *That's all*."
     ],
     "audio": "audio/s-teacher-1q.mp3",
-    "modelAudio": "audio/s-teacher-1m.mp3"
+    "modelAudio": "audio/s-teacher-1m.mp3",
+    "lines": [
+     {
+      "t": "I'd like to talk about my uncle, who taught me how to repair a bicycle when I was about eleven.",
+      "at": 0.2
+     },
+     {
+      "t": "He's my mother's younger brother, and at that time he had a small workshop behind his house, full of old wheels and tools.",
+      "at": 5.7
+     },
+     {
+      "t": "What I remember best is the way he did it.",
+      "at": 12.7
+     },
+     {
+      "t": "My bike had a flat tyre, and I'd expected him to fix it for me.",
+      "at": 15.8
+     },
+     {
+      "t": "Instead he handed me the tools, sat down on a box and said, 'Right, what do you think we should do first?'",
+      "at": 20.2
+     },
+     {
+      "t": "It took me over an hour.",
+      "at": 26.8
+     },
+     {
+      "t": "He only spoke when I was about to break something.",
+      "at": 28.7
+     },
+     {
+      "t": "He never once took the tools out of my hands, although it must have been painful to watch.",
+      "at": 31.6
+     },
+     {
+      "t": "It's been useful in two ways.",
+      "at": 36.7
+     },
+     {
+      "t": "The obvious one is that I've never had to pay anybody to mend a tyre.",
+      "at": 39.1
+     },
+     {
+      "t": "I've even done it by the side of the road in the rain.",
+      "at": 43.6
+     },
+     {
+      "t": "But the other thing is more important.",
+      "at": 46.7
+     },
+     {
+      "t": "When something goes wrong now, at work for example, my first thought isn't 'Who can I call?'",
+      "at": 49.5
+     },
+     {
+      "t": "It's 'What should I do first?', and I can still hear him saying it.",
+      "at": 55.4
+     },
+     {
+      "t": "He's retired now, but he still has the workshop.",
+      "at": 59.8
+     },
+     {
+      "t": "I took my own nephew there last summer, and my uncle gave him the tools and sat down on the same box.",
+      "at": 63.2
+     }
+    ],
+    "dur": 69.5
    }
   ]
  },
@@ -227,7 +522,62 @@
      "Giải thích *why* bằng một ý (*she notices things*), rồi so sánh với *most of us*."
     ],
     "audio": "audio/s-neighbour-1q.mp3",
-    "modelAudio": "audio/s-neighbour-1m.mp3"
+    "modelAudio": "audio/s-neighbour-1m.mp3",
+    "lines": [
+     {
+      "t": "The person I've chosen is a woman called Mrs Lan, who lives two doors away from us.",
+      "at": 0.2
+     },
+     {
+      "t": "She must be nearly eighty, and she's lived in our street longer than anybody else.",
+      "at": 6.2
+     },
+     {
+      "t": "I got to know her in a slightly embarrassing way.",
+      "at": 11.7
+     },
+     {
+      "t": "I'd locked myself out, it was raining, and she saw me from her window and came down with an umbrella and a cup of tea.",
+      "at": 15.4
+     },
+     {
+      "t": "We've been friends ever since.",
+      "at": 23.0
+     },
+     {
+      "t": "She used to be a nurse, but these days she looks after the cats of the neighbourhood.",
+      "at": 25.9
+     },
+     {
+      "t": "There are eleven of them, and she knows every one by name.",
+      "at": 31.1
+     },
+     {
+      "t": "She also writes down the weather in a notebook every single morning.",
+      "at": 34.9
+     },
+     {
+      "t": "She started when she was twenty, so she's got sixty years of it, in a big cupboard in her hall.",
+      "at": 39.8
+     },
+     {
+      "t": "I suppose what makes her interesting is that she notices things.",
+      "at": 45.8
+     },
+     {
+      "t": "If you ask her about any year, she can tell you when the rains came and what was happening in the street.",
+      "at": 50.5
+     },
+     {
+      "t": "Most of us are looking at our phones.",
+      "at": 56.9
+     },
+     {
+      "t": "She's actually looking. I'd like to be a bit more like that when I'm her age, or, to be honest, even now.",
+      "at": 59.9
+     }
+    ],
+    "dur": 67.5
    }
   ]
  },
@@ -253,7 +603,66 @@
      "Tự đặt câu hỏi *Why does it work?* rồi trả lời: cách chuyển ý tự nhiên và cho mình thời gian nghĩ."
     ],
     "audio": "audio/s-quiet-1q.mp3",
-    "modelAudio": "audio/s-quiet-1m.mp3"
+    "modelAudio": "audio/s-quiet-1m.mp3",
+    "lines": [
+     {
+      "t": "There's a small lake about twenty minutes from where I live, and that's where I go when I need to clear my head.",
+      "at": 0.2
+     },
+     {
+      "t": "It isn't famous at all.",
+      "at": 6.2
+     },
+     {
+      "t": "There's no café, there's no boat hire, just a path around the water and a few wooden benches.",
+      "at": 8.3
+     },
+     {
+      "t": "I try to get there once a week, usually on a Sunday morning, before most people are up.",
+      "at": 14.0
+     },
+     {
+      "t": "In winter I go less often, because the path turns to mud.",
+      "at": 19.1
+     },
+     {
+      "t": "I don't do very much there, and that's the whole point.",
+      "at": 23.1
+     },
+     {
+      "t": "I walk round once, which takes about forty minutes, and then I sit on the same bench and drink coffee from a flask.",
+      "at": 26.4
+     },
+     {
+      "t": "Sometimes there's an old man fishing on the other side.",
+      "at": 33.2
+     },
+     {
+      "t": "We've never spoken, but we always wave.",
+      "at": 36.9
+     },
+     {
+      "t": "Why does it work? Partly because there's no signal, so nobody can reach me.",
+      "at": 39.9
+     },
+     {
+      "t": "But I think it's mostly the sound, or the lack of it.",
+      "at": 45.0
+     },
+     {
+      "t": "In the city there's always something humming, and you stop hearing it.",
+      "at": 48.4
+     },
+     {
+      "t": "When I sit by that lake it suddenly goes quiet, and my shoulders come down about ten centimetres.",
+      "at": 52.4
+     },
+     {
+      "t": "By the time I get home, whatever I was worrying about has usually got a lot smaller.",
+      "at": 58.8
+     }
+    ],
+    "dur": 64.0
    }
   ]
  },
@@ -279,7 +688,62 @@
      "Lý do sâu hơn *it was beautiful*: thời điểm và con người."
     ],
     "audio": "audio/s-city-1q.mp3",
-    "modelAudio": "audio/s-city-1m.mp3"
+    "modelAudio": "audio/s-city-1m.mp3",
+    "lines": [
+     {
+      "t": "I'm going to tell you about a town in the mountains, a few hours north of where I live.",
+      "at": 0.2
+     },
+     {
+      "t": "I went there about four years ago with two friends from university, right after our final exams.",
+      "at": 5.9
+     },
+     {
+      "t": "We hadn't really planned anything.",
+      "at": 13.1
+     },
+     {
+      "t": "We got off the bus in thick fog, and we couldn't see the other side of the street.",
+      "at": 15.9
+     },
+     {
+      "t": "So for the first day we simply walked around and ate.",
+      "at": 20.9
+     },
+     {
+      "t": "There's a night market where they grill sweet potatoes over charcoal, and I must have had five.",
+      "at": 25.1
+     },
+     {
+      "t": "On the second morning the fog had gone, and only then did we realise that there was an enormous valley right in front of our hotel.",
+      "at": 31.5
+     },
+     {
+      "t": "We hired bicycles and went down through the rice fields, which was easy, and then we had to come back up, which wasn't.",
+      "at": 40.4
+     },
+     {
+      "t": "I think I enjoyed it so much because of the timing.",
+      "at": 48.2
+     },
+     {
+      "t": "We'd been studying for months, and we all knew that we were about to move to different cities.",
+      "at": 52.2
+     },
+     {
+      "t": "So we weren't in a hurry to see everything.",
+      "at": 57.6
+     },
+     {
+      "t": "We were just happy to be together.",
+      "at": 60.7
+     },
+     {
+      "t": "I've been back since then, and it was still lovely, but it wasn't quite the same without them.",
+      "at": 63.5
+     }
+    ],
+    "dur": 69.2
    }
   ]
  },
@@ -305,7 +769,66 @@
      "Lời thoại ngắn mang nhiều cảm xúc hơn *It is very meaningful to me*."
     ],
     "audio": "audio/s-gift-1q.mp3",
-    "modelAudio": "audio/s-gift-1m.mp3"
+    "modelAudio": "audio/s-gift-1m.mp3",
+    "lines": [
+     {
+      "t": "I'd like to describe my watch.",
+      "at": 0.2
+     },
+     {
+      "t": "It's quite plain, with a white face and a brown leather strap, and it isn't worth very much.",
+      "at": 2.5
+     },
+     {
+      "t": "In fact the strap has cost more than the watch, because I've changed it four times.",
+      "at": 8.0
+     },
+     {
+      "t": "I've had it for about twelve years, but it's much older than that.",
+      "at": 12.9
+     },
+     {
+      "t": "It belonged to my grandfather.",
+      "at": 17.0
+     },
+     {
+      "t": "He bought it with his first month's salary, when he was working on the railway, and he gave it to me on the day I left home to go to university.",
+      "at": 19.3
+     },
+     {
+      "t": "I wear it nearly every day.",
+      "at": 27.3
+     },
+     {
+      "t": "You have to wind it up each morning, and it loses about five minutes a week, so it's not terribly practical.",
+      "at": 29.4
+     },
+     {
+      "t": "If I need the exact time, I look at my phone.",
+      "at": 35.6
+     },
+     {
+      "t": "As for why it matters, well, he wasn't a man who talked much about his feelings.",
+      "at": 38.8
+     },
+     {
+      "t": "When he gave it to me, all he said was, 'Don't be late.'",
+      "at": 43.9
+     },
+     {
+      "t": "I didn't think much of it then.",
+      "at": 48.1
+     },
+     {
+      "t": "But he died a couple of years later, and now every morning, when I wind it, I think of him for about ten seconds.",
+      "at": 50.3
+     },
+     {
+      "t": "I can't imagine a more expensive watch doing that.",
+      "at": 56.9
+     }
+    ],
+    "dur": 60.5
    }
   ]
  },
@@ -331,7 +854,62 @@
      "Ý bất ngờ ở cuối: có ích vì ít chức năng. Người nghe nhớ câu này."
     ],
     "audio": "audio/s-app-1q.mp3",
-    "modelAudio": "audio/s-app-1m.mp3"
+    "modelAudio": "audio/s-app-1m.mp3",
+    "lines": [
+     {
+      "t": "The thing I've chosen is my e-reader.",
+      "at": 0.2
+     },
+     {
+      "t": "It's a small, flat device, a bit lighter than a paperback, and all it does is show books.",
+      "at": 3.5
+     },
+     {
+      "t": "I got it about five years ago, and I have to admit I didn't want one.",
+      "at": 9.7
+     },
+     {
+      "t": "I love the smell of real books and all that.",
+      "at": 14.4
+     },
+     {
+      "t": "But I was travelling a lot for work, and after carrying four novels to an airport and paying extra for my suitcase, I gave in.",
+      "at": 17.9
+     },
+     {
+      "t": "I mainly use it on the bus and in bed.",
+      "at": 26.4
+     },
+     {
+      "t": "I can change the size of the letters, which is a relief when my eyes are tired, and I can look up a word just by touching it.",
+      "at": 29.7
+     },
+     {
+      "t": "That's helped my English enormously, because I used to skip the words I didn't know.",
+      "at": 38.0
+     },
+     {
+      "t": "What makes it so useful, though, is something it can't do.",
+      "at": 43.3
+     },
+     {
+      "t": "It doesn't ring, it doesn't show me the news, and nobody can send me a message on it.",
+      "at": 47.3
+     },
+     {
+      "t": "When I read on my phone, I last about three minutes.",
+      "at": 52.8
+     },
+     {
+      "t": "With this I can read for an hour.",
+      "at": 56.7
+     },
+     {
+      "t": "So in a way, it's useful because it's a bit stupid.",
+      "at": 59.6
+     }
+    ],
+    "dur": 63.7
    }
   ]
  },
@@ -357,7 +935,74 @@
      "Hai bài học, một nhỏ một lớn. *If I'd waited, … would have*: câu điều kiện loại 3."
     ],
     "audio": "audio/s-mistake-1q.mp3",
-    "modelAudio": "audio/s-mistake-1m.mp3"
+    "modelAudio": "audio/s-mistake-1m.mp3",
+    "lines": [
+     {
+      "t": "This happened about six years ago, in the first month of my first job.",
+      "at": 0.2
+     },
+     {
+      "t": "I was working for a travel company, and I was so keen to impress everybody that I never asked for help.",
+      "at": 4.8
+     },
+     {
+      "t": "One afternoon I had to book a coach for a school trip, forty children and three teachers.",
+      "at": 11.0
+     },
+     {
+      "t": "I sent the email, I was very pleased with myself, and I went home.",
+      "at": 16.5
+     },
+     {
+      "t": "What I hadn't noticed was that I'd written the wrong month.",
+      "at": 20.8
+     },
+     {
+      "t": "The coach was booked for the fourth of June, and the trip was on the fourth of May.",
+      "at": 24.5
+     },
+     {
+      "t": "I found out when a teacher phoned me at seven in the morning from the school gate, with forty children behind her.",
+      "at": 29.3
+     },
+     {
+      "t": "I've never felt so sick in my life.",
+      "at": 35.6
+     },
+     {
+      "t": "I told my boss straight away, and she didn't shout.",
+      "at": 38.3
+     },
+     {
+      "t": "She just picked up the phone, called every coach company in the city, and by half past eight they were on their way.",
+      "at": 41.5
+     },
+     {
+      "t": "I learned two things that day.",
+      "at": 48.2
+     },
+     {
+      "t": "One is very simple: I read every date out loud before I press 'send'.",
+      "at": 50.5
+     },
+     {
+      "t": "The other is that a mistake gets worse every minute you hide it.",
+      "at": 55.0
+     },
+     {
+      "t": "If I'd waited, those children would have spent the day in the playground.",
+      "at": 59.3
+     },
+     {
+      "t": "So now, when I get something wrong, I say so immediately.",
+      "at": 63.6
+     },
+     {
+      "t": "It's horrible for about a minute, and then somebody helps you.",
+      "at": 67.5
+     }
+    ],
+    "dur": 71.4
    }
   ]
  },
@@ -383,7 +1028,58 @@
      "*Whom I'd always thought of as old*: mệnh đề quan hệ. Kết bằng điều thay đổi ở người nói."
     ],
     "audio": "audio/s-celebration-1q.mp3",
-    "modelAudio": "audio/s-celebration-1m.mp3"
+    "modelAudio": "audio/s-celebration-1m.mp3",
+    "lines": [
+     {
+      "t": "I'd like to talk about my grandparents' golden wedding, so fifty years of marriage, which we celebrated the summer before last.",
+      "at": 0.2
+     },
+     {
+      "t": "There were about sixty of us, all squeezed into my aunt's garden.",
+      "at": 8.8
+     },
+     {
+      "t": "Some of the relatives had come a very long way, and there were cousins I'd only ever seen in photographs.",
+      "at": 13.3
+     },
+     {
+      "t": "Everybody had been asked to bring one dish and one story.",
+      "at": 20.2
+     },
+     {
+      "t": "So we ate, far too much, and then after dinner people stood up one by one and told their stories.",
+      "at": 24.7
+     },
+     {
+      "t": "My great-uncle told us how my grandfather had cycled thirty kilometres in the rain just to borrow a book from my grandmother, and then given it back the next day without reading it.",
+      "at": 31.4
+     },
+     {
+      "t": "She was laughing so hard that she had to sit down.",
+      "at": 43.4
+     },
+     {
+      "t": "Apparently, she'd known all along.",
+      "at": 47.1
+     },
+     {
+      "t": "I've been to more expensive parties, but none of them felt like that one.",
+      "at": 50.0
+     },
+     {
+      "t": "I think it's because nobody was performing for a camera.",
+      "at": 54.6
+     },
+     {
+      "t": "We were just listening. And I found out that my grandparents, whom I'd always thought of as old, had once been young and a bit silly.",
+      "at": 58.7
+     },
+     {
+      "t": "I looked at them differently after that evening, and I still do.",
+      "at": 67.4
+     }
+    ],
+    "dur": 71.7
    }
   ]
  },
@@ -398,21 +1094,78 @@
     "model": "I'd say the main thing is patience. Of course teachers need to know their subject, but plenty of people know a subject and can't explain it. A good teacher is willing to say the same thing in three different ways until it makes sense. I had a maths teacher like that, and she's the only reason I passed.",
     "note": "Ý kiến → thừa nhận ý khác (*Of course*) → giải thích → ví dụ ngắn.",
     "audio": "audio/s-learning-1q.mp3",
-    "modelAudio": "audio/s-learning-1m.mp3"
+    "modelAudio": "audio/s-learning-1m.mp3",
+    "lines": [
+     {
+      "t": "I'd say the main thing is patience.",
+      "at": 0.2
+     },
+     {
+      "t": "Of course teachers need to know their subject, but plenty of people know a subject and can't explain it.",
+      "at": 2.9
+     },
+     {
+      "t": "A good teacher is willing to say the same thing in three different ways until it makes sense.",
+      "at": 8.9
+     },
+     {
+      "t": "I had a maths teacher like that, and she's the only reason I passed.",
+      "at": 14.3
+     }
+    ],
+    "dur": 18.9
    },
    {
     "q": "Is it better to learn from a person or from the internet?",
     "model": "It depends what you're learning. For something practical, like changing a tap, a video's perfect, because you can stop it and play it again. But for a language or a musical instrument, I think you need somebody who can hear your mistakes. The internet can show you what to do. It can't tell you what you're doing wrong.",
     "note": "Chia trường hợp với *It depends*. Câu cuối tóm lại bằng một phép đối.",
     "audio": "audio/s-learning-2q.mp3",
-    "modelAudio": "audio/s-learning-2m.mp3"
+    "modelAudio": "audio/s-learning-2m.mp3",
+    "lines": [
+     {
+      "t": "It depends what you're learning.",
+      "at": 0.2
+     },
+     {
+      "t": "For something practical, like changing a tap, a video's perfect, because you can stop it and play it again.",
+      "at": 2.4
+     },
+     {
+      "t": "But for a language or a musical instrument, I think you need somebody who can hear your mistakes.",
+      "at": 8.7
+     },
+     {
+      "t": "The internet can show you what to do.",
+      "at": 14.5
+     },
+     {
+      "t": "It can't tell you what you're doing wrong.",
+      "at": 17.1
+     }
+    ],
+    "dur": 19.9
    },
    {
     "q": "Should children be allowed to choose what they study?",
     "model": "To some extent, yes. If a child of fourteen loves art, I can't see the point of forcing her to give it up. That said, I don't think very young children should choose, because they'd drop anything that's difficult, and they don't know yet what they'll need. So perhaps the choice should grow with their age.",
     "note": "Lập trường có mức độ: *To some extent*. *That said* mở ý ngược lại. Kết bằng giải pháp dung hoà.",
     "audio": "audio/s-learning-3q.mp3",
-    "modelAudio": "audio/s-learning-3m.mp3"
+    "modelAudio": "audio/s-learning-3m.mp3",
+    "lines": [
+     {
+      "t": "To some extent, yes. If a child of fourteen loves art, I can't see the point of forcing her to give it up.",
+      "at": 0.2
+     },
+     {
+      "t": "That said, I don't think very young children should choose, because they'd drop anything that's difficult, and they don't know yet what they'll need.",
+      "at": 7.1
+     },
+     {
+      "t": "So perhaps the choice should grow with their age.",
+      "at": 14.7
+     }
+    ],
+    "dur": 18.0
    }
   ]
  },
@@ -427,21 +1180,70 @@
     "model": "I think so, yes, even if it's only to say hello. You don't have to be best friends, but there are moments when the person next door is the only one who can help, if you're ill, say, or you've lost your keys. A friend on the other side of the city isn't much use at midnight.",
     "note": "Ví dụ cụ thể (*ill, lost your keys*) thay cho *in many situations*.",
     "audio": "audio/s-neighbours-1q.mp3",
-    "modelAudio": "audio/s-neighbours-1m.mp3"
+    "modelAudio": "audio/s-neighbours-1m.mp3",
+    "lines": [
+     {
+      "t": "I think so, yes, even if it's only to say hello.",
+      "at": 0.2
+     },
+     {
+      "t": "You don't have to be best friends, but there are moments when the person next door is the only one who can help, if you're ill, say, or you've lost your keys.",
+      "at": 4.1
+     },
+     {
+      "t": "A friend on the other side of the city isn't much use at midnight.",
+      "at": 13.6
+     }
+    ],
+    "dur": 18.2
    },
    {
     "q": "Why do some people prefer not to speak to their neighbours?",
     "model": "Partly it's because they're tired. After ten hours at work, nobody wants a conversation on the stairs. And I suppose some people worry that if they're too friendly, they'll never be left in peace. I can understand that, actually.",
     "note": "Hai lý do nối bằng *Partly… And I suppose*. Tỏ ra hiểu quan điểm khác.",
     "audio": "audio/s-neighbours-2q.mp3",
-    "modelAudio": "audio/s-neighbours-2m.mp3"
+    "modelAudio": "audio/s-neighbours-2m.mp3",
+    "lines": [
+     {
+      "t": "Partly it's because they're tired.",
+      "at": 0.2
+     },
+     {
+      "t": "After ten hours at work, nobody wants a conversation on the stairs.",
+      "at": 2.8
+     },
+     {
+      "t": "And I suppose some people worry that if they're too friendly, they'll never be left in peace.",
+      "at": 7.9
+     },
+     {
+      "t": "I can understand that, actually.",
+      "at": 13.7
+     }
+    ],
+    "dur": 16.5
    },
    {
     "q": "What can a city do to bring people together?",
     "model": "One idea is to give them something to do side by side. In my area the council turned an empty piece of land into small gardens, and suddenly people who'd never spoken were swapping tomatoes. I think it works better than organising a party, because you don't have to think of anything to say.",
     "note": "Giải pháp + ví dụ có thật + so sánh với cách khác.",
     "audio": "audio/s-neighbours-3q.mp3",
-    "modelAudio": "audio/s-neighbours-3m.mp3"
+    "modelAudio": "audio/s-neighbours-3m.mp3",
+    "lines": [
+     {
+      "t": "One idea is to give them something to do side by side.",
+      "at": 0.2
+     },
+     {
+      "t": "In my area the council turned an empty piece of land into small gardens, and suddenly people who'd never spoken were swapping tomatoes.",
+      "at": 4.7
+     },
+     {
+      "t": "I think it works better than organising a party, because you don't have to think of anything to say.",
+      "at": 14.9
+     }
+    ],
+    "dur": 21.0
    }
   ]
  },
@@ -456,21 +1258,66 @@
     "model": "The biggest difference is probably the pace. In a city everything's open late and everyone's in a hurry, whereas in the country the day still follows the light. Services are another thing. My cousin lives in a village, and she has to drive forty minutes to see a dentist. On the other hand, she pays a third of what I pay in rent.",
     "note": "So theo từng tiêu chí: nhịp sống, dịch vụ, giá thuê. *Whereas, On the other hand* nối hai bên.",
     "audio": "audio/s-cities-1q.mp3",
-    "modelAudio": "audio/s-cities-1m.mp3"
+    "modelAudio": "audio/s-cities-1m.mp3",
+    "lines": [
+     {
+      "t": "The biggest difference is probably the pace.",
+      "at": 0.2
+     },
+     {
+      "t": "In a city everything's open late and everyone's in a hurry, whereas in the country the day still follows the light.",
+      "at": 3.0
+     },
+     {
+      "t": "Services are another thing. My cousin lives in a village, and she has to drive forty minutes to see a dentist.",
+      "at": 9.9
+     },
+     {
+      "t": "On the other hand, she pays a third of what I pay in rent.",
+      "at": 16.9
+     }
+    ],
+    "dur": 20.9
    },
    {
     "q": "Has your home town changed much in recent years?",
     "model": "Enormously. When I was a child there were rice fields at the end of our road, and now there's a shopping centre. It's far more convenient than it used to be, I can't deny that. But it's noisier too, and I don't recognise most of the faces any more.",
     "note": "So xưa và nay: *When I was a child… now*; *than it used to be*; *any more*.",
     "audio": "audio/s-cities-2q.mp3",
-    "modelAudio": "audio/s-cities-2m.mp3"
+    "modelAudio": "audio/s-cities-2m.mp3",
+    "lines": [
+     {
+      "t": "Enormously. When I was a child there were rice fields at the end of our road, and now there's a shopping centre.",
+      "at": 0.2
+     },
+     {
+      "t": "It's far more convenient than it used to be, I can't deny that.",
+      "at": 7.1
+     },
+     {
+      "t": "But it's noisier too, and I don't recognise most of the faces any more.",
+      "at": 11.2
+     }
+    ],
+    "dur": 15.7
    },
    {
     "q": "Do young people and older people want different things from a city?",
     "model": "To a certain extent. Younger people tend to look for jobs and somewhere to go in the evening, while older people care more about quiet streets and a good hospital. But I think both would like places to sit down without having to buy a coffee, and we don't have nearly enough of those.",
     "note": "*Tend to* tránh nói quá. Sau khi nêu khác nhau, chỉ ra một điểm **giống nhau**.",
     "audio": "audio/s-cities-3q.mp3",
-    "modelAudio": "audio/s-cities-3m.mp3"
+    "modelAudio": "audio/s-cities-3m.mp3",
+    "lines": [
+     {
+      "t": "To a certain extent. Younger people tend to look for jobs and somewhere to go in the evening, while older people care more about quiet streets and a good hospital.",
+      "at": 0.2
+     },
+     {
+      "t": "But I think both would like places to sit down without having to buy a coffee, and we don't have nearly enough of those.",
+      "at": 9.9
+     }
+    ],
+    "dur": 16.7
    }
   ]
  },
@@ -485,21 +1332,74 @@
     "model": "Well, the obvious change is that people buy far more online. My parents used to spend every Saturday morning in town, and now they order most things from the sofa. I think we also buy things more often but keep them for less time, clothes especially.",
     "note": "Một thay đổi dễ thấy, một thay đổi ít người nghĩ tới.",
     "audio": "audio/s-shopping-1q.mp3",
-    "modelAudio": "audio/s-shopping-1m.mp3"
+    "modelAudio": "audio/s-shopping-1m.mp3",
+    "lines": [
+     {
+      "t": "Well, the obvious change is that people buy far more online.",
+      "at": 0.2
+     },
+     {
+      "t": "My parents used to spend every Saturday morning in town, and now they order most things from the sofa.",
+      "at": 4.9
+     },
+     {
+      "t": "I think we also buy things more often but keep them for less time, clothes especially.",
+      "at": 12.1
+     }
+    ],
+    "dur": 18.1
    },
    {
     "q": "Is shopping online better than going to a shop?",
     "model": "It's certainly quicker, and you can compare prices in seconds. But you can't touch anything, and I've sent back more shoes than I'd like to admit. So for books or light bulbs, online every time. For something I'm going to wear, I'd still rather go to a shop.",
     "note": "So sánh hai mặt rồi kết theo loại hàng: câu trả lời rõ và có thật.",
     "audio": "audio/s-shopping-2q.mp3",
-    "modelAudio": "audio/s-shopping-2m.mp3"
+    "modelAudio": "audio/s-shopping-2m.mp3",
+    "lines": [
+     {
+      "t": "It's certainly quicker, and you can compare prices in seconds.",
+      "at": 0.2
+     },
+     {
+      "t": "But you can't touch anything, and I've sent back more shoes than I'd like to admit.",
+      "at": 4.7
+     },
+     {
+      "t": "So for books or light bulbs, online every time.",
+      "at": 9.9
+     },
+     {
+      "t": "For something I'm going to wear, I'd still rather go to a shop.",
+      "at": 14.0
+     }
+    ],
+    "dur": 18.3
    },
    {
     "q": "Are small shops still important?",
     "model": "I'd say they're more important than ever, precisely because there are fewer of them. A supermarket's cheaper, but nobody there knows your name. In the little shop near us, the owner keeps a loaf of bread for my grandmother every day. You can't put that on a website.",
     "note": "*Precisely because* nhấn lý do. Ví dụ nhỏ thay cho *They are good for the community*.",
     "audio": "audio/s-shopping-3q.mp3",
-    "modelAudio": "audio/s-shopping-3m.mp3"
+    "modelAudio": "audio/s-shopping-3m.mp3",
+    "lines": [
+     {
+      "t": "I'd say they're more important than ever, precisely because there are fewer of them.",
+      "at": 0.2
+     },
+     {
+      "t": "A supermarket's cheaper, but nobody there knows your name.",
+      "at": 5.7
+     },
+     {
+      "t": "In the little shop near us, the owner keeps a loaf of bread for my grandmother every day.",
+      "at": 9.8
+     },
+     {
+      "t": "You can't put that on a website.",
+      "at": 15.6
+     }
+    ],
+    "dur": 18.4
    }
   ]
  },
@@ -514,21 +1414,82 @@
     "model": "I think it's mainly because they're made to feel out of date. A new model comes out every year, and the old one suddenly seems slow, even if there's nothing wrong with it. And the batteries don't help. When it costs nearly as much to repair a phone as to buy one, most people will just buy one.",
     "note": "Nguyên nhân 1 + nguyên nhân 2 + câu điều kiện *When…, most people will*.",
     "audio": "audio/s-techlife-1q.mp3",
-    "modelAudio": "audio/s-techlife-1m.mp3"
+    "modelAudio": "audio/s-techlife-1m.mp3",
+    "lines": [
+     {
+      "t": "I think it's mainly because they're made to feel out of date.",
+      "at": 0.2
+     },
+     {
+      "t": "A new model comes out every year, and the old one suddenly seems slow, even if there's nothing wrong with it.",
+      "at": 4.0
+     },
+     {
+      "t": "And the batteries don't help.",
+      "at": 10.3
+     },
+     {
+      "t": "When it costs nearly as much to repair a phone as to buy one, most people will just buy one.",
+      "at": 12.4
+     }
+    ],
+    "dur": 18.3
    },
    {
     "q": "What effect does this have on the environment?",
     "model": "A pretty serious one, I'm afraid. The metals inside a phone have to be dug out of the ground, and that uses huge amounts of water and energy. And then a lot of old phones end up in a drawer or, worse, in a rubbish dump. As a result, we keep digging for metals that we've already got.",
     "note": "Chuỗi hậu quả: khai thác → vứt bỏ → *As a result*.",
     "audio": "audio/s-techlife-2q.mp3",
-    "modelAudio": "audio/s-techlife-2m.mp3"
+    "modelAudio": "audio/s-techlife-2m.mp3",
+    "lines": [
+     {
+      "t": "A pretty serious one, I'm afraid.",
+      "at": 0.2
+     },
+     {
+      "t": "The metals inside a phone have to be dug out of the ground, and that uses huge amounts of water and energy.",
+      "at": 3.0
+     },
+     {
+      "t": "And then a lot of old phones end up in a drawer or, worse, in a rubbish dump.",
+      "at": 9.5
+     },
+     {
+      "t": "As a result, we keep digging for metals that we've already got.",
+      "at": 14.4
+     }
+    ],
+    "dur": 18.5
    },
    {
     "q": "Do you think computers will replace teachers one day?",
     "model": "I very much doubt it. They'll probably take over some of the routine work, like marking tests, and that would be a good thing. But children don't only go to school for information. They need somebody who notices when they're unhappy. So I imagine the job will change, but it won't disappear.",
     "note": "Các mức chắc chắn: *I doubt it, will probably, I imagine, won't*.",
     "audio": "audio/s-techlife-3q.mp3",
-    "modelAudio": "audio/s-techlife-3m.mp3"
+    "modelAudio": "audio/s-techlife-3m.mp3",
+    "lines": [
+     {
+      "t": "I very much doubt it.",
+      "at": 0.2
+     },
+     {
+      "t": "They'll probably take over some of the routine work, like marking tests, and that would be a good thing.",
+      "at": 2.3
+     },
+     {
+      "t": "But children don't only go to school for information.",
+      "at": 7.9
+     },
+     {
+      "t": "They need somebody who notices when they're unhappy.",
+      "at": 11.4
+     },
+     {
+      "t": "So I imagine the job will change, but it won't disappear.",
+      "at": 15.0
+     }
+    ],
+    "dur": 18.7
    }
   ]
  },
@@ -543,21 +1504,1818 @@
     "model": "Lack of time is the usual excuse, but I'm not sure it's the real reason. Most of us find time to watch a series. I think it's more that our days are built around sitting. We sit in the car, we sit at work, we sit on the sofa. Unless you plan to move, you simply don't.",
     "note": "Bác một lý do quen rồi đưa ra lý do của mình. Lặp *we sit* có chủ ý để nhấn.",
     "audio": "audio/s-health-1q.mp3",
-    "modelAudio": "audio/s-health-1m.mp3"
+    "modelAudio": "audio/s-health-1m.mp3",
+    "lines": [
+     {
+      "t": "Lack of time is the usual excuse, but I'm not sure it's the real reason.",
+      "at": 0.2
+     },
+     {
+      "t": "Most of us find time to watch a series.",
+      "at": 5.5
+     },
+     {
+      "t": "I think it's more that our days are built around sitting.",
+      "at": 8.6
+     },
+     {
+      "t": "We sit in the car, we sit at work, we sit on the sofa.",
+      "at": 12.5
+     },
+     {
+      "t": "Unless you plan to move, you simply don't.",
+      "at": 16.8
+     }
+    ],
+    "dur": 20.2
    },
    {
     "q": "What could governments do about it?",
     "model": "They could start by making walking pleasant. If there were wide pavements and some shade, a lot of people would walk to the bus instead of driving. It isn't very exciting, but I think it would do more good than another advertisement telling us to join a gym.",
     "note": "Câu điều kiện loại 2 cho đề xuất: *If there were…, people would…*.",
     "audio": "audio/s-health-2q.mp3",
-    "modelAudio": "audio/s-health-2m.mp3"
+    "modelAudio": "audio/s-health-2m.mp3",
+    "lines": [
+     {
+      "t": "They could start by making walking pleasant.",
+      "at": 0.2
+     },
+     {
+      "t": "If there were wide pavements and some shade, a lot of people would walk to the bus instead of driving.",
+      "at": 3.4
+     },
+     {
+      "t": "It isn't very exciting, but I think it would do more good than another advertisement telling us to join a gym.",
+      "at": 10.1
+     }
+    ],
+    "dur": 17.1
    },
    {
     "q": "How do you think people's diets will change in the future?",
     "model": "I expect we'll eat less meat, partly because of the price and partly because of the climate. We might even get used to insects, though I can't say I'm looking forward to it. What I hope is that people will start cooking again, because at the moment we're going in the other direction.",
     "note": "Dự đoán có độ chắc khác nhau: *I expect, might, I hope*.",
     "audio": "audio/s-health-3q.mp3",
-    "modelAudio": "audio/s-health-3m.mp3"
+    "modelAudio": "audio/s-health-3m.mp3",
+    "lines": [
+     {
+      "t": "I expect we'll eat less meat, partly because of the price and partly because of the climate.",
+      "at": 0.2
+     },
+     {
+      "t": "We might even get used to insects, though I can't say I'm looking forward to it.",
+      "at": 6.4
+     },
+     {
+      "t": "What I hope is that people will start cooking again, because at the moment we're going in the other direction.",
+      "at": 11.4
+     }
+    ],
+    "dur": 18.4
+   }
+  ]
+ },
+ {
+  "id": "hometown",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Your home town",
+  "questions": [
+   {
+    "q": "Where are you from?",
+    "model": "I'm from a small town near the coast, about two hours from the capital. Most people have never heard of it, unless they like seafood.",
+    "note": "Tên nơi + vị trí + một chi tiết riêng. Không cần đọc địa chỉ đầy đủ.",
+    "audio": "audio/s-hometown-1q.mp3",
+    "modelAudio": "audio/s-hometown-1m.mp3",
+    "lines": [
+     {
+      "t": "I'm from a small town near the coast, about two hours from the capital.",
+      "at": 0.2
+     },
+     {
+      "t": "Most people have never heard of it, unless they like seafood.",
+      "at": 4.6
+     }
+    ],
+    "dur": 8.7
+   },
+   {
+    "q": "What is your home town known for?",
+    "model": "Fish sauce, believe it or not. You can smell it when the wind's in the right direction. Visitors find it strange, but to me it smells of home.",
+    "note": "*Believe it or not* báo một điều bất ngờ. *It smells of home* nối nơi chốn với cảm xúc.",
+    "audio": "audio/s-hometown-2q.mp3",
+    "modelAudio": "audio/s-hometown-2m.mp3",
+    "lines": [
+     {
+      "t": "Fish sauce, believe it or not.",
+      "at": 0.2
+     },
+     {
+      "t": "You can smell it when the wind's in the right direction.",
+      "at": 2.6
+     },
+     {
+      "t": "Visitors find it strange, but to me it smells of home.",
+      "at": 6.1
+     }
+    ],
+    "dur": 10.0
+   },
+   {
+    "q": "Do you still live there?",
+    "model": "No, I moved away when I was eighteen, to go to university. I still go back for the New Year, though, and whenever my mother says she misses me.",
+    "note": "Quá khứ đơn cho lần chuyển đi, hiện tại đơn cho thói quen trở về.",
+    "audio": "audio/s-hometown-3q.mp3",
+    "modelAudio": "audio/s-hometown-3m.mp3",
+    "lines": [
+     {
+      "t": "No, I moved away when I was eighteen, to go to university.",
+      "at": 0.2
+     },
+     {
+      "t": "I still go back for the New Year, though, and whenever my mother says she misses me.",
+      "at": 4.5
+     }
+    ],
+    "dur": 9.3
+   },
+   {
+    "q": "Is it a good place for young people?",
+    "model": "It depends what they want. If they like the sea and a quiet life, it's perfect. But there aren't many jobs, so most of my school friends have left too.",
+    "note": "*It depends* + hai trường hợp + kết quả với hiện tại hoàn thành.",
+    "audio": "audio/s-hometown-4q.mp3",
+    "modelAudio": "audio/s-hometown-4m.mp3",
+    "lines": [
+     {
+      "t": "It depends what they want.",
+      "at": 0.2
+     },
+     {
+      "t": "If they like the sea and a quiet life, it's perfect.",
+      "at": 2.4
+     },
+     {
+      "t": "But there aren't many jobs, so most of my school friends have left too.",
+      "at": 6.2
+     }
+    ],
+    "dur": 10.6
+   }
+  ]
+ },
+ {
+  "id": "music",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Music",
+  "questions": [
+   {
+    "q": "What kind of music do you like?",
+    "model": "All sorts, really, but mainly songs with good words. If I can't understand the story, I lose interest pretty quickly.",
+    "note": "*All sorts, really, but mainly…*: mở rộng rồi thu hẹp.",
+    "audio": "audio/s-music-1q.mp3",
+    "modelAudio": "audio/s-music-1m.mp3",
+    "lines": [
+     {
+      "t": "All sorts, really, but mainly songs with good words.",
+      "at": 0.2
+     },
+     {
+      "t": "If I can't understand the story, I lose interest pretty quickly.",
+      "at": 4.2
+     }
+    ],
+    "dur": 9.1
+   },
+   {
+    "q": "When do you usually listen to music?",
+    "model": "When I'm doing something boring, like washing up or sitting in traffic. I can't listen while I'm working, because I end up singing.",
+    "note": "Có cả lúc nghe và lúc **không** nghe được.",
+    "audio": "audio/s-music-2q.mp3",
+    "modelAudio": "audio/s-music-2m.mp3",
+    "lines": [
+     {
+      "t": "When I'm doing something boring, like washing up or sitting in traffic.",
+      "at": 0.2
+     },
+     {
+      "t": "I can't listen while I'm working, because I end up singing.",
+      "at": 5.0
+     }
+    ],
+    "dur": 8.9
+   },
+   {
+    "q": "Can you play a musical instrument?",
+    "model": "Not really. I had guitar lessons for about six months when I was twelve, and I can still play one song. It's not a very good song, either.",
+    "note": "Trả lời thật và hài. *I can still* nối quá khứ với hiện tại.",
+    "audio": "audio/s-music-3q.mp3",
+    "modelAudio": "audio/s-music-3m.mp3",
+    "lines": [
+     {
+      "t": "Not really. I had guitar lessons for about six months when I was twelve, and I can still play one song.",
+      "at": 0.2
+     },
+     {
+      "t": "It's not a very good song, either.",
+      "at": 7.6
+     }
+    ],
+    "dur": 10.5
+   },
+   {
+    "q": "Have you ever been to a concert?",
+    "model": "Yes, a few times. The last one was in the spring, a local band in a tiny club. It was so loud that I couldn't hear properly the next day, but I'd go again.",
+    "note": "*Have you ever* → hiện tại hoàn thành, sau đó quá khứ đơn cho lần cụ thể. *So … that*.",
+    "audio": "audio/s-music-4q.mp3",
+    "modelAudio": "audio/s-music-4m.mp3",
+    "lines": [
+     {
+      "t": "Yes, a few times. The last one was in the spring, a local band in a tiny club.",
+      "at": 0.2
+     },
+     {
+      "t": "It was so loud that I couldn't hear properly the next day, but I'd go again.",
+      "at": 6.9
+     }
+    ],
+    "dur": 12.1
+   }
+  ]
+ },
+ {
+  "id": "sport",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Sport and exercise",
+  "questions": [
+   {
+    "q": "Do you play any sport?",
+    "model": "I play badminton, usually once a week with some people from work. None of us is any good, but we laugh a lot.",
+    "note": "*None of us is any good*: cách nói tự nhiên cho *we are bad*.",
+    "audio": "audio/s-sport-1q.mp3",
+    "modelAudio": "audio/s-sport-1m.mp3",
+    "lines": [
+     {
+      "t": "I play badminton, usually once a week with some people from work.",
+      "at": 0.2
+     },
+     {
+      "t": "None of us is any good, but we laugh a lot.",
+      "at": 4.8
+     }
+    ],
+    "dur": 7.9
+   },
+   {
+    "q": "Did you enjoy sport at school?",
+    "model": "I hated it, to be honest. We had to run round a field in the heat, and I was always last. It's funny, because I quite like running now.",
+    "note": "Đối lập xưa và nay. *To be honest* chuẩn bị cho câu trả lời trái mong đợi.",
+    "audio": "audio/s-sport-2q.mp3",
+    "modelAudio": "audio/s-sport-2m.mp3",
+    "lines": [
+     {
+      "t": "I hated it, to be honest.",
+      "at": 0.2
+     },
+     {
+      "t": "We had to run round a field in the heat, and I was always last.",
+      "at": 2.5
+     },
+     {
+      "t": "It's funny, because I quite like running now.",
+      "at": 6.6
+     }
+    ],
+    "dur": 9.6
+   },
+   {
+    "q": "Do you prefer watching sport or doing it?",
+    "model": "Doing it, on the whole. I'll watch a big football match if there are friends round, but on my own I'd get bored after twenty minutes.",
+    "note": "*On the whole* + ngoại lệ có điều kiện.",
+    "audio": "audio/s-sport-3q.mp3",
+    "modelAudio": "audio/s-sport-3m.mp3",
+    "lines": [
+     {
+      "t": "Doing it, on the whole.",
+      "at": 0.2
+     },
+     {
+      "t": "I'll watch a big football match if there are friends round, but on my own I'd get bored after twenty minutes.",
+      "at": 2.3
+     }
+    ],
+    "dur": 8.5
+   },
+   {
+    "q": "How do you keep fit?",
+    "model": "I walk, mostly. I get off the bus two stops early, so that's about half an hour a day without really thinking about it.",
+    "note": "Một thói quen cụ thể thắng câu chung chung *I do exercise*.",
+    "audio": "audio/s-sport-4q.mp3",
+    "modelAudio": "audio/s-sport-4m.mp3",
+    "lines": [
+     {
+      "t": "I walk, mostly. I get off the bus two stops early, so that's about half an hour a day without really thinking about it.",
+      "at": 0.2
+     }
+    ],
+    "dur": 8.2
+   }
+  ]
+ },
+ {
+  "id": "reading",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Reading",
+  "questions": [
+   {
+    "q": "Do you like reading?",
+    "model": "I do, though I don't read as much as I'd like to. I've usually got a book on the go, and it usually takes me two months to finish it.",
+    "note": "*Have a book on the go* = đang đọc dở một cuốn.",
+    "audio": "audio/s-reading-1q.mp3",
+    "modelAudio": "audio/s-reading-1m.mp3",
+    "lines": [
+     {
+      "t": "I do, though I don't read as much as I'd like to.",
+      "at": 0.2
+     },
+     {
+      "t": "I've usually got a book on the go, and it usually takes me two months to finish it.",
+      "at": 3.8
+     }
+    ],
+    "dur": 9.2
+   },
+   {
+    "q": "What do you like to read?",
+    "model": "Detective stories, mainly. I never guess who did it, but I keep hoping. I also read quite a lot of news, but that's more of a habit than a pleasure.",
+    "note": "*More of a habit than a pleasure*: phép so sánh gọn.",
+    "audio": "audio/s-reading-2q.mp3",
+    "modelAudio": "audio/s-reading-2m.mp3",
+    "lines": [
+     {
+      "t": "Detective stories, mainly. I never guess who did it, but I keep hoping.",
+      "at": 0.2
+     },
+     {
+      "t": "I also read quite a lot of news, but that's more of a habit than a pleasure.",
+      "at": 5.5
+     }
+    ],
+    "dur": 10.6
+   },
+   {
+    "q": "Did anyone read to you when you were a child?",
+    "model": "My father did, every night. He used to fall asleep before me, so I'd have to wake him up to find out what happened next.",
+    "note": "*Used to*, *I'd have to* cho thói quen quá khứ. Có một cảnh dễ thấy.",
+    "audio": "audio/s-reading-3q.mp3",
+    "modelAudio": "audio/s-reading-3m.mp3",
+    "lines": [
+     {
+      "t": "My father did, every night.",
+      "at": 0.2
+     },
+     {
+      "t": "He used to fall asleep before me, so I'd have to wake him up to find out what happened next.",
+      "at": 2.7
+     }
+    ],
+    "dur": 8.9
+   },
+   {
+    "q": "Do you prefer paper books or screens?",
+    "model": "Paper, if I'm at home, because I like to see how much is left. But when I'm travelling I use my phone. It's just easier.",
+    "note": "Chia theo tình huống, mỗi bên một lý do.",
+    "audio": "audio/s-reading-4q.mp3",
+    "modelAudio": "audio/s-reading-4m.mp3",
+    "lines": [
+     {
+      "t": "Paper, if I'm at home, because I like to see how much is left.",
+      "at": 0.2
+     },
+     {
+      "t": "But when I'm travelling I use my phone.",
+      "at": 4.8
+     },
+     {
+      "t": "It's just easier.",
+      "at": 7.8
+     }
+    ],
+    "dur": 9.9
+   }
+  ]
+ },
+ {
+  "id": "clothes",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Clothes",
+  "questions": [
+   {
+    "q": "What kind of clothes do you usually wear?",
+    "model": "Whatever's clean! No, I mostly wear jeans and a plain shirt. My office is quite relaxed, so I only wear a suit two or three times a year.",
+    "note": "Mở bằng câu đùa rồi trả lời thật. *Only … two or three times a year*.",
+    "audio": "audio/s-clothes-1q.mp3",
+    "modelAudio": "audio/s-clothes-1m.mp3",
+    "lines": [
+     {
+      "t": "Whatever's clean! No, I mostly wear jeans and a plain shirt.",
+      "at": 0.2
+     },
+     {
+      "t": "My office is quite relaxed, so I only wear a suit two or three times a year.",
+      "at": 4.9
+     }
+    ],
+    "dur": 9.8
+   },
+   {
+    "q": "Do you enjoy shopping for clothes?",
+    "model": "Not at all. I know what I need, I go in, I buy it and I leave. My wife thinks I'm mad, because she can spend a whole afternoon in one shop.",
+    "note": "Chuỗi động từ ngắn tạo nhịp nhanh. So sánh với người khác để kéo dài.",
+    "audio": "audio/s-clothes-2q.mp3",
+    "modelAudio": "audio/s-clothes-2m.mp3",
+    "lines": [
+     {
+      "t": "Not at all. I know what I need, I go in, I buy it and I leave.",
+      "at": 0.2
+     },
+     {
+      "t": "My wife thinks I'm mad, because she can spend a whole afternoon in one shop.",
+      "at": 4.9
+     }
+    ],
+    "dur": 9.7
+   },
+   {
+    "q": "Is it important to you to wear fashionable things?",
+    "model": "Not really. I'd rather have something that lasts. I've got a jacket that's older than some of my colleagues.",
+    "note": "*I'd rather have* + ví dụ phóng đại nhẹ.",
+    "audio": "audio/s-clothes-3q.mp3",
+    "modelAudio": "audio/s-clothes-3m.mp3",
+    "lines": [
+     {
+      "t": "Not really. I'd rather have something that lasts.",
+      "at": 0.2
+     },
+     {
+      "t": "I've got a jacket that's older than some of my colleagues.",
+      "at": 4.1
+     }
+    ],
+    "dur": 7.7
+   },
+   {
+    "q": "Did you wear a uniform at school?",
+    "model": "Yes, white shirts and blue trousers. We complained about it all the time, but looking back, it made the mornings very simple.",
+    "note": "*Looking back* chuyển từ chuyện cũ sang nhận xét hiện tại.",
+    "audio": "audio/s-clothes-4q.mp3",
+    "modelAudio": "audio/s-clothes-4m.mp3",
+    "lines": [
+     {
+      "t": "Yes, white shirts and blue trousers.",
+      "at": 0.2
+     },
+     {
+      "t": "We complained about it all the time, but looking back, it made the mornings very simple.",
+      "at": 3.3
+     }
+    ],
+    "dur": 8.8
+   }
+  ]
+ },
+ {
+  "id": "photos",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Photographs",
+  "questions": [
+   {
+    "q": "Do you like taking photographs?",
+    "model": "Yes, but mostly of small things, like shadows, or my breakfast. My phone's full of pictures that make no sense to anybody else.",
+    "note": "Chi tiết riêng (*shadows, my breakfast*) khiến câu trả lời không giống ai.",
+    "audio": "audio/s-photos-1q.mp3",
+    "modelAudio": "audio/s-photos-1m.mp3",
+    "lines": [
+     {
+      "t": "Yes, but mostly of small things, like shadows, or my breakfast.",
+      "at": 0.2
+     },
+     {
+      "t": "My phone's full of pictures that make no sense to anybody else.",
+      "at": 5.1
+     }
+    ],
+    "dur": 9.9
+   },
+   {
+    "q": "Do you like being in photographs?",
+    "model": "I can't say I do. As soon as I see a camera, I forget how to smile. I'm usually the one who offers to take the picture.",
+    "note": "*I can't say I do* là cách nói *không* lịch sự.",
+    "audio": "audio/s-photos-2q.mp3",
+    "modelAudio": "audio/s-photos-2m.mp3",
+    "lines": [
+     {
+      "t": "I can't say I do.",
+      "at": 0.2
+     },
+     {
+      "t": "As soon as I see a camera, I forget how to smile.",
+      "at": 2.2
+     },
+     {
+      "t": "I'm usually the one who offers to take the picture.",
+      "at": 5.9
+     }
+    ],
+    "dur": 9.9
+   },
+   {
+    "q": "How do you keep your photographs?",
+    "model": "They're all on my phone, thousands of them, in no order whatsoever. I keep meaning to print some, and I never get round to it.",
+    "note": "*Keep meaning to*, *never get round to it*: hai cụm rất đời thường về việc chần chừ.",
+    "audio": "audio/s-photos-3q.mp3",
+    "modelAudio": "audio/s-photos-3m.mp3",
+    "lines": [
+     {
+      "t": "They're all on my phone, thousands of them, in no order whatsoever.",
+      "at": 0.2
+     },
+     {
+      "t": "I keep meaning to print some, and I never get round to it.",
+      "at": 5.1
+     }
+    ],
+    "dur": 9.0
+   },
+   {
+    "q": "Is there a photograph at home that you particularly like?",
+    "model": "There's one of my parents on a motorbike, before I was born. They look about nineteen, and they're both laughing at something. I've never found out what.",
+    "note": "Tả ảnh bằng một câu chuyện nhỏ, kết bằng điều chưa biết.",
+    "audio": "audio/s-photos-4q.mp3",
+    "modelAudio": "audio/s-photos-4m.mp3",
+    "lines": [
+     {
+      "t": "There's one of my parents on a motorbike, before I was born.",
+      "at": 0.2
+     },
+     {
+      "t": "They look about nineteen, and they're both laughing at something.",
+      "at": 4.5
+     },
+     {
+      "t": "I've never found out what.",
+      "at": 8.6
+     }
+    ],
+    "dur": 10.9
+   }
+  ]
+ },
+ {
+  "id": "job",
+  "part": 2,
+  "type": "s-person",
+  "title": "Someone who is good at their job",
+  "questions": [
+   {
+    "q": "Describe someone you know who is very good at his or her job.",
+    "points": [
+     "who the person is",
+     "what job he or she does",
+     "how you know this person",
+     "and explain why you think he or she is good at the job"
+    ],
+    "model": "The person I'd like to talk about is a man called Mr Tuan, who repairs shoes on the corner of our street. He's been there for about thirty years, under the same green umbrella.\nI first met him when the heel came off my shoe on the way to a job interview. I was in a complete panic. He took one look at my face, didn't ask any questions, and fixed it in about four minutes. When I tried to pay him, he said, 'Pay me if you get the job.' I did get it, and I went back that same evening.\nWhat makes him so good? Well, he's fast, and he's careful, but it isn't only that. He looks at how the shoe is worn, and he tells you things about yourself. He once told me that I was carrying my bag on the wrong shoulder, and he was right, my back had been hurting for months.\nHe could easily have a proper shop by now, but he says he likes to see people walking past. I think that's the real secret. He isn't only interested in shoes. He's interested in the people inside them.",
+    "notes": [
+     "Chọn nghề bình thường lại dễ nói cụ thể hơn chọn người nổi tiếng.",
+     "Một câu chuyện trả lời luôn *how you know*. Có lời thoại, có kết.",
+     "*It isn't only that* dẫn từ điều hiển nhiên tới điều đặc biệt.",
+     "Câu kết ngắn, tóm được vì sao ông giỏi nghề."
+    ],
+    "audio": "audio/s-job-1q.mp3",
+    "modelAudio": "audio/s-job-1m.mp3",
+    "lines": [
+     {
+      "t": "The person I'd like to talk about is a man called Mr Tuan, who repairs shoes on the corner of our street.",
+      "at": 0.2
+     },
+     {
+      "t": "He's been there for about thirty years, under the same green umbrella.",
+      "at": 6.8
+     },
+     {
+      "t": "I first met him when the heel came off my shoe on the way to a job interview.",
+      "at": 11.2
+     },
+     {
+      "t": "I was in a complete panic.",
+      "at": 15.6
+     },
+     {
+      "t": "He took one look at my face, didn't ask any questions, and fixed it in about four minutes.",
+      "at": 17.7
+     },
+     {
+      "t": "When I tried to pay him, he said, 'Pay me if you get the job.'",
+      "at": 23.2
+     },
+     {
+      "t": "I did get it, and I went back that same evening.",
+      "at": 27.7
+     },
+     {
+      "t": "What makes him so good?",
+      "at": 31.0
+     },
+     {
+      "t": "Well, he's fast, and he's careful, but it isn't only that.",
+      "at": 33.0
+     },
+     {
+      "t": "He looks at how the shoe is worn, and he tells you things about yourself.",
+      "at": 36.9
+     },
+     {
+      "t": "He once told me that I was carrying my bag on the wrong shoulder, and he was right, my back had been hurting for months.",
+      "at": 41.0
+     },
+     {
+      "t": "He could easily have a proper shop by now, but he says he likes to see people walking past.",
+      "at": 48.0
+     },
+     {
+      "t": "I think that's the real secret.",
+      "at": 53.5
+     },
+     {
+      "t": "He isn't only interested in shoes.",
+      "at": 55.9
+     },
+     {
+      "t": "He's interested in the people inside them.",
+      "at": 58.7
+     }
+    ],
+    "dur": 61.7
+   }
+  ]
+ },
+ {
+  "id": "friend",
+  "part": 2,
+  "type": "s-person",
+  "title": "A friend you have known for a long time",
+  "questions": [
+   {
+    "q": "Describe a friend you have known for a long time.",
+    "points": [
+     "who your friend is",
+     "how you met",
+     "what you do together",
+     "and explain why you have stayed friends"
+    ],
+    "model": "I'm going to talk about my friend Linh, whom I've known since we were six. That's more than half my life, which is a slightly frightening thought.\nWe met on the first day of primary school. I was crying, because my mother had just left, and Linh, who wasn't crying at all, walked over and gave me half of her orange. She'd already eaten the bigger half, as she pointed out to me years later.\nWe live in different cities now, so we don't see each other more than three or four times a year. When we do, we never do anything special. We cook something, usually badly, and we sit on the kitchen floor and talk until two in the morning. In between, we send each other photographs of ugly dogs. I couldn't tell you how that started.\nI think we've stayed friends because neither of us keeps count. If I don't write for a month, she doesn't mind, and she never asks why. And she's one of the few people who'll tell me when I'm wrong. When I wanted to leave university, everybody else said, 'Follow your heart.' She said, 'Don't be silly, you've got one year left.' She was right, of course.",
+    "notes": [
+     "*Whom I've known since*: hiện tại hoàn thành. Thêm nhận xét cá nhân.",
+     "Cảnh gặp nhau có vật cụ thể: nửa quả cam.",
+     "Thói quen chung: hiện tại đơn. Chi tiết lạ nhớ lâu hơn *we talk about everything*.",
+     "Hai lý do, lý do thứ hai được chứng minh bằng một lần cụ thể."
+    ],
+    "audio": "audio/s-friend-1q.mp3",
+    "modelAudio": "audio/s-friend-1m.mp3",
+    "lines": [
+     {
+      "t": "I'm going to talk about my friend Linh, whom I've known since we were six.",
+      "at": 0.2
+     },
+     {
+      "t": "That's more than half my life, which is a slightly frightening thought.",
+      "at": 4.7
+     },
+     {
+      "t": "We met on the first day of primary school.",
+      "at": 9.0
+     },
+     {
+      "t": "I was crying, because my mother had just left, and Linh, who wasn't crying at all, walked over and gave me half of her orange.",
+      "at": 12.4
+     },
+     {
+      "t": "She'd already eaten the bigger half, as she pointed out to me years later.",
+      "at": 20.8
+     },
+     {
+      "t": "We live in different cities now, so we don't see each other more than three or four times a year.",
+      "at": 26.0
+     },
+     {
+      "t": "When we do, we never do anything special.",
+      "at": 31.8
+     },
+     {
+      "t": "We cook something, usually badly, and we sit on the kitchen floor and talk until two in the morning.",
+      "at": 35.1
+     },
+     {
+      "t": "In between, we send each other photographs of ugly dogs.",
+      "at": 41.6
+     },
+     {
+      "t": "I couldn't tell you how that started.",
+      "at": 46.1
+     },
+     {
+      "t": "I think we've stayed friends because neither of us keeps count.",
+      "at": 48.9
+     },
+     {
+      "t": "If I don't write for a month, she doesn't mind, and she never asks why.",
+      "at": 53.1
+     },
+     {
+      "t": "And she's one of the few people who'll tell me when I'm wrong.",
+      "at": 58.0
+     },
+     {
+      "t": "When I wanted to leave university, everybody else said, 'Follow your heart.'",
+      "at": 62.1
+     },
+     {
+      "t": "She said, 'Don't be silly, you've got one year left.'",
+      "at": 67.7
+     },
+     {
+      "t": "She was right, of course.",
+      "at": 72.0
+     }
+    ],
+    "dur": 74.2
+   }
+  ]
+ },
+ {
+  "id": "market",
+  "part": 2,
+  "type": "s-place",
+  "title": "A shop or market you like",
+  "questions": [
+   {
+    "q": "Describe a shop or market that you enjoy going to.",
+    "points": [
+     "where it is",
+     "what it sells",
+     "how often you go there",
+     "and explain why you enjoy it"
+    ],
+    "model": "There's a flower market on the north side of my city, and it's open all night. That's the first unusual thing about it. If you go at four in the afternoon, there's nothing to see. You have to go at three or four in the morning.\nIt sells nothing but flowers, thousands and thousands of them. They arrive on the backs of motorbikes, wrapped in wet newspaper, and by midnight the whole street has disappeared under roses and lilies. The smell is so strong that you notice it two streets away.\nI don't go very often, maybe three or four times a year, because I'm not much of a night person. But if I've got a friend visiting from abroad, that's always where I take them. We go on the back of a motorbike, half asleep, and then have noodle soup with the flower sellers.\nWhy do I like it so much? I suppose it's because it feels like a secret. The rest of the city is dark and quiet, and there are all these people working, joking and drinking tea, surrounded by colour. And then at about six, the sun comes up, everybody goes home, and an hour later it's an ordinary street full of cars. You'd never know it had been there.",
+    "notes": [
+     "Mở bằng điều lạ nhất của nơi đó.",
+     "Có nhìn, có mùi, có chuyển động. *Nothing but* = chỉ có.",
+     "Tần suất + dịp cụ thể + trình tự một chuyến đi.",
+     "Tự hỏi tự trả lời. Kết bằng hình ảnh khu chợ biến mất."
+    ],
+    "audio": "audio/s-market-1q.mp3",
+    "modelAudio": "audio/s-market-1m.mp3",
+    "lines": [
+     {
+      "t": "There's a flower market on the north side of my city, and it's open all night.",
+      "at": 0.2
+     },
+     {
+      "t": "That's the first unusual thing about it.",
+      "at": 5.0
+     },
+     {
+      "t": "If you go at four in the afternoon, there's nothing to see.",
+      "at": 7.7
+     },
+     {
+      "t": "You have to go at three or four in the morning.",
+      "at": 11.4
+     },
+     {
+      "t": "It sells nothing but flowers, thousands and thousands of them.",
+      "at": 14.2
+     },
+     {
+      "t": "They arrive on the backs of motorbikes, wrapped in wet newspaper, and by midnight the whole street has disappeared under roses and lilies.",
+      "at": 18.3
+     },
+     {
+      "t": "The smell is so strong that you notice it two streets away.",
+      "at": 26.5
+     },
+     {
+      "t": "I don't go very often, maybe three or four times a year, because I'm not much of a night person.",
+      "at": 30.6
+     },
+     {
+      "t": "But if I've got a friend visiting from abroad, that's always where I take them.",
+      "at": 36.1
+     },
+     {
+      "t": "We go on the back of a motorbike, half asleep, and then have noodle soup with the flower sellers.",
+      "at": 40.6
+     },
+     {
+      "t": "Why do I like it so much?",
+      "at": 46.2
+     },
+     {
+      "t": "I suppose it's because it feels like a secret.",
+      "at": 48.3
+     },
+     {
+      "t": "The rest of the city is dark and quiet, and there are all these people working, joking and drinking tea, surrounded by colour.",
+      "at": 51.4
+     },
+     {
+      "t": "And then at about six, the sun comes up, everybody goes home, and an hour later it's an ordinary street full of cars.",
+      "at": 58.9
+     },
+     {
+      "t": "You'd never know it had been there.",
+      "at": 66.0
+     }
+    ],
+    "dur": 68.3
+   }
+  ]
+ },
+ {
+  "id": "visit",
+  "part": 2,
+  "type": "s-place",
+  "title": "A place you would like to visit",
+  "questions": [
+   {
+    "q": "Describe a place that you would like to visit in the future.",
+    "points": [
+     "where it is",
+     "how you know about it",
+     "what you would do there",
+     "and explain why you would like to go"
+    ],
+    "model": "The place I'd most like to see is the far north of Norway, in the middle of winter. I know that's not most people's idea of a holiday. I come from a country where it's thirty degrees nearly all year, and I've never touched snow in my life.\nI got the idea from a documentary I saw as a teenager. It showed a small fishing village where the sun doesn't come up at all for about two months. I remember thinking, 'How do people live like that?' And then they showed the inside of a house, with candles in every window and everybody baking.\nIf I went, I wouldn't try to do too much. I'd stay in one village for a week, learn to walk on ice without falling over, and spend the evenings looking for the northern lights. I'd also like to go out on one of the fishing boats, although I'd probably regret it after ten minutes.\nThe lights are the obvious reason, but they're not the main one. I think I'd just like to know what real darkness and real quiet are like. My city never switches off. And I'm curious about what I'd miss first. The sun, probably. Or my mother's cooking.",
+    "notes": [
+     "*I'd most like to see*: điều chưa có → *would*. Cho lý do ngay từ đầu.",
+     "Nguồn thông tin được kể như một kỷ niệm.",
+     "Câu điều kiện loại 2 suốt đoạn: *If I went, I wouldn't…, I'd…*.",
+     "Lý do sâu hơn lý do du lịch thông thường. Kết nhẹ, có hai câu rất ngắn."
+    ],
+    "audio": "audio/s-visit-1q.mp3",
+    "modelAudio": "audio/s-visit-1m.mp3",
+    "lines": [
+     {
+      "t": "The place I'd most like to see is the far north of Norway, in the middle of winter.",
+      "at": 0.2
+     },
+     {
+      "t": "I know that's not most people's idea of a holiday.",
+      "at": 6.0
+     },
+     {
+      "t": "I come from a country where it's thirty degrees nearly all year, and I've never touched snow in my life.",
+      "at": 9.6
+     },
+     {
+      "t": "I got the idea from a documentary I saw as a teenager.",
+      "at": 16.3
+     },
+     {
+      "t": "It showed a small fishing village where the sun doesn't come up at all for about two months.",
+      "at": 21.0
+     },
+     {
+      "t": "I remember thinking, 'How do people live like that?'",
+      "at": 26.8
+     },
+     {
+      "t": "And then they showed the inside of a house, with candles in every window and everybody baking.",
+      "at": 31.1
+     },
+     {
+      "t": "If I went, I wouldn't try to do too much.",
+      "at": 37.9
+     },
+     {
+      "t": "I'd stay in one village for a week, learn to walk on ice without falling over, and spend the evenings looking for the northern lights.",
+      "at": 41.0
+     },
+     {
+      "t": "I'd also like to go out on one of the fishing boats, although I'd probably regret it after ten minutes.",
+      "at": 49.5
+     },
+     {
+      "t": "The lights are the obvious reason, but they're not the main one.",
+      "at": 56.2
+     },
+     {
+      "t": "I think I'd just like to know what real darkness and real quiet are like.",
+      "at": 60.4
+     },
+     {
+      "t": "My city never switches off.",
+      "at": 65.5
+     },
+     {
+      "t": "And I'm curious about what I'd miss first.",
+      "at": 68.2
+     },
+     {
+      "t": "The sun, probably. Or my mother's cooking.",
+      "at": 71.4
+     }
+    ],
+    "dur": 75.3
+   }
+  ]
+ },
+ {
+  "id": "photo",
+  "part": 2,
+  "type": "s-object",
+  "title": "A photograph you like",
+  "questions": [
+   {
+    "q": "Describe a photograph that you like.",
+    "points": [
+     "what it shows",
+     "who took it",
+     "where you keep it",
+     "and explain why you like it"
+    ],
+    "model": "I'd like to describe a photograph of my daughter on her first day in the world. Well, not of her, exactly. It's a photograph of her hand, holding my finger.\nMy sister took it, on a very old phone, so it isn't sharp at all, and the colours are a bit yellow. You can see the sleeve of my shirt, which has a coffee stain on it, because I'd been awake for about thirty hours by then. If you look carefully, you can see that my hand's shaking.\nI keep it in my wallet, behind my bank card, so I see it every time I pay for something. I've got hundreds of better pictures of her on my phone, but this is the only one I've ever printed.\nI like it because it's honest. Nobody was posing. When I look at other pictures from that week, I remember the picture. When I look at this one, I remember the feeling. I was terrified, to tell you the truth, and then this tiny hand closed around my finger as if she were the one looking after me. She's three now, and she still does it when we cross the road.",
+    "notes": [
+     "Mở rồi tự chỉnh lại (*Well, not of her, exactly*): rất giống nói thật.",
+     "Tả ảnh bằng các khuyết điểm của nó. *I'd been awake*: quá khứ hoàn thành tiếp diễn.",
+     "Nơi cất + lý do nó khác các ảnh khác.",
+     "*As if she were*: thể giả định. Kết nối tấm ảnh với hiện tại."
+    ],
+    "audio": "audio/s-photo-1q.mp3",
+    "modelAudio": "audio/s-photo-1m.mp3",
+    "lines": [
+     {
+      "t": "I'd like to describe a photograph of my daughter on her first day in the world.",
+      "at": 0.2
+     },
+     {
+      "t": "Well, not of her, exactly.",
+      "at": 5.1
+     },
+     {
+      "t": "It's a photograph of her hand, holding my finger.",
+      "at": 7.6
+     },
+     {
+      "t": "My sister took it, on a very old phone, so it isn't sharp at all, and the colours are a bit yellow.",
+      "at": 10.8
+     },
+     {
+      "t": "You can see the sleeve of my shirt, which has a coffee stain on it, because I'd been awake for about thirty hours by then.",
+      "at": 16.8
+     },
+     {
+      "t": "If you look carefully, you can see that my hand's shaking.",
+      "at": 23.6
+     },
+     {
+      "t": "I keep it in my wallet, behind my bank card, so I see it every time I pay for something.",
+      "at": 27.3
+     },
+     {
+      "t": "I've got hundreds of better pictures of her on my phone, but this is the only one I've ever printed.",
+      "at": 32.8
+     },
+     {
+      "t": "I like it because it's honest.",
+      "at": 38.6
+     },
+     {
+      "t": "Nobody was posing. When I look at other pictures from that week, I remember the picture.",
+      "at": 40.8
+     },
+     {
+      "t": "When I look at this one, I remember the feeling.",
+      "at": 46.2
+     },
+     {
+      "t": "I was terrified, to tell you the truth, and then this tiny hand closed around my finger as if she were the one looking after me.",
+      "at": 49.2
+     },
+     {
+      "t": "She's three now, and she still does it when we cross the road.",
+      "at": 56.7
+     }
+    ],
+    "dur": 60.5
+   }
+  ]
+ },
+ {
+  "id": "lost",
+  "part": 2,
+  "type": "s-object",
+  "title": "Something you lost",
+  "questions": [
+   {
+    "q": "Describe something important that you lost.",
+    "points": [
+     "what it was",
+     "how you lost it",
+     "what you did to find it",
+     "and explain how you felt about losing it"
+    ],
+    "model": "About two years ago I lost a notebook. It was only a cheap one, with a red cover, but it had three years of ideas in it, recipes, drawings, and a list of every book I'd read.\nI'm fairly sure I left it on a train. I'd been writing in it, my stop came up sooner than I expected, and I jumped off with my bag, my coat and my umbrella, and without the notebook. I realised as the doors were closing. I actually saw it, lying on the seat, as the train pulled out.\nI did everything you're supposed to do. I spoke to the man at the station, I filled in a form, and I phoned the lost property office every day for two weeks. They were very patient with me. They'd found eleven umbrellas and a wedding dress, but no red notebook.\nAt first I was furious with myself, and then I was just sad, more than I'd expected to be. It felt as if somebody had cut out a piece of my memory. But something odd happened. I bought a new one, and I tried to write down everything I could remember, and what I remembered turned out to be the good ideas. The rest, I suppose, I didn't need. I do still look at the seat every time I get off a train.",
+    "notes": [
+     "Vật rẻ tiền nhưng giá trị lớn: đối lập ngay câu đầu.",
+     "Ba thì của câu chuyện: *I'd been writing*, *came up*, *were closing*.",
+     "*Did everything you're supposed to do* + liệt kê ba việc. Có chi tiết hài.",
+     "Cảm xúc đổi theo thời gian: *furious* → *sad* → chấp nhận. Câu cuối cho thấy thay đổi trong thói quen."
+    ],
+    "audio": "audio/s-lost-1q.mp3",
+    "modelAudio": "audio/s-lost-1m.mp3",
+    "lines": [
+     {
+      "t": "About two years ago I lost a notebook.",
+      "at": 0.2
+     },
+     {
+      "t": "It was only a cheap one, with a red cover, but it had three years of ideas in it, recipes, drawings, and a list of every book I'd read.",
+      "at": 3.4
+     },
+     {
+      "t": "I'm fairly sure I left it on a train.",
+      "at": 12.7
+     },
+     {
+      "t": "I'd been writing in it, my stop came up sooner than I expected, and I jumped off with my bag, my coat and my umbrella, and without the notebook.",
+      "at": 16.0
+     },
+     {
+      "t": "I realised as the doors were closing.",
+      "at": 25.5
+     },
+     {
+      "t": "I actually saw it, lying on the seat, as the train pulled out.",
+      "at": 28.7
+     },
+     {
+      "t": "I did everything you're supposed to do.",
+      "at": 33.3
+     },
+     {
+      "t": "I spoke to the man at the station, I filled in a form, and I phoned the lost property office every day for two weeks.",
+      "at": 36.3
+     },
+     {
+      "t": "They were very patient with me.",
+      "at": 44.2
+     },
+     {
+      "t": "They'd found eleven umbrellas and a wedding dress, but no red notebook.",
+      "at": 46.5
+     },
+     {
+      "t": "At first I was furious with myself, and then I was just sad, more than I'd expected to be.",
+      "at": 51.6
+     },
+     {
+      "t": "It felt as if somebody had cut out a piece of my memory.",
+      "at": 57.7
+     },
+     {
+      "t": "But something odd happened. I bought a new one, and I tried to write down everything I could remember, and what I remembered turned out to be the good ideas.",
+      "at": 61.8
+     },
+     {
+      "t": "The rest, I suppose, I didn't need.",
+      "at": 72.5
+     },
+     {
+      "t": "I do still look at the seat every time I get off a train.",
+      "at": 75.6
+     }
+    ],
+    "dur": 80.1
+   }
+  ]
+ },
+ {
+  "id": "first",
+  "part": 2,
+  "type": "s-event",
+  "title": "The first time you tried something",
+  "questions": [
+   {
+    "q": "Describe the first time you tried something new.",
+    "points": [
+     "what it was",
+     "when and where you did it",
+     "how it went",
+     "and explain how you felt afterwards"
+    ],
+    "model": "I'd like to tell you about the first time I gave a talk in English. It was four years ago, at a small conference in Manila, and there were about eighty people in the room.\nI'd practised it so many times that my wife could have given it for me. But when I walked onto the stage, I looked at the first page of my notes and it was page seven. I'd picked them up in the wrong order. And there was this silence. I could hear the air conditioning.\nSo I put the notes down. I said, 'I'm sorry, my notes seem to have started without me,' and a few people laughed. And after that it was much easier. I forgot at least half of what I'd planned, and I made plenty of mistakes with my grammar, but I just talked to them. At the end somebody asked a question, and I understood it, which was the part I'd been most afraid of.\nAfterwards my hands wouldn't stop shaking for about an hour. I was exhausted, and I was happier than I'd been for months. I'd always thought that I'd speak in public when my English was good enough. That day I found out it works the other way round. You speak, and then it gets good enough.",
+    "notes": [
+     "Việc gì, khi nào, ở đâu: một câu.",
+     "Sự cố bất ngờ là trung tâm câu chuyện. Câu ngắn tạo căng thẳng.",
+     "Diễn biến và cách xử lý. *Which was the part I'd been most afraid of*: mệnh đề quan hệ cho cả câu trước.",
+     "Bài học được nói bằng một phép đảo dễ nhớ."
+    ],
+    "audio": "audio/s-first-1q.mp3",
+    "modelAudio": "audio/s-first-1m.mp3",
+    "lines": [
+     {
+      "t": "I'd like to tell you about the first time I gave a talk in English.",
+      "at": 0.2
+     },
+     {
+      "t": "It was four years ago, at a small conference in Manila, and there were about eighty people in the room.",
+      "at": 4.2
+     },
+     {
+      "t": "I'd practised it so many times that my wife could have given it for me.",
+      "at": 10.0
+     },
+     {
+      "t": "But when I walked onto the stage, I looked at the first page of my notes and it was page seven.",
+      "at": 14.4
+     },
+     {
+      "t": "I'd picked them up in the wrong order.",
+      "at": 19.9
+     },
+     {
+      "t": "And there was this silence.",
+      "at": 22.3
+     },
+     {
+      "t": "I could hear the air conditioning.",
+      "at": 24.3
+     },
+     {
+      "t": "So I put the notes down.",
+      "at": 26.7
+     },
+     {
+      "t": "I said, 'I'm sorry, my notes seem to have started without me,' and a few people laughed.",
+      "at": 28.7
+     },
+     {
+      "t": "And after that it was much easier.",
+      "at": 33.7
+     },
+     {
+      "t": "I forgot at least half of what I'd planned, and I made plenty of mistakes with my grammar, but I just talked to them.",
+      "at": 36.2
+     },
+     {
+      "t": "At the end somebody asked a question, and I understood it, which was the part I'd been most afraid of.",
+      "at": 42.4
+     },
+     {
+      "t": "Afterwards my hands wouldn't stop shaking for about an hour.",
+      "at": 48.6
+     },
+     {
+      "t": "I was exhausted, and I was happier than I'd been for months.",
+      "at": 52.4
+     },
+     {
+      "t": "I'd always thought that I'd speak in public when my English was good enough.",
+      "at": 56.0
+     },
+     {
+      "t": "That day I found out it works the other way round.",
+      "at": 60.4
+     },
+     {
+      "t": "You speak, and then it gets good enough.",
+      "at": 63.9
+     }
+    ],
+    "dur": 66.5
+   }
+  ]
+ },
+ {
+  "id": "wait",
+  "part": 2,
+  "type": "s-event",
+  "title": "A time when you had to wait",
+  "questions": [
+   {
+    "q": "Describe a time when you had to wait for a long time.",
+    "points": [
+     "when it was",
+     "what you were waiting for",
+     "what you did while you were waiting",
+     "and explain how you felt"
+    ],
+    "model": "The longest I've ever waited for anything was fourteen hours, at an airport, three winters ago. I was on my way home for the New Year, and so was everybody else.\nThere was thick fog, and nothing could take off. At first they said one hour, then two, and then they stopped saying anything. My phone was nearly dead, and there was one power socket for about two hundred people.\nI read for a while, I walked up and down, I ate something that was described as a sandwich. And then, at about midnight, an old lady next to me took out a box of rice cakes that she'd made for her grandchildren, and started handing them round. Somebody else had a guitar. By two in the morning there were about twenty of us sitting in a circle on the floor, and I was learning a card game from a boy of nine, who cheated.\nI was angry for the first five hours, I must admit. I kept looking at the board, as if that would help. But somewhere in the night I stopped waiting and simply started being there, if that makes sense. We finally left at seven. When they called our flight, everybody cheered, and I remember feeling, just for a second, a tiny bit disappointed.",
+    "notes": [
+     "So sánh nhất với *I've ever*. Bối cảnh khiến việc chờ quan trọng hơn.",
+     "Tình huống xấu dần: *at first, then, and then*.",
+     "Bước ngoặt nằm ở giữa: từ mệt mỏi sang vui. Chi tiết *who cheated* đặt cuối câu để gây cười.",
+     "*If that makes sense* là cụm rất tự nhiên khi diễn đạt ý khó. Kết bằng cảm xúc bất ngờ."
+    ],
+    "audio": "audio/s-wait-1q.mp3",
+    "modelAudio": "audio/s-wait-1m.mp3",
+    "lines": [
+     {
+      "t": "The longest I've ever waited for anything was fourteen hours, at an airport, three winters ago.",
+      "at": 0.2
+     },
+     {
+      "t": "I was on my way home for the New Year, and so was everybody else.",
+      "at": 6.5
+     },
+     {
+      "t": "There was thick fog, and nothing could take off.",
+      "at": 11.3
+     },
+     {
+      "t": "At first they said one hour, then two, and then they stopped saying anything.",
+      "at": 14.8
+     },
+     {
+      "t": "My phone was nearly dead, and there was one power socket for about two hundred people.",
+      "at": 19.9
+     },
+     {
+      "t": "I read for a while, I walked up and down, I ate something that was described as a sandwich.",
+      "at": 25.5
+     },
+     {
+      "t": "And then, at about midnight, an old lady next to me took out a box of rice cakes that she'd made for her grandchildren, and started handing them round.",
+      "at": 31.8
+     },
+     {
+      "t": "Somebody else had a guitar.",
+      "at": 41.4
+     },
+     {
+      "t": "By two in the morning there were about twenty of us sitting in a circle on the floor, and I was learning a card game from a boy of nine, who cheated.",
+      "at": 43.9
+     },
+     {
+      "t": "I was angry for the first five hours, I must admit.",
+      "at": 52.6
+     },
+     {
+      "t": "I kept looking at the board, as if that would help.",
+      "at": 56.7
+     },
+     {
+      "t": "But somewhere in the night I stopped waiting and simply started being there, if that makes sense.",
+      "at": 60.2
+     },
+     {
+      "t": "We finally left at seven.",
+      "at": 66.4
+     },
+     {
+      "t": "When they called our flight, everybody cheered, and I remember feeling, just for a second, a tiny bit disappointed.",
+      "at": 68.9
+     }
+    ],
+    "dur": 76.5
+   }
+  ]
+ },
+ {
+  "id": "jobs",
+  "part": 3,
+  "type": "s-opinion",
+  "title": "Work and success",
+  "questions": [
+   {
+    "q": "What makes someone good at their job?",
+    "model": "I think it comes down to caring about the small things. Two people can have the same training, but one of them checks the work twice and the other doesn't. You see it in a waiter or a surgeon. Talent helps, obviously, but I've met plenty of talented people who are always late.",
+    "note": "Ý chính → so hai người → hai nghề rất khác nhau để chứng minh → nhượng bộ.",
+    "audio": "audio/s-jobs-1q.mp3",
+    "modelAudio": "audio/s-jobs-1m.mp3",
+    "lines": [
+     {
+      "t": "I think it comes down to caring about the small things.",
+      "at": 0.2
+     },
+     {
+      "t": "Two people can have the same training, but one of them checks the work twice and the other doesn't.",
+      "at": 3.7
+     },
+     {
+      "t": "You see it in a waiter or a surgeon.",
+      "at": 9.3
+     },
+     {
+      "t": "Talent helps, obviously, but I've met plenty of talented people who are always late.",
+      "at": 12.1
+     }
+    ],
+    "dur": 17.7
+   },
+   {
+    "q": "Is a high salary the most important thing in a job?",
+    "model": "Up to a point. If you can't pay the rent, nothing else matters much. But once people have enough, I think they start asking different questions, like whether they're learning anything, or whether they get home in time to see their children. A friend of mine took a pay cut to work nearer home, and she's never regretted it.",
+    "note": "*Up to a point* rồi giải thích điểm đó nằm ở đâu. Ví dụ người quen.",
+    "audio": "audio/s-jobs-2q.mp3",
+    "modelAudio": "audio/s-jobs-2m.mp3",
+    "lines": [
+     {
+      "t": "Up to a point. If you can't pay the rent, nothing else matters much.",
+      "at": 0.2
+     },
+     {
+      "t": "But once people have enough, I think they start asking different questions, like whether they're learning anything, or whether they get home in time to see their children.",
+      "at": 5.0
+     },
+     {
+      "t": "A friend of mine took a pay cut to work nearer home, and she's never regretted it.",
+      "at": 14.4
+     }
+    ],
+    "dur": 19.6
+   },
+   {
+    "q": "Should young people choose a job they love or a safe one?",
+    "model": "That's a difficult one. My parents would say safe, without any hesitation. Personally, I'd say start with something that pays the bills and keep the thing you love alive in the evenings. If it grows, you can move across. The danger is choosing something you hate just because it looks safe. Not many jobs are safe any more.",
+    "note": "Trích ý thế hệ trước, rồi đưa phương án thứ ba thay vì chọn một trong hai.",
+    "audio": "audio/s-jobs-3q.mp3",
+    "modelAudio": "audio/s-jobs-3m.mp3",
+    "lines": [
+     {
+      "t": "That's a difficult one. My parents would say safe, without any hesitation.",
+      "at": 0.2
+     },
+     {
+      "t": "Personally, I'd say start with something that pays the bills and keep the thing you love alive in the evenings.",
+      "at": 5.5
+     },
+     {
+      "t": "If it grows, you can move across.",
+      "at": 12.0
+     },
+     {
+      "t": "The danger is choosing something you hate just because it looks safe.",
+      "at": 14.6
+     },
+     {
+      "t": "Not many jobs are safe any more.",
+      "at": 18.9
+     }
+    ],
+    "dur": 21.6
+   }
+  ]
+ },
+ {
+  "id": "memory",
+  "part": 3,
+  "type": "s-opinion",
+  "title": "Photographs and memory",
+  "questions": [
+   {
+    "q": "Why do people take so many photographs these days?",
+    "model": "Mainly because it costs nothing. When I was a child we had twenty-four pictures for a whole holiday, so we thought about each one. Now you can take twenty-four of the same sandwich. I also think people are trying to prove that they were there.",
+    "note": "Lý do 1 kèm so sánh xưa nay. Lý do 2 sâu hơn: *trying to prove*.",
+    "audio": "audio/s-memory-1q.mp3",
+    "modelAudio": "audio/s-memory-1m.mp3",
+    "lines": [
+     {
+      "t": "Mainly because it costs nothing.",
+      "at": 0.2
+     },
+     {
+      "t": "When I was a child we had twenty-four pictures for a whole holiday, so we thought about each one.",
+      "at": 3.2
+     },
+     {
+      "t": "Now you can take twenty-four of the same sandwich.",
+      "at": 9.4
+     },
+     {
+      "t": "I also think people are trying to prove that they were there.",
+      "at": 13.3
+     }
+    ],
+    "dur": 17.5
+   },
+   {
+    "q": "Do photographs help us to remember things?",
+    "model": "They do and they don't. A picture can bring back a whole afternoon. But I've noticed that if I spend a concert filming it, I hardly remember the music. I think the camera remembers instead of you. So perhaps the answer is to take one, and then put the phone away.",
+    "note": "*They do and they don't* mở câu trả lời hai mặt. Kết bằng một đề xuất.",
+    "audio": "audio/s-memory-2q.mp3",
+    "modelAudio": "audio/s-memory-2m.mp3",
+    "lines": [
+     {
+      "t": "They do and they don't.",
+      "at": 0.2
+     },
+     {
+      "t": "A picture can bring back a whole afternoon.",
+      "at": 2.5
+     },
+     {
+      "t": "But I've noticed that if I spend a concert filming it, I hardly remember the music.",
+      "at": 6.2
+     },
+     {
+      "t": "I think the camera remembers instead of you.",
+      "at": 11.6
+     },
+     {
+      "t": "So perhaps the answer is to take one, and then put the phone away.",
+      "at": 15.0
+     }
+    ],
+    "dur": 19.8
+   },
+   {
+    "q": "Should people ask before they put a photograph of someone else online?",
+    "model": "Definitely, and especially with children. A child can't agree to it, and that picture may still be there when they're looking for a job. It only takes a few seconds to ask. I know that not everyone sees it as a problem, but I'd be quite upset if somebody did it to me.",
+    "note": "Lập trường rõ + lý do + thừa nhận ý khác + đặt mình vào hoàn cảnh.",
+    "audio": "audio/s-memory-3q.mp3",
+    "modelAudio": "audio/s-memory-3m.mp3",
+    "lines": [
+     {
+      "t": "Definitely, and especially with children.",
+      "at": 0.2
+     },
+     {
+      "t": "A child can't agree to it, and that picture may still be there when they're looking for a job.",
+      "at": 3.3
+     },
+     {
+      "t": "It only takes a few seconds to ask.",
+      "at": 9.4
+     },
+     {
+      "t": "I know that not everyone sees it as a problem, but I'd be quite upset if somebody did it to me.",
+      "at": 12.4
+     }
+    ],
+    "dur": 18.9
+   }
+  ]
+ },
+ {
+  "id": "friendship",
+  "part": 3,
+  "type": "s-compare",
+  "title": "Friends and family",
+  "questions": [
+   {
+    "q": "Is it easier to make friends as a child or as an adult?",
+    "model": "As a child, no question. You sit next to somebody, you both like football, and that's it, you're friends. Adults are more careful, and they've got less time. On the other hand, the friends you make later are often closer to who you really are, because you've actually chosen them.",
+    "note": "So hai giai đoạn, rồi tìm ra một điểm mạnh của bên yếu hơn.",
+    "audio": "audio/s-friendship-1q.mp3",
+    "modelAudio": "audio/s-friendship-1m.mp3",
+    "lines": [
+     {
+      "t": "As a child, no question.",
+      "at": 0.2
+     },
+     {
+      "t": "You sit next to somebody, you both like football, and that's it, you're friends.",
+      "at": 2.6
+     },
+     {
+      "t": "Adults are more careful, and they've got less time.",
+      "at": 7.4
+     },
+     {
+      "t": "On the other hand, the friends you make later are often closer to who you really are, because you've actually chosen them.",
+      "at": 10.6
+     }
+    ],
+    "dur": 17.5
+   },
+   {
+    "q": "How has technology changed friendship?",
+    "model": "It's made it easier to keep in touch, but maybe harder to be together. I can talk to a friend in Canada every day, which my grandparents couldn't have imagined. At the same time, I've sat in cafés where four friends were all looking at their phones. So we've got more contact, I'd say, but less attention.",
+    "note": "Hai mặt, mỗi mặt một hình ảnh. Câu cuối tóm bằng cặp từ *contact – attention*.",
+    "audio": "audio/s-friendship-2q.mp3",
+    "modelAudio": "audio/s-friendship-2m.mp3",
+    "lines": [
+     {
+      "t": "It's made it easier to keep in touch, but maybe harder to be together.",
+      "at": 0.2
+     },
+     {
+      "t": "I can talk to a friend in Canada every day, which my grandparents couldn't have imagined.",
+      "at": 4.7
+     },
+     {
+      "t": "At the same time, I've sat in cafés where four friends were all looking at their phones.",
+      "at": 10.0
+     },
+     {
+      "t": "So we've got more contact, I'd say, but less attention.",
+      "at": 15.4
+     }
+    ],
+    "dur": 19.2
+   },
+   {
+    "q": "Are family relationships different now from in the past?",
+    "model": "I think they're less formal. My father would never have disagreed with his father at the table, whereas my children disagree with me before breakfast. Families are smaller too, and they live further apart. But when something serious happens, I don't think much has changed. Everybody still gets on a train.",
+    "note": "Hai khác biệt, rồi một điều **không** đổi. *Would never have disagreed*: giả định trong quá khứ.",
+    "audio": "audio/s-friendship-3q.mp3",
+    "modelAudio": "audio/s-friendship-3m.mp3",
+    "lines": [
+     {
+      "t": "I think they're less formal.",
+      "at": 0.2
+     },
+     {
+      "t": "My father would never have disagreed with his father at the table, whereas my children disagree with me before breakfast.",
+      "at": 2.3
+     },
+     {
+      "t": "Families are smaller too, and they live further apart.",
+      "at": 9.0
+     },
+     {
+      "t": "But when something serious happens, I don't think much has changed.",
+      "at": 12.8
+     },
+     {
+      "t": "Everybody still gets on a train.",
+      "at": 16.9
+     }
+    ],
+    "dur": 19.5
+   }
+  ]
+ },
+ {
+  "id": "buildings",
+  "part": 3,
+  "type": "s-compare",
+  "title": "Buildings and public places",
+  "questions": [
+   {
+    "q": "How are modern buildings different from older ones?",
+    "model": "They're taller, obviously, and they've got far more glass. What strikes me, though, is that they look the same everywhere. An old house tells you where you are, because it was built for that climate, with local wood or stone. A new office block could be in any country in the world.",
+    "note": "Hai khác biệt dễ thấy rồi tới nhận xét riêng: *What strikes me, though, is that…*.",
+    "audio": "audio/s-buildings-1q.mp3",
+    "modelAudio": "audio/s-buildings-1m.mp3",
+    "lines": [
+     {
+      "t": "They're taller, obviously, and they've got far more glass.",
+      "at": 0.2
+     },
+     {
+      "t": "What strikes me, though, is that they look the same everywhere.",
+      "at": 4.5
+     },
+     {
+      "t": "An old house tells you where you are, because it was built for that climate, with local wood or stone.",
+      "at": 8.2
+     },
+     {
+      "t": "A new office block could be in any country in the world.",
+      "at": 14.7
+     }
+    ],
+    "dur": 18.7
+   },
+   {
+    "q": "Should old buildings be protected?",
+    "model": "The good ones, yes. Once they're gone, they're gone for ever. But I don't think we should keep something just because it's old. If a building's empty and falling down, nobody enjoys it. The best solution I've seen is to give it a new job. There's an old factory near us that's now a library, and it's always full.",
+    "note": "Có điều kiện, có phản ví dụ, có giải pháp cụ thể.",
+    "audio": "audio/s-buildings-2q.mp3",
+    "modelAudio": "audio/s-buildings-2m.mp3",
+    "lines": [
+     {
+      "t": "The good ones, yes. Once they're gone, they're gone for ever.",
+      "at": 0.2
+     },
+     {
+      "t": "But I don't think we should keep something just because it's old.",
+      "at": 5.2
+     },
+     {
+      "t": "If a building's empty and falling down, nobody enjoys it.",
+      "at": 9.2
+     },
+     {
+      "t": "The best solution I've seen is to give it a new job.",
+      "at": 13.8
+     },
+     {
+      "t": "There's an old factory near us that's now a library, and it's always full.",
+      "at": 17.8
+     }
+    ],
+    "dur": 22.8
+   },
+   {
+    "q": "What makes a public place pleasant?",
+    "model": "Shade, seats and other people. It sounds simple, but it's surprising how many squares have none of them. I've seen beautiful new ones that are completely empty, because there's nowhere to hide from the sun. And then you turn a corner, and there's one old tree with twenty people under it.",
+    "note": "Ba danh từ trả lời thẳng câu hỏi. Kết bằng cặp hình ảnh đối lập.",
+    "audio": "audio/s-buildings-3q.mp3",
+    "modelAudio": "audio/s-buildings-3m.mp3",
+    "lines": [
+     {
+      "t": "Shade, seats and other people.",
+      "at": 0.2
+     },
+     {
+      "t": "It sounds simple, but it's surprising how many squares have none of them.",
+      "at": 2.9
+     },
+     {
+      "t": "I've seen beautiful new ones that are completely empty, because there's nowhere to hide from the sun.",
+      "at": 7.7
+     },
+     {
+      "t": "And then you turn a corner, and there's one old tree with twenty people under it.",
+      "at": 14.2
+     }
+    ],
+    "dur": 19.7
+   }
+  ]
+ },
+ {
+  "id": "nature",
+  "part": 3,
+  "type": "s-future",
+  "title": "The environment",
+  "questions": [
+   {
+    "q": "Why don't people do more to protect the environment?",
+    "model": "I don't think it's because they don't care. It's more that the problem feels enormous and their own part in it feels tiny. If I leave the car at home, nothing happens that I can see. And often the greener choice is more expensive, or takes longer. So people mean well, and then they're in a hurry.",
+    "note": "Bác một lý do dễ dãi, đưa lý do tâm lý, thêm lý do kinh tế.",
+    "audio": "audio/s-nature-1q.mp3",
+    "modelAudio": "audio/s-nature-1m.mp3",
+    "lines": [
+     {
+      "t": "I don't think it's because they don't care.",
+      "at": 0.2
+     },
+     {
+      "t": "It's more that the problem feels enormous and their own part in it feels tiny.",
+      "at": 2.9
+     },
+     {
+      "t": "If I leave the car at home, nothing happens that I can see.",
+      "at": 7.7
+     },
+     {
+      "t": "And often the greener choice is more expensive, or takes longer.",
+      "at": 11.8
+     },
+     {
+      "t": "So people mean well, and then they're in a hurry.",
+      "at": 16.0
+     }
+    ],
+    "dur": 19.5
+   },
+   {
+    "q": "Who should be responsible, individuals or governments?",
+    "model": "Both, but not equally. I can carry my own shopping bag, but I can't build a railway. If governments and big companies make the clean choice the easy one, most people will take it. In my city, once there was a proper bike lane, the number of bikes went up almost overnight, and nobody had to be told.",
+    "note": "*Both, but not equally*: ngắn mà có lập trường. Phép đối *shopping bag – railway*. Ví dụ.",
+    "audio": "audio/s-nature-2q.mp3",
+    "modelAudio": "audio/s-nature-2m.mp3",
+    "lines": [
+     {
+      "t": "Both, but not equally. I can carry my own shopping bag, but I can't build a railway.",
+      "at": 0.2
+     },
+     {
+      "t": "If governments and big companies make the clean choice the easy one, most people will take it.",
+      "at": 6.1
+     },
+     {
+      "t": "In my city, once there was a proper bike lane, the number of bikes went up almost overnight, and nobody had to be told.",
+      "at": 11.8
+     }
+    ],
+    "dur": 19.5
+   },
+   {
+    "q": "Are you optimistic about the future of the planet?",
+    "model": "On good days, yes. The technology's getting better very quickly, and my nephew's generation seems to take it far more seriously than mine did. What worries me is the speed. We're moving in the right direction, but I'm not sure we're moving fast enough. Ask me again in ten years.",
+    "note": "Cả hai mặt cảm xúc. *What worries me is…* nhấn mạnh. Kết vui.",
+    "audio": "audio/s-nature-3q.mp3",
+    "modelAudio": "audio/s-nature-3m.mp3",
+    "lines": [
+     {
+      "t": "On good days, yes. The technology's getting better very quickly, and my nephew's generation seems to take it far more seriously than mine did.",
+      "at": 0.2
+     },
+     {
+      "t": "What worries me is the speed.",
+      "at": 9.5
+     },
+     {
+      "t": "We're moving in the right direction, but I'm not sure we're moving fast enough.",
+      "at": 11.8
+     },
+     {
+      "t": "Ask me again in ten years.",
+      "at": 16.4
+     }
+    ],
+    "dur": 19.0
+   }
+  ]
+ },
+ {
+  "id": "patience",
+  "part": 3,
+  "type": "s-future",
+  "title": "Time and patience",
+  "questions": [
+   {
+    "q": "Why are people less patient than they used to be?",
+    "model": "Because we've got used to getting everything at once. If a page takes five seconds to load, we give up. Twenty years ago I'd wait a week for a letter and think nothing of it. I don't suppose human beings have changed. It's our expectations that have.",
+    "note": "Nguyên nhân → ví dụ nay → ví dụ xưa → kết luận *It's … that*.",
+    "audio": "audio/s-patience-1q.mp3",
+    "modelAudio": "audio/s-patience-1m.mp3",
+    "lines": [
+     {
+      "t": "Because we've got used to getting everything at once.",
+      "at": 0.2
+     },
+     {
+      "t": "If a page takes five seconds to load, we give up.",
+      "at": 3.7
+     },
+     {
+      "t": "Twenty years ago I'd wait a week for a letter and think nothing of it.",
+      "at": 7.6
+     },
+     {
+      "t": "I don't suppose human beings have changed.",
+      "at": 12.3
+     },
+     {
+      "t": "It's our expectations that have.",
+      "at": 15.6
+     }
+    ],
+    "dur": 18.4
+   },
+   {
+    "q": "What effect does being busy all the time have on people?",
+    "model": "Well, first they get tired, and when people are tired they stop being kind to each other. You can see it on any road at six in the evening. In the longer term, I think they lose touch with friends, because friendship needs time with nothing in it. And then one day they aren't busy any more, and there's nobody to call.",
+    "note": "Chuỗi: mệt → cáu → mất bạn → cô đơn. Mốc *first, in the longer term, one day*.",
+    "audio": "audio/s-patience-2q.mp3",
+    "modelAudio": "audio/s-patience-2m.mp3",
+    "lines": [
+     {
+      "t": "Well, first they get tired, and when people are tired they stop being kind to each other.",
+      "at": 0.2
+     },
+     {
+      "t": "You can see it on any road at six in the evening.",
+      "at": 6.4
+     },
+     {
+      "t": "In the longer term, I think they lose touch with friends, because friendship needs time with nothing in it.",
+      "at": 10.2
+     },
+     {
+      "t": "And then one day they aren't busy any more, and there's nobody to call.",
+      "at": 16.7
+     }
+    ],
+    "dur": 21.4
+   },
+   {
+    "q": "Do you think working hours will get shorter in the future?",
+    "model": "I'd like to think so. Some companies are already trying a four-day week, and they say people get just as much done. But I wouldn't be surprised if we simply filled the extra day with more work. We've been promised more free time ever since the washing machine was invented, and I'm still waiting.",
+    "note": "*I'd like to think so* = mong vậy nhưng chưa chắc. Kết hài nhưng có lý.",
+    "audio": "audio/s-patience-3q.mp3",
+    "modelAudio": "audio/s-patience-3m.mp3",
+    "lines": [
+     {
+      "t": "I'd like to think so.",
+      "at": 0.2
+     },
+     {
+      "t": "Some companies are already trying a four-day week, and they say people get just as much done.",
+      "at": 2.2
+     },
+     {
+      "t": "But I wouldn't be surprised if we simply filled the extra day with more work.",
+      "at": 8.7
+     },
+     {
+      "t": "We've been promised more free time ever since the washing machine was invented, and I'm still waiting.",
+      "at": 14.0
+     }
+    ],
+    "dur": 20.9
    }
   ]
  }

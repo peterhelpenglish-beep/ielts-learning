@@ -3,6 +3,7 @@ import { $, $$, app, getJSON, data, SKILLS } from './util.js';
 import { homePage, skillPage, basicsPage, lessonPage, practicePage } from './learn.js';
 import { writingPage, writingPractice, writingTests, writingLesson, writePage, writingTest, stopClock } from './writing.js';
 import { speakingPage, speakingPractice, speakingTests, speakingLesson, speakPage, speakingTest, leaveTalk } from './speaking.js';
+import { soundsPage, shadowPage } from './voice.js';
 import { player } from './listening.js';
 import { dictationList, dictationPage } from './dictation.js';
 import { progressPage, reviewPage } from './progress.js';
@@ -11,6 +12,7 @@ import { practiceRoom, testsPage, testPage, leaveRoom } from './exam.js';
 const loadSkill = async k => {
   const [l, practice, tests, guides] = await Promise.all(['lessons', 'practice', 'tests', 'guides'].map(f => getJSON(`data/${k}/${f}.json`)));
   data[k] = { ...l, practice, tests, guides };
+  if (k === 'speaking') data[k].sounds = await getJSON('data/speaking/sounds.json');
 };
 const find = (list, id) => {
   for (const k of Object.keys(SKILLS)) {
@@ -20,7 +22,7 @@ const find = (list, id) => {
   return [];
 };
 const sound = skill => skill === 'listening' ? player : undefined;
-const WRITING = { '': writingPage, practice: writingPractice, tests: writingTests }, SPEAKING = { '': speakingPage, practice: speakingPractice, tests: speakingTests };
+const WRITING = { '': writingPage, practice: writingPractice, tests: writingTests }, SPEAKING = { '': speakingPage, practice: speakingPractice, tests: speakingTests, sounds: soundsPage };
 const PAGES = { '': skillPage, basics: basicsPage, practice: practicePage, tests: testsPage };
 
 async function route() {
@@ -40,6 +42,7 @@ async function route() {
   else if (a === 'type' && ([skill, x] = find('lessons', id), x)) skill === 'writing' ? writingLesson(x) : skill === 'speaking' ? speakingLesson(x) : lessonPage(skill, x, sound(skill));
   else if (a === 'write' && (x = data.writing.practice.find(t => t.id === id))) { skill = 'writing'; writePage(x); }
   else if (a === 'speak' && (x = data.speaking.practice.find(t => t.id === id))) { skill = 'speaking'; speakPage(x); }
+  else if (a === 'shadow' && (x = data.speaking.practice.find(t => t.id === rest[0]))?.questions[rest[1] - 1]) { skill = 'speaking'; shadowPage(x, +rest[1]); }
   else if (a === 'set' && ([skill, x] = find('practice', rest[0]), x)) practiceRoom(skill, x, x.groups.some(g => g.type === rest[1]) && rest[1], sound(skill));
   else if (a === 'test' && ([skill, x] = find('tests', id), x)) skill === 'writing' ? writingTest(x) : skill === 'speaking' ? speakingTest(x) : await testPage(skill, x, sound(skill));
   else homePage();

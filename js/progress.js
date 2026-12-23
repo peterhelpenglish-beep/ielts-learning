@@ -55,6 +55,9 @@ export function progressPage() {
     <div class="kinds prog">${quizSkills().map(k => `<div><h2>${SKILLS[k]}</h2><ul>${data[k].lessons.map(l => {
       const v = level(k, l);
       return `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b>${levelTag(v)}<i style="--w:${v.pct ?? 0}%"></i><span class="st">${v.exercises} of ${v.all} exercises</span></a></li>`;
+    }).join('')}</ul></div>`).join('')}${['writing', 'speaking'].map(k => `<div><h2>${SKILLS[k]}</h2><ul>${data[k].lessons.map(l => {
+      const all = data[k].practice.filter(p => p.type === l.id), did = all.filter(p => k === 'writing' ? store.essays[p.id]?.done : store.talks[p.id]?.n).length;
+      return `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b><i style="--w:${100 * did / all.length}%"></i><span class="st">${did} of ${all.length} ${k === 'writing' ? 'essays written' : 'topics answered'}</span></a></li>`;
     }).join('')}</ul></div>`).join('')}</div>
     ${vi('p', n.levels, 'class="lead"')}
     <section class="part"><h2>Mistakes to review</h2>${vi('p', n.mistakes)}<p class="row startrow"><b>${now} due now, ${waiting - now} later</b>${waiting ? `<a class="btn ${now ? '' : 'line'}" href="#review">${now ? 'Review now' : 'Review early'}</a>` : ''}</p></section>

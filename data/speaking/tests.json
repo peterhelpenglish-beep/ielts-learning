@@ -10,18 +10,22 @@
     "questions": [
      {
       "q": "Can you tell me about the area where you live?",
+      "note": "Nơi + một đặc điểm nhìn thấy được.",
       "audio": "audio/s01-1.mp3"
      },
      {
       "q": "What do you like most about it?",
+      "note": "Một điều cụ thể, kèm *because*.",
       "audio": "audio/s01-2.mp3"
      },
      {
       "q": "Is there anything that could be better there?",
+      "note": "*It'd be better if there were…*",
       "audio": "audio/s01-3.mp3"
      },
      {
       "q": "Would you say it is a good place for children?",
+      "note": "Chia theo trẻ nhỏ và trẻ lớn.",
       "audio": "audio/s01-4.mp3"
      }
     ]
@@ -32,18 +36,22 @@
     "questions": [
      {
       "q": "What do you usually do in the evening?",
+      "note": "Hiện tại đơn + *unless, if*.",
       "audio": "audio/s01-5.mp3"
      },
      {
       "q": "Did you have different hobbies when you were a child?",
+      "note": "*Did you* → quá khứ, *used to*.",
       "audio": "audio/s01-6.mp3"
      },
      {
       "q": "Do you prefer to spend your free time alone or with other people?",
+      "note": "*It depends on my mood…*",
       "audio": "audio/s01-7.mp3"
      },
      {
       "q": "Is there a hobby you would like to try?",
+      "note": "*I'd love to try…* + vì sao chưa làm.",
       "audio": "audio/s01-8.mp3"
      }
     ]
@@ -60,6 +68,7 @@
        "how you would learn it",
        "and explain how it would change your life"
       ],
+      "note": "Chọn kỹ năng nhỏ và thật. Phần cuối dùng *would*: *it would mean that I could…*",
       "audio": "audio/s01-9.mp3"
      }
     ]
@@ -70,22 +79,27 @@
     "questions": [
      {
       "q": "Why do some adults go back to studying?",
+      "note": "Hai lý do: công việc và ý thích. Ví dụ một người quen.",
       "audio": "audio/s01-10.mp3"
      },
      {
       "q": "Is it harder to learn something new when you are older?",
+      "note": "Khó hơn ở điểm nào, dễ hơn ở điểm nào. *Whereas*.",
       "audio": "audio/s01-11.mp3"
      },
      {
       "q": "How has the internet changed the way people learn?",
+      "note": "Trước và nay. Nêu một mặt được, một mặt mất.",
       "audio": "audio/s01-12.mp3"
      },
      {
       "q": "Should companies pay for their employees to study?",
+      "note": "Ai được lợi? Nếu nhân viên nghỉ việc thì sao?",
       "audio": "audio/s01-13.mp3"
      },
      {
       "q": "What skills do you think will be most important in the future?",
+      "note": "Dự đoán có mức độ: *I expect, probably, might*.",
       "audio": "audio/s01-14.mp3"
      }
     ]
@@ -103,18 +117,22 @@
     "questions": [
      {
       "q": "What time do you usually get up?",
+      "note": "Giờ + ngoại lệ cuối tuần.",
       "audio": "audio/s02-1.mp3"
      },
      {
       "q": "What is the first thing you do in the morning?",
+      "note": "Hai việc nối bằng *before* hoặc *while*.",
       "audio": "audio/s02-2.mp3"
      },
      {
       "q": "Has your morning routine changed in the last few years?",
+      "note": "Hiện tại hoàn thành: *It's changed since…*",
       "audio": "audio/s02-3.mp3"
      },
      {
       "q": "Do you work better in the morning or in the evening?",
+      "note": "Chọn một, giải thích bằng ví dụ công việc.",
       "audio": "audio/s02-4.mp3"
      }
     ]
@@ -125,18 +143,22 @@
     "questions": [
      {
       "q": "How do you travel to work or to your studies?",
+      "note": "Phương tiện + thời gian + cảm nhận.",
       "audio": "audio/s02-5.mp3"
      },
      {
       "q": "What do you do while you are travelling?",
+      "note": "*I usually…, but if I'm tired…*",
       "audio": "audio/s02-6.mp3"
      },
      {
       "q": "Is it easy to get around where you live?",
+      "note": "Tốt chỗ nào, dở chỗ nào.",
       "audio": "audio/s02-7.mp3"
      },
      {
       "q": "Would you like to travel more?",
+      "note": "*I'd love to* + nơi + điều cản trở.",
       "audio": "audio/s02-8.mp3"
      }
     ]
@@ -153,6 +175,7 @@
        "what happened on the way",
        "and explain why you still remember it"
       ],
+      "note": "Tập trung vào **một** việc xảy ra trên đường. Dùng ba thì quá khứ.",
       "audio": "audio/s02-9.mp3"
      }
     ]
@@ -163,23 +186,242 @@
     "questions": [
      {
       "q": "Why do people enjoy visiting other countries?",
+      "note": "Lý do dễ thấy, rồi lý do sâu hơn.",
       "audio": "audio/s02-10.mp3"
      },
      {
       "q": "Does tourism always help the places that people visit?",
+      "note": "*Not always.* Lợi về việc làm, hại về giá nhà, rác.",
       "audio": "audio/s02-11.mp3"
      },
      {
       "q": "How is travelling today different from thirty years ago?",
+      "note": "Hai tiêu chí: tiền và thông tin.",
       "audio": "audio/s02-12.mp3"
      },
      {
       "q": "What could be done to reduce the number of cars in cities?",
+      "note": "Ai làm + làm gì + kết quả: *If there were…*",
       "audio": "audio/s02-13.mp3"
      },
      {
       "q": "Do you think people will travel more or less in the future?",
+      "note": "Nêu hai lực kéo ngược nhau, rồi chọn.",
       "audio": "audio/s02-14.mp3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "title": "Test 3",
+  "about": "Work and food, something you made yourself, and making and buying things",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Work or study",
+    "questions": [
+     {
+      "q": "Do you work, or are you studying at the moment?",
+      "note": "Trả lời thẳng + bao lâu rồi: *I've been… for*.",
+      "audio": "audio/s03-1.mp3"
+     },
+     {
+      "q": "Why did you choose that job or subject?",
+      "note": "Quá khứ đơn. Lý do thật, kể cả tình cờ.",
+      "audio": "audio/s03-2.mp3"
+     },
+     {
+      "q": "What was your first day like?",
+      "note": "Một hình ảnh của ngày đó.",
+      "audio": "audio/s03-3.mp3"
+     },
+     {
+      "q": "What would you like to be doing in five years?",
+      "note": "*I'd like to be running / living…*",
+      "audio": "audio/s03-4.mp3"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "title": "Food",
+    "questions": [
+     {
+      "q": "What did you have for breakfast this morning?",
+      "note": "Quá khứ đơn, vì *this morning* đã qua.",
+      "audio": "audio/s03-5.mp3"
+     },
+     {
+      "q": "Do you prefer eating at home or in a restaurant?",
+      "note": "Hai tình huống, hai lựa chọn.",
+      "audio": "audio/s03-6.mp3"
+     },
+     {
+      "q": "Is there a dish from your country that visitors should try?",
+      "note": "Tả món cho người chưa biết: *It's a kind of…*",
+      "audio": "audio/s03-7.mp3"
+     },
+     {
+      "q": "Have your eating habits changed since you were a child?",
+      "note": "*I used to hate…, but now…*",
+      "audio": "audio/s03-8.mp3"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "title": "Something you made",
+    "questions": [
+     {
+      "q": "Describe something that you made yourself.",
+      "points": [
+       "what it was",
+       "why you decided to make it",
+       "how you made it",
+       "and explain how you felt when it was finished"
+      ],
+      "note": "Món ăn, đồ gỗ, một bài hát đều được. Kể cả làm hỏng.",
+      "audio": "audio/s03-9.mp3"
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "title": "Making and buying things",
+    "questions": [
+     {
+      "q": "Why do some people enjoy making things by hand?",
+      "note": "Cảm giác nhìn thấy kết quả. So với công việc văn phòng.",
+      "audio": "audio/s03-10.mp3"
+     },
+     {
+      "q": "Are handmade things better than things made in a factory?",
+      "note": "Chia theo loại đồ: ghế khác với điện thoại.",
+      "audio": "audio/s03-11.mp3"
+     },
+     {
+      "q": "Do children today have enough chances to make things?",
+      "note": "*Not as many as before.* Lý do, rồi trường học có thể làm gì.",
+      "audio": "audio/s03-12.mp3"
+     },
+     {
+      "q": "Why do people often throw things away instead of repairing them?",
+      "note": "Chuỗi: rẻ → khó sửa → vứt.",
+      "audio": "audio/s03-13.mp3"
+     },
+     {
+      "q": "How might the way we buy things change in the next twenty years?",
+      "note": "*It's likely that…, but I doubt…*",
+      "audio": "audio/s03-14.mp3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "title": "Test 4",
+  "about": "Friends and weather, good news you received, and news and information",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Friends",
+    "questions": [
+     {
+      "q": "Do you have a lot of friends or just a few close ones?",
+      "note": "*Just a few* + vì sao.",
+      "audio": "audio/s04-1.mp3"
+     },
+     {
+      "q": "How often do you meet your friends?",
+      "note": "Tần suất + ngoại lệ.",
+      "audio": "audio/s04-2.mp3"
+     },
+     {
+      "q": "What do you usually do together?",
+      "note": "Một hoạt động có thật, không liệt kê năm thứ.",
+      "audio": "audio/s04-3.mp3"
+     },
+     {
+      "q": "Is it easy for you to make new friends?",
+      "note": "Thật thà: *It takes me a while*.",
+      "audio": "audio/s04-4.mp3"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "title": "Weather and seasons",
+    "questions": [
+     {
+      "q": "What is your favourite time of year?",
+      "note": "Mùa + một hình ảnh.",
+      "audio": "audio/s04-5.mp3"
+     },
+     {
+      "q": "What do you like to do when it is hot?",
+      "note": "*If it's really hot, I…*",
+      "audio": "audio/s04-6.mp3"
+     },
+     {
+      "q": "Has bad weather ever changed your plans?",
+      "note": "*Yes, once…* + chuyện ngắn ở quá khứ.",
+      "audio": "audio/s04-7.mp3"
+     },
+     {
+      "q": "Would you like to live in a colder country?",
+      "note": "*For a month, maybe, but not…*",
+      "audio": "audio/s04-8.mp3"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "title": "Good news",
+    "questions": [
+     {
+      "q": "Describe a time when you received some good news.",
+      "points": [
+       "what the news was",
+       "how you received it",
+       "who you told about it",
+       "and explain why it was good news for you"
+      ],
+      "note": "Nhấn vào khoảnh khắc nhận tin: đang ở đâu, làm gì, nghe thấy gì.",
+      "audio": "audio/s04-9.mp3"
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "title": "News and information",
+    "questions": [
+     {
+      "q": "How do most people in your country get the news?",
+      "note": "So các nhóm tuổi. *Tend to*.",
+      "audio": "audio/s04-10.mp3"
+     },
+     {
+      "q": "Why does the news seem to be mostly bad?",
+      "note": "Hai lý do: tin xấu gây chú ý; việc tốt diễn ra chậm.",
+      "audio": "audio/s04-11.mp3"
+     },
+     {
+      "q": "Can people trust what they read online?",
+      "note": "*It depends on the source.* Cách kiểm tra.",
+      "audio": "audio/s04-12.mp3"
+     },
+     {
+      "q": "Should schools teach children how to judge information?",
+      "note": "Nên, vì… + dạy thế nào.",
+      "audio": "audio/s04-13.mp3"
+     },
+     {
+      "q": "Will newspapers still exist in thirty years?",
+      "note": "Bản giấy và bản điện tử là hai câu trả lời khác nhau.",
+      "audio": "audio/s04-14.mp3"
      }
     ]
    }

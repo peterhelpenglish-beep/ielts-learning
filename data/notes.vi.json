@@ -119,7 +119,7 @@
   "short": "Hơi ngắn. Thử thêm một lý do hoặc một ví dụ cụ thể rồi ghi lại.",
   "long": "Hơi dài. Ở phần này giám khảo có thể cắt lời. Giữ một ý chính và một ví dụ.",
   "good": "Độ dài vừa đúng. Bây giờ nghe lại và chỉ soi một thứ: âm cuối, thì của động từ, hoặc chỗ dừng.",
-  "after": "Muốn được góp ý kỹ hơn: bật chức năng nhập bằng giọng nói trên điện thoại, nói lại câu trả lời để có bản chữ, rồi nhờ giáo viên hoặc Claude nhận xét. Từ nào điện thoại ghi sai thường là từ bạn phát âm chưa rõ.",
+  "after": "Chọn **một** ô chưa đánh dấu, rồi nói lại chủ đề này với mục tiêu duy nhất là sửa điểm đó.",
   "checks": [
    "Tôi trả lời thẳng câu hỏi ngay câu đầu.",
    "Tôi có ít nhất một lý do hoặc ví dụ cụ thể.",
@@ -127,6 +127,29 @@
    "Tôi đọc rõ âm cuối -s, -ed.",
    "Tôi dừng giữa các cụm ý, không dừng giữa cụm.",
    "Độ dài nằm trong khoảng gợi ý."
-  ]
+  ],
+  "sounds": "Năm nhóm lỗi hay gặp nhất của người Việt. Mỗi dòng: nghe, ghi âm, nghe lại giọng mình, so với mẫu. Mỗi ngày một nhóm là đủ.",
+  "shadow": "Nghe một câu, nói theo ngay khi câu vừa dứt, bắt chước cả chỗ nhấn và chỗ ngắt. Nghe lại giọng mình rồi mới sang câu sau. Cuối cùng nói liền cả bài.",
+  "words": "Đọc lại câu trả lời vào ô này bằng nút micro trên bàn phím điện thoại, hoặc gõ lại điều bạn vừa nói. Trang soát tốc độ, từ lặp và vài lỗi hay gặp, **không chấm band**. Từ nào điện thoại ghi sai thường là từ bạn phát âm chưa rõ.",
+  "ask": "Hãy nhận xét câu trả lời IELTS Speaking dưới đây bằng tiếng Việt theo ba tiêu chí: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy (bản chữ nên không chấm phát âm). Chỉ ra 3 lỗi quan trọng nhất kèm câu sửa, gợi ý 3 cụm từ tự nhiên hơn, rồi viết lại câu trả lời ở mức cao hơn một band mà vẫn giữ ý của tôi.",
+  "found": {
+   "slow": "Hơi chậm. Thường vì dừng giữa cụm để tìm từ. Nói lại lần hai với cùng ý, tốc độ sẽ tự tăng.",
+   "fast": "Hơi nhanh, dễ nuốt âm cuối. Dừng ngắn sau mỗi cụm ý.",
+   "links": "Ít từ nối. Thử thêm because, although, when hoặc which để có câu phức.",
+   "repeated": "Thay bằng từ cùng nghĩa hoặc đại từ.",
+   "filler": "Nhiều tiếng đệm. Thay bằng một khoảng lặng ngắn, nghe tự tin hơn."
+  },
+  "slips": {
+   "agree": "Agree là động từ: I agree.",
+   "very": "Very không đứng trước động từ: I really like, hoặc I like it very much.",
+   "there": "Dùng there is, there are.",
+   "people": "People là số nhiều: people are, people have, people think.",
+   "more": "Không dùng more với tính từ đã có -er: easier, better.",
+   "third": "He, she, it đi với động từ có -s: she has, he goes, it needs.",
+   "past": "Có last hoặc yesterday thì động từ ở quá khứ: went, bought, met.",
+   "according": "Nói về ý mình: in my opinion, I think. According to dùng cho nguồn khác.",
+   "modal": "Sau should, must, can, will là động từ nguyên mẫu, không có to.",
+   "since": "Việc kéo dài tới nay dùng hiện tại hoàn thành: I have had it for five years, I have lived here for ten years."
+  }
  }
 }

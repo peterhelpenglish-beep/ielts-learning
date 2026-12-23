@@ -1,0 +1,214 @@
+[
+ {
+  "id": "final",
+  "title": "Final consonants",
+  "what": "Tiếng Việt không bật âm cuối, nên *rice, right, ride* dễ thành một từ. Người nghe Anh lại dựa vào âm cuối để phân biệt.",
+  "how": [
+   "Đọc từ đầu với âm cuối thật rõ, hơi quá cũng được.",
+   "Đặt tay trước miệng: *p, t, k, s, f* phải có hơi.",
+   "Nghe lại: bạn có phân biệt được hai từ trong bản thu của mình không?"
+  ],
+  "items": [
+   {
+    "t": "rice, right, ride",
+    "note": "/s/ kéo dài; /t/ chặn hơi nhanh; /d/ làm nguyên âm phía trước dài ra.",
+    "audio": "audio/snd-final-1.mp3"
+   },
+   {
+    "t": "life, live, like",
+    "note": "/f/ có hơi; /v/ rung; /k/ bật ở cổ họng.",
+    "audio": "audio/snd-final-2.mp3"
+   },
+   {
+    "t": "wash, watch, what",
+    "note": "/ʃ/ kéo dài; /tʃ/ bật rồi xì; /t/ dừng.",
+    "audio": "audio/snd-final-3.mp3"
+   },
+   {
+    "t": "cold, code, coal",
+    "note": "*Cold* có hai âm cuối /ld/. Đừng bỏ âm nào.",
+    "audio": "audio/snd-final-4.mp3"
+   },
+   {
+    "t": "I like the black bag at the back.",
+    "note": "Bốn âm /k/, /g/. Đọc chậm rồi nhanh dần.",
+    "audio": "audio/snd-final-5.mp3"
+   },
+   {
+    "t": "He left his desk and asked for help.",
+    "note": "Cụm khó: *left, desk, asked, help*. *Asked* đọc như *ast*.",
+    "audio": "audio/snd-final-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "endings",
+  "title": "The endings -s and -ed",
+  "what": "Hai đuôi này mang ngữ pháp. Bỏ chúng thì câu đúng cũng nghe thành sai.",
+  "how": [
+   "-s đọc /s/ sau p, t, k, f; /z/ sau âm rung và nguyên âm; /ɪz/ sau s, z, sh, ch.",
+   "-ed đọc /t/ sau âm vô thanh; /d/ sau âm rung và nguyên âm; /ɪd/ chỉ sau t, d."
+  ],
+  "items": [
+   {
+    "t": "books, bags, boxes",
+    "note": "/s/, /z/, /ɪz/.",
+    "audio": "audio/snd-endings-1.mp3"
+   },
+   {
+    "t": "he works, she lives, it changes",
+    "note": "Ba đuôi ngôi thứ ba: /s/, /z/, /ɪz/.",
+    "audio": "audio/snd-endings-2.mp3"
+   },
+   {
+    "t": "stopped, played, wanted",
+    "note": "/t/, /d/, /ɪd/. *Stopped* chỉ có **một** âm tiết.",
+    "audio": "audio/snd-endings-3.mp3"
+   },
+   {
+    "t": "walked, called, needed",
+    "note": "*Walked* một âm tiết, *needed* hai âm tiết.",
+    "audio": "audio/snd-endings-4.mp3"
+   },
+   {
+    "t": "She cooks, he cleans, and the cat watches.",
+    "note": "Ba đuôi -s khác nhau trong một câu.",
+    "audio": "audio/snd-endings-5.mp3"
+   },
+   {
+    "t": "We packed our bags, waited an hour and missed the bus.",
+    "note": "*Packed* /t/, *waited* /ɪd/, *missed* /t/. *Missed* nghe giống *mist*.",
+    "audio": "audio/snd-endings-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "pairs",
+  "title": "Sounds that are easy to confuse",
+  "what": "Mỗi cặp dưới đây khác nhau đúng một âm. Sai âm là thành từ khác.",
+  "how": [
+   "Đọc từng cặp ba lần, phóng đại sự khác nhau.",
+   "Nhìn gương với /θ/: đầu lưỡi phải thò ra giữa hai hàm răng."
+  ],
+  "items": [
+   {
+    "t": "ship, sheep",
+    "note": "/ɪ/ ngắn, môi thả lỏng; /iː/ dài, môi kéo ngang.",
+    "audio": "audio/snd-pairs-1.mp3"
+   },
+   {
+    "t": "thin, tin, sin",
+    "note": "/θ/ thổi hơi qua lưỡi; /t/ bật; /s/ xì. Đừng đọc *th* thành *th* tiếng Việt.",
+    "audio": "audio/snd-pairs-2.mp3"
+   },
+   {
+    "t": "then, den, zen",
+    "note": "/ð/ rung, lưỡi giữa hai răng.",
+    "audio": "audio/snd-pairs-3.mp3"
+   },
+   {
+    "t": "bad, bed",
+    "note": "/æ/ mở miệng rộng; /e/ hẹp hơn.",
+    "audio": "audio/snd-pairs-4.mp3"
+   },
+   {
+    "t": "sea, she",
+    "note": "/s/ môi thẳng; /ʃ/ môi tròn.",
+    "audio": "audio/snd-pairs-5.mp3"
+   },
+   {
+    "t": "light, night, right",
+    "note": "/l/ lưỡi chạm nướu; /n/ hơi ra mũi; /r/ lưỡi cong lên, không chạm gì.",
+    "audio": "audio/snd-pairs-6.mp3"
+   },
+   {
+    "t": "I think these three things are the same.",
+    "note": "Bốn âm *th*: /θ/ trong *think, three, things*; /ð/ trong *these, the*.",
+    "audio": "audio/snd-pairs-7.mp3"
+   }
+  ]
+ },
+ {
+  "id": "stress",
+  "title": "Word stress",
+  "what": "Nhấn sai thì người nghe nhận ra từ khác hoặc không nhận ra gì. Âm được nhấn dài hơn, to hơn và cao hơn.",
+  "how": [
+   "Vỗ tay vào âm được nhấn.",
+   "Danh từ hai âm tiết thường nhấn âm đầu. Động từ hai âm tiết thường nhấn âm sau.",
+   "Từ đuôi -tion, -ic, -ity nhấn ngay trước đuôi."
+  ],
+  "items": [
+   {
+    "t": "photograph, photographer, photographic",
+    "note": "PHO-to-graph, pho-TO-gra-pher, pho-to-GRA-phic. Cùng gốc, ba chỗ nhấn.",
+    "audio": "audio/snd-stress-1.mp3"
+   },
+   {
+    "t": "a record, to record",
+    "note": "Danh từ RE-cord; động từ re-CORD.",
+    "audio": "audio/snd-stress-2.mp3"
+   },
+   {
+    "t": "education, economic, university",
+    "note": "e-du-CA-tion, e-co-NO-mic, u-ni-VER-si-ty.",
+    "audio": "audio/snd-stress-3.mp3"
+   },
+   {
+    "t": "comfortable, chocolate, interesting",
+    "note": "Có âm bị nuốt: COMF-ta-ble và IN-tres-ting chỉ có ba âm tiết, CHOC-late chỉ có hai.",
+    "audio": "audio/snd-stress-4.mp3"
+   },
+   {
+    "t": "develop, important, computer",
+    "note": "de-VE-lop, im-POR-tant, com-PU-ter.",
+    "audio": "audio/snd-stress-5.mp3"
+   },
+   {
+    "t": "The hotel manager explained the problem immediately.",
+    "note": "ho-TEL, MA-na-ger, ex-PLAINED, PRO-blem, im-ME-diate-ly.",
+    "audio": "audio/snd-stress-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "rhythm",
+  "title": "Sentence rhythm and linking",
+  "what": "Tiếng Anh nhấn từ mang tin và lướt các từ nhỏ. Đọc mọi từ đều nhau là lý do người nghe thấy khó theo.",
+  "how": [
+   "Gõ bàn ở mỗi từ được nhấn, giữ nhịp đều.",
+   "Các từ nhỏ giữa hai nhịp phải nói nhanh lại, không được chậm thêm."
+  ],
+  "items": [
+   {
+    "t": "I've been there three times.",
+    "note": "Nhấn: BEEN, THREE TIMES. *There* lướt.",
+    "audio": "audio/snd-rhythm-1.mp3"
+   },
+   {
+    "t": "A cup of tea and a bit of cake.",
+    "note": "*of* thành /əv/, *and* thành /ən/. Đọc liền: *cuppa tea*.",
+    "audio": "audio/snd-rhythm-2.mp3"
+   },
+   {
+    "t": "Turn it off and put it on again.",
+    "note": "Nối: *tur-ni-toff, pu-ti-to-na-gain*.",
+    "audio": "audio/snd-rhythm-3.mp3"
+   },
+   {
+    "t": "What do you want to do about it?",
+    "note": "*Do you* đọc lướt /djə/; *want to* gần như *wanna* khi nói nhanh.",
+    "audio": "audio/snd-rhythm-4.mp3"
+   },
+   {
+    "t": "I'd have told you if I'd known.",
+    "note": "*I'd have* đọc liền *I-dev*. Nhấn: TOLD, KNOWN.",
+    "audio": "audio/snd-rhythm-5.mp3"
+   },
+   {
+    "t": "It wasn't the price, it was the size.",
+    "note": "Nhấn đối lập: PRICE – SIZE. Hai từ này cao giọng nhất.",
+    "audio": "audio/snd-rhythm-6.mp3"
+   }
+  ]
+ }
+]

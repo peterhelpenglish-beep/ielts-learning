@@ -4,6 +4,7 @@ import { subnav, shell } from './learn.js';
 import { knowHTML, walkHTML, mountTry } from './guide.js';
 import { player } from './listening.js';
 import { clock } from './progress.js';
+import { shadowLink, checkWords } from './voice.js';
 
 const AIM = { 1: [15, 30], 2: [60, 120], 3: [35, 60] }; // seconds: shortest and longest sensible answer
 const setOf = id => data.speaking.practice.find(p => p.id === id);
@@ -11,7 +12,7 @@ const ofType = l => data.speaking.practice.filter(p => p.type === l.id);
 const state = p => { const n = store.talks[p.id]?.n; return `<span class="st ${n ? 'full' : ''}">${n ? `Answered ${n} time${n > 1 ? 's' : ''}` : p.part === 2 ? 'Cue card' : `${p.questions.length} questions`}</span>`; };
 const link = p => `<li><a href="#speak-${p.id}"><span>${esc(p.title)}</span>${state(p)}</a></li>`;
 const points = q => q.points ? `<p>You should say:</p><ul>${q.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
-const modelHTML = q => `${clip(q.modelAudio)}<div class="model">${q.model.split('\n').map((t, i) => `<div><p class="par">${esc(t)}</p>${vi('p', q.notes?.[i] ?? q.note, 'class="note"')}</div>`).join('')}</div>`;
+const modelHTML = (q, id, i) => `${clip(q.modelAudio)}<div class="model">${q.model.split('\n').map((t, i) => `<div><p class="par">${esc(t)}</p>${vi('p', q.notes?.[i] ?? q.note, 'class="note"')}</div>`).join('')}</div>${shadowLink(id, i)}`;
 
 export function speakingPage() {
   const d = data.speaking, groups = [...new Set(d.lessons.map(l => l.group))];
@@ -43,7 +44,7 @@ export function speakingLesson(l) {
     <section class="part" id="p4"><h2>Building an answer</h2>${walkHTML(g, 'Task')}</section>
     <section class="part" id="p5"><h2>Now you try, one step at a time</h2><div class="try"></div></section>
     <section class="part" id="p6"><h2>Useful language</h2>${table({ head: ['Purpose', 'Expressions'], rows: l.phrases })}</section>
-    <section class="part" id="p7"><h2>Model answers</h2>${p.questions.map(q => `<div class="qa"><h3>${esc(q.q)}</h3>${points(q)}${modelHTML(q)}</div>`).join('')}</section>
+    <section class="part" id="p7"><h2>Model answers</h2>${p.questions.map((q, i) => `<div class="qa"><h3>${esc(q.q)}</h3>${points(q)}${modelHTML(q, p.id, i)}</div>`).join('')}</section>
     <section class="part" id="p8"><h2>Common mistakes</h2><dl class="errs">${l.fixes.map(([a, b, c]) => `<div><dt><span>${esc(a)}</span></dt><dd><span>${esc(b)}</span></dd>${vi('dd', c, 'class="because"')}</div>`).join('')}</dl></section>
     <section class="part" id="p9"><h2>Practice</h2>${vi('p', data.notes.speak.again)}<ul class="sets">${ofType(l).map(link).join('')}</ul></section>
     <div class="row nav2">${prev ? `<a href="#type-${prev.id}">Previous: ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#type-${next.id}">Next: ${esc(next.title)}</a>` : '<a href="#speaking-tests">Next: mock tests</a>'}</div>`);
@@ -60,7 +61,8 @@ export function leaveTalk() {
   urls.forEach(u => URL.revokeObjectURL(u));
   mic = rec = null; urls = [];
 }
-async function startRecording(done) {
+export const stopRecording = () => { if (rec?.state === 'recording') rec.stop(); };
+export async function startRecording(done) {
   try {
     mic ??= await navigator.mediaDevices.getUserMedia({ audio: true });
     const bits = [];
@@ -99,8 +101,9 @@ function talk(id, title, list, exit, test) {
       button.textContent = 'Record again'; button.disabled = false;
       const note = a.s < min ? N.short : a.s > max + 5 ? N.long : N.good;
       say.textContent = '';
-      $('.after').innerHTML = `${playback(a)}${test ? '' : `${vi('p', note, 'class="takeaway"')}<details class="show"><summary>Show a model answer</summary>${modelHTML(q)}</details>`}
+      $('.after').innerHTML = `${playback(a)}${test ? '' : `${vi('p', note, 'class="takeaway"')}<details class="show"><summary>Show a model answer</summary>${modelHTML(q, id, i)}</details>`}<div class="wordcheck"></div>
         <p class="row nav2"><button class="btn" type="button" data-next>${i + 1 < list.length ? 'Next question' : 'Finish'}</button></p>`;
+      if (!test) checkWords($('.wordcheck'), id, i, q, a.s);
       $('[data-next]').onclick = () => { player.stop(); i + 1 < list.length ? ask(i + 1) : end(); };
     };
     $('[data-prep]')?.addEventListener('click', e => { e.target.disabled = true; say.textContent = 'Preparation time'; run(Date.now(), 60, () => { say.textContent = 'Time is up. Press Record and start speaking.'; }); });
@@ -128,9 +131,10 @@ function talk(id, title, list, exit, test) {
     const t = store.talks[id] ??= { n: 0, checks: {} };
     t.n++; t.checks = {}; save();
     app.innerHTML = `<section class="sect"><div class="wrap"><h1>${esc(title)}</h1><p class="lead">Listen to yourself, then tick what you did.</p>
-      <ol class="heard">${list.map((q, i) => `<li><p><b>${esc(q.q)}</b></p>${playback(answers[i])}${q.model ? `<details class="show"><summary>Show a model answer</summary>${modelHTML(q)}</details>` : ''}</li>`).join('')}</ol>
+      <ol class="heard">${list.map((q, i) => `<li><p><b>${esc(q.q)}</b></p>${playback(answers[i])}${q.model ? `<details class="show"><summary>Show a model answer</summary>${modelHTML(q, id, i)}</details>` : q.note ? `${vi('p', q.note, 'class="takeaway"')}` : ''}<div class="wordcheck"></div></li>`).join('')}</ol>
       <h2>Check your answers</h2><ul class="ticks">${N.checks.map((c, i) => `<li><label><input type="checkbox" data-c="${i}"> <span lang="vi">${esc(c)}</span></label></li>`).join('')}</ul>${vi('p', N.after, 'class="takeaway"')}
       <p class="row nav2"><button class="btn line" type="button" data-again>Answer again</button><a class="btn" href="${exit}">Done</a></p></div></section>`;
+    if (test) $$('.wordcheck').forEach((x, i) => answers[i] && checkWords(x, id, i, list[i], answers[i].s));
     $$('[data-c]').forEach(x => x.onchange = () => { t.checks[x.dataset.c] = x.checked; save(); });
     $('[data-again]').onclick = () => ask(0);
     scrollTo(0, 0);

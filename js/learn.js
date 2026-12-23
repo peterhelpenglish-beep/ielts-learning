@@ -28,7 +28,7 @@ const skillLinks = k => {
     <li><a href="#${k}-tests"><span>Mock tests</span><span class="st">${d.tests.length} full tests</span></a></li></ul>`;
 };
 
-export const subnav = (skill, on) => `<nav class="sub" aria-label="${SKILLS[skill]}">${[['', 'Learn'], ['-practice', 'Practice'], ...(skill === 'listening' ? [['-dictation', 'Dictation']] : []), ['-tests', 'Mock tests']].map(([s, t]) =>
+export const subnav = (skill, on) => `<nav class="sub" aria-label="${SKILLS[skill]}">${[['', 'Learn'], ['-practice', 'Practice'], ...(skill === 'listening' ? [['-dictation', 'Dictation']] : skill === 'speaking' ? [['-sounds', 'Pronunciation']] : []), ['-tests', 'Mock tests']].map(([s, t]) =>
   `<a href="#${skill}${s}" ${s === on ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
 
 export function skillPage(skill) {

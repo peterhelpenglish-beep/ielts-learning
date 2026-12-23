@@ -138,11 +138,17 @@ for p in s["practice"]:
     english(f"speaking topic {p['id']}", p)
     if p["type"] not in kinds or len(topics) != len(s["practice"]):
         err.append(f"speaking topic {p['id']}: unknown type or repeated id")
+sounds = load("data/speaking/sounds.json")
+for d in sounds:
+    english(f"pronunciation {d['id']}", {**d, "how": ""})
+    for x in d["items"]:
+        if not os.path.exists(x["audio"]):
+            err.append(f"pronunciation {d['id']}: missing file {x['audio']}")
 for q in [q for p in s["practice"] for q in p["questions"]] + [q for t in s["tests"] for x in t["parts"] for q in x["questions"]]:
     for f in [q["audio"], q.get("modelAudio", q["audio"])]:
         if not os.path.exists(f):
             err.append(f"speaking: missing file {f}")
-print(f"speaking: {len(kinds)} lessons, {len(topics)} topics, {len(s['tests'])} tests")
+print(f"speaking: {len(kinds)} lessons, {len(topics)} topics, {len(s['tests'])} tests, {len(sounds)} pronunciation drills")
 
 for skill in ["reading", "listening", "writing", "speaking"]:
     guides = load(f"data/{skill}/guides.json")

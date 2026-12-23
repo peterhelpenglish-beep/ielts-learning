@@ -275,7 +275,7 @@ textarea{width:100%;min-height:380px;padding:14px 16px;border:1.5px solid var(--
 .dict .sentence{margin:28px 0 20px;padding:20px;background:var(--panel);border-radius:3px;font:20px/2.5 var(--read);max-width:820px}
 .dict input{width:auto;max-width:100%;padding:2px 8px;border:0;border-bottom:2px solid var(--pen);background:var(--bg);font:inherit;line-height:1.6}
 .dict .yes{color:var(--ok)}.dict .fix{background:var(--hl);color:var(--on-hl);padding:2px 6px}.dict s{opacity:.6;font-weight:400}
-.big{margin-top:20px}.result .big{margin-top:0}.sub{overflow-x:auto}.sub a{white-space:nowrap}
+.big{margin-top:20px}.result .big{margin-top:0}.sub{overflow-x:auto}.sub a{white-space:nowrap;flex:none}
 
 /* Speaking */
 .cue{margin:20px 0 4px;max-width:820px}.cue .qtext{font:clamp(20px,2.6vw,26px)/1.45 var(--read)}.cue.card{padding:20px 22px;border:2px solid var(--ink);border-radius:4px}.cue.card ul{margin:6px 0 0;padding-left:1.3em}.cue.card p+p{margin-top:12px}
@@ -287,3 +287,6 @@ audio{display:block;width:min(100%,460px);margin:14px 0 4px}.keep{display:inline
 .ticks{list-style:none;margin:14px 0 20px;padding:0}.ticks label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.ticks input{width:20px;height:20px;accent-color:var(--pen)}
 @media(min-width:1000px){.skills{grid-template-columns:repeat(4,1fr)!important;gap:40px}}
 @media(max-width:380px){.top nav{gap:9px;font-size:13.5px}}
+.says{list-style:none;margin:20px 0 0!important;padding:0!important;max-width:820px!important}.says li{margin:0!important;padding:18px 0!important;border-bottom:1px solid var(--line)}.says .par{font:20px/1.55 var(--read)}.says .hint{margin:4px 0 0}.says .row,.says+h2+.clip+.row{gap:8px 10px;margin-top:10px}.says .clip{margin:0;min-height:46px}
+.mine{flex:1 1 240px}.mine audio{margin:0}.mine:empty{display:none}
+.wordcheck textarea{min-height:140px;max-width:820px;display:block}.found{margin:12px 0}

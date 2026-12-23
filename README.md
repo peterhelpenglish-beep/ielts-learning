@@ -11,7 +11,7 @@ Mã nguồn và giao diện bằng tiếng Anh. Phần hướng dẫn và giải
 | Reading | 11 dạng câu hỏi | 12 bài đọc | 4 đề, 40 câu |
 | Listening | 9 dạng câu hỏi | 18 bản ghi, chép chính tả | 2 đề, 40 câu |
 | Writing | 11 dạng đề | 22 đề có bài mẫu | 2 đề đủ hai bài viết |
-| Speaking | 9 loại câu hỏi | 19 chủ đề có câu trả lời mẫu, ghi âm | 2 đề đủ ba phần |
+| Speaking | 9 loại câu hỏi | 39 chủ đề có câu trả lời mẫu, ghi âm, shadowing, 5 nhóm phát âm | 4 đề đủ ba phần |
 
 Mỗi bài học có: kiến thức nền, một bài được giải trọn từng câu, một bài tập dẫn từng bước, dấu hiệu nhận biết, chiến thuật, lỗi hay gặp, rồi mới tới phần luyện.
 
@@ -21,7 +21,7 @@ Trang **Progress** cho biết mức thành thạo của từng dạng, nhắc l�
 
 | Thư mục | Chứa gì |
 |---|---|
-| `js/` | mã chạy trang: `main.js` điều hướng, `learn.js` bài học, `quiz.js` chấm câu hỏi, `exam.js` phòng luyện và phòng thi, `guide.js` phần giảng và bài tập dẫn từng bước, `progress.js` mức thành thạo và ôn câu sai, `listening.js` trình phát, `dictation.js` chép chính tả, `writing.js` và `visual.js` cho Writing, `speaking.js` ghi âm và phỏng vấn thử |
+| `js/` | mã chạy trang: `main.js` điều hướng, `learn.js` bài học, `quiz.js` chấm câu hỏi, `exam.js` phòng luyện và phòng thi, `guide.js` phần giảng và bài tập dẫn từng bước, `progress.js` mức thành thạo và ôn câu sai, `listening.js` trình phát, `dictation.js` chép chính tả, `writing.js` và `visual.js` cho Writing, `speaking.js` ghi âm và phỏng vấn thử, `voice.js` phát âm, shadowing và soát câu trả lời |
 | `data/notes.vi.json` | các đoạn ngắn bằng tiếng Việt trên giao diện |
 | `data/<kỹ năng>/lessons.json` | trang nền tảng và các bài học |
 | `data/<kỹ năng>/guides.json` | phần giảng sâu của từng bài học: `know`, `walk`, `try` |
