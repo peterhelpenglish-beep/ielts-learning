@@ -24,6 +24,7 @@ Trang **Progress** cho biết mức thành thạo của từng dạng, nhắc l�
 | `js/` | mã chạy trang: `main.js` điều hướng, `learn.js` bài học, `quiz.js` chấm câu hỏi, `exam.js` phòng luyện và phòng thi, `guide.js` phần giảng và bài tập dẫn từng bước, `progress.js` mức thành thạo và ôn câu sai, `listening.js` trình phát, `dictation.js` chép chính tả, `writing.js` và `visual.js` cho Writing, `speaking.js` ghi âm và phỏng vấn thử, `voice.js` phát âm, shadowing và soát câu trả lời |
 | `data/notes.vi.json` | các đoạn ngắn bằng tiếng Việt trên giao diện |
 | `data/<kỹ năng>/lessons.json` | trang nền tảng và các bài học |
+| `data/<kỹ năng>/strategy.json` | trang chiến lược cả bài thi, và với mỗi bài học: các biến thể, bẫy, kế hoạch giờ, cách xử lý khi bí, mẹo, lịch luyện, danh sách soát |
 | `data/<kỹ năng>/guides.json` | phần giảng sâu của từng bài học: `know`, `walk`, `try` |
 | `data/<kỹ năng>/practice.json` | ngân hàng luyện tập |
 | `data/<kỹ năng>/tests.json` | danh sách đề; mỗi đề Reading, Listening nằm trong một tệp riêng cạnh đó |

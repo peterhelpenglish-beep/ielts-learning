@@ -228,7 +228,7 @@
   "know": [
    {
     "h": "Vì sao Part 4 khó?",
-    "p": "Chỉ một người nói, liên tục khoảng năm phút, mười câu, không có khoảng nghỉ giữa chừng. Nếu bạn lạc, không ai hỏi lại để bạn bắt nhịp. Vì vậy **đề mục trên giấy là bản đồ** của bạn."
+    "p": "Chỉ một người nói, liên tục khoảng năm phút, mười câu, không có khoảng nghỉ giữa chừng. Nếu bạn lạc, không ai hỏi lại để bạn bắt nhịp. Vì vậy **đề mục trên đề là bản đồ** của bạn."
    },
    {
     "h": "Chuẩn bị trong 45 giây",
@@ -239,12 +239,12 @@
     ]
    },
    {
-    "h": "Cách nói trong bài và cách viết trên giấy",
+    "h": "Cách nói trong bài và cách viết trên đề",
     "p": "Ghi chú luôn ngắn hơn lời nói. Tập đổi qua lại.",
     "table": {
      "head": [
       "Giảng viên nói",
-      "Trên giấy ghi"
+      "Trên đề ghi"
      ],
      "rows": [
       [
@@ -557,7 +557,7 @@
     "h": "Đoán đáp án bằng ngữ pháp và nghĩa",
     "table": {
      "head": [
-      "Câu trên giấy",
+      "Câu trên đề",
       "Đoán ngữ pháp",
       "Đoán nghĩa"
      ],
@@ -1373,7 +1373,7 @@
    },
    {
     "h": "Trái, phải thay đổi theo hướng đi",
-    "p": "Đi từ dưới lên trên tờ giấy, trái phải giống tay bạn. Đi từ trên xuống thì **ngược lại**. Đi sang phải (hướng đông) thì bên trái là phía trên. Khi luyện, hãy xoay tờ giấy; khi thi, tưởng tượng mình đang đi.",
+    "p": "Đi từ dưới lên trên bản đồ, trái phải giống tay bạn. Đi từ trên xuống thì **ngược lại**. Đi sang phải (hướng đông) thì bên trái là phía trên. Hãy tưởng tượng mình đang đi trên đó.",
     "table": {
      "head": [
       "Hướng đi",

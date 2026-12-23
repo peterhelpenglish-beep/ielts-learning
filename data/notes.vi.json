@@ -151,5 +151,19 @@
    "modal": "Sau should, must, can, will là động từ nguyên mẫu, không có to.",
    "since": "Việc kéo dài tới nay dùng hiện tại hoàn thành: I have had it for five years, I have lived here for ten years."
   }
+ },
+ "strategy": {
+  "plan": [
+   "Khi nào",
+   "Làm gì"
+  ],
+  "stuck": [
+   "Tình huống",
+   "Cách xử lý"
+  ],
+  "train": [
+   "Giai đoạn",
+   "Việc cần làm"
+  ]
  }
 }

@@ -1,0 +1,1252 @@
+{
+ "title": "Listening strategy: one chance to hear it",
+ "blocks": [
+  {
+   "h": "Ý tưởng chính",
+   "p": "Bạn chỉ nghe một lần, nên điểm số được quyết định **trước khi** bản ghi chạy. Ai biết mình đang chờ gì thì nghe ra nó."
+  },
+  {
+   "h": "Bốn phần, bốn cách tập trung",
+   "table": {
+    "head": [
+     "Phần",
+     "Nội dung",
+     "Mục tiêu"
+    ],
+    "rows": [
+     [
+      "1",
+      "hai người, việc hằng ngày",
+      "9–10 câu đúng: tên, số, ngày"
+     ],
+     [
+      "2",
+      "một người giới thiệu nơi chốn, dịch vụ",
+      "7–8 câu: bản đồ, ghép, trắc nghiệm"
+     ],
+     [
+      "3",
+      "sinh viên và giáo viên bàn bài",
+      "chờ người kia đồng ý rồi mới chọn"
+     ],
+     [
+      "4",
+      "một bài giảng",
+      "bám đề mục, đọc trước 10 câu"
+     ]
+    ]
+   },
+   "list": [
+    "Phần sau khó hơn phần trước. Mất bình tĩnh ở phần 3 thường do còn tiếc câu phần 2."
+   ]
+  },
+  {
+   "h": "Dùng từng khoảng lặng",
+   "table": {
+    "head": [
+     "Khoảng lặng",
+     "Làm gì"
+    ],
+    "rows": [
+     [
+      "trước mỗi phần",
+      "đọc câu hỏi, đoán loại đáp án"
+     ],
+     [
+      "giữa phần, nếu có",
+      "đọc nhóm câu tiếp theo, **không** nhìn lại câu cũ"
+     ],
+     [
+      "sau mỗi phần",
+      "sửa nhanh 1–2 chỗ, rồi đọc trước nếu máy cho phép"
+     ],
+     [
+      "2 phút cuối bài",
+      "soát chính tả, chữ *s*, ô trống"
+     ]
+    ]
+   },
+   "list": [
+    "Khi thi máy không có 10 phút chép đáp án như thi giấy trước đây. Phải gõ đúng ngay trong lúc nghe."
+   ]
+  },
+  {
+   "h": "Đoán trước đáp án",
+   "table": {
+    "head": [
+     "Thấy trên đề",
+     "Sẽ nghe"
+    ],
+    "rows": [
+     [
+      "£____",
+      "một con số, có thể bị sửa một lần"
+     ],
+     [
+      "by ____",
+      "phương tiện, hoặc người làm"
+     ],
+     [
+      "a ____ and a map",
+      "một vật dụng cùng nhóm"
+     ],
+     [
+      "very ____",
+      "tính từ"
+     ],
+     [
+      "A, B, C đều là lý do",
+      "cả ba được nhắc, hai cái bị loại"
+     ]
+    ]
+   },
+   "list": [
+    "Đoán không cần đúng. Đoán để tai chờ đúng **loại** từ."
+   ]
+  },
+  {
+   "h": "Sáu bẫy của người ra đề",
+   "table": {
+    "head": [
+     "Bẫy",
+     "Nghe ra bằng"
+    ],
+    "rows": [
+     [
+      "sửa lời",
+      "*sorry, no, actually, I mean*"
+     ],
+     [
+      "đề nghị bị từ chối",
+      "*I'd rather, Could we…, I'm not sure*"
+     ],
+     [
+      "so sánh hai thứ",
+      "*unlike, whereas, not the…*"
+     ],
+     [
+      "đã cũ, đã hết",
+      "*used to, no longer, last year*"
+     ],
+     [
+      "sẽ có, chưa có",
+      "*we're planning, from next month*"
+     ],
+     [
+      "khen trước, chê sau",
+      "*nice idea, but…*"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Khi lỡ một câu",
+   "steps": [
+    "Bỏ câu đó. Không nghĩ lại.",
+    "Nhìn ngay từ khoá của câu **kế tiếp**.",
+    "Nghe tới khi gặp nó.",
+    "Cuối phần, đoán câu đã lỡ. Không bao giờ để trống."
+   ]
+  },
+  {
+   "h": "Gõ trong lúc nghe",
+   "list": [
+    "Tập gõ tiếng Anh không nhìn bàn phím ở mức chậm mà đúng.",
+    "Từ dài thì gõ ba chữ đầu, nghe tiếp, rồi bổ sung ngay ở khoảng ngừng.",
+    "Tắt bộ gõ tiếng Việt khi luyện. Chữ *aa, oo, dd* bị đổi dấu là lỗi chính tả."
+   ]
+  },
+  {
+   "h": "Mục tiêu quyết định cách luyện",
+   "p": "Số câu đúng cho mỗi band thay đổi nhẹ giữa các đề. Đây là mức trung bình do IELTS công bố.",
+   "table": {
+    "head": [
+     "Muốn band",
+     "Cần khoảng",
+     "Dồn sức vào"
+    ],
+    "rows": [
+     [
+      "6",
+      "23/40",
+      "phần 1 và 2 thật chắc, chính tả"
+     ],
+     [
+      "7",
+      "30/40",
+      "phần 3: trắc nghiệm, ghép ý"
+     ],
+     [
+      "8",
+      "35/40",
+      "phần 4: đọc trước, bám đề mục, không lỡ câu liền nhau"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Luyện tai mỗi ngày 20 phút",
+   "table": {
+    "head": [
+     "Phút",
+     "Việc"
+    ],
+    "rows": [
+     [
+      "0–8",
+      "chép chính tả 5–6 câu ở mục Dictation"
+     ],
+     [
+      "8–15",
+      "nghe lại đúng đoạn đó, đọc đè theo người nói"
+     ],
+     [
+      "15–20",
+      "làm một bộ câu hỏi ngắn"
+     ]
+    ]
+   },
+   "list": [
+    "Nghe sai vì **không biết từ** thì học từ. Nghe sai vì **biết từ mà không nhận ra** thì chép chính tả. Hai lỗi cần hai cách chữa."
+   ]
+  },
+  {
+   "h": "Làm chủ màn hình thi",
+   "p": "Ở Việt Nam, IELTS hiện thi trên máy tính. Người quen thao tác không mất giây nào cho máy, nên hãy tập trước với bài làm quen miễn phí trên trang của British Council hoặc IDP.",
+   "table": {
+    "head": [
+     "Thao tác",
+     "Dùng để làm gì"
+    ],
+    "rows": [
+     [
+      "Bôi đen chữ, bấm chuột phải, chọn *Highlight*",
+      "đánh dấu từ khoá ở Reading và Listening"
+     ],
+     [
+      "Bấm chuột phải, chọn *Notes*",
+      "ghi hai, ba chữ cạnh đoạn văn"
+     ],
+     [
+      "Thanh số câu ở cuối màn hình",
+      "nhảy tới câu bất kỳ, thấy ngay câu nào còn trống"
+     ],
+     [
+      "Đồng hồ trên màn hình",
+      "nhìn theo mốc, không nhìn liên tục"
+     ],
+     [
+      "Chỉnh cỡ chữ, màu nền",
+      "làm trước khi bắt đầu, đừng đợi mỏi mắt"
+     ]
+    ]
+   },
+   "list": [
+    "Highlight ít thôi. Tô cả đoạn thì không còn gì nổi bật.",
+    "Khi luyện, hãy đọc trên màn hình máy tính thay vì in ra giấy."
+   ]
+  },
+  {
+   "h": "Tuần cuối, tối trước và ngày thi",
+   "table": {
+    "head": [
+     "Khi nào",
+     "Làm gì"
+    ],
+    "rows": [
+     [
+      "7–3 ngày trước",
+      "mỗi ngày một phần 3 hoặc 4, nghe một lần như thi thật"
+     ],
+     [
+      "tối trước",
+      "nghe tiếng Anh nhẹ nhàng 20 phút, không làm đề"
+     ],
+     [
+      "ngày thi",
+      "thử tai nghe và âm lượng ngay khi được phép; nghe tiếng Anh trên đường đi để tai vào nhịp"
+     ]
+    ]
+   }
+  }
+ ],
+ "lessons": {
+  "l-form": {
+   "kinds": [
+    {
+     "name": "Tên và địa chỉ",
+     "spot": "Ô *Name, Street, Email*",
+     "do": "Tên khó thường được đánh vần. Gõ từng chữ ngay lúc nghe.",
+     "eg": "*It's Whitby, W-H-I-T-B-Y* → Whitby"
+    },
+    {
+     "name": "Số điện thoại, mã số",
+     "spot": "Ô *Phone, Booking no.*",
+     "do": "Nghe theo nhóm. *Double seven* = 77, *oh* = 0.",
+     "eg": "*oh one six double four* → 01644"
+    },
+    {
+     "name": "Ngày, giờ",
+     "spot": "Ô *Date, Time*",
+     "do": "Số thứ tự hay bị nuốt: *the third of March*. *Half past* và *quarter to* phải đổi nhanh.",
+     "eg": "*quarter to nine* → 8.45"
+    },
+    {
+     "name": "Tiền, số lượng",
+     "spot": "Ô có £, $, *per person*",
+     "do": "Đề in sẵn đơn vị thì chỉ gõ số.",
+     "eg": "*fifteen pounds fifty* → 15.50"
+    },
+    {
+     "name": "Một từ thường",
+     "spot": "Ô *Transport, Occupation, Notes*",
+     "do": "Đoán nhóm từ trước: nghề, phương tiện, món đồ.",
+     "eg": "*I usually cycle to work* → bicycle hoặc *cycling*, tuỳ từ người nói dùng"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Tự sửa",
+     "text": "Woman: It's 0774… sorry, 0747 552 180.",
+     "q": "Phone: ____",
+     "wrong": "Ghi số đầu rồi không sửa kịp.",
+     "out": "Để con trỏ trong ô tới khi người nói sang chuyện khác. Thấy *sorry, no, actually* thì xoá."
+    },
+    {
+     "trap": "Hai con số cho hai người",
+     "text": "Man: Adults are twelve pounds and children seven. Woman: It's just me and my son, he's six.",
+     "q": "Price for the child: £____",
+     "wrong": "Ghi 12, số nghe trước. Hoặc ghi 6, tuổi của bé.",
+     "out": "Đọc kỹ nhãn của ô trước khi nghe: *for the child*. Đáp án 7."
+    },
+    {
+     "trap": "Đề nghị bị từ chối",
+     "text": "Man: Shall I put you down for Monday? Woman: Could we make it Wednesday?",
+     "q": "Day: ____",
+     "wrong": "Ghi Monday.",
+     "out": "Câu hỏi *Shall I…?* chưa phải đáp án. Chờ người kia trả lời."
+    },
+    {
+     "trap": "Âm giống nhau",
+     "text": "Woman: There'll be thirteen of us.",
+     "q": "Number of people: ____",
+     "wrong": "Gõ 30.",
+     "out": "*-teen* nhấn sau và kéo dài, *-ty* nhấn trước và ngắn. Người kia hay nhắc lại số, nghe lần hai để chắc."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Đi từng ô, nói thầm loại thông tin: *tên – số – ngày – đồ vật*."
+    ],
+    [
+     "trước khi nghe",
+     "Tìm ô có đơn vị in sẵn và ô chỉ cho một từ."
+    ],
+    [
+     "khi nghe",
+     "Tay ở ô hiện tại, mắt liếc ô kế tiếp."
+    ],
+    [
+     "khi ngừng",
+     "Soát chính tả tên riêng, số lượng chữ số, chữ *s*."
+    ]
+   ],
+   "stuck": [
+    [
+     "Không kịp nghe chữ đánh vần",
+     "Gõ các chữ đã nghe, để trống giữa. Nhiều khi tên quen giúp bạn đoán nốt."
+    ],
+    [
+     "Phân vân 15 hay 50",
+     "Dùng ngữ cảnh: giá vé, số người, tuổi."
+    ],
+    [
+     "Lỡ hẳn một ô",
+     "Bỏ. Nhìn ô kế tiếp trong một giây."
+    ],
+    [
+     "Người nói đổi ý hai lần",
+     "Luôn lấy ý cuối cùng mà người kia đồng ý."
+    ]
+   ],
+   "tips": [
+    "Part 1 là phần dễ nhất. Hãy đặt mục tiêu 9–10 câu đúng, vì điểm ở đây rẻ nhất cả bài.",
+    "Luyện nghe bảng chữ cái 3 phút mỗi ngày trong một tuần, với các cặp *A–E–I, G–J, B–P–V, M–N*.",
+    "Tháng và thứ phải viết đúng chính tả: *February, Wednesday, Thursday*.",
+    "Thi máy không cần chép lại đáp án. Gõ thẳng, nên lỗi gõ là nguy cơ lớn nhất.",
+    "Viết hoa hay viết thường đều được. Đừng mất thời gian nghĩ về nó.",
+    "Bảng nhiều cột: xác định đi theo hàng hay theo cột bằng cách nhìn **số thứ tự** của các ô trống."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Nghe tốc độ chậm trong trang, dừng sau mỗi câu. Chép cả số bị sửa lẫn số cuối."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Tốc độ thường, một lần nghe. Mục tiêu 80%."
+    ],
+    [
+     "Tuần 3, chắc",
+     "Mục tiêu 100% ở Part 1. Sai câu nào, vào Dictation chép lại đúng câu đó."
+    ]
+   ],
+   "checklist": [
+    "Mỗi ô đúng loại thông tin.",
+    "Số đủ chữ số.",
+    "Tên riêng đã đọc lại từng chữ.",
+    "Không gõ lại đơn vị đã in."
+   ]
+  },
+  "l-notes": {
+   "kinds": [
+    {
+     "name": "Bài giảng một người",
+     "spot": "Tiêu đề, đề mục, gạch đầu dòng",
+     "do": "Theo dõi đề mục. Người giảng báo khi chuyển mục.",
+     "eg": "*Now, let's turn to the disadvantages.*"
+    },
+    {
+     "name": "Dòng định nghĩa",
+     "spot": "*called ____, known as ____*",
+     "do": "Từ mới, thường nói chậm và nhắc lại.",
+     "eg": "*This is what we call terracing.*"
+    },
+    {
+     "name": "Dòng nguyên nhân, kết quả",
+     "spot": "*because of ____, led to ____*",
+     "do": "Nghe *which meant that, as a result*.",
+     "eg": "*…so the river changed its course*"
+    },
+    {
+     "name": "Dòng ví dụ, liệt kê",
+     "spot": "*e.g. ____, such as ____ and paper*",
+     "do": "Ô trống nằm trong dãy. Nghe đủ dãy rồi lấy cái chưa có trên đề.",
+     "eg": "*wood, cloth and even bone*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Từ trên đề được nói khác đi",
+     "text": "Lecturer: What they valued above all was salt.",
+     "q": "Most important product: ____",
+     "wrong": "Chờ nghe đúng chữ *important* nên lỡ câu.",
+     "out": "Nghe **ý**. *Valued above all* = *most important*. Gạch sẵn hai cách nói khác của từ khoá."
+    },
+    {
+     "trap": "Liệt kê kèm loại trừ",
+     "text": "Lecturer: You might expect stone or brick, but in fact the walls were mud.",
+     "q": "Walls made of ____",
+     "wrong": "Ghi *stone*.",
+     "out": "*You might expect… but in fact*: đáp án ở sau *in fact*."
+    },
+    {
+     "trap": "Thừa từ của đề",
+     "text": "Lecturer: They stored the grain in clay jars.",
+     "q": "kept grain in clay ____",
+     "wrong": "Ghi *clay jars*.",
+     "out": "*Clay* đã in. Chỉ ghi *jars*."
+    },
+    {
+     "trap": "Hai câu dính nhau",
+     "text": "Lecturer: The first tools were made of bone, and later, around 900, of iron.",
+     "q": "first tools: ____    later tools: ____",
+     "wrong": "Đang gõ *bone* thì *iron* trôi qua.",
+     "out": "Đọc trước **hai** dòng một lúc. Gõ tắt *bo*, bắt *iron*, rồi quay lại."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Đọc tiêu đề và mọi đề mục. Kể lại bài giảng bằng một câu."
+    ],
+    [
+     "trước khi nghe",
+     "Với mỗi ô, ghi trong đầu: danh từ, tính từ hay số."
+    ],
+    [
+     "khi nghe",
+     "Dùng đề mục làm mốc. Nghe tới mục nào, mắt ở mục đó."
+    ],
+    [
+     "khi ngừng",
+     "Đọc lại từng dòng hoàn chỉnh, sửa số ít, số nhiều."
+    ]
+   ],
+   "stuck": [
+    [
+     "Lạc hẳn trong bài giảng",
+     "Nghe từ chuyển mục: *Moving on, Turning to, Finally*. Tìm đề mục khớp và bắt đầu lại từ đó."
+    ],
+    [
+     "Nghe được âm nhưng không biết từ",
+     "Gõ theo âm. Viết gần đúng vẫn có thể nhận ra và sửa sau."
+    ],
+    [
+     "Hai từ đều hợp lý",
+     "Chọn từ được nhấn giọng hoặc nhắc lại."
+    ],
+    [
+     "Lỡ 3 câu liền",
+     "Bỏ cả ba, tập trung ngay câu thứ tư. Đoán ba câu đó lúc cuối."
+    ]
+   ],
+   "tips": [
+    "Part 4 thường đi liền một mạch, không có khoảng nghỉ ở giữa. Đọc đủ 10 câu trước khi bắt đầu.",
+    "Người giảng thường **ngừng rất ngắn** và nhấn vào từ khoá. Đó hay là đáp án.",
+    "Đáp án của Part 4 đa số là danh từ thông dụng. Đừng sợ chủ đề lạ.",
+    "Từ khó trong đề hầu như không phải đáp án. Đáp án là từ bạn biết, nhưng nghe không ra vì tốc độ.",
+    "Học các tín hiệu chuyển ý như học từ vựng: *what's more, having said that, interestingly, to sum up*."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Nghe một đoạn 1 phút, chép chính tả bằng mục Dictation."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Nghe bài giảng, chỉ ghi lại các từ chuyển mục. Sau đó mới làm câu hỏi."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Nghe một lần ở tốc độ thường. Rồi tập ở 1.1x để tốc độ thật thấy chậm lại."
+    ]
+   ],
+   "checklist": [
+    "Từ điền là từ tôi **nghe thấy**, không phải từ đồng nghĩa.",
+    "Đúng giới hạn số từ.",
+    "Dòng hoàn chỉnh đúng ngữ pháp.",
+    "Đã đoán mọi ô trống."
+   ]
+  },
+  "l-flow": {
+   "kinds": [
+    {
+     "name": "Quy trình làm vật",
+     "spot": "*heat, mix, leave to dry*",
+     "do": "Mỗi ô là một động từ hoặc danh từ của bước đó.",
+     "eg": "*Then you coat it with ____.*"
+    },
+    {
+     "name": "Các bước của dự án",
+     "spot": "Hai sinh viên bàn kế hoạch",
+     "do": "Chỉ ghi điều đã thống nhất.",
+     "eg": "*Let's interview the staff first. — Fine.*"
+    },
+    {
+     "name": "Chọn chữ trong khung",
+     "spot": "Có danh sách A–G",
+     "do": "Đọc khung trước, mỗi ý rút còn một từ khoá.",
+     "eg": "*A equipment, B permission, C results*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Nói ngược thứ tự",
+     "text": "Woman: Before you label the samples, you need to dry them.",
+     "q": "Step 2: ____ the samples    Step 3: label the samples",
+     "wrong": "Nghe *label* trước nên tưởng lỡ bước 2.",
+     "out": "*Before* đảo thứ tự. *Dry* xảy ra trước."
+    },
+    {
+     "trap": "Bước bị bỏ",
+     "text": "Man: Do we have to weigh them? Woman: Not this time.",
+     "q": "Step 3: ____",
+     "wrong": "Ghi *weigh*.",
+     "out": "Chờ câu trả lời. *Not this time* loại bước đó."
+    },
+    {
+     "trap": "Tên khác cho cùng một thứ",
+     "text": "Woman: Pop it in the oven for an hour.",
+     "q": "Place in the ____",
+     "wrong": "Chờ nghe từ *place*.",
+     "out": "Động từ trong đề gần như luôn được nói khác. Nghe danh từ."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Đọc từ trên xuống, kể lại cả quy trình."
+    ],
+    [
+     "trước khi nghe",
+     "Gạch động từ của **mỗi bước có sẵn**. Đó là mốc."
+    ],
+    [
+     "khi nghe",
+     "Theo từ nối: *first, then, after that, once*."
+    ],
+    [
+     "khi ngừng",
+     "Kiểm tra trình tự có hợp lý không."
+    ]
+   ],
+   "stuck": [
+    [
+     "Không biết đang ở bước nào",
+     "Tìm động từ của bước có sẵn gần nhất."
+    ],
+    [
+     "Hai người tranh luận",
+     "Nghe câu kết: *So we'll…, OK, let's…*"
+    ],
+    [
+     "Khung có hai ý gần nghĩa",
+     "Nghe từ chỉ đối tượng: *results* của ai, *permission* từ ai."
+    ]
+   ],
+   "tips": [
+    "*Once, as soon as, having done that* đều nghĩa là bước trước đã xong.",
+    "Đáp án phải khớp loại từ với các bước khác. Các bước thường viết cùng một kiểu.",
+    "Dạng này ngắn, thường 5–6 câu, nên lỡ một câu là đáng tiếc. Đọc trước thật kỹ.",
+    "Khi hai người bàn bạc, để ý ngữ điệu: *Hmm…* kéo dài thường là không đồng ý."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Nghe, vẽ lại chuỗi bước bằng tiếng Việt."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, ghi từ nối đã dẫn tới mỗi đáp án."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Một lần nghe, tốc độ thường, mục tiêu 80%."
+    ]
+   ],
+   "checklist": [
+    "Trình tự các bước hợp lý.",
+    "Tôi chỉ ghi điều đã được đồng ý.",
+    "Đúng loại từ và số từ."
+   ]
+  },
+  "l-sentence": {
+   "kinds": [
+    {
+     "name": "Trống ở cuối câu",
+     "spot": "*The museum was once a ____.*",
+     "do": "Dễ nhất: nghe tới danh từ cuối.",
+     "eg": "*It started life as a prison.*"
+    },
+    {
+     "name": "Trống ở giữa câu",
+     "spot": "*The ____ of the bridge was a problem.*",
+     "do": "Phần sau chỗ trống là manh mối. Đọc hết câu trước.",
+     "eg": "*Its weight caused difficulties.*"
+    },
+    {
+     "name": "Trống sau giới từ",
+     "spot": "*Visitors are advised to travel by ____.*",
+     "do": "Giới từ khoanh nhóm: *by* + phương tiện, *in* + nơi, tháng.",
+     "eg": "*We'd suggest taking the train.*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Phủ định",
+     "text": "Guide: You can't take food in, but water is fine.",
+     "q": "Visitors may bring ____ into the hall.",
+     "wrong": "Ghi *food*.",
+     "out": "Câu hỏi là *may bring*. Nghe *can't* thì loại. *Water*."
+    },
+    {
+     "trap": "Nguyên nhân gần, nguyên nhân thật",
+     "text": "Man: People blame the weather, but it was really the cost that stopped us.",
+     "q": "The project ended because of the ____.",
+     "wrong": "Ghi *weather*.",
+     "out": "*People blame… but really*. *Cost*."
+    },
+    {
+     "trap": "Nghe đúng ý nhưng sai loại từ",
+     "text": "Woman: The teachers were helpful, but it was their patience that surprised me.",
+     "q": "She was surprised by the teachers' ____.",
+     "wrong": "Ghi *helpful* vì nghe trước.",
+     "out": "Sau *teachers'* phải là danh từ. *Helpful* là tính từ, không vừa. Nghe tiếp: *patience*."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Đọc hết từng câu, đoán loại từ."
+    ],
+    [
+     "trước khi nghe",
+     "Nghĩ một cách nói khác cho phần còn lại của câu."
+    ],
+    [
+     "khi nghe",
+     "Nghe ý của câu, không chờ đúng chữ."
+    ],
+    [
+     "khi ngừng",
+     "Đọc thầm cả câu đã điền."
+    ]
+   ],
+   "stuck": [
+    [
+     "Nghe ra ý nhưng không nhớ từ",
+     "Ghi từ gần nhất, đánh dấu, quay lại trong 2 phút cuối."
+    ],
+    [
+     "Câu dài, không biết nghe gì",
+     "Tìm danh từ riêng hoặc con số trong câu. Đó là mốc."
+    ],
+    [
+     "Hai câu hỏi trong cùng một câu nói",
+     "Làm câu nào tới trước, gõ tắt."
+    ]
+   ],
+   "tips": [
+    "Phần đề in sẵn đã được **viết lại**. Tự tập nói lại phần đó bằng một cách khác trong lúc chờ.",
+    "Nghe *but, though, in fact, actually*: thông tin sau chúng quan trọng hơn.",
+    "Sau khi điền, thử bỏ chữ *s* và thêm chữ *s*. Cách nào đúng ngữ pháp?",
+    "Các câu theo đúng thứ tự bản ghi."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Đọc câu, viết ra một cách nói khác, rồi nghe xem người nói dùng cách nào."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, ghi các cặp *đề nói – người nói*."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Một lần nghe, mục tiêu 80%."
+    ]
+   ],
+   "checklist": [
+    "Câu đúng ngữ pháp.",
+    "Đúng giới hạn số từ.",
+    "Tôi đã kiểm tra phủ định."
+   ]
+  },
+  "l-short": {
+   "kinds": [
+    {
+     "name": "Một thông tin",
+     "spot": "*What time, Where, Who*",
+     "do": "Khoanh từ để hỏi. Chỉ ghi đúng loại đó.",
+     "eg": "*When does the shop close?* → *6.30*"
+    },
+    {
+     "name": "Hai, ba thông tin",
+     "spot": "*What TWO things…*",
+     "do": "Nghe đủ số lượng. Thứ tự không quan trọng.",
+     "eg": "*You'll need boots and a torch.*"
+    },
+    {
+     "name": "Lý do",
+     "spot": "*Why, What caused*",
+     "do": "Ghi danh từ chính của lý do.",
+     "eg": "*It was the noise.* → *noise*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Cũ và mới",
+     "text": "Woman: We used to meet in the library, but now it's the café.",
+     "q": "Where does the group meet?",
+     "wrong": "Ghi *library*.",
+     "out": "Thì hiện tại trong câu hỏi: *does meet*. Đáp án *café*."
+    },
+    {
+     "trap": "Danh sách dài hơn số cần",
+     "text": "Man: Bring a map, or use your phone, but you must have boots and a coat.",
+     "q": "What TWO things must walkers have?",
+     "wrong": "Ghi *map, phone*.",
+     "out": "Từ khoá là *must*. *Boots, coat*."
+    },
+    {
+     "trap": "Thời lượng và thời điểm",
+     "text": "Woman: It starts at two and lasts ninety minutes.",
+     "q": "How long is the tour?",
+     "wrong": "Ghi *two*.",
+     "out": "*How long* hỏi thời lượng. *90 minutes*."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Khoanh từ để hỏi, đoán loại đáp án."
+    ],
+    [
+     "trước khi nghe",
+     "Chú ý thì của động từ và các từ *must, first, usually*."
+    ],
+    [
+     "khi nghe",
+     "Gõ ngắn nhất có thể."
+    ],
+    [
+     "khi ngừng",
+     "Bỏ mạo từ thừa, đếm số từ."
+    ]
+   ],
+   "stuck": [
+    [
+     "Đáp án dài hơn giới hạn",
+     "Giữ danh từ chính, bỏ tính từ."
+    ],
+    [
+     "Nghe được một trong hai ý",
+     "Ghi ý đó, đoán ý còn lại theo ngữ cảnh."
+    ],
+    [
+     "Không chắc từ",
+     "Ghi từ nghe rõ nhất. Bỏ trống thì chắc chắn mất điểm."
+    ]
+   ],
+   "tips": [
+    "Đọc động từ trong câu hỏi kỹ như từ để hỏi. *Must* khác *can*, *was* khác *is*.",
+    "Số giờ ghi *6.30* hay *6:30* đều hiểu được.",
+    "Câu hỏi *Who* có thể trả lời bằng nghề, không chỉ bằng tên: *the driver*.",
+    "Đừng viết thành câu. Thêm chữ chỉ thêm chỗ để sai."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Nghe từng câu, trả lời miệng, rồi mới gõ."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, mục tiêu 85%."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Một lần nghe, gõ trong lúc nghe, không dừng."
+    ]
+   ],
+   "checklist": [
+    "Đúng loại thông tin được hỏi.",
+    "Đủ số lượng đề yêu cầu.",
+    "Không quá số từ."
+   ]
+  },
+  "l-mcq": {
+   "kinds": [
+    {
+     "name": "Lựa chọn ngắn",
+     "spot": "A, B, C chỉ một, hai từ",
+     "do": "Cả ba thường được nhắc. Nghe xem ý nào **được xác nhận**.",
+     "eg": "*A Monday  B Tuesday  C Friday*"
+    },
+    {
+     "name": "Lựa chọn là câu",
+     "spot": "A, B, C là mệnh đề",
+     "do": "Rút mỗi ý còn một từ: *rẻ – gần – yên tĩnh*.",
+     "eg": "*He chose it because it was near his office.*"
+    },
+    {
+     "name": "Ý kiến, thái độ",
+     "spot": "*What does she think about…*",
+     "do": "Nghe tính từ, ngữ điệu, phần sau *but*.",
+     "eg": "*It was all right, I suppose.* → không hào hứng"
+    },
+    {
+     "name": "Mục đích",
+     "spot": "*What is the talk mainly about?*",
+     "do": "Đáp án ở 2–3 câu đầu, hoặc tổng kết cuối.",
+     "eg": "*Today I'd like to explain how…*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Cả ba đều được nhắc",
+     "text": "Man: The bus is cheap but it's slow. I'd love to cycle, only there's no safe road. So it's the train for me.",
+     "q": "How does he travel?  A  bus  B  bicycle  C  train",
+     "wrong": "Chọn A vì nghe đầu tiên.",
+     "out": "Mỗi ý bị loại đều có lý do đi kèm: *but slow, no safe road*. Nghe *So it's…*"
+    },
+    {
+     "trap": "Từ giống hệt",
+     "text": "Woman: The course wasn't as difficult as people had told me.",
+     "q": "She found the course  A  difficult  B  easier than expected  C  too short",
+     "wrong": "Chọn A vì nghe *difficult*.",
+     "out": "*Wasn't as difficult as* = dễ hơn. B."
+    },
+    {
+     "trap": "Đúng nhưng không phải lý do",
+     "text": "Man: I moved here in spring. The park's lovely. But really I came for the job.",
+     "q": "Why did he move?  A  the season  B  the park  C  work",
+     "wrong": "Chọn B vì nghe lời khen.",
+     "out": "Câu hỏi *why*. *Really I came for* = lý do thật. C."
+    },
+    {
+     "trap": "Lời khen lịch sự",
+     "text": "Woman: It's a nice idea, but I'm not sure it'll work.",
+     "q": "What does she think of the plan?  A  She supports it.  B  She has doubts.",
+     "wrong": "Nghe *nice idea* rồi chọn A.",
+     "out": "Người nói tiếng Anh hay khen trước khi từ chối. Nghe vế sau *but*. B."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Đọc câu hỏi, rồi rút mỗi lựa chọn còn **một từ**."
+    ],
+    [
+     "trước khi nghe",
+     "Đọc trước câu kế tiếp nếu còn giờ."
+    ],
+    [
+     "khi nghe",
+     "Loại dần. Ý nào bị phủ nhận thì bỏ khỏi đầu."
+    ],
+    [
+     "khi ngừng",
+     "Chốt ngay. Đừng mang câu cũ sang phần mới."
+    ]
+   ],
+   "stuck": [
+    [
+     "Hai ý còn lại đều nghe hợp lý",
+     "Chọn ý mà người nói nói **sau cùng**."
+    ],
+    [
+     "Không nghe kịp",
+     "Chọn ý chưa nghe thấy từ nào giống hệt. Ý có từ giống hệt thường là bẫy."
+    ],
+    [
+     "Mất câu hiện tại",
+     "Đọc ngay câu kế tiếp. Một câu là 1 điểm, hoảng lên là mất ba."
+    ]
+   ],
+   "tips": [
+    "Ba lựa chọn là ba bản tóm tắt của điều sắp nghe. Đọc xong bạn đã biết trước nội dung.",
+    "Thi máy: bấm chọn tạm một ý ngay khi có cảm giác đúng. Đổi sau chỉ mất một lần bấm.",
+    "Các từ đổi hướng: *actually, to be honest, mind you, in the end, that said*.",
+    "Câu trả lời thường đến **ngay sau** khi câu hỏi được nhắc lại bằng cách khác.",
+    "Đừng dịch trong đầu. Dịch một câu là lỡ câu sau."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Nghe, với mỗi ý sai ghi câu đã loại nó."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, đối chiếu lời thoại, tô từ đổi hướng."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Tốc độ thường, chốt trong 2 giây sau khi nghe xong mỗi câu."
+    ]
+   ],
+   "checklist": [
+    "Tôi biết ý mình chọn được xác nhận ở câu nào.",
+    "Tôi đã nghe hết phần sau *but*.",
+    "Không còn câu trống."
+   ]
+  },
+  "l-two": {
+   "kinds": [
+    {
+     "name": "Hai đặc điểm của một thứ",
+     "spot": "*Which TWO features…*",
+     "do": "Người nói kể 4–5 đặc điểm. Hai cái đúng, các cái khác bị phủ nhận.",
+     "eg": "*There's no pool yet, but the gym is open.*"
+    },
+    {
+     "name": "Hai điều cả hai người đồng ý",
+     "spot": "*Which TWO things do they agree…*",
+     "do": "Mỗi ý cần **hai** giọng xác nhận.",
+     "eg": "*I thought it was too long. — So did I.*"
+    },
+    {
+     "name": "Hai lời khuyên, hai lý do",
+     "spot": "*Which TWO pieces of advice…*",
+     "do": "Nghe *I'd suggest, make sure, the main thing is*.",
+     "eg": "*Make sure you book early.*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Ý của một người",
+     "text": "Man: The hall was too small. Woman: Really? I thought it was fine. But the sound was awful. Man: Oh, terrible.",
+     "q": "Which problem do they agree on?  A  the size of the hall  B  the sound",
+     "wrong": "Chọn A vì nghe rõ.",
+     "out": "A chỉ một người thấy. B có *Oh, terrible* đồng ý."
+    },
+    {
+     "trap": "Có trong tương lai",
+     "text": "Guide: We'll be adding a café next year. For now there's a shop.",
+     "q": "What does the centre have?  A  a café  B  a shop",
+     "wrong": "Chọn A.",
+     "out": "Để ý thì: *We'll be adding* là chưa có."
+    },
+    {
+     "trap": "Diễn đạt vòng",
+     "text": "Woman: You won't need to spend a penny.",
+     "q": "A  It is free.  B  It takes cash only.",
+     "wrong": "*Penny* là tiền nên chọn B.",
+     "out": "*Won't need to spend* = miễn phí. A."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Đọc câu hỏi: hỏi về **ai** và **điều gì**."
+    ],
+    [
+     "trước khi nghe",
+     "Rút năm ý còn năm từ."
+    ],
+    [
+     "khi nghe",
+     "Với mỗi ý: được, không được, hay chưa nhắc."
+    ],
+    [
+     "khi ngừng",
+     "Chắc chắn đã chọn đủ hai."
+    ]
+   ],
+   "stuck": [
+    [
+     "Mới có một ý",
+     "Chọn thêm ý không bị phủ nhận."
+    ],
+    [
+     "Nghĩ là có ba ý đúng",
+     "Một ý chỉ đúng một phần, hoặc chỉ một người nghĩ thế."
+    ],
+    [
+     "Các ý không theo thứ tự nghe",
+     "Bình thường. Đừng dò từ A tới E, hãy nhớ cả năm từ."
+    ]
+   ],
+   "tips": [
+    "Năm từ khoá phải nhớ được trong đầu. Nếu không nhớ, bạn rút chưa đủ ngắn.",
+    "Cách nói đồng ý: *So did I, Same here, You're right there, Absolutely, Tell me about it*.",
+    "Cách nói không đồng ý lịch sự: *Do you think so?, I'm not so sure, I suppose, but…*",
+    "Hai câu này là hai điểm, bằng cả một đoạn điền từ. Đáng để đọc đề kỹ."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Nghe, lập bảng năm ý: được, không, chưa nhắc."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, ghi câu loại từng ý sai."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Một lần nghe, mục tiêu đúng cả hai."
+    ]
+   ],
+   "checklist": [
+    "Đã chọn đúng hai ý.",
+    "Với câu *they agree*, tôi nghe được cả hai người.",
+    "Đúng thì: đang có, không phải sẽ có."
+   ]
+  },
+  "l-match": {
+   "kinds": [
+    {
+     "name": "Nơi chốn và đặc điểm",
+     "spot": "Danh sách là phòng, công viên, cửa hàng",
+     "do": "Tên nơi được đọc rõ, theo thứ tự. Đặc điểm được nói khác đi.",
+     "eg": "*You can't hear a thing from the road.* → *quiet*"
+    },
+    {
+     "name": "Người và việc",
+     "spot": "Ai làm phần nào",
+     "do": "Nghe *I'll do…, Could you…?, Leave that to me*.",
+     "eg": "*Leave the photos to me.*"
+    },
+    {
+     "name": "Nhận xét của hai người",
+     "spot": "Mỗi quyển sách, mỗi nguồn có một nhận xét",
+     "do": "Cần sự đồng ý cuối cùng.",
+     "eg": "*It's a bit dated. — Yes, very.*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Đặc điểm của mục khác",
+     "text": "Guide: Unlike the Rose Room, which is noisy, the Blue Room looks over the garden.",
+     "q": "Blue Room: ____    A  noisy  B  has a good view",
+     "wrong": "Ghép *Blue Room* với *noisy* vì hai từ gần nhau.",
+     "out": "*Unlike* báo hai mục trái nhau. *Noisy* thuộc Rose Room. B."
+    },
+    {
+     "trap": "Đổi người làm",
+     "text": "Man: I'll write the introduction. Woman: Actually, shall I do that? You're better at the charts. Man: OK.",
+     "q": "Introduction: ____    A  the man  B  the woman",
+     "wrong": "Chọn A.",
+     "out": "Chờ *OK*. B."
+    },
+    {
+     "trap": "Trùng một từ",
+     "text": "Woman: The food isn't cheap, but you get a lot.",
+     "q": "A  cheap  B  large portions",
+     "wrong": "Chọn A.",
+     "out": "*Isn't cheap*. *You get a lot* = khẩu phần lớn. B."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Rút mỗi ý A–G còn một, hai từ tiếng Việt."
+    ],
+    [
+     "trước khi nghe",
+     "Nghĩ một cách nói khác cho mỗi ý."
+    ],
+    [
+     "khi nghe",
+     "Nghe tên mục, rồi chờ đặc điểm."
+    ],
+    [
+     "khi ngừng",
+     "Mục trống: chọn trong các chữ còn lại."
+    ]
+   ],
+   "stuck": [
+    [
+     "Lỡ một mục",
+     "Bỏ, chờ tên mục kế tiếp. Tên luôn được đọc rõ."
+    ],
+    [
+     "Hai chữ đều hợp",
+     "Ghi cả hai ra nháp. Mục sau thường lấy mất một chữ."
+    ],
+    [
+     "Danh sách ý quá dài",
+     "Nhóm lại: ý khen, ý chê, ý về tiền."
+    ]
+   ],
+   "tips": [
+    "Tên các mục đi theo **thứ tự**, còn các chữ A–G thì không. Mắt nên ở phía A–G.",
+    "Nghĩ trước cách nói khác: *expensive* → *costs a fortune, not cheap, pricey*.",
+    "Từ so sánh *unlike, whereas, compared with* là chỗ đặt bẫy.",
+    "Thi máy thường kéo thả. Cứ kéo tạm, đổi sau."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Với mỗi ý trong bảng, viết hai cách nói khác trước khi nghe."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, ghi cặp *ý trên đề – câu người nói*."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Một lần nghe, mục tiêu 80%."
+    ]
+   ],
+   "checklist": [
+    "Mỗi mục có một chữ cái.",
+    "Tôi ghép theo ý, không theo từ.",
+    "Tôi đã xem có được dùng lại chữ cái không."
+   ]
+  },
+  "l-map": {
+   "kinds": [
+    {
+     "name": "Bản đồ ngoài trời",
+     "spot": "Có đường, sông, hướng bắc",
+     "do": "Tìm la bàn và lối vào. Nghe *north, opposite, beyond*.",
+     "eg": "*Go past the lake and it's on your left.*"
+    },
+    {
+     "name": "Sơ đồ trong nhà",
+     "spot": "Có phòng, hành lang, cửa",
+     "do": "Nghe *corridor, at the end, first door*.",
+     "eg": "*It's the second door on the right.*"
+    },
+    {
+     "name": "Sơ đồ trước và sau",
+     "spot": "Có mục cũ, mục mới",
+     "do": "Phân biệt thì quá khứ và hiện tại.",
+     "eg": "*Where the car park was, we now have…*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Trái, phải ngược chiều",
+     "text": "Guide: Come in through the north gate, and the shop is on your right.",
+     "q": "shop: ____",
+     "wrong": "Lấy bên phải của tờ bản đồ.",
+     "out": "Vào từ cổng bắc là đi **xuống**. Khi đó bên phải của bạn là bên **trái** bản đồ. Chỉ khi đi lên phía bắc thì hai bên mới trùng nhau."
+    },
+    {
+     "trap": "Mốc, không phải đích",
+     "text": "Guide: You'll see the fountain. Just behind it is the ticket office.",
+     "q": "ticket office: ____",
+     "wrong": "Chọn chữ ngay cạnh đài phun nước, phía trước.",
+     "out": "Đài phun nước là mốc. Chú ý giới từ: *behind*."
+    },
+    {
+     "trap": "Đi quá",
+     "text": "Guide: Don't turn at the first path. Take the second one.",
+     "q": "café: ____",
+     "wrong": "Rẽ ở lối đầu.",
+     "out": "Nghe hết chỉ dẫn mới di con trỏ."
+    }
+   ],
+   "plan": [
+    [
+     "trước khi nghe",
+     "Tìm: lối vào, hướng bắc, mọi nhãn in sẵn."
+    ],
+    [
+     "trước khi nghe",
+     "Nói thầm vị trí từng chữ: *A cạnh hồ, B cuối đường*."
+    ],
+    [
+     "khi nghe",
+     "Đưa con trỏ đi theo người nói."
+    ],
+    [
+     "khi ngừng",
+     "Hai chữ trùng nhau là có một câu sai."
+    ]
+   ],
+   "stuck": [
+    [
+     "Mất dấu",
+     "Chờ mốc in sẵn được nhắc, nhảy tới đó."
+    ],
+    [
+     "Hai chữ gần nhau",
+     "Nghe giới từ: *next to, opposite, in the corner*."
+    ],
+    [
+     "Không biết đang nhìn từ đâu",
+     "Mặc định là từ lối vào, trừ khi người nói bảo khác."
+    ]
+   ],
+   "tips": [
+    "Học thuộc nhóm giới từ này là làm được nửa bài: *opposite, beyond, adjacent to, at the far end, just past, in the corner, on either side*.",
+    "Đa số bản đồ bắt đầu từ lối vào hoặc quầy lễ tân, nên đặt con trỏ ở đó trước khi nghe.",
+    "Các nơi được nhắc theo thứ tự câu hỏi. Chữ cái thì lộn xộn.",
+    "Người nói hay nói **đường đi trước, tên nơi sau**. Đừng chờ tên rồi mới nghe."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Nghe, dừng sau mỗi chỉ dẫn, chỉ tay trên bản đồ."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, ghi giới từ quyết định của mỗi câu."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Một lần nghe. Tự vẽ sơ đồ nhà mình và tả đường đi bằng tiếng Anh."
+    ]
+   ],
+   "checklist": [
+    "Mỗi chữ cái dùng một lần.",
+    "Tôi bắt đầu đúng lối vào.",
+    "Tôi đã xoay hướng khi người nói đi xuống."
+   ]
+  }
+ }
+}

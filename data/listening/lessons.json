@@ -36,7 +36,7 @@
     "list": [
      "4 phần, 40 câu, khoảng 30 phút. Mỗi câu 1 điểm, sai không bị trừ.",
      "**Mỗi bản ghi chỉ phát một lần.**",
-     "Thi trên máy có 2 phút soát lại bài. Thi trên giấy có 10 phút chép đáp án."
+     "Ở Việt Nam hiện thi trên máy: gõ thẳng đáp án khi nghe, có thời gian xem lại sau mỗi phần và 2 phút soát ở cuối bài."
     ]
    },
    {
@@ -49,10 +49,10 @@
    },
    {
     "h": "Đáp án được nói bằng từ khác",
-    "p": "Đề viết *free* thì bản ghi nói *it doesn't cost anything*. Nghe **ý**, đừng chờ đúng từ in trên giấy.",
+    "p": "Đề viết *free* thì bản ghi nói *it doesn't cost anything*. Nghe **ý**, đừng chờ đúng từ in trên đề.",
     "table": {
      "head": [
-      "Trên giấy",
+      "Trên đề",
       "Trong bản ghi"
      ],
      "rows": [
@@ -146,7 +146,7 @@
      "ONE WORD ONLY: đúng một từ. ONE WORD AND/OR A NUMBER: một từ, một số, hoặc một từ và một số.",
      "Sai chính tả là mất điểm. Viết theo tiếng Anh Anh hay Anh Mỹ đều được.",
      "Viết hoa hay viết thường đều được.",
-     "Từ đã in sẵn trên giấy thì không viết lại."
+     "Từ đã in sẵn trên đề thì không viết lại."
     ]
    },
    {
@@ -268,7 +268,7 @@
     ]
    },
    "tactics": [
-    "Dùng thời gian chờ đầu bài để ghi cạnh mỗi ô: *tên, số, ngày, danh từ*.",
+    "Dùng thời gian chờ đầu bài để nói thầm mỗi ô cần gì: *tên, số, ngày, danh từ*.",
     "Viết ngay khi nghe, viết tắt cũng được, sửa lại sau.",
     "Lỡ một ô thì bỏ, nhìn ngay ô tiếp theo. Cố nhớ lại sẽ mất luôn hai ô nữa.",
     "Tập nghe bảng chữ cái tiếng Anh. Người Việt hay nhầm *A* với *E*, *E* với *I*, *G* với *J*."
@@ -435,7 +435,7 @@
    "what": "Đề cho bản ghi chép có đề mục và gạch đầu dòng, thiếu một số từ. Hay gặp ở Part 4, khi một người giảng bài liên tục khoảng 5 phút không nghỉ.",
    "cases": {
     "head": [
-     "Phần có sẵn trên giấy",
+     "Phần có sẵn trên đề",
      "Giúp bạn điều gì"
     ],
     "rows": [
@@ -530,7 +530,7 @@
    },
    "tactics": [
     "Bạn có khoảng 45 giây để đọc 10 câu. Đọc đề mục trước, rồi mới đọc từng dòng.",
-    "Đặt bút ở câu đang chờ, mắt nhìn trước câu kế tiếp.",
+    "Để con trỏ ở câu đang chờ, mắt nhìn trước câu kế tiếp.",
     "Nghe thấy đề mục sau mà câu trước còn trống thì bỏ câu đó.",
     "Hết bài, đọc lại cả dòng để kiểm tra số ít, số nhiều và chính tả."
    ],
@@ -604,7 +604,7 @@
          "sheep"
         ],
         "ev": "They used it to mark their sheep.",
-        "why": "“Local farmers” và “mark” có sẵn trên giấy; vật được đánh dấu là “sheep”."
+        "why": "“Local farmers” và “mark” có sẵn trên đề; vật được đánh dấu là “sheep”."
        },
        {
         "n": 2,
@@ -916,7 +916,7 @@
      ]
     ]
    },
-   "rule": "Câu trên giấy là bản **viết lại** của câu trong bản ghi. Nghe theo ý, rồi lấy đúng từ người nói dùng.",
+   "rule": "Câu trên đề là bản **viết lại** của câu trong bản ghi. Nghe theo ý, rồi lấy đúng từ người nói dùng.",
    "order": "Câu hỏi đi đúng thứ tự trong bản ghi.",
    "example": {
     "text": "The tower was put up in eighteen ninety, not to impress visitors, but so that ships could find the harbour in fog.",
@@ -945,7 +945,7 @@
    "signals": {
     "head": [
      "Trong bản ghi",
-     "Trên giấy có thể viết"
+     "Trên đề có thể viết"
     ],
     "rows": [
      [
@@ -990,7 +990,7 @@
    "tactics": [
     "Đọc trước hai câu liền nhau, vì bản ghi có thể trả lời chúng trong cùng một lượt nói.",
     "Điền xong, đọc thầm cả câu. Nghe sai ngữ pháp là dấu hiệu thiếu -s hoặc sai loại từ.",
-    "Từ khoá trên giấy hiếm khi được đọc nguyên văn, trừ tên riêng và con số."
+    "Từ khoá trên đề hiếm khi được đọc nguyên văn, trừ tên riêng và con số."
    ],
    "errors": [
     [
@@ -1408,7 +1408,7 @@
    },
    "tactics": [
     "Thời gian chờ có hạn: đọc câu hỏi trước, lựa chọn sau.",
-    "Đánh dấu ✗ cạnh ý bị loại ngay lúc nghe, đừng chờ hết bài.",
+    "Gạch ý bị loại khỏi đầu ngay lúc nghe, đừng chờ hết bài.",
     "Nghe sang câu sau mà chưa chắc thì chọn ý còn lại và đi tiếp."
    ],
    "errors": [
@@ -2037,7 +2037,7 @@
      ]
     ]
    },
-   "rule": "Đặt bút ở **điểm xuất phát** và di theo lời người nói. Trái, phải tính theo hướng đang đi, không theo hướng tờ giấy.",
+   "rule": "Đặt con trỏ ở **điểm xuất phát** và di theo lời người nói. Trái, phải tính theo hướng đang đi, không theo hướng bản đồ.",
    "order": "Các nơi được nói đúng thứ tự câu hỏi, nhưng không theo thứ tự chữ cái.",
    "example": {
     "text": "Come in through the main entrance and you'll see the ticket desk straight in front of you. The shop is just to your left as you come in. The café is at the back of the building, in the far right-hand corner.",
@@ -2122,7 +2122,7 @@
    "errors": [
     [
      "Nhầm trái phải khi đi từ trên xuống.",
-     "Xoay tờ giấy theo hướng đi nếu cần."
+     "Tưởng tượng mình đang đi theo hướng đó, hoặc xoay người nếu cần."
     ],
     [
      "Chọn chữ cái gần từ khoá đầu tiên.",

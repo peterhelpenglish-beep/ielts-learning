@@ -234,7 +234,7 @@
     "Dành khoảng 1 phút cho mỗi câu.",
     "Đáp án đi theo thứ tự: tìm được câu 1 và câu 3 thì câu 2 nằm ở giữa.",
     "Trong một nhóm 5–6 câu, hiếm khi thiếu hẳn một loại đáp án. Nếu bạn chưa có NOT GIVEN nào, xem lại câu mình phân vân nhất.",
-    "Phân vân giữa FALSE và NOT GIVEN: thử đặt ngón tay vào đúng câu phủ nhận. Không đặt được thì chọn NOT GIVEN."
+    "Phân vân giữa FALSE và NOT GIVEN: thử chỉ ra đúng câu phủ nhận. Không chỉ ra được thì chọn NOT GIVEN."
    ],
    "errors": [
     [
@@ -1194,7 +1194,7 @@
     ]
    },
    "tactics": [
-    "Khoanh tròn mọi tên trong bài trước khi đọc các nhận định.",
+    "Đánh dấu mọi tên trong bài trước khi đọc các nhận định.",
     "Nếu một tên xuất hiện một lần duy nhất, làm tên đó trước: chỉ có một chỗ để đọc.",
     "Các tên thường nằm rải ở nhiều đoạn, nên làm dạng này sau khi đã đọc lướt cả bài."
    ],

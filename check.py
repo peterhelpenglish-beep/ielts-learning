@@ -7,7 +7,8 @@ import sys
 KEYS = {"tfng": ["TRUE", "FALSE", "NOT GIVEN"], "ynng": ["YES", "NO", "NOT GIVEN"]}
 VIETNAMESE = re.compile("[ăâđêôơưĂÂĐÊÔƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]")
 EXPLAIN = {"why", "what", "rule", "order", "steps", "errors", "cases", "signals", "tactics", "basics", "hard", "tips", "notes", "analysis",
-           "know", "think", "end", "ask", "choices", "note"}
+           "know", "think", "end", "ask", "choices", "note",
+           "blocks", "kinds", "trap", "wrong", "out", "plan", "stuck", "train", "checklist"}
 err = []
 
 
@@ -165,6 +166,15 @@ for skill in ["reading", "listening", "writing", "speaking"]:
             if f and not os.path.exists(f):
                 err.append(f"{skill} guide {l['id']}: missing file {f}")
     print(f"{skill}: {len(guides)} guides, {sum(len(g['try']['steps']) for g in guides.values())} guided steps")
+
+for skill in ["reading", "listening", "writing", "speaking"]:
+    plan, ids = load(f"data/{skill}/strategy.json"), [l["id"] for l in load(f"data/{skill}/lessons.json")["lessons"]]
+    english(f"{skill} strategy", plan)
+    if list(plan["lessons"]) != ids:
+        err.append(f"{skill} strategy: the lessons do not match")
+    for k, x in plan["lessons"].items():
+        if any(len(x[f]) < 3 for f in ["kinds", "traps", "plan", "stuck", "tips", "train", "checklist"]):
+            err.append(f"{skill} strategy {k}: missing or too thin")
 
 for folder, _, files in os.walk("."):
     for f in files:

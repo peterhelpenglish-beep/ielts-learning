@@ -1,6 +1,6 @@
 // Loads the content and shows the page named in the address (#reading, #type-tfng, #test-01 …).
 import { $, $$, app, getJSON, data, SKILLS } from './util.js';
-import { homePage, skillPage, basicsPage, lessonPage, practicePage } from './learn.js';
+import { homePage, skillPage, basicsPage, strategyPage, lessonPage, practicePage } from './learn.js';
 import { writingPage, writingPractice, writingTests, writingLesson, writePage, writingTest, stopClock } from './writing.js';
 import { speakingPage, speakingPractice, speakingTests, speakingLesson, speakPage, speakingTest, leaveTalk } from './speaking.js';
 import { soundsPage, shadowPage } from './voice.js';
@@ -10,8 +10,8 @@ import { progressPage, reviewPage } from './progress.js';
 import { practiceRoom, testsPage, testPage, leaveRoom } from './exam.js';
 
 const loadSkill = async k => {
-  const [l, practice, tests, guides] = await Promise.all(['lessons', 'practice', 'tests', 'guides'].map(f => getJSON(`data/${k}/${f}.json`)));
-  data[k] = { ...l, practice, tests, guides };
+  const [l, practice, tests, guides, strategy] = await Promise.all(['lessons', 'practice', 'tests', 'guides', 'strategy'].map(f => getJSON(`data/${k}/${f}.json`)));
+  data[k] = { ...l, practice, tests, guides, strategy };
   if (k === 'speaking') data[k].sounds = await getJSON('data/speaking/sounds.json');
 };
 const find = (list, id) => {
@@ -23,7 +23,7 @@ const find = (list, id) => {
 };
 const sound = skill => skill === 'listening' ? player : undefined;
 const WRITING = { '': writingPage, practice: writingPractice, tests: writingTests }, SPEAKING = { '': speakingPage, practice: speakingPractice, tests: speakingTests, sounds: soundsPage };
-const PAGES = { '': skillPage, basics: basicsPage, practice: practicePage, tests: testsPage };
+const PAGES = { '': skillPage, basics: basicsPage, strategy: strategyPage, practice: practicePage, tests: testsPage };
 
 async function route() {
   leaveRoom();

@@ -1,7 +1,7 @@
 // Speaking: lessons, question practice with a recorder, and full mock interviews.
 import { $, $$, app, esc, vi, store, save, data, table, clip, footer } from './util.js';
-import { subnav, shell } from './learn.js';
-import { knowHTML, walkHTML, mountTry } from './guide.js';
+import { subnav, shell, startLinks } from './learn.js';
+import { knowHTML, walkHTML, mountTry, stagesHTML, mountStages, kindsPart, strategyParts } from './guide.js';
 import { player } from './listening.js';
 import { clock } from './progress.js';
 import { shadowLink, checkWords } from './voice.js';
@@ -17,7 +17,7 @@ const modelHTML = (q, id, i) => `${clip(q.modelAudio)}<div class="model">${q.mod
 export function speakingPage() {
   const d = data.speaking, groups = [...new Set(d.lessons.map(l => l.group))];
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>Speaking</h1>${vi('p', data.notes.speaking, 'class="lead"')}${subnav('speaking', '')}
-    <p class="row startrow"><a class="btn line" href="#speaking-basics">Read this first: foundations</a></p>
+    <p class="row startrow">${startLinks('speaking')}</p>
     <div class="kinds two">${groups.map(g => `<div><h2>${esc(g)}</h2><ul>${d.lessons.filter(l => l.group === g).map(l => {
       const all = ofType(l), n = all.filter(p => store.talks[p.id]?.n).length;
       return `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b><span class="st ${n === all.length ? 'full' : n ? 'has' : ''}">${n ? `${n}/${all.length} topics answered` : 'Not started'}</span></a></li>`;
@@ -35,20 +35,21 @@ export function speakingTests() {
 export function speakingLesson(l) {
   const list = data.speaking.lessons, i = list.indexOf(l), prev = list[i - 1], next = list[i + 1], g = data.speaking.guides[l.id], p = setOf(l.sample);
   store.lessons[l.id] ??= {};
-  const parts = [['p1', 'What it is'], ['p2', 'Structure'], ['p3', 'Know first'], ['p4', 'Solved'], ['p5', 'Try it'], ['p6', 'Language'], ['p7', 'Model answers'], ['p8', 'Mistakes'], ['p9', 'Practice']];
-  app.innerHTML = shell('speaking', l.id, `<header><h1>${esc(l.title)}</h1></header>
-    <div class="jump">${parts.map(([k, n]) => `<button type="button" data-to="${k}">${n}</button>`).join('')}</div>
-    <section class="part" id="p1"><h2>What it is</h2>${vi('p', l.what)}</section>
-    <section class="part" id="p2"><h2>Structure</h2>${table(l.structure)}</section>
-    <section class="part" id="p3"><h2>What you need to know first</h2>${knowHTML(g)}</section>
-    <section class="part" id="p4"><h2>Building an answer</h2>${walkHTML(g, 'Task')}</section>
-    <section class="part" id="p5"><h2>Now you try, one step at a time</h2><div class="try"></div></section>
-    <section class="part" id="p6"><h2>Useful language</h2>${table({ head: ['Purpose', 'Expressions'], rows: l.phrases })}</section>
-    <section class="part" id="p7"><h2>Model answers</h2>${p.questions.map((q, i) => `<div class="qa"><h3>${esc(q.q)}</h3>${points(q)}${modelHTML(q, p.id, i)}</div>`).join('')}</section>
-    <section class="part" id="p8"><h2>Common mistakes</h2><dl class="errs">${l.fixes.map(([a, b, c]) => `<div><dt><span>${esc(a)}</span></dt><dd><span>${esc(b)}</span></dd>${vi('dd', c, 'class="because"')}</div>`).join('')}</dl></section>
-    <section class="part" id="p9"><h2>Practice</h2>${vi('p', data.notes.speak.again)}<ul class="sets">${ofType(l).map(link).join('')}</ul></section>
+  const mistakes = `<dl class="errs">${l.fixes.map(([a, b, c]) => `<div><dt><span>${esc(a)}</span></dt><dd><span>${esc(b)}</span></dd>${vi('dd', c, 'class="because"')}</div>`).join('')}</dl>`;
+  app.innerHTML = shell('speaking', l.id, `<header><h1>${esc(l.title)}</h1></header>${stagesHTML([
+    [['What it is', 'What it is', vi('p', l.what)],
+    ['Structure', 'Structure', table(l.structure)],
+    ['Know first', 'What you need to know first', knowHTML(g)],
+    kindsPart('speaking', l.id)],
+    [['Solved', 'Building an answer', walkHTML(g, 'Task')],
+    ['Try it', 'Now you try, one step at a time', '<div class="try"></div>'],
+    ['Language', 'Useful language', table({ head: ['Purpose', 'Expressions'], rows: l.phrases })],
+    ['Model answers', 'Model answers', p.questions.map((q, i) => `<div class="qa"><h3>${esc(q.q)}</h3>${points(q)}${modelHTML(q, p.id, i)}</div>`).join('')]],
+    strategyParts('speaking', l.id, null, mistakes),
+    [['Practice', 'Practice', `${vi('p', data.notes.speak.again)}<ul class="sets">${ofType(l).map(link).join('')}</ul>`]],
+  ])}
     <div class="row nav2">${prev ? `<a href="#type-${prev.id}">Previous: ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#type-${next.id}">Next: ${esc(next.title)}</a>` : '<a href="#speaking-tests">Next: mock tests</a>'}</div>`);
-  $$('[data-to]').forEach(b => b.onclick = () => $('#' + b.dataset.to).scrollIntoView({ behavior: 'smooth' }));
+  mountStages($('.lesson'), l.id);
   mountTry($('.try'), l.id, g, 'Task');
 }
 

@@ -1,7 +1,7 @@
 // Writing: lessons with annotated model answers, a timed editor and simple form checks.
 import { $, $$, app, esc, vi, words, store, save, data, table, footer } from './util.js';
-import { subnav, shell } from './learn.js';
-import { knowHTML, walkHTML, mountTry } from './guide.js';
+import { subnav, shell, startLinks } from './learn.js';
+import { knowHTML, walkHTML, mountTry, stagesHTML, mountStages, kindsPart, strategyParts } from './guide.js';
 import { visualHTML, drawPlots } from './visual.js';
 
 const MIN = { 1: 150, 2: 250 }, MINUTES = { 1: 20, 2: 40 };
@@ -14,7 +14,7 @@ const taskLink = t => `<li><a href="#write-${t.id}"><span>${esc(t.title)}</span>
 export function writingPage() {
   const d = data.writing, groups = [...new Set(d.lessons.map(l => l.group))];
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>Writing</h1>${vi('p', data.notes.writing, 'class="lead"')}${subnav('writing', '')}
-    <p class="row startrow"><a class="btn line" href="#writing-basics">Read this first: foundations</a></p>
+    <p class="row startrow">${startLinks('writing')}</p>
     <div class="kinds two">${groups.map(g => `<div><h2>${esc(g)}</h2><ul>${d.lessons.filter(l => l.group === g).map(l => {
       const n = extra(l).filter(t => store.essays[t.id]?.done).length;
       return `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b><span class="st ${n ? 'full' : ''}">${n ? 'Essay written' : 'Not started'}</span></a></li>`;
@@ -37,25 +37,25 @@ const promptHTML = t => `<div class="prompt"><p>${esc(t.prompt)}</p><p>Write at 
 export function writingLesson(l) {
   const list = data.writing.lessons, i = list.indexOf(l), prev = list[i - 1], next = list[i + 1], t = taskOf(l.sample), g = data.writing.guides[l.id];
   store.lessons[l.id] ??= {};
-  const parts = [['p1', 'What it is'], ['p2', 'Structure'], ['p3', 'Know first'], ['p4', 'Method'], ['p5', 'Solved'], ['p6', 'Try it'], ['p7', 'Language'], ['p8', 'Model answer'], ['p9', 'Mistakes'], ['p10', 'Practice']];
-  app.innerHTML = shell('writing', l.id, `<header><h1>${esc(l.title)}</h1></header>
-    <div class="jump">${parts.map(([k, n]) => `<button type="button" data-to="${k}">${n}</button>`).join('')}</div>
-    <section class="part" id="p1"><h2>What it is</h2>${vi('p', l.what)}</section>
-    <section class="part" id="p2"><h2>Structure</h2>${table(l.structure)}</section>
-    <section class="part" id="p3"><h2>What you need to know first</h2>${knowHTML(g)}</section>
-    <section class="part" id="p4"><h2>Method, step by step</h2><div class="egt">${promptHTML(t)}</div>
-      <ol class="steps">${l.steps.map(([a, b]) => `<li>${vi('p', a)}${vi('p', b, 'class="ap"')}</li>`).join('')}</ol></section>
-    <section class="part" id="p5"><h2>From question to finished answer</h2>${walkHTML(g, 'Task')}</section>
-    <section class="part" id="p6"><h2>Now you try, one step at a time</h2><div class="try"></div></section>
-    <section class="part" id="p7"><h2>Useful language</h2>${table({ head: ['Purpose', 'Expressions'], rows: l.phrases })}</section>
-    <section class="part" id="p8"><h2>Model answer</h2>${modelHTML(t)}</section>
-    <section class="part" id="p9"><h2>Common mistakes</h2><dl class="errs">${l.fixes.map(([a, b, c]) => `<div><dt><span>${esc(a)}</span></dt><dd><span>${esc(b)}</span></dd>${vi('dd', c, 'class="because"')}</div>`).join('')}</dl></section>
-    <section class="part" id="p10"><h2>Practice</h2><h3>Sentences</h3><ul class="reveal">${l.drills.map(([a, b]) => `<li>${vi('p', a)}<details><summary>Show answer</summary><p>${esc(b)}</p></details></li>`).join('')}</ul>
-      <h3 class="more">Write a full answer</h3><ul class="sets">${[...extra(l), t].map(taskLink).join('')}</ul></section>
+  const mistakes = `<dl class="errs">${l.fixes.map(([a, b, c]) => `<div><dt><span>${esc(a)}</span></dt><dd><span>${esc(b)}</span></dd>${vi('dd', c, 'class="because"')}</div>`).join('')}</dl>`;
+  app.innerHTML = shell('writing', l.id, `<header><h1>${esc(l.title)}</h1></header>${stagesHTML([
+    [['What it is', 'What it is', vi('p', l.what)],
+    ['Structure', 'Structure', table(l.structure)],
+    ['Know first', 'What you need to know first', knowHTML(g)],
+    kindsPart('writing', l.id)],
+    [['Method', 'Method, step by step', `<div class="egt">${promptHTML(t)}</div>
+      <ol class="steps">${l.steps.map(([a, b]) => `<li>${vi('p', a)}${vi('p', b, 'class="ap"')}</li>`).join('')}</ol>`],
+    ['Solved', 'From question to finished answer', walkHTML(g, 'Task')],
+    ['Try it', 'Now you try, one step at a time', '<div class="try"></div>'],
+    ['Language', 'Useful language', table({ head: ['Purpose', 'Expressions'], rows: l.phrases })],
+    ['Model answer', 'Model answer', modelHTML(t)]],
+    strategyParts('writing', l.id, null, mistakes),
+    [['Sentences', 'Sentences', `<ul class="reveal">${l.drills.map(([a, b]) => `<li>${vi('p', a)}<details><summary>Show answer</summary><p>${esc(b)}</p></details></li>`).join('')}</ul>`],
+    ['Full answer', 'Write a full answer', `<ul class="sets">${[...extra(l), t].map(taskLink).join('')}</ul>`]],
+  ])}
     <div class="row nav2">${prev ? `<a href="#type-${prev.id}">Previous: ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#type-${next.id}">Next: ${esc(next.title)}</a>` : '<a href="#writing-tests">Next: mock tests</a>'}</div>`);
-  $$('[data-to]').forEach(b => b.onclick = () => $('#' + b.dataset.to).scrollIntoView({ behavior: 'smooth' }));
   mountTry($('.try'), l.id, g, 'Task');
-  drawPlots();
+  mountStages($('.lesson'), l.id);
 }
 
 /* Form checks. They look at length and surface features only, never at the quality of the ideas. */

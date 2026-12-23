@@ -1,6 +1,6 @@
 // Home, skill overview, foundations, lessons and the practice list.
 import { $, $$, app, back, esc, md, vi, words, store, save, data, SKILLS, table, clip, picture, footer } from './util.js';
-import { knowHTML, walkHTML, mountTry } from './guide.js';
+import { knowHTML, walkHTML, mountTry, stagesHTML, mountStages, kindsPart, strategyParts } from './guide.js';
 import { level, levelTag, nextHTML, recordMistakes } from './progress.js';
 import { isRight, eachQ, lessonOf, setsOf, passageHTML, groupHTML, onAnswer, showEvidence } from './quiz.js';
 
@@ -31,23 +31,27 @@ const skillLinks = k => {
 export const subnav = (skill, on) => `<nav class="sub" aria-label="${SKILLS[skill]}">${[['', 'Learn'], ['-practice', 'Practice'], ...(skill === 'listening' ? [['-dictation', 'Dictation']] : skill === 'speaking' ? [['-sounds', 'Pronunciation']] : []), ['-tests', 'Mock tests']].map(([s, t]) =>
   `<a href="#${skill}${s}" ${s === on ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
 
+export const startLinks = skill => `<a class="btn line" href="#${skill}-basics">Read this first: foundations</a><a class="btn line" href="#${skill}-strategy">Strategy for the whole test</a>`;
+
 export function skillPage(skill) {
   const d = data[skill], groups = [...new Set(d.lessons.map(l => l.group))];
   const next = d.lessons.find(l => store.lessons[l.id]?.best == null);
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>${SKILLS[skill]}</h1>${vi('p', data.notes[skill], 'class="lead"')}${subnav(skill, '')}
-    <p class="row startrow"><a class="btn line" href="#${skill}-basics">Read this first: foundations</a>${next ? `<a class="btn" href="#type-${next.id}">Next lesson: ${esc(next.title)}</a>` : ''}</p>
+    <p class="row startrow">${startLinks(skill)}${next ? `<a class="btn" href="#type-${next.id}">Next lesson: ${esc(next.title)}</a>` : ''}</p>
     <div class="kinds">${groups.map(gr => `<div><h2>${esc(gr)}</h2><ul>${d.lessons.filter(l => l.group === gr).map(l =>
       `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b>${levelTag(level(skill, l))}</a></li>`).join('')}</ul></div>`).join('')}</div></div></section>${footer()}`;
 }
 
-export function basicsPage(skill) {
-  const b = data[skill].basics;
-  app.innerHTML = shell(skill, 'basics', `<header><h1>${esc(b.title)}</h1></header>${b.blocks.map(x => `<section class="part"><h2 lang="vi">${esc(x.h)}</h2>${x.p ? vi('p', x.p) : ''}${clip(x.audio)}${x.table ? table(x.table) : ''}
+export const basicsPage = skill => guidePage(skill, 'basics');
+export const strategyPage = skill => guidePage(skill, 'strategy');
+function guidePage(skill, key) {
+  const b = data[skill][key];
+  app.innerHTML = shell(skill, key, `<header><h1>${esc(b.title)}</h1></header>${b.blocks.map(x => `<section class="part"><h2 lang="vi">${esc(x.h)}</h2>${x.p ? vi('p', x.p) : ''}${clip(x.audio)}${x.table ? table(x.table) : ''}
     ${x.list ? `<ul>${x.list.map(t => vi('li', t)).join('')}</ul>` : ''}${x.steps ? `<ol>${x.steps.map(t => vi('li', t)).join('')}</ol>` : ''}</section>`).join('')}
     <div class="row nav2"><a class="btn" href="#type-${data[skill].lessons[0].id}">First lesson: ${esc(data[skill].lessons[0].title)}</a></div>`);
 }
 // Lesson pages share a side list of all lessons (wide screens only).
-export const shell = (skill, id, body) => `<div class="wrap shell"><nav class="side" aria-label="Lessons"><a href="#${skill}-basics" ${id === 'basics' ? 'aria-current="page"' : ''}>Foundations</a>${data[skill].lessons.map(l =>
+export const shell = (skill, id, body) => `<div class="wrap shell"><nav class="side" aria-label="Lessons"><a href="#${skill}-basics" ${id === 'basics' ? 'aria-current="page"' : ''}>Foundations</a><a href="#${skill}-strategy" ${id === 'strategy' ? 'aria-current="page"' : ''}>Whole-test strategy</a>${data[skill].lessons.map(l =>
   `<a href="#type-${l.id}" ${l.id === id ? 'aria-current="page"' : ''}>${esc(l.title)}</a>`).join('')}</nav><article class="lesson">${body}</article></div>`;
 
 export const setLink = (p, type, label) => {
@@ -59,29 +63,26 @@ export function lessonPage(skill, l, player) {
   const list = data[skill].lessons, i = list.indexOf(l), prev = list[i - 1], next = list[i + 1];
   const d = l.drill, x = l.example, h = l.hard, s = store.lessons[l.id] ??= { ans: {} };
   const g = data[skill].guides[l.id], label = d.script ? 'Recording' : 'Passage';
-  const parts = [['p1', 'What it is'], ['p2', 'Know first'], ['p3', 'Method'], ['p4', 'Solved'], ['p5', 'Try it'], ['p6', 'Signals'], ['p7', 'Harder'], ['p8', 'Tactics'], ['p9', 'Mistakes'], ['p10', 'Practice']];
-  const li = t => vi('li', t);
-  app.innerHTML = shell(skill, l.id, `<header><h1>${esc(l.title)}</h1></header>
-    <div class="jump">${parts.map(([k, t]) => `<button type="button" data-to="${k}">${t}</button>`).join('')}</div>
-    <section class="part" id="p1"><h2>What it is</h2>${vi('p', l.what)}${table(l.cases)}
-      <div class="rule"><b>Key rule</b>${vi('p', l.rule)}</div><div class="order"><b>Order of answers</b>${vi('p', l.order)}</div></section>
-    <section class="part" id="p2"><h2>What you need to know first</h2>${knowHTML(g)}</section>
-    <section class="part" id="p3"><h2>Method, step by step</h2>
-      <div class="eg"><b>${label}</b><p class="txt">${esc(x.text)}</p>${clip(x.audio)}${x.img ? picture(x.img, x.alt) : ''}<b>Question</b><p class="qq">${esc(x.q)}</p></div>
+  const mistakes = `<dl class="errs">${l.errors.map(([a, b]) => `<div><dt>${vi('span', a)}</dt><dd>${vi('span', b)}</dd></div>`).join('')}</dl>`;
+  app.innerHTML = shell(skill, l.id, `<header><h1>${esc(l.title)}</h1></header>${stagesHTML([
+    [['What it is', 'What it is', `${vi('p', l.what)}${table(l.cases)}
+      <div class="rule"><b>Key rule</b>${vi('p', l.rule)}</div><div class="order"><b>Order of answers</b>${vi('p', l.order)}</div>`],
+    ['Know first', 'What you need to know first', knowHTML(g)],
+    kindsPart(skill, l.id),
+    ['Signals', 'Signals to look for', table(l.signals)]],
+    [['Method', 'Method, step by step', `<div class="eg"><b>${label}</b><p class="txt">${esc(x.text)}</p>${clip(x.audio)}${x.img ? picture(x.img, x.alt) : ''}<b>Question</b><p class="qq">${esc(x.q)}</p></div>
       <ol class="steps">${l.steps.map(([a, b]) => `<li>${vi('p', a)}${vi('p', b, 'class="ap"')}</li>`).join('')}</ol>
-      <p class="ans">Answer: <b>${esc(x.a)}</b></p></section>
-    <section class="part" id="p4"><h2>A full exercise, solved</h2>${walkHTML(g, label)}</section>
-    <section class="part" id="p5"><h2>Now you try, one step at a time</h2><div class="try"></div></section>
-    <section class="part" id="p6"><h2>Signals to look for</h2>${table(l.signals)}</section>
-    <section class="part" id="p7"><h2>A harder example</h2>
-      <div class="eg"><b>${label}</b><p class="txt">${esc(h.text)}</p>${clip(h.audio)}${h.q ? `<b>Question</b><p class="qq">${esc(h.q)}</p>` : ''}</div>
-      <ol class="hard">${h.items.map(([a, b, c]) => `<li><p>${esc(a)}</p><b class="${b === '✗' ? 'x' : ''}">${b === '✗' ? 'Wrong' : b === '✓' ? 'Right' : esc(b)}</b>${vi('p', c)}</li>`).join('')}</ol></section>
-    <section class="part" id="p8"><h2>Timing and tactics</h2><ul>${l.tactics.map(li).join('')}</ul></section>
-    <section class="part" id="p9"><h2>Common mistakes</h2><dl class="errs">${l.errors.map(([a, b]) => `<div><dt>${vi('span', a)}</dt><dd>${vi('span', b)}</dd></div>`).join('')}</dl></section>
-    <section class="part drill" id="p10"><h2>Practice</h2><div class="cols ${player ? 'rec' : ''}"><div class="psg"></div><div>${player ? player.html(d) : ''}<form></form></div></div>
-      <h3 class="more">More practice of this type</h3><ul class="sets">${setsOf(skill, l.type || l.id).map(p => setLink(p, l.type || l.id, esc(p.title))).join('')}</ul></section>
+      <p class="ans">Answer: <b>${esc(x.a)}</b></p>`],
+    ['Solved', 'A full exercise, solved', walkHTML(g, label)],
+    ['Try it', 'Now you try, one step at a time', '<div class="try"></div>'],
+    ['Harder', 'A harder example', `<div class="eg"><b>${label}</b><p class="txt">${esc(h.text)}</p>${clip(h.audio)}${h.q ? `<b>Question</b><p class="qq">${esc(h.q)}</p>` : ''}</div>
+      <ol class="hard">${h.items.map(([a, b, c]) => `<li><p>${esc(a)}</p><b class="${b === '✗' ? 'x' : ''}">${b === '✗' ? 'Wrong' : b === '✓' ? 'Right' : esc(b)}</b>${vi('p', c)}</li>`).join('')}</ol>`]],
+    strategyParts(skill, l.id, l.tactics, mistakes),
+    [['Exercise', 'Practice', `<div class="cols ${player ? 'rec' : ''}"><div class="psg"></div><div>${player ? player.html(d) : ''}<form></form></div></div>`, 'drill'],
+    ['More', 'More practice of this type', `<ul class="sets">${setsOf(skill, l.type || l.id).map(p => setLink(p, l.type || l.id, esc(p.title))).join('')}</ul>`]],
+  ])}
     <div class="row nav2">${prev ? `<a href="#type-${prev.id}">Previous: ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#type-${next.id}">Next: ${esc(next.title)}</a>` : `<a href="#${skill}-tests">Next: mock tests</a>`}</div>`);
-  $$('[data-to]').forEach(b => b.onclick = () => $('#' + b.dataset.to).scrollIntoView({ behavior: 'smooth' }));
+  mountStages($('.lesson'), l.id);
   mountTry($('.try'), l.id, g, label);
   player?.mount(app);
 

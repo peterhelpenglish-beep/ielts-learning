@@ -1,0 +1,1641 @@
+{
+ "title": "Reading strategy: the whole 60 minutes",
+ "blocks": [
+  {
+   "h": "Ý tưởng chính",
+   "p": "Mỗi câu đều đáng giá 1 điểm, câu dễ cũng như câu khó. Chiến lược chỉ có một mục đích: **lấy hết điểm dễ trước khi tốn giờ cho điểm khó**."
+  },
+  {
+   "h": "Chia giờ, và mốc kiểm tra",
+   "table": {
+    "head": [
+     "Đồng hồ",
+     "Bạn phải ở đâu"
+    ],
+    "rows": [
+     [
+      "0:00–2:00",
+      "lướt bài 1"
+     ],
+     [
+      "17:00",
+      "xong bài 1, bỏ lại tối đa 2 câu"
+     ],
+     [
+      "37:00",
+      "xong bài 2, bỏ lại tối đa 3 câu"
+     ],
+     [
+      "57:00",
+      "xong bài 3"
+     ],
+     [
+      "57:00–60:00",
+      "điền mọi ô trống, soát chính tả"
+     ]
+    ]
+   },
+   "list": [
+    "Trễ mốc quá 2 phút thì **đi tiếp ngay**, không cố nốt.",
+    "Không có thêm giờ để chép đáp án. Trả lời tới đâu, nhập tới đó."
+   ]
+  },
+  {
+   "h": "Thứ tự làm trong một bài đọc",
+   "list": [
+    "Các dạng theo thứ tự bài nên làm liền nhau, vì bạn chỉ đi qua bài một lần.",
+    "Ghi chú hai, ba chữ cho mỗi đoạn khi đi qua. Dạng tìm đoạn sẽ nhanh gấp đôi."
+   ],
+   "steps": [
+    "Lướt 2 phút: tiêu đề, câu đầu mỗi đoạn.",
+    "*Matching headings*, nếu có. Nó buộc bạn nắm bố cục.",
+    "Các dạng theo thứ tự: *True/False/Not Given, Sentence completion, Short answers, Multiple choice*.",
+    "*Summary, Diagram*: chỉ cần một, hai đoạn.",
+    "*Matching features*: đi từ tên riêng.",
+    "*Matching information* cuối cùng."
+   ]
+  },
+  {
+   "h": "Kỹ thuật định vị: tìm chỗ trong 20 giây",
+   "p": "Chọn từ khoá **khó thay** nhất trong câu hỏi, theo thứ tự ưu tiên này.",
+   "table": {
+    "head": [
+     "Ưu tiên",
+     "Loại từ khoá",
+     "Vì sao"
+    ],
+    "rows": [
+     [
+      "1",
+      "tên riêng, năm, con số",
+      "không có từ đồng nghĩa"
+     ],
+     [
+      "2",
+      "thuật ngữ, tên vật hiếm",
+      "thường giữ nguyên"
+     ],
+     [
+      "3",
+      "danh từ cụ thể",
+      "có thể đổi, nhưng ít cách"
+     ],
+     [
+      "4",
+      "động từ, tính từ",
+      "gần như chắc chắn đã đổi"
+     ]
+    ]
+   },
+   "list": [
+    "Quét **ngược** từ dưới lên khi tìm con số. Mắt không bị cuốn vào nghĩa.",
+    "Tìm được chỗ rồi thì đọc cả câu trước và câu sau."
+   ]
+  },
+  {
+   "h": "Quy tắc 90 giây",
+   "p": "Câu nào quá 90 giây thì làm đúng ba việc: chọn một đáp án, đánh dấu để xem lại, đi tiếp. Một câu khó nuốt 5 phút lấy mất của bạn ba câu dễ."
+  },
+  {
+   "h": "Đoán có tính toán",
+   "table": {
+    "head": [
+     "Dạng",
+     "Cách đoán"
+    ],
+    "rows": [
+     [
+      "True/False/Not Given",
+      "đã tìm kỹ mà không thấy: NOT GIVEN"
+     ],
+     [
+      "Multiple choice",
+      "bỏ ý có *always, only, never*, bỏ ý chép nguyên từ bài"
+     ],
+     [
+      "Matching headings",
+      "bỏ tiêu đề quá cụ thể"
+     ],
+     [
+      "Điền từ",
+      "lấy danh từ gần từ khoá nhất, đúng ngữ pháp"
+     ],
+     [
+      "Matching information",
+      "đoạn chưa dùng, hoặc đoạn cuối nếu hỏi về tương lai"
+     ]
+    ]
+   },
+   "list": [
+    "Các cách này chỉ tốt hơn để trống. Có bằng chứng thì luôn theo bằng chứng."
+   ]
+  },
+  {
+   "h": "Gặp chủ đề lạ hoặc từ lạ",
+   "list": [
+    "Bài đọc tự giải thích thuật ngữ, thường ngay sau dấu phẩy, dấu gạch ngang hoặc *known as*.",
+    "Từ lạ không nằm trong câu bằng chứng thì bỏ qua.",
+    "Từ lạ nằm đúng chỗ: đoán nó là **tốt hay xấu, tăng hay giảm**. Nhiều khi thế là đủ."
+   ]
+  },
+  {
+   "h": "Mục tiêu quyết định cách luyện",
+   "p": "Số câu đúng cho mỗi band thay đổi nhẹ giữa các đề. Đây là mức trung bình do IELTS công bố.",
+   "table": {
+    "head": [
+     "Muốn band",
+     "Cần khoảng",
+     "Dồn sức vào"
+    ],
+    "rows": [
+     [
+      "6",
+      "23/40",
+      "bài 1 và bài 2 thật chắc, bài 3 lấy điểm các dạng điền từ"
+     ],
+     [
+      "7",
+      "30/40",
+      "tốc độ, và hai dạng hay mất điểm: *True/False/Not Given, Matching headings*"
+     ],
+     [
+      "8",
+      "35/40",
+      "bài 3: thái độ tác giả, từ nối, câu dài"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Sau mỗi đề: 30 phút sửa bài đáng giá hơn làm đề mới",
+   "steps": [
+    "Với mỗi câu sai, tìm câu bằng chứng.",
+    "Ghi lý do sai, chọn một: **sai chỗ, hiểu sai câu, dính bẫy, hết giờ, chính tả**.",
+    "Đếm. Lý do nào nhiều nhất là việc của tuần sau.",
+    "Chép 5 cặp từ *câu hỏi – bài đọc* có nghĩa giống nhau."
+   ]
+  },
+  {
+   "h": "Làm chủ màn hình thi",
+   "p": "Ở Việt Nam, IELTS hiện thi trên máy tính. Người quen thao tác không mất giây nào cho máy, nên hãy tập trước với bài làm quen miễn phí trên trang của British Council hoặc IDP.",
+   "table": {
+    "head": [
+     "Thao tác",
+     "Dùng để làm gì"
+    ],
+    "rows": [
+     [
+      "Bôi đen chữ, bấm chuột phải, chọn *Highlight*",
+      "đánh dấu từ khoá ở Reading và Listening"
+     ],
+     [
+      "Bấm chuột phải, chọn *Notes*",
+      "ghi hai, ba chữ cạnh đoạn văn"
+     ],
+     [
+      "Thanh số câu ở cuối màn hình",
+      "nhảy tới câu bất kỳ, thấy ngay câu nào còn trống"
+     ],
+     [
+      "Đồng hồ trên màn hình",
+      "nhìn theo mốc, không nhìn liên tục"
+     ],
+     [
+      "Chỉnh cỡ chữ, màu nền",
+      "làm trước khi bắt đầu, đừng đợi mỏi mắt"
+     ]
+    ]
+   },
+   "list": [
+    "Highlight ít thôi. Tô cả đoạn thì không còn gì nổi bật.",
+    "Khi luyện, hãy đọc trên màn hình máy tính thay vì in ra giấy."
+   ]
+  },
+  {
+   "h": "Tuần cuối, tối trước và ngày thi",
+   "table": {
+    "head": [
+     "Khi nào",
+     "Làm gì"
+    ],
+    "rows": [
+     [
+      "7–3 ngày trước",
+      "một đề đủ 60 phút trên máy, sửa kỹ; các ngày khác chỉ ôn câu sai"
+     ],
+     [
+      "tối trước",
+      "không làm đề mới, xem lại danh sách bẫy của 3 dạng yếu nhất"
+     ],
+     [
+      "ngày thi",
+      "ăn nhẹ, tới sớm; bài 1 làm đều tay, đừng tăng tốc vì hồi hộp"
+     ]
+    ]
+   }
+  }
+ ],
+ "lessons": {
+  "tfng": {
+   "kinds": [
+    {
+     "name": "Sự việc đơn",
+     "spot": "Nhận định có một thông tin: ai, cái gì, ở đâu, khi nào.",
+     "do": "Đổi nhận định thành câu hỏi có hoặc không, rồi để bài trả lời.",
+     "eg": "*The bridge opened in 1890.* → *Cầu mở năm 1890 phải không?* Bài: *It took its first carriages in 1890.* → TRUE"
+    },
+    {
+     "name": "Mức độ",
+     "spot": "Có *all, most, only, always, never, every*.",
+     "do": "Tô đúng từ chỉ mức độ. Trong bài tìm từ cùng loại và đặt lên thang nhiều – ít.",
+     "eg": "*All the workers were local.* Bài: *Most of the workers came from the village.* → FALSE"
+    },
+    {
+     "name": "So sánh",
+     "spot": "Có *more, less, better, the largest, as … as*.",
+     "do": "Bài phải so **đúng hai thứ đó** về **đúng điểm đó**. Thiếu một bên là NOT GIVEN.",
+     "eg": "*Steel was cheaper than wood.* Bài: *Steel had become cheap.* → NOT GIVEN, vì không nhắc giá gỗ"
+    },
+    {
+     "name": "Nguyên nhân, mục đích",
+     "spot": "Có *because, in order to, led to, due to*.",
+     "do": "Kiểm tra **mối nối**, không chỉ hai đầu. Cả hai việc có thật mà bài không nối thì là NOT GIVEN.",
+     "eg": "*The mill closed because of the flood.* Bài: *The mill closed in 1910, the year of the flood.* → NOT GIVEN"
+    },
+    {
+     "name": "Trình tự",
+     "spot": "Có *before, after, first, until, since*.",
+     "do": "Vẽ một đường thời gian ngắn trong đầu, đặt hai việc lên đó.",
+     "eg": "*The school was built after the church.* Bài: *The church was added ten years later.* → FALSE"
+    },
+    {
+     "name": "Hai vế nối bằng *and*",
+     "spot": "Nhận định có hai thông tin.",
+     "do": "Kiểm tra từng vế. Một vế sai là FALSE. Một vế không có là NOT GIVEN.",
+     "eg": "*The hall was large and expensive.* Bài: *The hall was enormous.* → NOT GIVEN"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Trùng từ, khác ý",
+     "text": "The museum considered charging visitors, but the idea was dropped.",
+     "q": "Visitors have to pay to enter the museum.",
+     "wrong": "Thấy *charging visitors* rồi chọn TRUE.",
+     "out": "Đọc tới hết câu. *Considered… but dropped* nghĩa là không làm. FALSE."
+    },
+    {
+     "trap": "Hợp lý ngoài đời",
+     "text": "The hotel stands on the edge of a cliff above the sea.",
+     "q": "Guests can see the sea from the hotel.",
+     "wrong": "Đứng trên vách đá thì phải thấy biển chứ. Chọn TRUE.",
+     "out": "Bài không nói về tầm nhìn. Bạn đang dùng trí tưởng tượng. NOT GIVEN."
+    },
+    {
+     "trap": "Đổi chủ thể",
+     "text": "Local farmers taught the engineers how to read the weather.",
+     "q": "The engineers taught farmers about the weather.",
+     "wrong": "Đủ mọi từ khoá nên chọn TRUE.",
+     "out": "Hỏi: ai dạy ai? Chiều bị đảo ngược. FALSE."
+    },
+    {
+     "trap": "Dự định và sự thật",
+     "text": "The company planned to open three factories, but the war prevented the last two.",
+     "q": "The company opened three factories.",
+     "wrong": "Thấy *open three factories*.",
+     "out": "Tìm từ báo chưa chắc: *planned, hoped, intended, was expected to*. Thật ra chỉ mở một. FALSE."
+    },
+    {
+     "trap": "Phủ định ẩn",
+     "text": "The guide fails to mention that the path is closed in winter.",
+     "q": "The guide says that the path is closed in winter.",
+     "wrong": "Thấy *mention* và *closed in winter*.",
+     "out": "Học nhóm từ phủ định không có *not*: *fail to, hardly, barely, few, little, lack, without, deny, refuse*. FALSE."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–0:30",
+     "Đọc lướt cả nhóm nhận định để biết chúng nói về phần nào của bài."
+    ],
+    [
+     "0:30–1:00",
+     "Với câu đầu: tô chi tiết quyết định, tô một từ khoá khó thay (tên, số, năm)."
+    ],
+    [
+     "mỗi câu 1 phút",
+     "Quét tìm từ khoá → đọc câu đó và một câu trước, một câu sau → áp phép thử *có thể cùng đúng không*."
+    ],
+    [
+     "phút cuối",
+     "Quay lại các câu đánh cờ. Sau đó chốt, không sửa nữa trừ khi có bằng chứng mới."
+    ]
+   ],
+   "stuck": [
+    [
+     "Quá 90 giây chưa thấy chỗ nào liên quan",
+     "Chọn NOT GIVEN, đánh cờ, đi tiếp. Khi thông tin có thật, bạn thường tìm ra chủ đề khá nhanh."
+    ],
+    [
+     "Thấy đúng chỗ nhưng phân vân FALSE hay NOT GIVEN",
+     "Viết trong đầu câu ngược lại của nhận định. Bài có nói câu ngược đó không? Có là FALSE, không là NOT GIVEN."
+    ],
+    [
+     "Phân vân TRUE hay NOT GIVEN",
+     "Hỏi: mình có phải thêm một bước suy đoán không? Có thì là NOT GIVEN."
+    ],
+    [
+     "Lạc mất câu 3",
+     "Tìm câu 4 trước. Câu 3 nằm giữa câu 2 và câu 4."
+    ],
+    [
+     "Không hiểu một từ trong nhận định",
+     "Kiểm tra các phần còn lại. Nhiều câu vẫn trả lời được dù thiếu một từ."
+    ],
+    [
+     "Còn 30 giây, còn 3 câu trống",
+     "Chọn cùng một đáp án cho cả ba. Để trống chắc chắn không có điểm."
+    ]
+   ],
+   "tips": [
+    "Tô **từ giới hạn** trong nhận định (*only, first, all, more than*), đừng tô chủ đề. Chủ đề lặp ở mọi câu nên tô không giúp gì.",
+    "Câu FALSE gần như luôn có một *cặp chọi* chỉ ra được: *most – all*, *before – after*, *profit – loss*. Không gọi tên được cặp chọi thì chưa phải FALSE.",
+    "Câu TRUE thường được viết lại nhiều nhất. Đừng nghi ngờ chỉ vì không thấy từ nào giống.",
+    "Ba câu liền cùng một đáp án là bình thường. Đừng sửa câu đúng chỉ để cho *đều*.",
+    "Con số trong nhận định có thể bị đổi dạng: *a decade* – *ten years*, *half* – *50%*, *the 1850s* – *the mid-nineteenth century*.",
+    "Đề ghi TRUE/FALSE thì chọn TRUE/FALSE, đề ghi YES/NO thì chọn YES/NO. Thi máy thì chỉ bấm chọn, nhưng khi luyện trên giấy hãy viết đúng chữ."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Mỗi ngày 5 câu, không bấm giờ. Với từng câu, chép ra câu bằng chứng và viết tên cặp chọi hoặc chữ *không có*. Mục tiêu: giải thích được 5/5."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm các bộ luyện trong trang. Mục tiêu 80% trở lên, mọi câu sai phải xếp được vào một trong năm bẫy ở trên."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Bấm giờ 1 phút mỗi câu kể cả thời gian dò. Mục tiêu vẫn 80%."
+    ],
+    [
+     "Giữ phong độ",
+     "Mỗi tuần một bộ, cộng với các câu sai trang tự nhắc lại."
+    ]
+   ],
+   "checklist": [
+    "Mỗi câu TRUE hoặc FALSE: tôi chỉ được vào đúng một câu trong bài.",
+    "Mỗi câu NOT GIVEN: tôi đã đọc đúng chỗ nói về chủ đề đó.",
+    "Tôi không dùng kiến thức ngoài bài.",
+    "Không còn câu trống."
+   ]
+  },
+  "ynng": {
+   "kinds": [
+    {
+     "name": "Ý kiến nói thẳng",
+     "spot": "Bài có *I believe, in my view, it seems to me*.",
+     "do": "So trực tiếp với câu hỏi.",
+     "eg": "Bài: *I remain unconvinced by this plan.* Câu hỏi: *The plan is a good one.* → NO"
+    },
+    {
+     "name": "Ý kiến giấu trong từ ngữ",
+     "spot": "Bài có tính từ, trạng từ khen chê: *misguided, sensible, sadly, rightly*.",
+     "do": "Đổi từ đó thành *tốt* hoặc *xấu*, rồi so.",
+     "eg": "Bài: *the council's sensible decision to wait* → tác giả tán thành việc chờ"
+    },
+    {
+     "name": "Đề xuất",
+     "spot": "Có *should, ought to, must, it is time to*.",
+     "do": "So **việc nên làm** trong bài với việc trong câu hỏi.",
+     "eg": "Bài: *Schools need fewer tests, not more.* Câu hỏi: *Schools should test pupils more often.* → NO"
+    },
+    {
+     "name": "Nhượng bộ",
+     "spot": "Có *admittedly, it is true that, of course… but*.",
+     "do": "Bỏ vế trước, lấy vế sau.",
+     "eg": "Bài: *Cars are useful, of course, but no city was ever loved for its traffic.*"
+    },
+    {
+     "name": "Phản bác người khác",
+     "spot": "Có tên người hoặc *critics, some argue*, rồi một câu ngắn của tác giả.",
+     "do": "Đọc thêm một câu sau ý người khác. Thái độ tác giả thường nằm ở đó.",
+     "eg": "*Some say the sport is dying. The figures tell a different story.* → tác giả không đồng ý"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Mượn miệng người khác",
+     "text": "Many doctors insist that breakfast is essential. The evidence is weaker than they think.",
+     "q": "Breakfast is essential for good health.",
+     "wrong": "Chọn YES vì thấy *insist, essential*.",
+     "out": "Ai nói? Các bác sĩ. Tác giả nghĩ gì? *Evidence is weaker*. Chọn NO."
+    },
+    {
+     "trap": "Câu hỏi tu từ",
+     "text": "Do we really need another report to tell us this?",
+     "q": "A new report would be useful.",
+     "wrong": "Coi đó là câu hỏi thật, chọn NOT GIVEN.",
+     "out": "*Do we really need…?* nghĩa là không cần. NO."
+    },
+    {
+     "trap": "Khen một phần",
+     "text": "The design is beautiful. Whether anyone can live in it is another matter.",
+     "q": "The building is comfortable to live in.",
+     "wrong": "Tác giả khen *beautiful* nên chọn YES.",
+     "out": "Vế sau tỏ ý nghi ngờ về việc ở. NO."
+    },
+    {
+     "trap": "Mức độ của ý kiến",
+     "text": "The scheme may help a few families. Most will see no difference.",
+     "q": "The scheme will solve the housing problem.",
+     "wrong": "Tác giả có nói *help* nên chọn YES.",
+     "out": "*A few families* rất xa so với *solve the problem*, và câu sau nói rõ phần lớn không được gì. NO."
+    },
+    {
+     "trap": "Dữ kiện không phải ý kiến",
+     "text": "Sales of the book reached two million copies.",
+     "q": "The book deserved its success.",
+     "wrong": "Bán chạy thì chắc xứng đáng.",
+     "out": "Con số không cho biết tác giả đánh giá thế nào. NOT GIVEN."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–1:00",
+     "Đọc câu đầu và câu cuối của bài. Bài tranh luận thường nêu lập trường ở hai chỗ này."
+    ],
+    [
+     "1:00–1:30",
+     "Đọc cả nhóm câu hỏi, đoán lập trường chung mà câu hỏi muốn kiểm tra."
+    ],
+    [
+     "mỗi câu 1–1,5 phút",
+     "Tìm chỗ → hỏi *ai nói?* → đọc thêm một câu → so ý."
+    ],
+    [
+     "phút cuối",
+     "Soát tính nhất quán: các câu YES, NO của bạn có vẽ nên **một** con người có lập trường hợp lý không?"
+    ]
+   ],
+   "stuck": [
+    [
+     "Không biết câu đó là của ai",
+     "Nhìn ngược lên tìm *they, he, the report, critics*. Không có ai được nhắc thì đó là tác giả."
+    ],
+    [
+     "Tác giả có vẻ trung lập",
+     "Tìm một tính từ hoặc trạng từ mang màu sắc. Không có thật thì nghiêng về NOT GIVEN."
+    ],
+    [
+     "Câu hỏi có hai ý",
+     "Một ý trái là NO."
+    ],
+    [
+     "Bài dùng châm biếm",
+     "Đọc câu theo nghĩa ngược: *What a triumph of planning* sau một chuỗi thất bại là chê."
+    ],
+    [
+     "Phân vân NO hay NOT GIVEN",
+     "Hỏi: nếu gặp tác giả, đọc câu này lên, ông ấy có lắc đầu không? Chắc chắn lắc đầu là NO. Không đoán được là NOT GIVEN."
+    ]
+   ],
+   "tips": [
+    "Lập bảng hai cột trong đầu: *tác giả* và *người khác*. Trên máy, tô hai loại bằng cách chỉ tô câu của tác giả.",
+    "Từ *yet, however, but, still, even so* là biển chỉ đường. Thấy chúng thì chậm lại.",
+    "Câu rất ngắn giữa các câu dài thường mang thái độ: *This is nonsense. Not so. Hardly.*",
+    "*Some, many, critics, it is often said, supposedly, so-called* gần như luôn mở ý mà tác giả sắp phản bác.",
+    "Dạng này hay nằm ở bài đọc thứ ba. Để dành ít nhất 20 phút cho bài đó.",
+    "Lập trường của tác giả hiếm khi đổi giữa bài. Đáp án mâu thuẫn nhau là dấu hiệu bạn đọc nhầm người."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Lấy một bài bình luận, viết T hoặc K cạnh từng câu. Mục tiêu: phân đúng người nói ở 9/10 câu."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm các bộ luyện, với mỗi câu ghi lại **từ** khiến bạn biết thái độ."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "75 giây mỗi câu. Mục tiêu 80%."
+    ],
+    [
+     "Mở rộng",
+     "Mỗi tuần đọc một bài ý kiến trên báo tiếng Anh, tóm lập trường trong một câu."
+    ]
+   ],
+   "checklist": [
+    "Tôi biết câu bằng chứng là lời của ai.",
+    "Tôi đã đọc câu ngay sau ý của người khác.",
+    "Các đáp án không mâu thuẫn nhau.",
+    "Tôi chọn YES/NO, không lẫn với TRUE/FALSE."
+   ]
+  },
+  "mcq": {
+   "kinds": [
+    {
+     "name": "Chi tiết",
+     "spot": "*According to…, What, When, Why did…*",
+     "do": "Đọc 2–3 câu quanh từ khoá, tự trả lời.",
+     "eg": "*Why was the first design rejected?* → tìm *rejected, turned down, abandoned*"
+    },
+    {
+     "name": "Mục đích",
+     "spot": "*The writer refers to X in order to…*",
+     "do": "Đọc câu **trước** X. X là ví dụ cho ý đó.",
+     "eg": "Bài: *Small changes can matter. In Oslo, a single bench…* → Oslo để minh hoạ *small changes matter*"
+    },
+    {
+     "name": "Ý chính",
+     "spot": "*main point, best title, overall*",
+     "do": "Đọc câu đầu, câu cuối, câu sau *but*. Loại ý chỉ đúng một phần.",
+     "eg": "Lựa chọn đúng phải bao được mọi đoạn, không quá hẹp cũng không quá rộng"
+    },
+    {
+     "name": "Suy luận",
+     "spot": "*suggest, imply, can be inferred*",
+     "do": "Đáp án không nói thẳng, nhưng phải **buộc phải đúng** từ câu trong bài.",
+     "eg": "Bài: *Even the locals now take an umbrella in July.* → trước đây tháng Bảy ít mưa"
+    },
+    {
+     "name": "Hoàn thành câu",
+     "spot": "Phần đầu câu cho sẵn, bốn phần cuối.",
+     "do": "Coi như bốn nhận định True/False, tìm cái TRUE.",
+     "eg": "*The writer believes that museums* + A/B/C/D"
+    },
+    {
+     "name": "Chọn hai",
+     "spot": "*Choose TWO letters, A–E*",
+     "do": "Tìm hai ý độc lập, có thể nằm xa nhau. Mỗi ý một điểm.",
+     "eg": "Gạch bỏ từng ý bị bài phản bác trước"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Từ giống hệt",
+     "text": "The cheap paper soon turned yellow, although the ink was of the highest quality.",
+     "q": "What was wrong with the book?  A  The ink was cheap.  B  The paper did not last.",
+     "wrong": "Chọn A vì có *cheap* và *ink*.",
+     "out": "Hỏi *cái gì* rẻ? Giấy. *Turned yellow* = không bền. B."
+    },
+    {
+     "trap": "Đúng nhưng lạc câu hỏi",
+     "text": "The bridge, finished in 1902, was painted red so that ships could see it in fog.",
+     "q": "Why was the bridge red?  A  It was finished in 1902.  B  It had to be visible.",
+     "wrong": "A có thật trong bài.",
+     "out": "Đọc lại từ để hỏi: *why*. A trả lời *when*. Chọn B."
+    },
+    {
+     "trap": "Quá mạnh",
+     "text": "Some patients felt better within a week.",
+     "q": "What does the study show?  A  The treatment always works quickly.  B  The treatment can work quickly.",
+     "wrong": "A nghe chắc chắn, dễ tin.",
+     "out": "So *some* với *always* và *can*. B."
+    },
+    {
+     "trap": "Đúng một nửa",
+     "text": "The dam brought electricity to the valley but destroyed its fishing.",
+     "q": "What was the effect of the dam?  A  It brought electricity and new jobs in fishing.  B  It harmed one local activity.",
+     "wrong": "Nửa đầu của A đúng.",
+     "out": "Chia lựa chọn thành từng phần. *New jobs in fishing* sai. Cả A sai. B."
+    },
+    {
+     "trap": "Ý của người khác",
+     "text": "Most historians blame the king. The letters suggest that his advisers were more at fault.",
+     "q": "Who does the writer think was responsible?  A  the king  B  the king's advisers",
+     "wrong": "Ý *the king* xuất hiện đầu tiên.",
+     "out": "Câu hỏi hỏi *the writer*. Ý tác giả ở câu sau. B."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–0:15",
+     "Đọc câu hỏi, **che** A–D. Gọi tên kiểu câu hỏi."
+    ],
+    [
+     "0:15–0:50",
+     "Tìm chỗ trong bài. Tự trả lời bằng vài chữ tiếng Việt."
+    ],
+    [
+     "0:50–1:15",
+     "Mở A–D, chọn ý gần câu trả lời của mình nhất."
+    ],
+    [
+     "1:15–1:30",
+     "Đọc lại **một** lần câu trong bài để chắc rằng ba ý kia sai."
+    ]
+   ],
+   "stuck": [
+    [
+     "Hai ý còn lại đều có vẻ đúng",
+     "Tìm chữ khác nhau duy nhất giữa chúng, quay lại bài kiểm tra đúng chữ đó."
+    ],
+    [
+     "Không ý nào giống câu trả lời của mình",
+     "Bạn đọc sai chỗ, hoặc sai kiểu câu hỏi. Đọc lại câu hỏi trước khi đọc lại bài."
+    ],
+    [
+     "Không hiểu một lựa chọn",
+     "Loại ba ý kia. Nếu cả ba sai rõ ràng thì ý khó hiểu là đáp án."
+    ],
+    [
+     "Quá 2 phút",
+     "Loại ý có từ tuyệt đối, chọn một trong các ý còn lại, đánh cờ, đi tiếp."
+    ],
+    [
+     "Câu hỏi về cả bài",
+     "Làm cuối cùng, sau khi xong các câu chi tiết."
+    ]
+   ],
+   "tips": [
+    "Che lựa chọn là mẹo đáng giá nhất của dạng này. Khi thi máy, kéo màn hình phần câu hỏi xuống sao cho A–D khuất đi.",
+    "Đáp án đúng thường **nhạt** và viết khác bài nhất. Ý hay ho, nhiều từ quen thường là bẫy.",
+    "Với *in order to*, đọc ngược một câu. Hầu hết đáp án nằm ở đó.",
+    "Hai lựa chọn trái ngược hẳn nhau thì một trong hai thường là đáp án. Kiểm tra cặp đó trước.",
+    "Đừng tìm lý do để ý của mình đúng. Hãy tìm lý do để ba ý kia **sai**.",
+    "Các câu đi theo thứ tự bài. Câu 5 nằm sau chỗ của câu 4."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Làm 4 câu mỗi ngày, bắt buộc viết câu trả lời của mình trước khi mở A–D."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Với mỗi câu, ghi tên công thức của **từng** lựa chọn sai. Mục tiêu 75%."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "90 giây mỗi câu. Mục tiêu vẫn 75% trở lên."
+    ],
+    [
+     "Tự ra đề",
+     "Lấy một đoạn báo, tự viết một câu hỏi và ba lựa chọn sai. Biết đặt bẫy thì khó mắc bẫy."
+    ]
+   ],
+   "checklist": [
+    "Tôi đã tự trả lời trước khi đọc lựa chọn.",
+    "Tôi nói được vì sao từng ý còn lại sai.",
+    "Đáp án trả lời đúng từ để hỏi.",
+    "Với đề chọn hai, tôi đã chọn đủ hai."
+   ]
+  },
+  "info": {
+   "kinds": [
+    {
+     "name": "Ví dụ, trường hợp",
+     "spot": "*an example of, a reference to a case*",
+     "do": "Quét tên riêng, *for instance, such as, one*.",
+     "eg": "*an example of a mistake that proved useful* → tìm một lần cụ thể"
+    },
+    {
+     "name": "Lý do, giải thích",
+     "spot": "*the reason why, an explanation of*",
+     "do": "Quét *because, since, so that, owing to*.",
+     "eg": "*why the project was delayed* → tìm nguyên nhân, không phải ngày tháng"
+    },
+    {
+     "name": "So sánh, đối chiếu",
+     "spot": "*a comparison, a contrast, differences*",
+     "do": "Quét *than, whereas, unlike, both, while*.",
+     "eg": "*how two cities dealt with the same problem*"
+    },
+    {
+     "name": "Con số, thời gian",
+     "spot": "*how long, the number of, the cost*",
+     "do": "Quét chữ số và *half, dozens, decade*.",
+     "eg": "*the amount of time needed to train*"
+    },
+    {
+     "name": "Dự đoán, đề xuất",
+     "spot": "*a prediction, a suggestion, what could be done*",
+     "do": "Quét *will, may, should, in the future*. Thường ở các đoạn cuối.",
+     "eg": "*a warning about the future*"
+    },
+    {
+     "name": "Quan điểm, chỉ trích",
+     "spot": "*criticism of, doubts about*",
+     "do": "Quét *however, fail, unfortunately*, tên người phản đối.",
+     "eg": "*doubts about the accuracy of the figures*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Đúng chủ đề, sai loại",
+     "text": "A  The canal was finished in 1825.  B  The canal was needed because roads were blocked by snow for months.",
+     "q": "the reason for building the canal",
+     "wrong": "Chọn A vì cũng nói về *building the canal*.",
+     "out": "Đọc danh từ đầu: *reason*. A cho thời gian, B cho lý do. B."
+    },
+    {
+     "trap": "Một câu nhỏ giữa đoạn",
+     "text": "C  Most of the paragraph describes the port. … Only the harbour master, John Rae, disagreed.",
+     "q": "a reference to someone who did not share the general view",
+     "wrong": "Đọc ý chính của đoạn rồi bỏ qua.",
+     "out": "Dạng này hỏi **một mẩu tin**, không hỏi ý chính. Quét tới cuối đoạn."
+    },
+    {
+     "trap": "Hai đoạn đều nhắc",
+     "text": "A  Tests began in May.  D  In a second test, the material broke after nine hours.",
+     "q": "the result of an experiment",
+     "wrong": "Chọn A vì có *tests*.",
+     "out": "Cần *result*. A chỉ có lúc bắt đầu, D có kết quả. D."
+    },
+    {
+     "trap": "Từ của đề có trong bài",
+     "text": "B  The cost was never discussed.",
+     "q": "how much the work cost",
+     "wrong": "Thấy *cost*.",
+     "out": "B nói không ai bàn. Không có con số nào. Tìm đoạn có số tiền."
+    }
+   ],
+   "plan": [
+    [
+     "trong khi làm dạng khác",
+     "Mỗi đoạn đọc xong, ghi chú 2–3 chữ. Trên máy, tô câu đáng nhớ nhất của đoạn."
+    ],
+    [
+     "0:00–0:45",
+     "Đọc hết các yêu cầu, tô **danh từ đầu tiên** của mỗi câu (*reason, example, cost…*)."
+    ],
+    [
+     "mỗi câu 1–1,5 phút",
+     "Dùng ghi chú chọn 2 đoạn có khả năng nhất, quét dấu hiệu trong hai đoạn đó."
+    ],
+    [
+     "phút cuối",
+     "Câu còn trống: thử các đoạn chưa được dùng trước."
+    ]
+   ],
+   "stuck": [
+    [
+     "Không đoạn nào hợp",
+     "Đổi yêu cầu ra lời thường: *a financial setback* → *mất tiền*. Rồi tìm lại."
+    ],
+    [
+     "Hai đoạn đều hợp",
+     "Đoạn nào có đủ **cả hai** phần, loại thông tin và chủ đề?"
+    ],
+    [
+     "Hết thời gian cho dạng này",
+     "Chọn đoạn theo ghi chú, không đọc lại. Đi tiếp."
+    ],
+    [
+     "Đề có *You may use any letter more than once*",
+     "Không loại đoạn đã dùng."
+    ],
+    [
+     "Đề không có câu đó",
+     "Mỗi đoạn chỉ dùng một lần. Gạch bỏ dần."
+    ]
+   ],
+   "tips": [
+    "Dạng này **không theo thứ tự** và tốn thời gian nhất. Làm sau cùng trong bài đọc đó.",
+    "Danh từ đầu tiên của yêu cầu quan trọng hơn mọi từ phía sau.",
+    "Con số dễ quét nhất. Làm các câu hỏi *how much, how long* trước.",
+    "Đoạn mở đầu thường có định nghĩa, bối cảnh. Đoạn cuối thường có dự đoán, đề xuất. Dùng để đoán khi bí.",
+    "Đừng đọc lại cả bài cho từng câu. Đọc một lượt, mang theo ba yêu cầu trong đầu.",
+    "Nếu bài có cả Matching headings, làm headings trước. Tiêu đề đã chọn chính là ghi chú cho dạng này."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Lấy một bài đọc, viết ra mỗi đoạn có những *loại thông tin* nào."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, với mỗi câu chép dấu hiệu đã giúp bạn tìm ra."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Đọc bài 700 từ trong 4 phút, ghi chú từng đoạn, rồi trả lời mỗi câu dưới 60 giây."
+    ]
+   ],
+   "checklist": [
+    "Đoạn tôi chọn có đúng loại thông tin, không chỉ đúng chủ đề.",
+    "Tôi đã quét tới cuối đoạn.",
+    "Tôi đã kiểm tra có được dùng một đoạn nhiều lần không.",
+    "Không còn câu trống."
+   ]
+  },
+  "headings": {
+   "kinds": [
+    {
+     "name": "Tiêu đề nêu chủ đề",
+     "spot": "Cụm danh từ: *The origins of the festival*",
+     "do": "Đoạn phải nói về **toàn bộ** cụm đó, cả *origins* lẫn *festival*.",
+     "eg": "Đoạn chỉ tả lễ hội ngày nay thì không hợp"
+    },
+    {
+     "name": "Tiêu đề nêu nhận định",
+     "spot": "Có ý khen chê, kết quả: *A plan that failed*",
+     "do": "Kiểm tra kết luận của đoạn có đúng hướng đó không.",
+     "eg": "Kế hoạch gặp khó nhưng cuối cùng thành công → không hợp"
+    },
+    {
+     "name": "Tiêu đề là câu hỏi",
+     "spot": "*Why did the birds leave?*",
+     "do": "Đoạn phải **trả lời** câu hỏi, không chỉ nêu nó.",
+     "eg": "Đoạn có *because, the reason*"
+    },
+    {
+     "name": "Tiêu đề so sánh",
+     "spot": "*Two approaches to the same problem*",
+     "do": "Đếm: đoạn có đủ hai bên không?",
+     "eg": "Chỉ thấy một cách làm thì loại"
+    },
+    {
+     "name": "Tiêu đề về thay đổi",
+     "spot": "*From luxury to necessity*",
+     "do": "Tìm mốc trước và sau trong đoạn.",
+     "eg": "*once … now*, *used to … today*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Từ trong câu đầu",
+     "text": "Gold is what most people associate with the town. Its real wealth, however, came from salt.",
+     "q": "i  A town built on gold    ii  The true source of a town's riches",
+     "wrong": "Chọn i vì câu đầu có *gold*.",
+     "out": "*However* lật lại. Ý chính là muối, *true source*. ii."
+    },
+    {
+     "trap": "Ví dụ to hơn ý chính",
+     "text": "Good design is often invisible. Consider the door handle. … (six more sentences about the handle)",
+     "q": "i  The history of the door handle    ii  Design that nobody notices",
+     "wrong": "Sáu câu nói về tay nắm nên chọn i.",
+     "out": "Hỏi: tay nắm được kể ra **để làm gì**? Để chứng minh câu đầu. ii."
+    },
+    {
+     "trap": "Quá rộng",
+     "text": "The paragraph explains why bees dance.",
+     "q": "i  The life of bees    ii  How bees share information",
+     "wrong": "i nghe bao quát nên an toàn.",
+     "out": "Tiêu đề đúng vừa khít, không rộng hơn đoạn. ii."
+    },
+    {
+     "trap": "Đúng ở đoạn khác",
+     "text": "These results surprised everyone. What the team did next, however, was to repeat the whole experiment.",
+     "q": "i  Some unexpected results    ii  Checking the findings",
+     "wrong": "Chọn i vì câu đầu nói *surprised*.",
+     "out": "*These results* là câu nối, nhắc lại đoạn trước. Ý mới bắt đầu ở câu thứ hai: làm lại thí nghiệm. ii."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–1:00",
+     "Đọc danh sách tiêu đề một lượt, tô **danh từ chính** của mỗi cái (*cause, benefit, failure*)."
+    ],
+    [
+     "mỗi đoạn 1–1,5 phút",
+     "Đọc hai câu đầu và câu cuối, lướt giữa → tóm ý bằng 3–5 chữ tiếng Việt → mới nhìn danh sách."
+    ],
+    [
+     "đoạn khó",
+     "Ghi hai ứng viên, đi tiếp. Tiêu đề dùng ở đoạn khác sẽ tự loại giúp bạn."
+    ],
+    [
+     "1 phút cuối",
+     "Đọc các tiêu đề theo thứ tự đoạn. Chúng có kể thành một câu chuyện mạch lạc không?"
+    ]
+   ],
+   "stuck": [
+    [
+     "Hai tiêu đề đều hợp",
+     "So danh từ chính. *Cause* hay *effect*? *Attempt* hay *success*?"
+    ],
+    [
+     "Không tiêu đề nào hợp",
+     "Bạn tóm ý quá hẹp. Đọc lại câu đầu và hỏi *đoạn này được viết ra để làm gì?*"
+    ],
+    [
+     "Đoạn dài, nhiều ý",
+     "Tìm ý được nhắc lại bằng nhiều từ khác nhau. Ý chính luôn được lặp."
+    ],
+    [
+     "Đoạn không có câu chủ đề",
+     "Đặt tên chung cho các ví dụ."
+    ],
+    [
+     "Sai một câu kéo theo câu khác",
+     "Khi bí ở hai đoạn cuối, thử đổi chỗ hai tiêu đề mà bạn kém chắc nhất."
+    ]
+   ],
+   "tips": [
+    "Làm dạng này **đầu tiên**. Xong nó là bạn đã nắm bố cục cả bài, các dạng sau nhanh hơn hẳn.",
+    "Bắt đầu từ đoạn ngắn nhất hoặc có *however* rõ ràng, không cần theo thứ tự.",
+    "Tóm ý bằng tiếng Việt giúp bạn không bị từ tiếng Anh trong bài kéo đi.",
+    "Tiêu đề thừa thường được viết từ một chi tiết có thật. Thấy tiêu đề *quá cụ thể* thì nghi ngờ.",
+    "Thi máy: thường là kéo thả tiêu đề vào đoạn. Kéo nhầm thì kéo cái khác đè lên, không mất gì.",
+    "Trong đề luyện có thể có một đoạn làm mẫu sẵn. Gạch tiêu đề đó khỏi danh sách ngay."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Mỗi ngày 3 đoạn báo bất kỳ: viết một tiêu đề 4–6 chữ cho mỗi đoạn."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện. Với mỗi câu, ghi câu nào trong đoạn là câu chủ đề."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "75 giây mỗi đoạn. Mục tiêu 80%."
+    ],
+    [
+     "Kiểm tra độ hiểu",
+     "Đọc lại chỉ các tiêu đề đã chọn, kể lại cả bài trong 30 giây."
+    ]
+   ],
+   "checklist": [
+    "Tiêu đề bao được cả đoạn, không chỉ một câu.",
+    "Danh từ chính của tiêu đề khớp với đoạn.",
+    "Tôi đã đọc câu sau *however, but*.",
+    "Không tiêu đề nào bị dùng hai lần."
+   ]
+  },
+  "features": {
+   "kinds": [
+    {
+     "name": "Người và ý kiến",
+     "spot": "Danh sách là tên nhà nghiên cứu, câu là phát biểu.",
+     "do": "Tô mọi chỗ tên xuất hiện. Một người có thể nói ở hai, ba đoạn.",
+     "eg": "*Dr Patel*, rồi sau đó chỉ còn *Patel* hoặc *she*"
+    },
+    {
+     "name": "Thời kỳ và sự kiện",
+     "spot": "Danh sách là thế kỷ, thập niên.",
+     "do": "Đổi mốc về cùng một kiểu trước khi quét.",
+     "eg": "*1820s* = *the early nineteenth century*"
+    },
+    {
+     "name": "Địa điểm, loài vật, đồ vật",
+     "spot": "Danh sách là các thứ cùng loại.",
+     "do": "Vẽ bảng nhỏ: mỗi thứ một dòng, ghi điểm riêng của nó.",
+     "eg": "Ba loài chim: loài nào *nests on the ground*?"
+    },
+    {
+     "name": "Nhóm A, B hoặc cả hai",
+     "spot": "Danh sách có *both* và đôi khi *neither*.",
+     "do": "Kiểm tra từng nhóm **riêng**, đừng dừng khi thấy nhóm đầu tiên đúng.",
+     "eg": "*Like the first group, the second also…* → both"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Tên gần nhất",
+     "text": "The idea came from Lee. Ross, who had worked with Lee, was the first to test it.",
+     "q": "Who carried out the first test?",
+     "wrong": "Chọn Lee vì tên đứng ngay trước và lặp hai lần.",
+     "out": "Tìm chủ ngữ của *was the first to test*: Ross."
+    },
+    {
+     "trap": "Người được nhắc tới trong lời người khác",
+     "text": "Moore argues that Hill's figures are out of date.",
+     "q": "Who believes that some data is no longer reliable?",
+     "wrong": "Chọn Hill vì có *Hill's figures*.",
+     "out": "Ai **tin**? Người nói là Moore."
+    },
+    {
+     "trap": "Đại từ",
+     "text": "Silva and Berg both studied the site. The former believed it was a temple; the latter thought it was a market.",
+     "q": "Who thought that goods were sold there?",
+     "wrong": "Bối rối vì không có tên cạnh ý kiến.",
+     "out": "*The former* = người đầu (Silva), *the latter* = người sau (Berg). Đáp án Berg."
+    },
+    {
+     "trap": "Đồng ý với người khác",
+     "text": "Berg's view is shared by Cole.",
+     "q": "Which TWO people hold the same view?",
+     "wrong": "Chỉ nghĩ tới Berg vì ý đó là *Berg's view*.",
+     "out": "Khi có *shared by, agrees with*, ý đó thuộc cả hai người. Xem đề cho chọn ai."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–1:00",
+     "Quét và tô **tên** trong toàn bài. Tên viết hoa nên rất nhanh."
+    ],
+    [
+     "1:00–2:00",
+     "Đọc các câu hỏi, rút mỗi câu còn 3 chữ tiếng Việt."
+    ],
+    [
+     "mỗi tên 1 phút",
+     "Đọc quanh tên đó, ghép luôn mọi câu phù hợp."
+    ],
+    [
+     "phút cuối",
+     "Câu chưa có chủ: thử tên có ít câu nhất."
+    ]
+   ],
+   "stuck": [
+    [
+     "Một người xuất hiện ba lần",
+     "Đọc cả ba chỗ. Ý trong câu hỏi thường không nằm ở chỗ đầu tiên."
+    ],
+    [
+     "Hai người có ý gần giống",
+     "Tìm điểm khác: mức độ, lý do, thời điểm."
+    ],
+    [
+     "Không tìm thấy tên",
+     "Tìm họ, chức danh (*the Oxford team*), hoặc đại từ ở câu sau."
+    ],
+    [
+     "Một tên không khớp câu nào",
+     "Bình thường. Danh sách có thể có tên thừa, trừ khi đề nói khác."
+    ]
+   ],
+   "tips": [
+    "Đi từ **tên tới câu hỏi**, không đi ngược lại. Tên chỉ có vài chỗ, còn ý thì ở khắp nơi.",
+    "Dấu ngoặc kép và động từ *argues, claims, found, suggests* là chỗ đặt ý kiến.",
+    "Câu hỏi không theo thứ tự bài. Đừng dò lần lượt.",
+    "Đọc dòng *You may use any letter more than once*. Có dòng này thì một người có thể nhận hai, ba câu.",
+    "Làm các tên chỉ xuất hiện **một** lần trước. Vừa nhanh vừa chắc."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Lấy bài có 3 nhà nghiên cứu trở lên, lập bảng *ai – nghĩ gì – vì sao*."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, với mỗi câu chép động từ dẫn ý (*argues, doubts*)."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Cả nhóm 5–6 câu trong 7 phút."
+    ]
+   ],
+   "checklist": [
+    "Với mỗi câu, tôi biết ai là chủ ngữ của ý đó.",
+    "Tôi đã đọc hết các chỗ có tên này.",
+    "Tôi đã xem có được dùng tên nhiều lần không."
+   ]
+  },
+  "endings": {
+   "kinds": [
+    {
+     "name": "Nguyên nhân – kết quả",
+     "spot": "Đầu câu có *because, As a result of, X led to*",
+     "do": "Đoán đầu còn lại là nguyên nhân hay kết quả.",
+     "eg": "*The harvest failed because* + lý do"
+    },
+    {
+     "name": "Mục đích",
+     "spot": "Đầu câu có *in order to, was designed to*",
+     "do": "Phần cuối phải bắt đầu bằng động từ nguyên thể.",
+     "eg": "*The wall was built to* + *keep animals out*"
+    },
+    {
+     "name": "Đối lập",
+     "spot": "*Although, Unlike, Despite*",
+     "do": "Phần cuối phải trái hướng với phần đầu.",
+     "eg": "*Unlike its rivals, the company* + *refused to cut prices*"
+    },
+    {
+     "name": "Kết quả nghiên cứu",
+     "spot": "*The study showed that, Researchers found that*",
+     "do": "Phần cuối phải là một câu đủ chủ ngữ, động từ.",
+     "eg": "*… that* + *older drivers reacted more slowly*"
+    },
+    {
+     "name": "Mô tả đặc điểm",
+     "spot": "Đầu câu kết thúc bằng danh từ",
+     "do": "Phần cuối bắt đầu bằng động từ chia hợp với danh từ đó.",
+     "eg": "*Visitors to the site* + *are given a free map*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Đúng ngữ pháp, sai ý",
+     "text": "Early trains frightened horses, so tracks were kept away from roads.",
+     "q": "Early trains …  A  were pulled by horses.  B  were kept at a distance from other traffic.",
+     "wrong": "Cả hai đều ghép được, A có *horses*.",
+     "out": "Ngữ pháp chỉ để loại, ý mới để chọn. B."
+    },
+    {
+     "trap": "Hợp lý nhưng bài không nói",
+     "text": "The café became popular with students.",
+     "q": "The café …  A  attracted young people.  B  offered low prices.",
+     "wrong": "Sinh viên thích chỗ rẻ, B hợp lý.",
+     "out": "Tìm câu nói về giá. Không có. A."
+    },
+    {
+     "trap": "Chỉ khớp một nửa",
+     "text": "The dye was made from shells and was extremely costly.",
+     "q": "The dye …  A  came from the sea and was cheap.  B  could be afforded by few people.",
+     "wrong": "Nửa đầu của A đúng.",
+     "out": "Đọc tới hết phần cuối câu. *Cheap* sai. B."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–0:45",
+     "Đọc các **đầu câu**, tô từ khoá. Chưa đọc các phần cuối."
+    ],
+    [
+     "mỗi câu 1 phút",
+     "Tìm chỗ trong bài, tự nói nốt câu bằng lời mình."
+    ],
+    [
+     "mỗi câu 20 giây",
+     "Tìm phần cuối giống ý mình nhất, kiểm tra ngữ pháp."
+    ],
+    [
+     "phút cuối",
+     "Đọc to thầm từng câu hoàn chỉnh. Câu nào vấp thì xem lại."
+    ]
+   ],
+   "stuck": [
+    [
+     "Hai phần cuối cùng khớp ngữ pháp",
+     "Quay lại bài tìm đúng một chữ phân biệt hai phần đó."
+    ],
+    [
+     "Không tìm thấy đầu câu trong bài",
+     "Các câu theo thứ tự bài. Tìm giữa chỗ của câu trước và câu sau."
+    ],
+    [
+     "Hết giờ",
+     "Dùng ngữ pháp loại bớt rồi chọn. Thường còn 2–3 phần khả dĩ."
+    ]
+   ],
+   "tips": [
+    "Danh sách phần cuối dài và rối. Đọc nó **sau khi** đã biết mình cần gì.",
+    "Các câu theo thứ tự bài, nên câu đầu tiên là câu dễ định vị nhất.",
+    "Xem chữ đầu tiên của mỗi phần cuối: *to, that, by, because, are*. Nó cho biết ghép được với đầu câu nào.",
+    "Phần cuối chứa từ chép nguyên từ bài đáng nghi hơn phần viết lại.",
+    "Luôn có phần cuối thừa. Đừng cố dùng hết."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Che các phần cuối, tự viết nốt câu, rồi so."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Với mỗi phần cuối bị loại, ghi lý do: sai ngữ pháp, sai ý hay bài không nói."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "75 giây mỗi câu."
+    ]
+   ],
+   "checklist": [
+    "Câu hoàn chỉnh đúng ngữ pháp.",
+    "Câu hoàn chỉnh đúng với bài, đọc tới chữ cuối cùng.",
+    "Không phần cuối nào dùng hai lần, trừ khi đề cho phép."
+   ]
+  },
+  "sentence": {
+   "kinds": [
+    {
+     "name": "Trống là danh từ",
+     "spot": "Trước chỗ trống có *a, an, the, of, their* hoặc tính từ",
+     "do": "Tìm danh từ, để ý số ít hay số nhiều.",
+     "eg": "*The birds build their ____ on rooftops.*"
+    },
+    {
+     "name": "Trống là động từ",
+     "spot": "Sau *to, can, will* hoặc sau chủ ngữ",
+     "do": "Giữ đúng dạng động từ như trong bài.",
+     "eg": "*Visitors may ____ the tower.*"
+    },
+    {
+     "name": "Trống là tính từ",
+     "spot": "Sau *is, was, very* hoặc trước danh từ",
+     "do": "Tìm từ miêu tả.",
+     "eg": "*The soil was too ____ to farm.*"
+    },
+    {
+     "name": "Trống là số",
+     "spot": "*in ____, ____ metres, ____ per cent*",
+     "do": "Quét chữ số, xem kỹ đơn vị.",
+     "eg": "*A ticket cost ____ pence.*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Đứng cạnh nhưng không đúng",
+     "text": "The walls are of brick, while the roof is covered with slate.",
+     "q": "The top of the building is made of ____.",
+     "wrong": "Điền *brick*, vật liệu đầu tiên thấy.",
+     "out": "*Top of the building* = *roof*. Đáp án *slate*."
+    },
+    {
+     "trap": "Thừa từ",
+     "text": "The lake is fed by a small mountain stream.",
+     "q": "Water enters the lake from a ____. (ONE WORD ONLY)",
+     "wrong": "Điền *mountain stream*.",
+     "out": "Một từ thôi: *stream*. Quá số từ là mất điểm dù đúng ý."
+    },
+    {
+     "trap": "Lặp từ đã có trong câu",
+     "text": "Farmers grew mainly red onions.",
+     "q": "Farmers grew mainly red ____.",
+     "wrong": "Điền *red onions*.",
+     "out": "*Red* đã có sẵn. Chỉ điền *onions*."
+    },
+    {
+     "trap": "Thiếu *s*",
+     "text": "Many houses had no windows.",
+     "q": "Many houses were built without ____.",
+     "wrong": "Điền *window*.",
+     "out": "Chép đúng như trong bài: *windows*. Sai số ít, số nhiều bị tính sai."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–0:20",
+     "Đọc giới hạn số từ. Nói thầm: *tối đa … từ*."
+    ],
+    [
+     "mỗi câu 15 giây",
+     "Đoán loại từ và nghĩa của chỗ trống."
+    ],
+    [
+     "mỗi câu 45 giây",
+     "Tìm câu tương ứng, lấy từ, **chép nguyên**."
+    ],
+    [
+     "phút cuối",
+     "Đọc lại từng câu đã điền: ngữ pháp, chính tả, số từ."
+    ]
+   ],
+   "stuck": [
+    [
+     "Từ tìm được quá dài",
+     "Bỏ tính từ, giữ danh từ chính."
+    ],
+    [
+     "Từ tìm được không khớp ngữ pháp",
+     "Bạn chọn nhầm từ. Đáp án luôn dùng được nguyên dạng trong bài."
+    ],
+    [
+     "Hai từ đều vừa",
+     "Đọc lại phần câu **sau** chỗ trống, nó thường loại một từ."
+    ],
+    [
+     "Không thấy câu tương ứng",
+     "Tìm từ đồng nghĩa của từ khó thay nhất, giữa vị trí câu trước và câu sau."
+    ]
+   ],
+   "tips": [
+    "Với thi máy, bạn gõ đáp án. Gõ xong đọc lại từng chữ, vì lỗi gõ cũng là lỗi chính tả.",
+    "Có gạch nối (*well-known*) tính là một từ.",
+    "Số viết bằng chữ số hay chữ đều được. Viết chữ số ít sai chính tả hơn.",
+    "Đọc cả câu, đừng dừng ở chỗ trống. Phần sau chỗ trống là manh mối tốt nhất.",
+    "Các câu theo thứ tự bài.",
+    "Đừng đổi *grow* thành *growth* cho hợp ngữ pháp. Phải đổi dạng nghĩa là sai chỗ."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Trước khi tìm, viết ra loại từ của từng chỗ trống. Kiểm tra lại sau khi có đáp án."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, phân loại lỗi: sai chỗ, thừa từ, chính tả."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "60 giây mỗi câu. Mục tiêu 85%, vì đây là dạng dễ lấy điểm."
+    ]
+   ],
+   "checklist": [
+    "Đúng giới hạn số từ.",
+    "Từ được chép nguyên trong bài.",
+    "Câu hoàn chỉnh đúng ngữ pháp.",
+    "Đã soát chính tả và chữ *s* ở cuối."
+   ]
+  },
+  "summary": {
+   "kinds": [
+    {
+     "name": "Điền từ trong bài",
+     "spot": "Đề ghi *Choose … WORDS from the passage*",
+     "do": "Như Sentence completion, nhưng cả đoạn liền mạch.",
+     "eg": "*The first engines were used to pump ____ from mines.*"
+    },
+    {
+     "name": "Chọn từ trong khung",
+     "spot": "Có danh sách A–L",
+     "do": "Từ trong khung là **từ đồng nghĩa**, thường không có trong bài.",
+     "eg": "Bài: *scarce* → khung: *rare*"
+    },
+    {
+     "name": "Bảng hoặc ghi chú",
+     "spot": "Có tiêu đề cột, gạch đầu dòng",
+     "do": "Đọc tiêu đề dòng và cột trước. Nó cho biết loại thông tin.",
+     "eg": "Cột *Cost*, dòng *1950* → cần số tiền"
+    },
+    {
+     "name": "Sơ đồ các bước",
+     "spot": "Các ô nối mũi tên",
+     "do": "Theo thứ tự: *first, then, finally*.",
+     "eg": "*wood is soaked → cut into ____ → dried*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Từ trong khung trùng với bài",
+     "text": "The soil was rich, but water was limited.",
+     "q": "The main difficulty was a ____ of water.  (box: rich, limited, lack, supply)",
+     "wrong": "Chọn *limited* vì có trong bài.",
+     "out": "Trước chỗ trống có *a*, sau có *of* → cần danh từ. *Lack*."
+    },
+    {
+     "trap": "Hai từ cùng nhóm nghĩa",
+     "text": "Numbers fell slightly in the first year.",
+     "q": "There was a small ____ in numbers. (box: decline, change, collapse)",
+     "wrong": "*Collapse* cũng là giảm.",
+     "out": "*Slightly* = *small*. *Collapse* quá mạnh, *change* quá mơ hồ. *Decline*."
+    },
+    {
+     "trap": "Phủ định bị đảo",
+     "text": "The method was never popular with farmers.",
+     "q": "The method was ____ by most farmers. (box: welcomed, rejected)",
+     "wrong": "Thấy *popular* rồi chọn *welcomed*.",
+     "out": "*Never popular*. *Rejected* là ý gần nhất."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–0:30",
+     "Đọc hết tóm tắt một lượt để biết nó kể phần nào của bài."
+    ],
+    [
+     "0:30–1:30",
+     "Với mỗi chỗ trống, ghi loại từ và chiều nghĩa (+ hoặc –)."
+    ],
+    [
+     "mỗi chỗ trống 45 giây",
+     "Đọc phần bài tương ứng, lấy từ hoặc chọn trong khung."
+    ],
+    [
+     "phút cuối",
+     "Đọc lại cả đoạn tóm tắt. Nó phải là một đoạn văn thông suốt."
+    ]
+   ],
+   "stuck": [
+    [
+     "Không biết tóm tắt nói về phần nào",
+     "Dùng tiêu đề của tóm tắt, rồi tên riêng hoặc số đầu tiên trong đó."
+    ],
+    [
+     "Khung có nhiều từ lạ",
+     "Chia khung thành danh từ, động từ, tính từ. Mỗi chỗ trống chỉ còn vài ứng viên."
+    ],
+    [
+     "Lỡ dùng một từ hai lần",
+     "Một trong hai chỗ sai. Kiểm tra lại chỗ kém chắc hơn."
+    ],
+    [
+     "Một chỗ quá khó",
+     "Bỏ qua, làm chỗ sau. Đáp án theo thứ tự nên chỗ sau vẫn tìm được."
+    ]
+   ],
+   "tips": [
+    "Tóm tắt thường chỉ nói về **một phần** bài. Định vị phần đó rồi thì không phải đọc nơi khác.",
+    "Với khung từ, tự nghĩ ra từ của mình trước khi nhìn khung.",
+    "Phân loại khung theo từ loại chỉ mất 20 giây mà loại được hơn nửa lựa chọn.",
+    "Từ nối trong tóm tắt (*however, as a result*) cho biết chiều nghĩa của chỗ trống.",
+    "Thi máy thường cho kéo từ vào ô. Kéo xong đọc lại cả câu."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Trước khi đọc bài, đoán nghĩa từng chỗ trống bằng tiếng Việt."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm cả hai kiểu. Với kiểu khung, ghi cặp đồng nghĩa bài – khung."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Cả đoạn 5–6 chỗ trống trong 6 phút."
+    ],
+    [
+     "Mở rộng",
+     "Tự tóm tắt một đoạn báo trong 40 từ. Bạn sẽ hiểu người ra đề viết lại thế nào."
+    ]
+   ],
+   "checklist": [
+    "Cả đoạn tóm tắt đọc trôi chảy.",
+    "Đúng số từ, hoặc đúng chữ cái trong khung.",
+    "Chiều nghĩa (+/–) khớp với bài.",
+    "Không từ nào dùng hai lần, trừ khi đề cho phép."
+   ]
+  },
+  "diagram": {
+   "kinds": [
+    {
+     "name": "Cấu tạo vật",
+     "spot": "Hình có các đường chỉ vào bộ phận",
+     "do": "Tìm câu tả vị trí: *at the top, attached to, inside*.",
+     "eg": "*A hollow tube runs through the centre.*"
+    },
+    {
+     "name": "Quy trình",
+     "spot": "Hình có mũi tên hoặc số bước",
+     "do": "Tìm trình tự: *first, next, once, finally*.",
+     "eg": "*Once heated, the gas rises into the upper chamber.*"
+    },
+    {
+     "name": "Bản đồ, mặt cắt",
+     "spot": "Hình có lớp, tầng, hướng",
+     "do": "Tìm *above, below, beneath, to the north of*.",
+     "eg": "*Beneath the clay lies a layer of sand.*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Hai bộ phận cạnh nhau",
+     "text": "Air passes through the filter and reaches the fan behind it.",
+     "q": "(the arrow points to the part behind) ____",
+     "wrong": "Điền *filter*, từ gặp trước.",
+     "out": "*Behind it* = sau bộ lọc. *Fan*."
+    },
+    {
+     "trap": "Bộ phận và chức năng",
+     "text": "A copper plate, which acts as a mirror, sits at the base.",
+     "q": "____ plate",
+     "wrong": "Điền *mirror*.",
+     "out": "Nhãn hỏi loại tấm. *Copper*. *Mirror* là công dụng."
+    },
+    {
+     "trap": "Thứ tự hình khác thứ tự bài",
+     "text": "At the bottom is a layer of sand. Above it lies clay, and grass covers the surface.",
+     "q": "(label 1 is at the top) ____",
+     "wrong": "Điền *sand*, thứ được tả đầu tiên.",
+     "out": "Bài tả từ dưới lên, số trên hình đi từ trên xuống. Dò theo **vị trí**: trên cùng là *grass*."
+    }
+   ],
+   "plan": [
+    [
+     "0:00–0:30",
+     "Nhìn hình: là vật gì, đi theo chiều nào, nhãn nào đã có sẵn."
+    ],
+    [
+     "0:30–1:00",
+     "Tìm đoạn tả vật đó. Thường chỉ một, hai đoạn."
+    ],
+    [
+     "mỗi nhãn 45 giây",
+     "Từ nhãn có sẵn lần sang nhãn trống bên cạnh."
+    ],
+    [
+     "30 giây cuối",
+     "Soát số từ, chính tả."
+    ]
+   ],
+   "stuck": [
+    [
+     "Không hình dung được",
+     "Vẽ lại trong đầu theo từng câu: câu này đặt thêm bộ phận nào, ở đâu?"
+    ],
+    [
+     "Nhiều từ kỹ thuật lạ",
+     "Không cần hiểu. Chỉ cần biết nó **ở đâu**. Đáp án chép nguyên từ bài."
+    ],
+    [
+     "Không thấy đoạn tả",
+     "Tìm nhãn có sẵn trên hình trong bài."
+    ]
+   ],
+   "tips": [
+    "Nhãn đã in sẵn là mốc. Bắt đầu từ đó.",
+    "Học thuộc nhóm từ vị trí: *above, beneath, adjacent to, surrounding, at either end, in the centre*.",
+    "Dạng này trông đáng sợ nhưng chỉ dựa vào một đoạn ngắn, nên thường nhanh lấy điểm.",
+    "Chép đúng cả từ chỉ loại nếu giới hạn cho phép: *steel ring* thay vì *ring*, khi hình có hai loại vòng."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Đọc đoạn tả, tự vẽ hình ra giấy, rồi mới nhìn hình của đề."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện, ghi từ chỉ vị trí đã giúp bạn ở mỗi nhãn."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "Cả hình trong 4 phút."
+    ]
+   ],
+   "checklist": [
+    "Tôi dò theo vị trí, không theo thứ tự số.",
+    "Đúng giới hạn số từ.",
+    "Chính tả chép đúng từ bài."
+   ]
+  },
+  "short": {
+   "kinds": [
+    {
+     "name": "Who, Which",
+     "spot": "Hỏi người, nhóm, vật cụ thể",
+     "do": "Quét tên riêng, chức danh.",
+     "eg": "*Which animal was used to pull the carts?*"
+    },
+    {
+     "name": "What",
+     "spot": "Hỏi vật, chất liệu, hoạt động",
+     "do": "Để ý danh từ ngay sau *what*.",
+     "eg": "*What material was the roof made of?*"
+    },
+    {
+     "name": "When, How long, How many",
+     "spot": "Hỏi thời gian, số lượng",
+     "do": "Quét chữ số, xem đơn vị.",
+     "eg": "*How long did the journey take?*"
+    },
+    {
+     "name": "Where",
+     "spot": "Hỏi nơi chốn",
+     "do": "Quét *in, at, near*, tên địa danh.",
+     "eg": "*Where were the coins found?*"
+    }
+   ],
+   "traps": [
+    {
+     "trap": "Đúng loại, sai thời điểm",
+     "text": "The ferry carried 40 passengers at first; a later model held 90.",
+     "q": "How many passengers could the original ferry carry?",
+     "wrong": "Điền *90* vì thấy sau cùng.",
+     "out": "*Original* = *at first*. *40*."
+    },
+    {
+     "trap": "Trả lời thành câu",
+     "text": "The coins were found under the kitchen floor.",
+     "q": "Where were the coins found? (NO MORE THAN THREE WORDS)",
+     "wrong": "*They were under the kitchen floor.*",
+     "out": "Chỉ ghi cụm cần thiết: *under kitchen floor* hoặc *kitchen floor*."
+    },
+    {
+     "trap": "Trả lời một nửa",
+     "text": "Workers were paid in salt and cloth.",
+     "q": "What TWO things were workers paid with?",
+     "wrong": "Chỉ ghi *salt*.",
+     "out": "Đếm số thứ đề hỏi. *Salt, cloth*."
+    }
+   ],
+   "plan": [
+    [
+     "mỗi câu 10 giây",
+     "Khoanh từ để hỏi và danh từ sau nó: *What **material***."
+    ],
+    [
+     "mỗi câu 40 giây",
+     "Tìm chỗ, đọc cả câu."
+    ],
+    [
+     "mỗi câu 10 giây",
+     "Ghi ngắn nhất có thể, đủ số từ cho phép."
+    ]
+   ],
+   "stuck": [
+    [
+     "Tìm thấy hai con số",
+     "Đọc lại câu hỏi tìm từ phân biệt: *first, total, each, at least*."
+    ],
+    [
+     "Câu trả lời dài hơn giới hạn",
+     "Bỏ mạo từ và giới từ trước tiên."
+    ],
+    [
+     "Không có từ nào giống câu hỏi",
+     "Đổi câu hỏi thành câu kể: *What was the roof made of?* → tìm *roof… of / covered with / used*."
+    ]
+   ],
+   "tips": [
+    "Mạo từ *a, an, the* tính vào số từ. Bỏ được thì bỏ.",
+    "Đừng tự viết lại bằng từ của mình. Chép từ bài an toàn hơn.",
+    "Các câu theo thứ tự bài.",
+    "Đáp án là số thì ghi kèm đơn vị nếu câu hỏi chưa có đơn vị."
+   ],
+   "train": [
+    [
+     "Tuần 1, chậm",
+     "Với mỗi câu, viết trước *đáp án sẽ là: một con số / một vật / một nơi*."
+    ],
+    [
+     "Tuần 2, đúng",
+     "Làm bộ luyện. Mục tiêu 90%, đây là dạng dễ nhất nhóm điền từ."
+    ],
+    [
+     "Tuần 3, nhanh",
+     "45–60 giây mỗi câu."
+    ]
+   ],
+   "checklist": [
+    "Đáp án trả lời đúng từ để hỏi.",
+    "Không quá số từ.",
+    "Không viết thành câu.",
+    "Đã soát chính tả."
+   ]
+  }
+ }
+}
