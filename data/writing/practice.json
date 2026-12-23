@@ -1,0 +1,1196 @@
+[
+ {
+  "id": "cinema",
+  "type": "t1-line",
+  "task": 1,
+  "title": "Cinema visits by age group",
+  "prompt": "The graph below shows the average number of visits to the cinema per person per year, by age group, in one country between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "line",
+   "title": "Average number of cinema visits per person per year",
+   "x": [
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "series": [
+    {
+     "name": "15–29",
+     "v": [
+      12,
+      11,
+      9,
+      7,
+      6
+     ]
+    },
+    {
+     "name": "30–59",
+     "v": [
+      6,
+      6,
+      5,
+      5,
+      4
+     ]
+    },
+    {
+     "name": "60 and over",
+     "v": [
+      2,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  "plan": [
+   "Overview: hai nhóm dưới 60 đều giảm, nhóm trên 60 tăng; khoảng cách giữa các nhóm hẹp lại.",
+   "Body 1: nhóm 15–29 và 30–59.",
+   "Body 2: nhóm trên 60 và so sánh năm 2020."
+  ],
+  "model": [
+   {
+    "t": "The line graph compares how often people in three age groups went to the cinema in a particular country over a period of twenty years.",
+    "note": "Viết lại đề: *shows* thành *compares*, *between 2000 and 2020* thành *over a period of twenty years*."
+   },
+   {
+    "t": "Overall, cinema-going became less common among the two younger groups, while the opposite was true of people over 60. As a result, the gap between the groups was much smaller at the end of the period than at the beginning.",
+    "note": "Overview nêu hai đặc điểm chính, không có số liệu."
+   },
+   {
+    "t": "In 2000, people aged 15 to 29 were by far the keenest film-goers, with an average of 12 visits a year. This figure fell steadily to 9 in 2010 and had halved by 2020, when it stood at 6. Visits by those aged 30 to 59 followed a similar but gentler pattern, dropping from 6 to 4 over the same period.",
+    "note": "Hai đường cùng xu hướng nằm chung một đoạn. Có điểm đầu, giữa, cuối và so sánh *similar but gentler*."
+   },
+   {
+    "t": "By contrast, the over-60s went to the cinema only twice a year on average in 2000. Their figure rose gradually throughout the period and reached 5 in 2020. In that year they overtook the middle group for the first time, and were only one visit behind the youngest.",
+    "note": "Nhóm ngược xu hướng, kết thúc bằng so sánh giữa các nhóm ở năm cuối."
+   }
+  ]
+ },
+ {
+  "id": "power",
+  "type": "t1-line",
+  "task": 1,
+  "title": "Sources of electricity",
+  "prompt": "The graph below shows the percentage of electricity produced from three sources in one country between 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "line",
+   "title": "Share of electricity by source (%)",
+   "x": [
+    "1990",
+    "2000",
+    "2010",
+    "2020"
+   ],
+   "series": [
+    {
+     "name": "Coal",
+     "v": [
+      70,
+      57,
+      40,
+      10
+     ]
+    },
+    {
+     "name": "Gas",
+     "v": [
+      25,
+      35,
+      45,
+      40
+     ]
+    },
+    {
+     "name": "Renewables",
+     "v": [
+      5,
+      8,
+      15,
+      50
+     ]
+    }
+   ]
+  },
+  "plan": [
+   "Overview: than giảm mạnh, gió và mặt trời tăng mạnh, khí đốt tăng rồi giảm nhẹ; thứ hạng đảo ngược.",
+   "Body 1: than và khí đốt.",
+   "Body 2: năng lượng tái tạo và năm 2020."
+  ],
+  "model": [
+   {
+    "t": "The graph illustrates changes in the share of electricity that was generated from coal, gas and renewable sources in one country over three decades.",
+    "note": "*Percentage* đổi thành *share*, *produced* đổi thành *generated*."
+   },
+   {
+    "t": "Overall, coal lost its dominant position, whereas renewable energy grew from almost nothing to become the leading source. The contribution of gas rose at first but later declined.",
+    "note": "Overview nhắc đủ ba đường mà không dùng số."
+   },
+   {
+    "t": "In 1990, coal accounted for 70 per cent of all electricity, far more than the other two sources together. Its share then fell in every decade, most sharply after 2010, and was only 10 per cent in 2020. Gas, meanwhile, climbed from 25 to 45 per cent in the first twenty years, overtaking coal shortly before 2010, before slipping back to 40 per cent.",
+    "note": "So sánh hai nguồn hoá thạch, nêu điểm hai đường cắt nhau."
+   },
+   {
+    "t": "Renewables made up just 5 per cent of the total at the start of the period and only 8 per cent ten years later. Growth became much faster after that: the figure reached 15 per cent in 2010 and then more than tripled to 50 per cent in 2020. By that time, half of the country's electricity came from renewable sources, five times as much as from coal.",
+    "note": "Kết thúc bằng phép so sánh nổi bật nhất."
+   }
+  ]
+ },
+ {
+  "id": "commute",
+  "type": "t1-bar",
+  "task": 1,
+  "title": "Travelling to work in four cities",
+  "prompt": "The chart below shows how people travelled to work in four cities in 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "bar",
+   "title": "Main way of travelling to work, 2022 (%)",
+   "x": [
+    "Aston",
+    "Barton",
+    "Corby",
+    "Dalby"
+   ],
+   "series": [
+    {
+     "name": "Car",
+     "v": [
+      65,
+      48,
+      55,
+      25
+     ]
+    },
+    {
+     "name": "Bus",
+     "v": [
+      20,
+      35,
+      33,
+      30
+     ]
+    },
+    {
+     "name": "Bicycle",
+     "v": [
+      15,
+      17,
+      12,
+      45
+     ]
+    }
+   ]
+  },
+  "plan": [
+   "Overview: ô tô phổ biến nhất ở ba thành phố, Dalby khác hẳn với xe đạp; xe buýt không đứng đầu ở đâu.",
+   "Body 1: ba thành phố dùng ô tô nhiều.",
+   "Body 2: Dalby và so sánh."
+  ],
+  "model": [
+   {
+    "t": "The bar chart gives information about the proportion of people who used cars, buses and bicycles to get to work in four different cities in 2022.",
+    "note": "Nêu đủ: cái gì, ở đâu, khi nào."
+   },
+   {
+    "t": "Overall, the car was the most common choice in three of the four cities, often by a wide margin. Dalby was the exception, as more people there cycled than used any other form of transport.",
+    "note": "Điểm chung và ngoại lệ: hai ý mạnh nhất."
+   },
+   {
+    "t": "Dependence on the car was greatest in Aston, where 65 per cent of commuters drove, more than three times the figure for buses. Corby and Barton showed a similar pattern, although the proportions were lower, at 55 and 48 per cent respectively. In all three cities the bus came second, and cycling accounted for no more than 17 per cent of journeys.",
+    "note": "Nhóm ba thành phố giống nhau, có xếp hạng và bội số."
+   },
+   {
+    "t": "The situation in Dalby was very different. Here, 45 per cent of people cycled to work, which was more than two and a half times the figure for the next highest city. Only 25 per cent drove, the lowest proportion of the four, while the remaining 30 per cent went by bus.",
+    "note": "Đoạn riêng cho ngoại lệ, vẫn so sánh với các thành phố khác."
+   }
+  ]
+ },
+ {
+  "id": "housework",
+  "type": "t1-bar",
+  "task": 1,
+  "title": "Housework in five countries",
+  "prompt": "The chart below shows the average number of hours per week that men and women spent on housework in five countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "bar",
+   "title": "Hours of housework per week",
+   "x": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "series": [
+    {
+     "name": "Women",
+     "v": [
+      14,
+      16,
+      20,
+      25,
+      28
+     ]
+    },
+    {
+     "name": "Men",
+     "v": [
+      11,
+      11,
+      10,
+      8,
+      6
+     ]
+    }
+   ]
+  },
+  "plan": [
+   "Overview: phụ nữ làm nhiều hơn ở cả năm nước; khoảng cách rất khác nhau.",
+   "Body 1: nước có khoảng cách lớn.",
+   "Body 2: nước có khoảng cách nhỏ."
+  ],
+  "model": [
+   {
+    "t": "The bar chart compares the average amount of time that men and women in five countries devoted to housework each week.",
+    "note": "*Spent on* đổi thành *devoted to*."
+   },
+   {
+    "t": "Overall, women did more housework than men in every country, but the size of the difference varied considerably. It was also in the countries where women worked longest at home that men did least.",
+    "note": "Ý thứ hai cho thấy bạn nhìn ra quan hệ giữa hai nhóm cột."
+   },
+   {
+    "t": "The widest gap was in Country E, where women spent 28 hours a week on housework and men only 6. In other words, women did more than four times as much. Country D had the second largest difference, with figures of 25 hours for women and 8 for men.",
+    "note": "Xếp từ khoảng cách lớn nhất, giải thích con số bằng *in other words*."
+   },
+   {
+    "t": "In Countries A and B, by contrast, the work was shared more equally. Women in A did 14 hours, just three more than men, while in B the figures were 16 and 11 hours respectively. Country C lay between these two groups: women there spent 20 hours a week on housework, exactly twice as long as men.",
+    "note": "Nhóm chênh lệch nhỏ, rồi tới nước ở giữa."
+   }
+  ]
+ },
+ {
+  "id": "spending",
+  "type": "t1-pie",
+  "task": 1,
+  "title": "Household spending in 1990 and 2020",
+  "prompt": "The charts below show how an average household in one country spent its money in 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "pie",
+   "title": "Household spending (%)",
+   "pies": [
+    {
+     "name": "1990",
+     "v": [
+      35,
+      20,
+      18,
+      17,
+      10
+     ]
+    },
+    {
+     "name": "2020",
+     "v": [
+      15,
+      35,
+      20,
+      10,
+      20
+     ]
+    }
+   ],
+   "labels": [
+    "Food",
+    "Housing",
+    "Transport",
+    "Clothes",
+    "Leisure"
+   ]
+  },
+  "plan": [
+   "Overview: nhà ở thay thức ăn trở thành khoản lớn nhất; đi lại và quần áo ít thay đổi hoặc giảm.",
+   "Body 1: thức ăn và nhà ở.",
+   "Body 2: các khoản còn lại."
+  ],
+  "model": [
+   {
+    "t": "The two pie charts compare the way in which a typical household in one country divided its spending in 1990 and in 2020.",
+    "note": "Nói rõ hai thời điểm được so sánh."
+   },
+   {
+    "t": "Overall, housing replaced food as the largest item of expenditure, and leisure also became considerably more important. Spending on clothes and transport changed much less.",
+    "note": "Nêu thay đổi thứ hạng: đặc điểm nổi bật nhất."
+   },
+   {
+    "t": "In 1990, food was the main expense and accounted for 35 per cent of the budget. Thirty years later its share had fallen by more than half, to 15 per cent. Housing moved in the opposite direction, rising from a fifth of all spending to 35 per cent, so that it took up the same proportion in 2020 as food had done in 1990.",
+    "note": "Hai khoản đổi nhiều nhất, có phép so sánh chéo giữa hai năm."
+   },
+   {
+    "t": "The proportion of money spent on leisure doubled from 10 to 20 per cent. By contrast, transport remained almost unchanged, at 18 per cent in the first year and 20 per cent in the second. Clothes, which had represented 17 per cent of spending in 1990, made up only one tenth in 2020 and were the smallest item in that year.",
+    "note": "Dùng nhiều cách nói tỷ lệ: *doubled, one tenth, the smallest item*."
+   }
+  ]
+ },
+ {
+  "id": "news",
+  "type": "t1-pie",
+  "task": 1,
+  "title": "Where people get their news",
+  "prompt": "The charts below show the main source of news for people under 30 and people over 60 in one country. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "pie",
+   "title": "Main source of news (%)",
+   "pies": [
+    {
+     "name": "Under 30",
+     "v": [
+      50,
+      30,
+      12,
+      3,
+      5
+     ]
+    },
+    {
+     "name": "Over 60",
+     "v": [
+      5,
+      15,
+      50,
+      20,
+      10
+     ]
+    }
+   ],
+   "labels": [
+    "Social media",
+    "News websites",
+    "Television",
+    "Newspapers",
+    "Radio"
+   ]
+  },
+  "plan": [
+   "Overview: người trẻ dùng mạng xã hội, người lớn tuổi xem ti vi; báo giấy và radio gần như chỉ dành cho người lớn tuổi.",
+   "Body 1: nguồn lớn nhất của mỗi nhóm.",
+   "Body 2: các nguồn còn lại."
+  ],
+  "model": [
+   {
+    "t": "The pie charts show the principal sources from which two age groups, people under 30 and people over 60, obtain their news.",
+    "note": "Hai nhóm người ở cùng thời điểm: dùng hiện tại đơn."
+   },
+   {
+    "t": "Overall, younger people depend mainly on social media, whereas most older people still turn to traditional sources, above all television.",
+    "note": "Một câu đối lập, tóm được cả hai hình."
+   },
+   {
+    "t": "Half of those under 30 get their news from social media, which is ten times the figure for the older group. Television occupies a similar position among the over-60s: 50 per cent of them name it as their main source, compared with just 12 per cent of younger people.",
+    "note": "Đặt hai nguồn chính cạnh nhau vì chúng là hình ảnh ngược của nhau."
+   },
+   {
+    "t": "News websites are the second most popular choice for the young, at 30 per cent, but are used by only 15 per cent of the older group. The reverse is true of newspapers, which are preferred by one in five people over 60 and by a mere 3 per cent of those under 30. Radio is a minor source for both groups, although it is twice as common among older people, at 10 per cent against 5 per cent.",
+    "note": "Mỗi câu đều so sánh hai nhóm, không liệt kê riêng từng hình."
+   }
+  ]
+ },
+ {
+  "id": "museums",
+  "type": "t1-table",
+  "task": 1,
+  "title": "Visitors to four museums",
+  "prompt": "The table below shows the number of visitors to four museums in one city in three different years, and the price of a ticket. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "table",
+   "title": "Museum visitors (thousands)",
+   "head": [
+    "Museum",
+    "2010",
+    "2015",
+    "2020",
+    "Ticket"
+   ],
+   "rows": [
+    [
+     "Science",
+     "210",
+     "260",
+     "340",
+     "free"
+    ],
+    [
+     "City",
+     "150",
+     "165",
+     "190",
+     "free"
+    ],
+    [
+     "History",
+     "120",
+     "105",
+     "80",
+     "$8"
+    ],
+    [
+     "Art",
+     "70",
+     "72",
+     "71",
+     "$12"
+    ]
+   ]
+  },
+  "plan": [
+   "Overview: hai bảo tàng miễn phí đông khách và tăng; hai nơi thu tiền ít khách hơn, không tăng.",
+   "Body 1: hai nơi miễn phí.",
+   "Body 2: hai nơi thu tiền."
+  ],
+  "model": [
+   {
+    "t": "The table provides information about how many people visited four city museums in 2010, 2015 and 2020, together with the cost of admission.",
+    "note": "*Price of a ticket* đổi thành *cost of admission*."
+   },
+   {
+    "t": "Overall, the two museums that were free of charge attracted far more visitors and became more popular over the period. Those that charged an entrance fee had smaller numbers, which either fell or hardly changed.",
+    "note": "Overview dựa trên quan hệ giữa giá vé và lượng khách."
+   },
+   {
+    "t": "The Science Museum, which was free, was the most visited throughout. Its figure rose from 210,000 in 2010 to 340,000 in 2020, the largest increase in the table. The City Museum, the other free institution, also grew, from 150,000 to 190,000 visitors.",
+    "note": "Chỉ dùng số đầu và cuối, bỏ số năm 2015."
+   },
+   {
+    "t": "The museums with an entrance fee were less successful. Visits to the History Museum, where a ticket cost 8 dollars, declined in each period, from 120,000 to 80,000. The Art Museum was the most expensive of the four, at 12 dollars, and the least visited in 2010. Its numbers remained close to 70,000 in all three years, only about a fifth of the Science Museum's total in 2020.",
+    "note": "Kết hợp hai cột (giá và lượng khách) trong cùng một câu."
+   }
+  ]
+ },
+ {
+  "id": "metro",
+  "type": "t1-table",
+  "task": 1,
+  "title": "Underground railways in five cities",
+  "prompt": "The table below gives information about the underground railway systems in five cities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "table",
+   "title": "Underground railway systems",
+   "head": [
+    "City",
+    "Opened",
+    "Length (km)",
+    "Passengers per year (millions)"
+   ],
+   "rows": [
+    [
+     "A",
+     "1870",
+     "400",
+     "900"
+    ],
+    [
+     "B",
+     "1900",
+     "200",
+     "1,200"
+    ],
+    [
+     "C",
+     "1930",
+     "160",
+     "1,900"
+    ],
+    [
+     "D",
+     "1980",
+     "125",
+     "140"
+    ],
+    [
+     "E",
+     "2001",
+     "28",
+     "50"
+    ]
+   ]
+  },
+  "plan": [
+   "Overview: hệ thống cũ dài hơn nhưng không phải lúc nào cũng đông hơn; hai hệ thống mới nhất chênh nhau rất lớn.",
+   "Body 1: ba hệ thống cũ.",
+   "Body 2: hai hệ thống mới."
+  ],
+  "model": [
+   {
+    "t": "The table compares the underground railways of five cities in terms of their opening date, length and annual number of passengers.",
+    "note": "*In terms of* là cách gọn để liệt kê các cột."
+   },
+   {
+    "t": "Overall, the older systems are longer than the newer ones. However, age and length are not a reliable guide to the number of people carried, since the busiest network is only the third longest.",
+    "note": "Nêu một quy luật và một điểm trái quy luật."
+   },
+   {
+    "t": "City A has the oldest network, which opened in 1870 and is also the longest, at 400 kilometres. It carries 900 million passengers a year. City B, whose system is thirty years younger and half as long, carries 1,200 million. City C's railway, opened in 1930, is the busiest of all: although it extends for only 160 kilometres, it is used for 1,900 million journeys annually, more than twice as many as in City A.",
+    "note": "So sánh ba hệ thống cũ trên cả hai chỉ số."
+   },
+   {
+    "t": "The two remaining systems are much more recent. City D's dates from 1980 and transports 140 million passengers over 125 kilometres of track. The newest, in City E, opened in 2001 and is by far the smallest, with a length of 28 kilometres and just 50 million passengers.",
+    "note": "Gom hai hệ thống nhỏ vào một đoạn ngắn hơn."
+   }
+  ]
+ },
+ {
+  "id": "glass",
+  "type": "t1-process",
+  "task": 1,
+  "title": "Recycling glass bottles",
+  "prompt": "The diagram below shows how glass bottles are recycled. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "process",
+   "title": "How glass bottles are recycled",
+   "cycle": true,
+   "steps": [
+    "Customers put empty bottles in containers",
+    "A lorry takes them to a recycling plant",
+    "Workers sort them: clear, green, brown",
+    "High-pressure water washes them",
+    "A machine crushes them",
+    "A furnace melts the glass (1,500°C) and moulds shape new bottles",
+    "Bottles are filled and sent to shops"
+   ]
+  },
+  "plan": [
+   "Overview: bảy bước, một chu trình khép kín bắt đầu và kết thúc ở người dùng.",
+   "Body 1: thu gom, phân loại, rửa, nghiền.",
+   "Body 2: nấu chảy, tạo hình, phân phối."
+  ],
+  "model": [
+   {
+    "t": "The diagram illustrates the stages by which used glass bottles are turned into new ones.",
+    "note": "*How bottles are recycled* đổi thành *stages by which … are turned into new ones*."
+   },
+   {
+    "t": "Overall, there are seven stages in the process, which begins when customers return their empty bottles and ends when new bottles are delivered to shops. As these are bought and used in their turn, the process forms a continuous cycle.",
+    "note": "Số bước, điểm đầu, điểm cuối và nhận xét đây là một vòng lặp."
+   },
+   {
+    "t": "In the first stage, empty bottles are placed in special containers, from which they are collected by lorry and transported to a recycling plant. Here they are sorted by hand into three colours: clear, green and brown. Once this has been done, the bottles are washed with water at high pressure to remove any dirt, and are then crushed into small pieces.",
+    "note": "Bị động ở hiện tại đơn. Dùng *from which, Once this has been done* để nối bước."
+   },
+   {
+    "t": "The second part of the process takes place in a glass factory. The pieces are melted in a furnace at a temperature of 1,500 degrees, and the liquid glass that is produced is poured into moulds, where it takes the shape of new bottles. After cooling, these are filled and packed before being sent to supermarkets, ready to be sold to customers once again.",
+    "note": "*Before being sent, ready to be sold*: rút gọn câu và kết thúc chu trình."
+   }
+  ]
+ },
+ {
+  "id": "water",
+  "type": "t1-process",
+  "task": 1,
+  "title": "From river to tap",
+  "prompt": "The diagram below shows how river water is treated before it reaches people's homes. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "process",
+   "title": "How river water is treated",
+   "steps": [
+    "Water is pumped from the river through a screen (removes branches and leaves)",
+    "Tank 1: a chemical makes dirt stick together and sink",
+    "Filter: layers of sand and gravel",
+    "Tank 2: chlorine kills bacteria",
+    "Covered reservoir on a hill",
+    "Pipes carry water to homes"
+   ]
+  },
+  "plan": [
+   "Overview: sáu bước, từ sông tới vòi nước trong nhà.",
+   "Body 1: loại bỏ vật rắn từ lớn tới nhỏ.",
+   "Body 2: khử trùng, chứa và phân phối."
+  ],
+  "model": [
+   {
+    "t": "The diagram shows the way in which water taken from a river is made safe to drink and supplied to houses.",
+    "note": "Viết lại đề, nêu mục đích của quy trình."
+   },
+   {
+    "t": "Overall, the treatment consists of six main stages. Solid material of decreasing size is removed first, after which the water is disinfected, stored and distributed.",
+    "note": "Tóm cả quy trình thành hai nhiệm vụ: loại chất rắn, rồi khử trùng và phân phối."
+   },
+   {
+    "t": "To begin with, water is pumped from the river through a metal screen, which holds back large objects such as branches and leaves. It then flows into a tank, where a chemical is added. This causes small particles of dirt to stick together and sink to the bottom, so that they can be taken away. Next, the water passes slowly through a filter made of layers of sand and gravel, and even finer particles are removed.",
+    "note": "Mỗi câu nêu một bước kèm mục đích: *which holds back, so that they can be*."
+   },
+   {
+    "t": "Once it is clear, the water is treated with chlorine in order to kill any remaining bacteria. The clean water is stored in a covered reservoir, usually on high ground. From there it is carried through underground pipes to people's homes, where it finally comes out of the tap.",
+    "note": "Nửa sau. Dùng *Once, in order to, From there, finally*."
+   }
+  ]
+ },
+ {
+  "id": "village",
+  "type": "t1-map",
+  "task": 1,
+  "title": "A coastal village",
+  "prompt": "The maps below show the village of Portwell in 1995 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "image",
+   "title": "Portwell in 1995 and today",
+   "src": "img/village.svg",
+   "alt": "Two maps of Portwell. 1995: woodland in the north-west, school in the centre north, farmland in the north-east, main road across the middle, cottages and a small jetty on the south coast. Today: houses in the north-west, the same school, shops and a smaller farm in the north-east, the same road, a hotel, a car park and a long jetty on the coast."
+  },
+  "plan": [
+   "Overview: từ làng chài nhỏ thành khu du lịch, mất đất trống; trường học và đường chính giữ nguyên.",
+   "Body 1: ven biển.",
+   "Body 2: phía bắc con đường."
+  ],
+  "model": [
+   {
+    "t": "The two maps illustrate how the coastal village of Portwell has changed since 1995.",
+    "note": "Ngắn gọn, đủ nơi chốn và thời gian."
+   },
+   {
+    "t": "Overall, a quiet fishing village has become a holiday resort. Most of the open land has been built on, although the main road and the school are still in the same place.",
+    "note": "Tính chất thay đổi và phần giữ nguyên."
+   },
+   {
+    "t": "The most noticeable changes have taken place along the coast. In 1995 there was a row of fishermen's cottages to the south of the road, with a small jetty in front of them. The cottages have since been demolished to make way for a large hotel, and the jetty has been extended and is now used by tourist boats. A car park has been added next to the hotel, to the east.",
+    "note": "Đi theo vị trí: ven biển. Dùng *there was, have been demolished, has been extended*."
+   },
+   {
+    "t": "The area to the north of the road has been transformed as well. The woodland in the north-west, which used to cover about a third of the map, has been cut down and replaced by houses. The farmland in the north-east has been reduced to half its former size, and a row of shops now stands on the rest. Between the two, the school remains unchanged.",
+    "note": "Phía bắc: rừng, đồng ruộng, trường học. Kết thúc bằng phần không đổi."
+   }
+  ]
+ },
+ {
+  "id": "library",
+  "type": "t1-map",
+  "task": 1,
+  "title": "A library before and after rebuilding",
+  "prompt": "The plans below show the ground floor of a public library in 2010 and after rebuilding in 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "image",
+   "title": "Library ground floor in 2010 and 2020",
+   "src": "img/library.svg",
+   "alt": "Two floor plans. 2010: bookshelves along the north side, reading room on the west, information desk in the centre, office in the south-east, toilets in the south-west, entrance in the south. 2020: bookshelves in the north-west, children's area in the north-east, computer room on the west, self-service machines by the entrance, café in the south-east, toilets in the south-west."
+  },
+  "plan": [
+   "Overview: ít chỗ cho sách hơn, nhiều chỗ cho hoạt động và máy tính hơn; lối vào và nhà vệ sinh giữ nguyên.",
+   "Body 1: phía bắc toà nhà.",
+   "Body 2: phía nam và lối vào."
+  ],
+  "model": [
+   {
+    "t": "The plans compare the layout of the ground floor of a public library in 2010 with its layout after it was rebuilt in 2020.",
+    "note": "*Layout* là từ chuẩn cho sơ đồ mặt bằng."
+   },
+   {
+    "t": "Overall, the space given to books was reduced, while new areas were created for children, computers and refreshments. The entrance and the toilets were not moved.",
+    "note": "Xu hướng chung và phần giữ nguyên."
+   },
+   {
+    "t": "In 2010, bookshelves occupied the whole of the north side of the library. After the rebuilding, only the north-west corner was still used for this purpose. The north-east corner became a children's area, separated from the shelves by a glass wall. The reading room on the west side, which had contained six large tables, was converted into a computer room.",
+    "note": "Nửa phía bắc và phía tây: *was converted into, was separated from*."
+   },
+   {
+    "t": "There were also changes near the entrance, in the middle of the south side. The large information desk that used to stand in the centre was removed and replaced by two self-service machines beside the door. The office in the south-east corner was turned into a café, which visitors can enter directly from the street. The toilets, in the south-west corner, remained where they were.",
+    "note": "Nửa phía nam, kết thúc bằng phần không đổi."
+   }
+  ]
+ },
+ {
+  "id": "cooking",
+  "type": "t2-opinion",
+  "task": 2,
+  "title": "Cooking lessons at school",
+  "prompt": "Some people think that every child should learn to cook at school. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Lập trường: đồng ý hoàn toàn.",
+   "Body 1: tốt cho sức khoẻ và tiết kiệm.",
+   "Body 2: phản biện \"gia đình nên dạy\", \"trường không có thời gian\" và câu trả lời."
+  ],
+  "model": [
+   {
+    "t": "In many countries cooking has disappeared from the school timetable to make room for academic subjects. Some people would like to see it return for all pupils, and I completely agree with them.",
+    "note": "Câu 1 giới thiệu chủ đề, câu 2 nêu lập trường. Không có câu mở chung chung."
+   },
+   {
+    "t": "The strongest argument concerns health. People who cannot cook have little choice but to rely on takeaways and ready meals, which often contain a great deal of salt, sugar and fat. Someone who knows how to prepare a few simple dishes, on the other hand, can decide exactly what goes into them. The habit is also a cheap one: a pot of vegetable soup for four people costs less than a single hamburger. Young adults who leave home with this skill are therefore likely to eat better and to spend less, and the benefits may last for the rest of their lives.",
+    "note": "Chuỗi ý: không biết nấu → lệ thuộc đồ ăn sẵn → biết nấu thì tự chọn → rẻ hơn → lợi ích lâu dài."
+   },
+   {
+    "t": "Those who disagree usually say that cooking should be taught by parents. In an ideal world it would be, but many parents work long hours, and some were never taught to cook themselves. If schools do nothing, the children of these families will simply miss out. It is also claimed that there is no time for another subject. However, one lesson a week for a year would be enough to cover the basics, and it could support other subjects as well. Weighing flour is practical mathematics, and watching bread rise is a lesson in biology.",
+    "note": "Nêu hai phản biện và trả lời từng cái bằng lý lẽ cụ thể."
+   },
+   {
+    "t": "In conclusion, I believe that all children should learn to cook at school. The skill protects their health and saves them money, and for many of them there is no other place to acquire it.",
+    "note": "Nhắc lại lập trường và hai lý do bằng từ khác."
+   }
+  ]
+ },
+ {
+  "id": "buses",
+  "type": "t2-opinion",
+  "task": 2,
+  "title": "Free public transport",
+  "prompt": "Some people believe that public transport should be free for everyone. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Lập trường: không đồng ý phần lớn; nên miễn phí cho một số nhóm.",
+   "Body 1: tiền nên dùng để cải thiện dịch vụ.",
+   "Body 2: miễn phí chưa chắc làm người đi ô tô đổi ý; hỗ trợ đúng nhóm."
+  ],
+  "model": [
+   {
+    "t": "It is sometimes suggested that nobody should have to pay to use buses and trains. Although I understand the appeal of this idea, I largely disagree with it, because I think that the money could be spent in better ways.",
+    "note": "Đồng ý một phần: *largely disagree*, kèm lý do chính."
+   },
+   {
+    "t": "The first problem is the cost. Tickets pay for a large part of the wages, fuel and repairs that keep a transport system running. If this income disappeared, the government would have to raise taxes or, more probably, services would become less frequent. What most passengers want is a bus that is clean, safe and on time, and I would rather pay a small fare for a good service than nothing for a poor one. In my own city, for example, passenger numbers rose after new vehicles were introduced, even though fares went up in the same year.",
+    "note": "Lý do 1 theo chuỗi: mất tiền vé → tăng thuế hoặc giảm chuyến → chất lượng kém. Ví dụ ngắn, cụ thể."
+   },
+   {
+    "t": "Secondly, free travel may not achieve its main aim, which is to persuade drivers to leave their cars at home. Most people drive because it is faster or more convenient, not because it is cheaper; in fact, owning a car already costs far more than a bus ticket. Those who switch to free buses are more likely to be people who would otherwise have walked or cycled. A fairer solution is to help the groups who really need it. Students, elderly people and those on low incomes could travel free of charge, while everyone else continued to pay.",
+    "note": "Lý do 2: miễn phí không giải quyết đúng nguyên nhân, rồi đưa phương án thay thế."
+   },
+   {
+    "t": "In conclusion, I do not think that public transport should be free for all. It would be wiser to improve services and to offer free travel only to those who cannot afford it.",
+    "note": "Kết bài khớp với *largely disagree* ở mở bài."
+   }
+  ]
+ },
+ {
+  "id": "entry",
+  "type": "t2-discuss",
+  "task": 2,
+  "title": "Should museums be free?",
+  "prompt": "Some people think that museums should be free of charge, while others believe that visitors should pay. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Body 1: lý do thu tiền.",
+   "Body 2: lý do miễn phí, và ý kiến nghiêng về miễn phí có điều kiện.",
+   "Kết: miễn phí bộ sưu tập chính, thu tiền triển lãm đặc biệt."
+  ],
+  "model": [
+   {
+    "t": "Whether museums should charge for admission is a question on which opinions are divided. This essay will consider the arguments on both sides and explain why I believe that the main collections, at least, should be open to everyone without payment.",
+    "note": "Giới thiệu tranh luận và nêu luôn ý kiến của mình."
+   },
+   {
+    "t": "Those who are in favour of an entrance fee point out that museums are expensive to run. Buildings have to be heated and guarded, objects need expert care, and none of this is possible without a reliable income. They also consider it fair that those who enjoy a service should pay for it. A farmer who lives hundreds of kilometres from the capital may never set foot in its galleries, yet if entry is free, he pays for them through his taxes. Besides, people do not hesitate to pay for a cinema ticket or a football match, so there seems to be no reason why culture should be different.",
+    "note": "Trình bày công bằng ý kiến bên thu tiền, với hai lý do và ví dụ."
+   },
+   {
+    "t": "Supporters of free entry, however, see a museum as something closer to a library or a school than to a cinema. Its purpose is to educate, and it cannot do this if a part of the population is kept out by the price. For a family with three children, even a modest fee can turn a visit into a luxury. I find this argument more convincing. In addition, free museums attract more tourists, who spend money in the shops and restaurants nearby, so that some of the cost is recovered in other ways.",
+    "note": "Ý kiến còn lại, rồi *I find this argument more convincing* báo lập trường."
+   },
+   {
+    "t": "In conclusion, although museums undoubtedly need money, I believe that their permanent collections should be free. A reasonable compromise would be to charge only for special exhibitions, which visitors can choose to see or not.",
+    "note": "Kết luận có đề xuất dung hoà, khớp với mở bài."
+   }
+  ]
+ },
+ {
+  "id": "office",
+  "type": "t2-discuss",
+  "task": 2,
+  "title": "Working from home",
+  "prompt": "Some people prefer to work from home, while others think that it is better to work in an office. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Body 1: lợi ích của làm ở nhà.",
+   "Body 2: lợi ích của văn phòng.",
+   "Ý kiến: kết hợp hai cách, tuỳ công việc và số năm kinh nghiệm."
+  ],
+  "model": [
+   {
+    "t": "Thanks to fast internet connections, millions of people no longer need to travel to an office every day. Some welcome this change, whereas others regret it. In my opinion, the most effective arrangement is a mixture of the two.",
+    "note": "Ngắn gọn, có lập trường dung hoà."
+   },
+   {
+    "t": "There are good reasons for preferring to work at home. The most obvious is the time that is saved: a person who used to spend two hours a day on a crowded train can use them for exercise, for sleep or for the family. Many employees also find it easier to concentrate when they are not interrupted by colleagues and telephone calls. For parents of small children, and for people with disabilities, the possibility of working from home may even decide whether they can have a job at all.",
+    "note": "Ba lợi ích, sắp từ phổ biến tới quan trọng nhất với một số người."
+   },
+   {
+    "t": "On the other hand, an office offers things that a kitchen table cannot. New employees, in particular, learn a great deal simply by listening to more experienced people and asking them quick questions. Ideas often come up in conversations that nobody has planned, and it is easier to trust a person with whom one has shared a meal. Working alone for weeks can be lonely, and some people discover that their working day never really ends, because the computer is always in the next room.",
+    "note": "Lợi ích của văn phòng và mặt trái của làm ở nhà."
+   },
+   {
+    "t": "My own view is that neither solution suits every task. Writing a report is best done in silence, while planning a project is best done together. I would therefore recommend that companies ask their staff to come in on two or three fixed days a week and leave them free to choose for the rest.",
+    "note": "Đoạn cuối vừa nêu ý kiến vừa kết luận, có lý do và đề xuất cụ thể."
+   }
+  ]
+ },
+ {
+  "id": "alone",
+  "type": "t2-adv",
+  "task": 2,
+  "title": "Living alone",
+  "prompt": "In many countries, more and more people are choosing to live alone. Do the advantages of this trend outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Lập trường: lợi ích lớn hơn.",
+   "Body 1: bất lợi là chi phí và cô đơn, nhưng khắc phục được.",
+   "Body 2: tự lập và tự do."
+  ],
+  "model": [
+   {
+    "t": "In cities from Stockholm to Seoul, the number of people who live by themselves is growing every year. This way of life has certain drawbacks, but I believe that they are outweighed by its benefits.",
+    "note": "Có ví dụ cụ thể ngay câu đầu, câu hai trả lời câu hỏi."
+   },
+   {
+    "t": "The most obvious disadvantage is the expense. A person who lives alone has to pay the whole of the rent, and a small household uses more energy per head than a large one. If this becomes common, cities will also need far more flats, at a time when housing is already in short supply. The second problem is loneliness. Elderly people, in particular, may go for days without speaking to anyone, and there may be nobody to notice if they fall ill. These are real difficulties, but they are not impossible to solve. Shared gardens, clubs and regular visits from neighbours can do a great deal to help.",
+    "note": "Hai bất lợi được phát triển, câu cuối cho biết có thể khắc phục."
+   },
+   {
+    "t": "The advantages, on the other hand, are lasting ones. Living alone teaches people to be independent. They learn to cook, to manage a budget and to repair a dripping tap, and they gain confidence from doing so. It also gives them freedom. A nurse who works at night can sleep in the daytime without being disturbed, and a student can study in complete silence. Finally, it means that people no longer have to remain in an unhappy marriage, or in a crowded family home, simply because they have nowhere else to go. For many women, this is a freedom that their grandmothers never had.",
+    "note": "Ba lợi ích, mỗi ý có ví dụ. Dùng *lasting* để giải thích vì sao nặng hơn."
+   },
+   {
+    "t": "In conclusion, living alone can be costly and sometimes lonely, but these problems can be reduced. The independence that it brings is of greater and more permanent value.",
+    "note": "Cân đo hai bên trong kết luận."
+   }
+  ]
+ },
+ {
+  "id": "online",
+  "type": "t2-adv",
+  "task": 2,
+  "title": "Shopping online",
+  "prompt": "Many people now buy most of what they need on the internet. Do the advantages of this development outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Lập trường: có lợi cho người mua nhưng bất lợi cho xã hội lớn hơn.",
+   "Body 1: tiện, rẻ, nhiều lựa chọn.",
+   "Body 2: cửa hàng địa phương, môi trường."
+  ],
+  "model": [
+   {
+    "t": "Within a single generation, shopping has moved from the high street to the screen. While this is undoubtedly convenient for individuals, I would argue that its disadvantages for society as a whole are greater.",
+    "note": "Chia lợi ích theo cá nhân và xã hội: cách cân đo rõ ràng."
+   },
+   {
+    "t": "For the customer, the attractions are easy to see. Goods can be ordered at any hour of the day and arrive at the door within a day or two, which is a great help to people who are ill, busy or live far from a town. Prices can be compared in seconds, and there is a far wider choice than any shop could offer. A person who is looking for a book that went out of print twenty years ago, for instance, has a good chance of finding a copy online.",
+    "note": "Lợi ích cho cá nhân, có ví dụ."
+   },
+   {
+    "t": "The price of this convenience, however, is paid by others. Small local shops cannot compete with companies that sell millions of items from a single warehouse, and when they close, a town loses more than a place to buy bread. It loses jobs, and it loses a reason for people to meet. The environment suffers as well. Vans make separate journeys to thousands of addresses, every small object is wrapped in cardboard and plastic, and clothes that do not fit are sent back in enormous numbers. These effects are slow, and the individual customer hardly notices them, but they are very difficult to reverse.",
+    "note": "Bất lợi nặng hơn: ảnh hưởng nhiều người và khó đảo ngược."
+   },
+   {
+    "t": "In conclusion, online shopping makes life easier for each of us, but it harms the places in which we live. For this reason I believe that its disadvantages outweigh its advantages, and that we should buy from local shops whenever we can.",
+    "note": "Khớp với mở bài, thêm một lời khuyên ngắn."
+   }
+  ]
+ },
+ {
+  "id": "village2",
+  "type": "t2-problem",
+  "task": 2,
+  "title": "Young people leaving the countryside",
+  "prompt": "In many countries, young people are leaving the countryside to live in cities. What are the causes of this, and what can be done about it? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Body 1: thiếu việc làm tốt; thiếu dịch vụ và đời sống xã hội.",
+   "Body 2: giải pháp tương ứng cho từng nguyên nhân."
+  ],
+  "model": [
+   {
+    "t": "All over the world, villages are growing older and quieter as their young people move away. This essay will look at the two main reasons for this and suggest how each of them might be dealt with.",
+    "note": "Giới thiệu và báo trước bố cục: hai nguyên nhân, hai giải pháp."
+   },
+   {
+    "t": "The most important cause is work. Farming needs fewer people than it did in the past, because machines now do in an hour what once took twenty men a day, and in many villages there is hardly any other employment. A young woman who has studied accounting or design has no choice but to look for a job in the city. The second cause is the lack of services and social life. When the school closes and the last bus of the day leaves at five o'clock, even those who love the countryside begin to wonder whether they can bring up a family there. Every departure makes the problem worse, since a village with fewer inhabitants loses still more of its shops.",
+    "note": "Nguyên nhân 1 và 2, câu cuối chỉ ra vòng luẩn quẩn."
+   },
+   {
+    "t": "As far as employment is concerned, the answer is to bring jobs to the villages. Governments could reduce taxes for companies that open offices in rural areas, and they should make sure that every village has a fast internet connection, so that people can work for a city firm without leaving home. To make rural life more attractive, money must also be spent on basic services. It is not necessary to have a hospital in every village, but a primary school, a doctor who visits twice a week and a bus that runs in the evening would make a great difference.",
+    "note": "Mỗi giải pháp trả lời đúng một nguyên nhân, có người làm và chi tiết cụ thể."
+   },
+   {
+    "t": "In conclusion, young people leave the countryside mainly because they cannot find work or the services they need. If governments invest in both, at least some of them will be glad to stay.",
+    "note": "Tóm cả nguyên nhân lẫn giải pháp."
+   }
+  ]
+ },
+ {
+  "id": "waste",
+  "type": "t2-problem",
+  "task": 2,
+  "title": "Food that is thrown away",
+  "prompt": "Large amounts of food are thrown away every day in many countries. Why does this happen, and how could the problem be solved? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Body 1: siêu thị và tiêu chuẩn hình thức; người mua mua quá nhiều.",
+   "Body 2: luật và hợp tác với tổ chức từ thiện; lập kế hoạch và hiểu nhãn ngày."
+  ],
+  "model": [
+   {
+    "t": "It is hard to accept that food is thrown away in huge quantities while many people do not have enough to eat. The waste occurs both in shops and in homes, and different measures are required in each case.",
+    "note": "Vào đề ngắn, chia hai nơi phát sinh: shops và homes."
+   },
+   {
+    "t": "Supermarkets are responsible for a considerable part of the problem. They like their shelves to look full until closing time, so they regularly order more fresh food than they can sell. They also reject fruit and vegetables that have an unusual shape, even though these taste exactly the same. At home, the main reasons are poor planning and confusion. Attracted by special offers, customers buy three loaves when they need one. In addition, many people throw food away as soon as the date on the packet has passed, without realising that 'best before' refers to quality and not to safety.",
+    "note": "Nguyên nhân theo từng nơi, có chi tiết thực tế."
+   },
+   {
+    "t": "As regards shops, the most effective solution would be a law. In France, for example, large supermarkets are not allowed to destroy food that can still be eaten and must offer it to charities instead. Shops could also sell oddly shaped vegetables at a lower price, as some already do. Households, for their part, can save a good deal simply by writing a list before they go shopping and by freezing what they do not eat. Schools and the media should explain what the dates on packets really mean, since this costs very little and would change people's behaviour quickly.",
+    "note": "Giải pháp đi theo đúng thứ tự: shops trước, homes sau."
+   },
+   {
+    "t": "To sum up, food is wasted because shops order too much and because customers plan too little. A combination of sensible laws and better information could reduce the amount considerably.",
+    "note": "Kết luận gọn, nối nguyên nhân với giải pháp."
+   }
+  ]
+ },
+ {
+  "id": "jobs",
+  "type": "t2-two",
+  "task": 2,
+  "title": "Changing jobs more often",
+  "prompt": "People today change their jobs more often than people did in the past. Why is this the case? Is it a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Body 1: công ty ít cam kết lâu dài; người trẻ muốn phát triển, tìm việc dễ hơn nhờ internet.",
+   "Body 2: nhìn chung tích cực, kèm điều kiện."
+  ],
+  "model": [
+   {
+    "t": "A generation ago it was common to spend one's whole working life with the same employer. Today this is the exception. The change has several causes, and I regard it as a largely positive one.",
+    "note": "Trả lời cả hai câu hỏi trong mở bài."
+   },
+   {
+    "t": "One reason for the trend is that companies themselves have changed. Many of them now hire people for a single project or on a contract of one or two years, and employees who are offered no security feel no duty to stay. Attitudes have also shifted. Young workers in particular expect a job to teach them something, and when they stop learning they start looking around. Technology makes this easier than ever before. A person can search for vacancies on the bus, send an application in the evening and be interviewed by video the following day, without the present employer knowing anything about it.",
+    "note": "Đoạn chỉ trả lời câu hỏi *Why?*, ba nguyên nhân."
+   },
+   {
+    "t": "In my opinion, the change is mostly for the better. People who have worked in different places bring fresh ideas with them, and they adapt more easily when an industry declines. Moving is often the only way to obtain a higher salary, and nobody has to put up with a bad manager for thirty years. There is, of course, another side to the matter. Those who cannot find permanent work may struggle to rent a home or to plan a family. This, however, is an argument for better laws, not for remaining in one office until retirement.",
+    "note": "Đoạn chỉ trả lời *positive or negative?*, có xét mặt trái."
+   },
+   {
+    "t": "In conclusion, people change jobs more frequently because employers offer less security and because better opportunities are easier to find. Provided that workers are properly protected, I believe that this makes working life both freer and more interesting.",
+    "note": "Tóm lại cả hai câu trả lời, kèm điều kiện."
+   }
+  ]
+ },
+ {
+  "id": "handwriting",
+  "type": "t2-two",
+  "task": 2,
+  "title": "Writing by hand",
+  "prompt": "Fewer and fewer people write by hand. What are the reasons for this? Do you think it is important to continue teaching handwriting in schools? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Body 1: thiết bị nhanh hơn, công việc và trường học đòi hỏi văn bản điện tử.",
+   "Body 2: vẫn nên dạy, vì giúp ghi nhớ và vì vẫn cần khi không có thiết bị."
+  ],
+  "model": [
+   {
+    "t": "Many adults can go for weeks without writing anything longer than a shopping list on paper. The main reason is the spread of digital devices, but I am convinced that schools should go on teaching children to write by hand.",
+    "note": "Mở bài trả lời gọn cả hai câu."
+   },
+   {
+    "t": "People have given up handwriting chiefly because the alternatives are more practical. Typing is faster, mistakes can be corrected without a trace, and a message reaches its reader at once. Most of us also carry a telephone at all times, whereas we seldom have a pen. In addition, employers and universities now demand that documents be submitted in electronic form. Someone who wrote a report by hand would only have to type it again afterwards, so there is little reason to begin on paper.",
+    "note": "Trả lời câu 1 bằng ba lý do, có giải thích."
+   },
+   {
+    "t": "Nevertheless, handwriting should keep its place in the classroom. Forming letters with a pen seems to help young children to recognise and remember them, and many students find that they understand a lecture better when they take notes by hand, because they are forced to choose what is important. There is a practical argument as well. Batteries run out and systems fail, and a person who cannot fill in a form or leave a note without a machine is surprisingly helpless. I do not suggest that pupils should spend hours copying beautiful letters, as our grandparents did. A clear and comfortable hand is enough.",
+    "note": "Trả lời câu 2: vẫn cần, hai lý do và giới hạn của đề xuất."
+   },
+   {
+    "t": "In conclusion, people write by hand less because typing is quicker and more widely accepted. Even so, handwriting supports learning and is always available, and for these reasons it deserves a few minutes of every school day.",
+    "note": "Kết bài nhắc cả hai phần."
+   }
+  ]
+ },
+ {
+  "id": "m1a",
+  "type": "t1-bar",
+  "task": 1,
+  "title": "Test 1, Task 1",
+  "prompt": "The chart below shows the number of overseas students in three subject areas at one university in 2005, 2012 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "bar",
+   "title": "Overseas students by subject area",
+   "x": [
+    "2005",
+    "2012",
+    "2019"
+   ],
+   "series": [
+    {
+     "name": "Business",
+     "v": [
+      400,
+      650,
+      900
+     ]
+    },
+    {
+     "name": "Science",
+     "v": [
+      150,
+      300,
+      500
+     ]
+    },
+    {
+     "name": "Arts",
+     "v": [
+      300,
+      280,
+      220
+     ]
+    }
+   ]
+  },
+  "plan": [
+   "Overview: tổng tăng; Business luôn đông nhất; Science vượt Arts.",
+   "Body 1: Business.",
+   "Body 2: Science và Arts."
+  ],
+  "model": [
+   {
+    "t": "The bar chart shows how many students from abroad were enrolled in three groups of subjects at a particular university in three different years between 2005 and 2019.",
+    "note": "Viết lại đề."
+   },
+   {
+    "t": "Overall, business was the most popular choice in all three years. The numbers of business and science students grew considerably, while the figure for arts subjects declined, with the result that arts fell from second to last place.",
+    "note": "Xếp hạng và xu hướng."
+   },
+   {
+    "t": "In 2005, 400 overseas students were taking business courses. The figure rose to 650 in 2012 and reached 900 in 2019, which means that it more than doubled over the period. In the final year there were more students in this area than in the other two combined.",
+    "note": "Nhóm lớn nhất, có so sánh với tổng hai nhóm kia."
+   },
+   {
+    "t": "Science started from a much lower level, with only 150 students, but it showed the fastest growth. Numbers doubled to 300 by 2012 and then rose by a further 200 to reach 500. Arts moved in the opposite direction. It attracted 300 students in 2005, twice as many as science, but this had dropped to 280 by 2012 and to 220 by the end of the period.",
+    "note": "Hai nhóm ngược chiều đặt trong cùng một đoạn."
+   }
+  ]
+ },
+ {
+  "id": "m1b",
+  "type": "t2-opinion",
+  "task": 2,
+  "title": "Test 1, Task 2",
+  "prompt": "Some people say that the best way to reduce traffic in cities is to make drivers pay to enter the centre. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Lập trường: đồng ý, với điều kiện có phương tiện công cộng tốt.",
+   "Body 1: vì sao có tác dụng.",
+   "Body 2: phản biện về công bằng và cách xử lý."
+  ],
+  "model": [
+   {
+    "t": "Traffic jams waste time, pollute the air and make city centres unpleasant to live in. I agree that charging drivers is one of the most effective ways to deal with them, provided that people are given a good alternative.",
+    "note": "Đồng ý kèm điều kiện."
+   },
+   {
+    "t": "The great advantage of a charge is that it makes people think about each journey. At present, a driver who takes a car into the centre at nine in the morning pays nothing for the space it occupies or for the delay that it causes to others. When the trip has a price, some people will travel at a quieter time, share a car or take the train, and even a small reduction in the number of vehicles is enough to get the rest moving again. London and Stockholm both introduced such a system in the early years of this century, and in both cities the number of cars entering the centre fell noticeably. Building new roads, by contrast, tends to attract new traffic.",
+    "note": "Cơ chế tác động, ví dụ có thật, so sánh với cách khác."
+   },
+   {
+    "t": "The usual objection is that the charge is unfair, since the rich can easily afford it while a cleaner with an old car cannot. This concern should be taken seriously. However, the poorest residents of a city often have no car at all, and they are the ones who sit in buses that are stuck behind other people's. If the money that is collected is spent on more frequent and cheaper buses, they will gain more than anyone. Exceptions can also be made for disabled drivers and for people who work at night, when there is no public transport.",
+    "note": "Nêu phản biện, công nhận, rồi trả lời bằng lý lẽ và ngoại lệ."
+   },
+   {
+    "t": "In conclusion, I strongly support the idea of making drivers pay to enter city centres. It reduces traffic quickly, and it can also be fair, as long as the income is used to improve public transport.",
+    "note": "Nhắc lại lập trường và điều kiện."
+   }
+  ]
+ },
+ {
+  "id": "m2a",
+  "type": "t1-table",
+  "task": 1,
+  "title": "Test 2, Task 1",
+  "prompt": "The table below shows the results of a survey in which people in three age groups were asked which free-time activities they did at least once a week. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "kind": "table",
+   "title": "People who did each activity at least once a week (%)",
+   "head": [
+    "Activity",
+    "16–29",
+    "30–59",
+    "60 and over"
+   ],
+   "rows": [
+    [
+     "Computer games",
+     "72",
+     "35",
+     "6"
+    ],
+    [
+     "Sport",
+     "48",
+     "31",
+     "12"
+    ],
+    [
+     "Walking",
+     "50",
+     "57",
+     "63"
+    ],
+    [
+     "Reading",
+     "30",
+     "41",
+     "58"
+    ],
+    [
+     "Gardening",
+     "5",
+     "28",
+     "54"
+    ]
+   ]
+  },
+  "plan": [
+   "Overview: hoạt động trên màn hình giảm theo tuổi, đọc sách và làm vườn tăng theo tuổi; đi bộ phổ biến ở mọi nhóm.",
+   "Body 1: hoạt động giảm theo tuổi.",
+   "Body 2: hoạt động tăng theo tuổi và đi bộ."
+  ],
+  "model": [
+   {
+    "t": "The table gives the percentage of people in three age groups who took part in five leisure activities at least once a week.",
+    "note": "Nêu đơn vị và tần suất."
+   },
+   {
+    "t": "Overall, computer games and sport became less common with age, whereas gardening and reading showed the opposite tendency. Walking was the only activity that was popular with every group.",
+    "note": "Nhóm năm hoạt động thành ba kiểu."
+   },
+   {
+    "t": "The greatest difference between the generations was in computer games. These were played regularly by 72 per cent of people aged 16 to 29, but by only 35 per cent of the middle group and a mere 6 per cent of those over 60. Sport followed a similar, though less extreme, pattern, falling from 48 per cent among the youngest to 12 per cent among the oldest.",
+    "note": "Hai hoạt động giảm theo tuổi."
+   },
+   {
+    "t": "Gardening, by contrast, was a hobby for only 5 per cent of the youngest group, while more than half of the over-60s, 54 per cent, did it every week. The proportion of regular readers also rose with age, from 30 to 58 per cent. As for walking, at least half of the people in each category went for a walk once a week or more, and the figure was highest, at 63 per cent, in the oldest group.",
+    "note": "Hai hoạt động tăng theo tuổi, rồi hoạt động phổ biến ở mọi nhóm."
+   }
+  ]
+ },
+ {
+  "id": "m2b",
+  "type": "t2-discuss",
+  "task": 2,
+  "title": "Test 2, Task 2",
+  "prompt": "Some people believe that children should begin to learn a foreign language at primary school, while others think that it is better to wait until secondary school. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "plan": [
+   "Body 1: lý do chờ tới trung học.",
+   "Body 2: lý do học sớm.",
+   "Ý kiến: học sớm nếu có giáo viên tốt."
+  ],
+  "model": [
+   {
+    "t": "There is general agreement that children should learn a foreign language, but not about when they should start. While there are arguments for waiting until secondary school, I believe that it is better to begin early, on condition that the teaching is good.",
+    "note": "Lập trường kèm điều kiện."
+   },
+   {
+    "t": "Those who prefer to wait point out that the primary school timetable is already full. Young children are still learning to read and write in their own language, and a second one may confuse those who find this difficult. It is also argued that older pupils learn more efficiently. A twelve-year-old can understand a grammatical rule and work alone with a dictionary, and may catch up within a year or two with classmates who started much sooner. Finally, good language teachers are scarce, and it makes sense to employ them where they can achieve most.",
+    "note": "Ba lý do của bên thứ nhất, trình bày công bằng."
+   },
+   {
+    "t": "On the other hand, an early start has benefits that cannot easily be obtained later. Small children imitate sounds with remarkable accuracy, and they are not embarrassed when they make mistakes. They will happily sing the same song twenty times, which few teenagers would agree to do. More importantly, a child who meets another language at the age of six learns that there are many ways of seeing the world, and this attitude may be worth more than the words themselves. I would add that lessons need not take time away from other subjects. Numbers, animals and the weather can all be taught in a foreign language through games.",
+    "note": "Lý do của bên thứ hai, câu *I would add* đưa ý của mình vào."
+   },
+   {
+    "t": "In conclusion, although older pupils may make faster progress, I am in favour of beginning at primary school. The condition is that teachers are properly trained, because a poor start could put children off languages for good.",
+    "note": "Kết luận khớp với mở bài."
+   }
+  ]
+ }
+]

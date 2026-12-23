@@ -28,9 +28,9 @@ export function homePage() {
   });
 }
 const skillLinks = k => {
-  const d = data[k], total = d.practice.flatMap(p => p.groups).flatMap(g => g.questions).length;
-  return `<ul class="sets"><li><a href="#${k}"><span>Learn</span><span class="st">${d.lessons.length} question types</span></a></li>
-    <li><a href="#${k}-practice"><span>Practice</span><span class="st">${total} questions</span></a></li>
+  const d = data[k], total = k === 'writing' ? `${d.practice.length} tasks` : `${d.practice.flatMap(p => p.groups).flatMap(g => g.questions).length} questions`;
+  return `<ul class="sets"><li><a href="#${k}"><span>Learn</span><span class="st">${d.lessons.length} lessons</span></a></li>
+    <li><a href="#${k}-practice"><span>Practice</span><span class="st">${total}</span></a></li>
     <li><a href="#${k}-tests"><span>Mock tests</span><span class="st">${d.tests.length} full tests</span></a></li></ul>`;
 };
 
@@ -53,7 +53,7 @@ export function basicsPage(skill) {
     <div class="row nav2"><a class="btn" href="#type-${data[skill].lessons[0].id}">First lesson: ${esc(data[skill].lessons[0].title)}</a></div>`);
 }
 // Lesson pages share a side list of all lessons (wide screens only).
-const shell = (skill, id, body) => `<div class="wrap shell"><nav class="side" aria-label="Lessons"><a href="#${skill}-basics" ${id === 'basics' ? 'aria-current="page"' : ''}>Foundations</a>${data[skill].lessons.map(l =>
+export const shell = (skill, id, body) => `<div class="wrap shell"><nav class="side" aria-label="Lessons"><a href="#${skill}-basics" ${id === 'basics' ? 'aria-current="page"' : ''}>Foundations</a>${data[skill].lessons.map(l =>
   `<a href="#type-${l.id}" ${l.id === id ? 'aria-current="page"' : ''}>${esc(l.title)}</a>`).join('')}</nav><article class="lesson">${body}</article></div>`;
 
 export const setLink = (p, type, label) => {

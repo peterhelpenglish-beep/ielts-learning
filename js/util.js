@@ -21,7 +21,7 @@ export const getJSON = async f => {
   return r.json();
 };
 export const data = {}; // filled in by main.js: notes, reading, listening, writing
-export const SKILLS = { reading: 'Reading' };
+export const SKILLS = { reading: 'Reading', writing: 'Writing' };
 
 export const table = t => `<table class="tbl" lang="vi"><thead><tr>${t.head.map(h => `<th>${md(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 export const footer = () => `<footer class="foot"><div class="wrap">${data.notes.footer.map(t => vi('p', t)).join('')}</div></footer>`;

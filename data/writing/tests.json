@@ -1,0 +1,22 @@
+[
+ {
+  "id": "w01",
+  "title": "Test 1",
+  "about": "A bar chart about overseas students, and an essay on traffic in cities",
+  "minutes": 60,
+  "tasks": [
+   "m1a",
+   "m1b"
+  ]
+ },
+ {
+  "id": "w02",
+  "title": "Test 2",
+  "about": "A table about leisure activities, and an essay on learning languages",
+  "minutes": 60,
+  "tasks": [
+   "m2a",
+   "m2b"
+  ]
+ }
+]

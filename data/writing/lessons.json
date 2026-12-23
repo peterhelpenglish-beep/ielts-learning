@@ -1,0 +1,1294 @@
+{
+ "basics": {
+  "title": "Foundations of IELTS Writing",
+  "blocks": [
+   {
+    "h": "Cấu trúc bài thi",
+    "table": {
+     "head": [
+      "",
+      "Task 1",
+      "Task 2"
+     ],
+     "rows": [
+      [
+       "Yêu cầu",
+       "Mô tả biểu đồ, bảng, quy trình hoặc bản đồ",
+       "Viết bài luận trả lời một câu hỏi"
+      ],
+      [
+       "Độ dài tối thiểu",
+       "150 từ",
+       "250 từ"
+      ],
+      [
+       "Thời gian nên dùng",
+       "20 phút",
+       "40 phút"
+      ],
+      [
+       "Tỷ trọng điểm",
+       "Một phần ba",
+       "Hai phần ba"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Bài viết được chấm theo bốn tiêu chí",
+    "p": "Mỗi tiêu chí chiếm 25% điểm của một bài.",
+    "table": {
+     "head": [
+      "Tiêu chí",
+      "Người chấm hỏi gì"
+     ],
+     "rows": [
+      [
+       "Task Achievement / Task Response",
+       "Có trả lời đủ mọi phần của đề không? Task 1 có overview không? Task 2 có lập trường rõ không?"
+      ],
+      [
+       "Coherence and Cohesion",
+       "Mỗi đoạn có một ý chính không? Các câu nối với nhau có tự nhiên không?"
+      ],
+      [
+       "Lexical Resource",
+       "Từ vựng có đúng và đủ đa dạng không? Có lặp từ của đề không?"
+      ],
+      [
+       "Grammatical Range and Accuracy",
+       "Có dùng được câu phức không? Bao nhiêu câu không có lỗi?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Quy trình 60 phút",
+    "steps": [
+     "Phút 0–3: đọc cả hai đề, gạch chân yêu cầu.",
+     "Phút 3–20: Task 1. Dành 3 phút tìm đặc điểm chính, 13 phút viết, 1 phút soát.",
+     "Phút 20–27: lập dàn ý Task 2. Viết sẵn lập trường và hai ý chính.",
+     "Phút 27–55: viết Task 2.",
+     "Phút 55–60: soát lỗi: chia động từ, số ít số nhiều, mạo từ, chính tả."
+    ]
+   },
+   {
+    "h": "Bốn điều làm mất điểm nhiều nhất",
+    "list": [
+     "Task 1 không có overview.",
+     "Task 2 chỉ trả lời một phần của câu hỏi.",
+     "Học thuộc bài mẫu hoặc câu mở đầu chung chung. Người chấm nhận ra và không tính phần đó.",
+     "Viết thiếu số từ. Viết dài hơn yêu cầu thì không bị trừ, nhưng dễ sai nhiều và hết giờ."
+    ]
+   },
+   {
+    "h": "Cách tự học Writing với trang này",
+    "list": [
+     "Học một dạng, đọc bài mẫu kèm chú thích từng đoạn.",
+     "Tự viết bài luyện có bấm giờ. Trang đếm từ và soát vài lỗi hình thức, **không chấm band**.",
+     "So bài của mình với bài mẫu theo từng đoạn, không so từng câu.",
+     "Dùng nút sao chép để đưa bài cho giáo viên hoặc một công cụ AI nhận xét."
+    ]
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "t1-line",
+   "group": "Task 1: describe a visual",
+   "title": "Line graph",
+   "what": "Biểu đồ đường cho biết một hoặc nhiều đối tượng thay đổi thế nào theo thời gian. Người chấm muốn thấy bạn mô tả **xu hướng** và **so sánh các đường**, không phải đọc lại từng con số.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề bằng từ của mình: biểu đồ nói về cái gì, ở đâu, khi nào",
+      "1 câu"
+     ],
+     [
+      "Overview",
+      "Hai đặc điểm nổi bật nhất, chưa đưa số liệu",
+      "2 câu"
+     ],
+     [
+      "Body 1",
+      "Nhóm chi tiết thứ nhất, có số liệu và so sánh",
+      "3–4 câu"
+     ],
+     [
+      "Body 2",
+      "Nhóm chi tiết còn lại, có số liệu và so sánh",
+      "3–4 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Đọc trục và đơn vị. Xác định thì của động từ.",
+     "Trục ngang 2000–2020: đã qua, dùng quá khứ đơn. Trục dọc: số lần đi xem phim mỗi năm."
+    ],
+    [
+     "Tìm hai điều nổi bật nhất cho overview.",
+     "Nhóm trẻ giảm mạnh, nhóm trên 60 tăng. Cuối kỳ, khoảng cách giữa các nhóm hẹp lại."
+    ],
+    [
+     "Chia nhóm cho hai đoạn thân bài: các đường đi cùng hướng nằm chung một đoạn.",
+     "Body 1: hai nhóm giảm. Body 2: nhóm tăng, rồi so sánh ở năm cuối."
+    ],
+    [
+     "Chọn số liệu: điểm đầu, điểm cuối, đỉnh, đáy, chỗ hai đường cắt nhau.",
+     "Nhóm trẻ: 12 lần năm 2000, 6 lần năm 2020."
+    ],
+    [
+     "Viết, sau đó kiểm tra: đủ 150 từ, có overview, mỗi câu số liệu đều có đơn vị và năm.",
+     "Bài mẫu dài khoảng 170 từ."
+    ]
+   ],
+   "phrases": [
+    [
+     "Tăng",
+     "*rose, increased, climbed, grew*; *a steady rise in*"
+    ],
+    [
+     "Giảm",
+     "*fell, declined, dropped*; *a sharp fall in*"
+    ],
+    [
+     "Mức độ",
+     "*sharply, steadily, gradually, slightly*"
+    ],
+    [
+     "Không đổi, dao động",
+     "*remained stable at, levelled off at, fluctuated between … and …*"
+    ],
+    [
+     "Đỉnh, đáy",
+     "*peaked at, reached a low of*"
+    ],
+    [
+     "So sánh",
+     "*twice as high as, whereas, in contrast, overtook*"
+    ]
+   ],
+   "fixes": [
+    [
+     "The number of visit was increase in 2010.",
+     "The number of visits increased in 2010.",
+     "Danh từ sau *the number of* ở số nhiều; động từ chỉ xu hướng không đi với *was*."
+    ],
+    [
+     "It increased 5 from 10.",
+     "It increased by 5 to 15. / It increased from 10 to 15.",
+     "*By* chỉ mức chênh lệch, *to* chỉ giá trị cuối, *from* chỉ giá trị đầu."
+    ],
+    [
+     "In conclusion, young people are lazy.",
+     "Overall, visits by young people declined.",
+     "Task 1 không nêu ý kiến hay lý do. Overview mở đầu bằng *Overall*."
+    ]
+   ],
+   "drills": [
+    [
+     "Viết lại bằng danh từ: *Sales rose sharply.*",
+     "There was a sharp rise in sales."
+    ],
+    [
+     "Nối hai câu: *Tea fell to 20%. Coffee rose to 45%.*",
+     "While tea fell to 20%, coffee rose to 45%."
+    ],
+    [
+     "Viết câu có *twice*: năm 2020, A là 40 và B là 20.",
+     "In 2020, the figure for A was twice as high as that for B."
+    ]
+   ],
+   "sample": "cinema"
+  },
+  {
+   "id": "t1-bar",
+   "group": "Task 1: describe a visual",
+   "title": "Bar chart",
+   "what": "Biểu đồ cột so sánh các đối tượng: thành phố, quốc gia, nhóm người. Khi trục ngang không phải thời gian, bài viết xoay quanh **so sánh và xếp hạng**, không phải xu hướng tăng giảm.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề bằng từ của mình: biểu đồ nói về cái gì, ở đâu, khi nào",
+      "1 câu"
+     ],
+     [
+      "Overview",
+      "Hai đặc điểm nổi bật nhất, chưa đưa số liệu",
+      "2 câu"
+     ],
+     [
+      "Body 1",
+      "Nhóm chi tiết thứ nhất, có số liệu và so sánh",
+      "3–4 câu"
+     ],
+     [
+      "Body 2",
+      "Nhóm chi tiết còn lại, có số liệu và so sánh",
+      "3–4 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Xem trục ngang là thời gian hay hạng mục.",
+     "Trục ngang là bốn thành phố, nên không dùng *increased* hay *fell*."
+    ],
+    [
+     "Tìm cột cao nhất, thấp nhất và điểm khác thường.",
+     "Ô tô đứng đầu ở ba thành phố; Dalby là ngoại lệ với xe đạp."
+    ],
+    [
+     "Chọn cách chia đoạn: theo loại phương tiện hoặc theo thành phố.",
+     "Chia theo thành phố: ba nơi giống nhau vào một đoạn, ngoại lệ vào đoạn kia."
+    ],
+    [
+     "Viết câu so sánh thay cho câu liệt kê.",
+     "*Twice as many people drove as took the bus* thay cho *40% drove. 20% took the bus.*"
+    ]
+   ],
+   "phrases": [
+    [
+     "Đứng đầu, đứng cuối",
+     "*the highest proportion, the least popular, came first, ranked last*"
+    ],
+    [
+     "Hơn kém",
+     "*slightly higher than, far more common than, by a wide margin*"
+    ],
+    [
+     "Bằng nhau",
+     "*almost identical, the same proportion of, equally popular*"
+    ],
+    [
+     "Bội số",
+     "*twice as many … as, three times the figure for*"
+    ],
+    [
+     "Tỷ lệ",
+     "*accounted for, made up, a quarter of, just under half of*"
+    ],
+    [
+     "Ngoại lệ",
+     "*the only exception was, unlike the other cities*"
+    ]
+   ],
+   "fixes": [
+    [
+     "Car is the most popular than bus.",
+     "Cars are more popular than buses.",
+     "So sánh hai thứ dùng *more … than*; *most* dùng cho từ ba thứ."
+    ],
+    [
+     "The amount of people who cycle",
+     "The number of people who cycle / The proportion of people who cycle",
+     "*Amount* đi với danh từ không đếm được."
+    ],
+    [
+     "The bus increased in Dalby.",
+     "The figure for buses was higher in Dalby.",
+     "Không có mốc thời gian thì không có tăng giảm."
+    ]
+   ],
+   "drills": [
+    [
+     "Viết câu so sánh: A 60%, B 30%.",
+     "The figure for A was twice as high as that for B."
+    ],
+    [
+     "Diễn đạt 24% bằng phân số.",
+     "Just under a quarter"
+    ],
+    [
+     "Nêu ngoại lệ: chỉ có Dalby có xe đạp đứng đầu.",
+     "Dalby was the only city in which cycling came first."
+    ]
+   ],
+   "sample": "commute"
+  },
+  {
+   "id": "t1-pie",
+   "group": "Task 1: describe a visual",
+   "title": "Pie charts",
+   "what": "Biểu đồ tròn cho biết các phần chiếm bao nhiêu trong một tổng thể 100%. Đề thường cho hai hình để bạn **so sánh cùng một phần ở hai thời điểm hoặc hai nhóm**.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề bằng từ của mình: biểu đồ nói về cái gì, ở đâu, khi nào",
+      "1 câu"
+     ],
+     [
+      "Overview",
+      "Hai đặc điểm nổi bật nhất, chưa đưa số liệu",
+      "2 câu"
+     ],
+     [
+      "Body 1",
+      "Nhóm chi tiết thứ nhất, có số liệu và so sánh",
+      "3–4 câu"
+     ],
+     [
+      "Body 2",
+      "Nhóm chi tiết còn lại, có số liệu và so sánh",
+      "3–4 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Kiểm tra hai hình khác nhau ở điểm nào: thời gian, nơi chốn hay nhóm người.",
+     "Hai năm 1990 và 2020: có thay đổi theo thời gian, dùng quá khứ đơn."
+    ],
+    [
+     "Tìm phần lớn nhất ở mỗi hình và phần thay đổi nhiều nhất.",
+     "Thức ăn từ lớn nhất tụt xuống; nhà ở lên đứng đầu."
+    ],
+    [
+     "Chia đoạn: phần tăng và phần giảm, hoặc phần lớn và phần nhỏ.",
+     "Body 1: các phần đổi nhiều. Body 2: các phần ít đổi."
+    ],
+    [
+     "Đổi cách nói về tỷ lệ để không lặp *per cent*.",
+     "*A third, one in ten, the largest share, just over a quarter*."
+    ]
+   ],
+   "phrases": [
+    [
+     "Chiếm",
+     "*accounted for, made up, represented, constituted*"
+    ],
+    [
+     "Phân số",
+     "*a third, a quarter, three quarters, one in five*"
+    ],
+    [
+     "Xấp xỉ",
+     "*just over, just under, nearly, roughly*"
+    ],
+    [
+     "Lớn nhất, nhỏ nhất",
+     "*the largest share, the smallest proportion*"
+    ],
+    [
+     "Thay đổi thứ hạng",
+     "*replaced … as the largest item, fell from first to third place*"
+    ],
+    [
+     "Không đổi",
+     "*remained almost unchanged at*"
+    ]
+   ],
+   "fixes": [
+    [
+     "Food was 35% of percent.",
+     "Food accounted for 35 per cent of spending.",
+     "Nói rõ phần trăm của cái gì."
+    ],
+    [
+     "The pie chart increased.",
+     "The proportion spent on housing increased.",
+     "Biểu đồ không tăng, tỷ lệ mới tăng."
+    ],
+    [
+     "35% money was spent on food.",
+     "35 per cent of the money was spent on food.",
+     "Phần trăm + *of the* + danh từ."
+    ]
+   ],
+   "drills": [
+    [
+     "Viết 33% và 26% bằng chữ.",
+     "A third; just over a quarter"
+    ],
+    [
+     "Nối: nhà ở 20% → 35%, thức ăn 35% → 15%.",
+     "The share spent on housing rose from 20 to 35 per cent, while that spent on food fell from 35 to 15 per cent."
+    ],
+    [
+     "Nói về phần không đổi: 10% ở cả hai năm.",
+     "The figure remained unchanged at 10 per cent."
+    ]
+   ],
+   "sample": "spending"
+  },
+  {
+   "id": "t1-table",
+   "group": "Task 1: describe a visual",
+   "title": "Table",
+   "what": "Bảng số liệu có nhiều con số nhất trong các dạng Task 1. Kỹ năng được kiểm tra là **chọn lọc**: bạn chỉ nên nhắc khoảng một nửa số liệu.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề bằng từ của mình: biểu đồ nói về cái gì, ở đâu, khi nào",
+      "1 câu"
+     ],
+     [
+      "Overview",
+      "Hai đặc điểm nổi bật nhất, chưa đưa số liệu",
+      "2 câu"
+     ],
+     [
+      "Body 1",
+      "Nhóm chi tiết thứ nhất, có số liệu và so sánh",
+      "3–4 câu"
+     ],
+     [
+      "Body 2",
+      "Nhóm chi tiết còn lại, có số liệu và so sánh",
+      "3–4 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Đọc tên hàng, tên cột và đơn vị.",
+     "Hàng: bốn bảo tàng. Cột: lượng khách ba năm và giá vé."
+    ],
+    [
+     "Khoanh số lớn nhất, nhỏ nhất và thay đổi lớn nhất ở mỗi cột.",
+     "Bảo tàng Khoa học tăng mạnh nhất; Bảo tàng Lịch sử giảm."
+    ],
+    [
+     "Tìm một quan hệ giữa các cột.",
+     "Hai nơi miễn phí có lượng khách tăng, hai nơi thu tiền thì không."
+    ],
+    [
+     "Bỏ các số ở giữa không tạo ra ý nào.",
+     "Số liệu năm 2015 chỉ nhắc khi có điểm đặc biệt."
+    ]
+   ],
+   "phrases": [
+    [
+     "Chọn điểm nổi bật",
+     "*the most striking feature is, it is noticeable that*"
+    ],
+    [
+     "Lần lượt",
+     "*respectively*: *A and B had 40 and 30 visitors respectively*"
+    ],
+    [
+     "Khoảng số",
+     "*ranged from … to …*"
+    ],
+    [
+     "Làm tròn",
+     "*approximately, just over, close to*"
+    ],
+    [
+     "Quan hệ",
+     "*museums that charged an entrance fee, those which were free*"
+    ],
+    [
+     "Đại từ thay số",
+     "*that of, those of*: *higher than that of the Art Museum*"
+    ]
+   ],
+   "fixes": [
+    [
+     "The Science Museum had 200 and the Art Museum had 150 and the History Museum had 90.",
+     "The Science Museum had the most visitors, at 200,000, more than twice as many as the History Museum.",
+     "Biến danh sách thành so sánh."
+    ],
+    [
+     "200 thousands visitors",
+     "200,000 visitors / 200 thousand visitors",
+     "Sau con số, *thousand* không có *s*."
+    ],
+    [
+     "The visitors of Science Museum is higher than Art Museum.",
+     "The number of visitors to the Science Museum was higher than that of the Art Museum.",
+     "So sánh số với số, dùng *that of*."
+    ]
+   ],
+   "drills": [
+    [
+     "Dùng *respectively*: A 40, B 30.",
+     "A and B had 40 and 30 visitors respectively."
+    ],
+    [
+     "Dùng *ranged from*: thấp nhất 5, cao nhất 12.",
+     "Prices ranged from 5 to 12 dollars."
+    ],
+    [
+     "So sánh số khách của A (200) với B (100), dùng *that of*.",
+     "The number of visitors to A was twice that of B."
+    ]
+   ],
+   "sample": "museums"
+  },
+  {
+   "id": "t1-process",
+   "group": "Task 1: describe a visual",
+   "title": "Process diagram",
+   "what": "Sơ đồ quy trình cho biết một thứ được làm ra hoặc diễn ra thế nào. Không có số liệu để so sánh. Người chấm xem bạn có mô tả **đủ bước, đúng thứ tự** và dùng đúng **thể bị động** hay không.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề: quy trình gì, tạo ra cái gì",
+      "1 câu"
+     ],
+     [
+      "Overview",
+      "Có bao nhiêu bước, bắt đầu và kết thúc bằng gì",
+      "1–2 câu"
+     ],
+     [
+      "Body 1",
+      "Nửa đầu của quy trình, theo đúng thứ tự",
+      "3–5 câu"
+     ],
+     [
+      "Body 2",
+      "Nửa sau, tới sản phẩm cuối",
+      "3–5 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Tìm điểm bắt đầu và kết thúc, đếm số bước.",
+     "Bảy bước, từ người dùng bỏ chai tới chai mới trên kệ. Đây là vòng khép kín."
+    ],
+    [
+     "Xác định ai làm. Nếu người làm không quan trọng, dùng bị động ở hiện tại đơn.",
+     "*Bottles are collected, washed and crushed.*"
+    ],
+    [
+     "Chia quy trình thành hai giai đoạn.",
+     "Giai đoạn 1: thu gom và làm sạch. Giai đoạn 2: nấu chảy và tạo hình."
+    ],
+    [
+     "Nối các bước bằng từ chỉ trình tự, không dùng lặp *then*.",
+     "*After this, Once the glass has been crushed, before being…*"
+    ]
+   ],
+   "phrases": [
+    [
+     "Bắt đầu",
+     "*The process begins when/with, In the first stage*"
+    ],
+    [
+     "Tiếp theo",
+     "*Next, After this, Following this, At the next stage*"
+    ],
+    [
+     "Xong một bước mới tới bước sau",
+     "*Once the bottles have been washed, they are…*"
+    ],
+    [
+     "Mục đích",
+     "*so that, in order to, which allows*"
+    ],
+    [
+     "Rút gọn hai bước vào một câu",
+     "*before being sent to, after being heated*"
+    ],
+    [
+     "Kết thúc",
+     "*Finally, The process ends when, The cycle is then repeated*"
+    ]
+   ],
+   "fixes": [
+    [
+     "The bottles collect by a truck.",
+     "The bottles are collected by a truck.",
+     "Chai không tự thu gom: cần bị động *are + V3*."
+    ],
+    [
+     "Then they wash. Then they crush. Then they melt.",
+     "Once they have been washed, the bottles are crushed and then melted.",
+     "Gộp bước và thay đổi cách nối."
+    ],
+    [
+     "The process is very interesting.",
+     "Overall, the process consists of seven stages.",
+     "Không nhận xét. Overview nêu số bước, điểm đầu, điểm cuối."
+    ]
+   ],
+   "drills": [
+    [
+     "Đổi sang bị động: *Workers heat the glass.*",
+     "The glass is heated."
+    ],
+    [
+     "Gộp bằng *before being*: chai được rửa, sau đó được nghiền.",
+     "The bottles are washed before being crushed."
+    ],
+    [
+     "Gộp bằng *Once*: thuỷ tinh nguội, rồi được đóng gói.",
+     "Once the glass has cooled, it is packed."
+    ]
+   ],
+   "sample": "glass"
+  },
+  {
+   "id": "t1-map",
+   "group": "Task 1: describe a visual",
+   "title": "Maps and plans",
+   "what": "Đề cho hai bản đồ của cùng một nơi ở hai thời điểm, hoặc hiện tại và dự kiến. Bạn mô tả **cái gì đã thay đổi, ở đâu, và cái gì giữ nguyên**.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Hai bản đồ cho thấy nơi nào, vào những năm nào",
+      "1 câu"
+     ],
+     [
+      "Overview",
+      "Tính chất chung của thay đổi: đô thị hoá, hiện đại hơn, nhiều cây xanh hơn…",
+      "2 câu"
+     ],
+     [
+      "Body 1",
+      "Thay đổi ở một khu vực (phía bắc, ven biển)",
+      "3–4 câu"
+     ],
+     [
+      "Body 2",
+      "Thay đổi ở khu vực còn lại và phần giữ nguyên",
+      "3–4 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Đặt hai bản đồ cạnh nhau, đánh dấu: mới có, mất đi, thay thế, giữ nguyên.",
+     "Mới: khách sạn, bãi đỗ xe, cầu tàu lớn. Mất: rừng, một phần đồng ruộng. Giữ: trường học, đường chính."
+    ],
+    [
+     "Xác định thì. Quá khứ đến nay: hiện tại hoàn thành hoặc quá khứ đơn. Kế hoạch: *will be*.",
+     "1995 đến nay: *has been replaced*, *was built*."
+    ],
+    [
+     "Chia đoạn theo vị trí, không theo loại công trình.",
+     "Body 1: ven biển. Body 2: phía bắc con đường."
+    ],
+    [
+     "Mỗi câu gồm: cái gì + thay đổi gì + ở đâu.",
+     "*The woodland to the north of the road has been cleared to make way for houses.*"
+    ]
+   ],
+   "phrases": [
+    [
+     "Vị trí",
+     "*to the north of, in the south-west corner, along the coast, next to, opposite*"
+    ],
+    [
+     "Mới có",
+     "*has been built, was added, there is now*"
+    ],
+    [
+     "Mất đi",
+     "*was demolished, has been cleared, no longer exists*"
+    ],
+    [
+     "Thay thế",
+     "*was replaced by, was converted into, made way for*"
+    ],
+    [
+     "Mở rộng, thu hẹp",
+     "*was extended, was widened, was reduced in size*"
+    ],
+    [
+     "Giữ nguyên",
+     "*remains unchanged, is still in the same place*"
+    ]
+   ],
+   "fixes": [
+    [
+     "They built a hotel in the left.",
+     "A hotel was built in the west of the village.",
+     "Dùng phương hướng *north, south, east, west* và bị động."
+    ],
+    [
+     "The forest was disappeared.",
+     "The forest has disappeared. / The forest was cut down.",
+     "*Disappear* không dùng ở bị động."
+    ],
+    [
+     "In 1995 has a school.",
+     "In 1995 there was a school.",
+     "Dùng *there was/were* để giới thiệu vật có trong bản đồ."
+    ]
+   ],
+   "drills": [
+    [
+     "Viết: rừng ở phía bắc → nhà ở.",
+     "The woodland in the north has been replaced by houses."
+    ],
+    [
+     "Viết: đường được mở rộng.",
+     "The road was widened."
+    ],
+    [
+     "Viết: trường học không đổi.",
+     "The school has remained in the same place."
+    ]
+   ],
+   "sample": "village"
+  },
+  {
+   "id": "t2-opinion",
+   "group": "Task 2: write an essay",
+   "title": "Agree or disagree",
+   "what": "Đề đưa ra một ý kiến và hỏi *To what extent do you agree or disagree?*. Bạn phải **nêu lập trường rõ ngay mở bài** và giữ lập trường đó tới kết bài.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề (1 câu) và trả lời thẳng câu hỏi (1 câu)",
+      "2–3 câu"
+     ],
+     [
+      "Body 1",
+      "Lý do thứ nhất, giải thích, ví dụ",
+      "5–6 câu"
+     ],
+     [
+      "Body 2",
+      "Lý do thứ hai; hoặc nêu ý kiến ngược lại rồi bác bỏ",
+      "5–6 câu"
+     ],
+     [
+      "Conclusion",
+      "Nhắc lại câu trả lời bằng từ khác, không thêm ý mới",
+      "1–2 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Gạch chân ý kiến và giới hạn của nó.",
+     "*Every child should learn to cook at school*: mọi trẻ em, ở trường, không phải ở nhà."
+    ],
+    [
+     "Chọn lập trường mà bạn có hai lý do vững, không nhất thiết là điều bạn thật sự nghĩ.",
+     "Đồng ý: (1) sức khoẻ và tiền bạc, (2) nhiều gia đình không dạy được."
+    ],
+    [
+     "Phát triển mỗi lý do theo chuỗi: ý chính → vì sao → ví dụ → kết quả.",
+     "Nấu ăn → biết món gì có trong thức ăn → ít mua đồ chế biến sẵn → khoẻ hơn, đỡ tốn."
+    ],
+    [
+     "Nêu một phản biện và trả lời nó để bài có chiều sâu.",
+     "Trường đã quá tải môn học → chỉ cần một giờ mỗi tuần."
+    ],
+    [
+     "Kiểm tra: mở bài và kết bài có cùng một lập trường không?",
+     "Cả hai đều nói *should be taught*."
+    ]
+   ],
+   "phrases": [
+    [
+     "Nêu quan điểm",
+     "*I believe that, In my view, I agree to some extent*"
+    ],
+    [
+     "Lý do",
+     "*The main reason is that, This is because, One reason for this is*"
+    ],
+    [
+     "Kết quả",
+     "*As a result, This means that, Consequently*"
+    ],
+    [
+     "Ví dụ",
+     "*For example, For instance, such as*"
+    ],
+    [
+     "Nhượng bộ rồi phản bác",
+     "*It is true that … However, Although …, Opponents argue that … but*"
+    ],
+    [
+     "Kết luận",
+     "*In conclusion, For these reasons*"
+    ]
+   ],
+   "fixes": [
+    [
+     "Nowadays, in this modern world, everybody knows that…",
+     "Cooking is no longer taught in many schools.",
+     "Bỏ câu mở đầu chung chung. Vào thẳng chủ đề."
+    ],
+    [
+     "Children is lazy because of phone.",
+     "Many children exercise less because they spend their free time on their phones.",
+     "Tránh khẳng định tuyệt đối. Dùng *many, tend to, may*."
+    ],
+    [
+     "I agree but I also disagree.",
+     "I agree that cooking should be taught, although not at the expense of science.",
+     "Đồng ý một phần vẫn cần nói rõ phần nào."
+    ]
+   ],
+   "drills": [
+    [
+     "Viết câu mở bài nêu lập trường: thể thao nên bắt buộc ở trường.",
+     "I strongly agree that sport should be compulsory at school."
+    ],
+    [
+     "Nối phản biện: *Uniforms are expensive. They save money in the long run.*",
+     "Although uniforms are expensive, they save parents money in the long run."
+    ],
+    [
+     "Làm nhẹ câu: *Phones make children unhappy.*",
+     "Phones may make some children unhappy."
+    ]
+   ],
+   "sample": "cooking"
+  },
+  {
+   "id": "t2-discuss",
+   "group": "Task 2: write an essay",
+   "title": "Discuss both views",
+   "what": "Đề nêu hai ý kiến trái ngược và yêu cầu *Discuss both these views and give your own opinion*. Có **ba nhiệm vụ**: trình bày ý kiến 1, trình bày ý kiến 2, và nêu ý kiến của bạn. Thiếu một phần là bị giới hạn điểm.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề (1 câu) và trả lời thẳng câu hỏi (1 câu)",
+      "2–3 câu"
+     ],
+     [
+      "Body 1",
+      "Vì sao một số người ủng hộ ý kiến 1",
+      "5–6 câu"
+     ],
+     [
+      "Body 2",
+      "Vì sao người khác ủng hộ ý kiến 2, và vì sao bạn nghiêng về bên nào",
+      "5–6 câu"
+     ],
+     [
+      "Conclusion",
+      "Nhắc lại câu trả lời bằng từ khác, không thêm ý mới",
+      "1–2 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Tách hai ý kiến và viết mỗi ý thành một câu.",
+     "(1) Bảo tàng nên miễn phí. (2) Khách nên trả tiền."
+    ],
+    [
+     "Với mỗi bên, tìm hai lý do mà người ủng hộ thật sự sẽ nói.",
+     "Miễn phí: giáo dục cho mọi người. Thu tiền: có kinh phí, người không đi không phải trả."
+    ],
+    [
+     "Quyết định bạn đứng về bên nào hoặc đề xuất cách dung hoà.",
+     "Miễn phí bộ sưu tập chính, thu tiền triển lãm đặc biệt."
+    ],
+    [
+     "Phân biệt rõ ý người khác và ý mình.",
+     "*Those who favour … argue that* khác với *I believe that*."
+    ]
+   ],
+   "phrases": [
+    [
+     "Giới thiệu ý kiến người khác",
+     "*Some people argue that, Those in favour of … point out that, Supporters claim that*"
+    ],
+    [
+     "Chuyển sang bên kia",
+     "*On the other hand, Others take the opposite view*"
+    ],
+    [
+     "Nêu ý mình",
+     "*In my opinion, I find the second view more convincing, My own view is that*"
+    ],
+    [
+     "Dung hoà",
+     "*A sensible compromise would be to, There is some truth in both views*"
+    ]
+   ],
+   "fixes": [
+    [
+     "Some people think A. Some people think B. (hết)",
+     "I agree with the second group, because…",
+     "Đừng quên ý kiến của mình."
+    ],
+    [
+     "Firstly, … Firstly, …",
+     "The main argument for free entry is … A further point is …",
+     "Thay đổi cách nối ý."
+    ],
+    [
+     "Museums should be free because free is good.",
+     "Free entry allows families on low incomes to visit.",
+     "Lý do phải cho biết ai được lợi và như thế nào."
+    ]
+   ],
+   "drills": [
+    [
+     "Mở đầu đoạn 1 cho ý kiến: học trực tuyến tốt hơn.",
+     "Those who favour online learning argue that it allows students to work at their own pace."
+    ],
+    [
+     "Chuyển sang ý ngược lại.",
+     "Others, however, believe that students learn better in a classroom."
+    ],
+    [
+     "Nêu ý mình, dung hoà.",
+     "In my view, the best solution is a combination of the two."
+    ]
+   ],
+   "sample": "entry"
+  },
+  {
+   "id": "t2-adv",
+   "group": "Task 2: write an essay",
+   "title": "Advantages and disadvantages",
+   "what": "Có hai kiểu câu hỏi. *What are the advantages and disadvantages?*: trình bày cả hai mặt. *Do the advantages outweigh the disadvantages?*: phải **cân đo và kết luận bên nào nặng hơn**. Đọc kỹ xem đề của bạn là kiểu nào.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề (1 câu) và trả lời thẳng câu hỏi (1 câu)",
+      "2–3 câu"
+     ],
+     [
+      "Body 1",
+      "Mặt nhẹ hơn, theo quan điểm của bạn",
+      "5–6 câu"
+     ],
+     [
+      "Body 2",
+      "Mặt nặng hơn, phát triển kỹ hơn và giải thích vì sao nặng hơn",
+      "5–6 câu"
+     ],
+     [
+      "Conclusion",
+      "Nhắc lại câu trả lời bằng từ khác, không thêm ý mới",
+      "1–2 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Xác định kiểu câu hỏi.",
+     "*Do the advantages outweigh the disadvantages?*: phải chọn một bên."
+    ],
+    [
+     "Liệt kê nhanh 2–3 ý mỗi bên, chọn ý phát triển được.",
+     "Lợi: tự do, tự lập. Hại: tốn kém, cô đơn."
+    ],
+    [
+     "Đặt bên yếu hơn ở Body 1, bên mạnh hơn ở Body 2.",
+     "Body 1: bất lợi. Body 2: lợi ích."
+    ],
+    [
+     "Viết một câu giải thích vì sao bên này nặng hơn: ảnh hưởng nhiều người hơn, lâu dài hơn, khó khắc phục hơn.",
+     "Bất lợi có thể khắc phục được, còn sự tự lập thì có ích cả đời."
+    ]
+   ],
+   "phrases": [
+    [
+     "Lợi ích",
+     "*the main benefit is, a further advantage is, one attraction of*"
+    ],
+    [
+     "Bất lợi",
+     "*a serious drawback is, the downside is, this comes at a price*"
+    ],
+    [
+     "Cân đo",
+     "*outweigh, on balance, are more significant than, can be overcome*"
+    ],
+    [
+     "Phạm vi",
+     "*for people who, in the short term, in the long run*"
+    ]
+   ],
+   "fixes": [
+    [
+     "The advantages is more than the disadvantages.",
+     "The advantages outweigh the disadvantages.",
+     "*Outweigh* là động từ, dùng trực tiếp."
+    ],
+    [
+     "There are many advantages and disadvantages. (hết mở bài)",
+     "I believe that the advantages are greater.",
+     "Kiểu đề *outweigh* cần câu trả lời ngay mở bài."
+    ],
+    [
+     "It has a disadvantage is the cost.",
+     "One disadvantage is the cost.",
+     "Mỗi mệnh đề một động từ chính."
+    ]
+   ],
+   "drills": [
+    [
+     "Viết câu nêu lập trường cho đề về mua sắm trực tuyến, dùng *outweigh*.",
+     "In my view, the advantages of shopping online outweigh the disadvantages."
+    ],
+    [
+     "Nêu một bất lợi có thể khắc phục.",
+     "This problem can be overcome by careful planning."
+    ],
+    [
+     "So sánh ngắn hạn và dài hạn.",
+     "Although it is expensive in the short term, it saves money in the long run."
+    ]
+   ],
+   "sample": "alone"
+  },
+  {
+   "id": "t2-problem",
+   "group": "Task 2: write an essay",
+   "title": "Problems, causes and solutions",
+   "what": "Đề nêu một vấn đề và hỏi hai điều, thường là *What are the causes?* và *What can be done?*. Hai phần phải **cân bằng** và **giải pháp phải khớp với nguyên nhân** đã nêu.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề (1 câu) và trả lời thẳng câu hỏi (1 câu)",
+      "2–3 câu"
+     ],
+     [
+      "Body 1",
+      "Hai nguyên nhân (hoặc hậu quả), mỗi ý có giải thích",
+      "5–6 câu"
+     ],
+     [
+      "Body 2",
+      "Hai giải pháp, mỗi giải pháp nhắm vào một nguyên nhân đã nêu",
+      "5–6 câu"
+     ],
+     [
+      "Conclusion",
+      "Nhắc lại câu trả lời bằng từ khác, không thêm ý mới",
+      "1–2 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Đọc xem đề hỏi *causes, effects, problems* hay *solutions*.",
+     "Hỏi nguyên nhân và giải pháp, không hỏi hậu quả."
+    ],
+    [
+     "Chọn hai nguyên nhân có giải pháp rõ ràng.",
+     "Thiếu việc làm; thiếu dịch vụ và giải trí."
+    ],
+    [
+     "Ghép từng cặp nguyên nhân – giải pháp.",
+     "Thiếu việc → hỗ trợ doanh nghiệp và internet. Thiếu dịch vụ → trường, xe buýt."
+    ],
+    [
+     "Mỗi giải pháp cho biết: ai làm, làm gì, kết quả.",
+     "Chính phủ giảm thuế cho công ty mở ở nông thôn → có việc → người trẻ ở lại."
+    ]
+   ],
+   "phrases": [
+    [
+     "Nguyên nhân",
+     "*is largely due to, stems from, One cause of this is, is to blame for*"
+    ],
+    [
+     "Giải pháp",
+     "*This could be tackled by, The most effective measure would be to, One way to solve this is*"
+    ],
+    [
+     "Ai làm",
+     "*Governments should, Employers could, Individuals can also*"
+    ],
+    [
+     "Kết quả mong đợi",
+     "*This would encourage, so that, As a result, fewer people would*"
+    ]
+   ],
+   "fixes": [
+    [
+     "Government should do something.",
+     "Governments could offer lower taxes to companies that move to rural areas.",
+     "Giải pháp phải cụ thể."
+    ],
+    [
+     "Because there are no jobs. So they leave.",
+     "They leave because there are few jobs.",
+     "*Because* không đứng riêng thành câu."
+    ],
+    [
+     "The cause is people don't have job, solution is give job.",
+     "This is largely due to a lack of jobs, which could be tackled by…",
+     "Viết thành câu hoàn chỉnh, có động từ và mạo từ."
+    ]
+   ],
+   "drills": [
+    [
+     "Dùng *is largely due to*: kẹt xe, quá nhiều ô tô.",
+     "Traffic congestion is largely due to the number of private cars."
+    ],
+    [
+     "Nêu giải pháp cho kẹt xe với *could be tackled by*.",
+     "This problem could be tackled by improving bus services."
+    ],
+    [
+     "Thêm kết quả bằng *so that*.",
+     "Buses should run more often, so that people are willing to leave their cars at home."
+    ]
+   ],
+   "sample": "village2"
+  },
+  {
+   "id": "t2-two",
+   "group": "Task 2: write an essay",
+   "title": "Two-part question",
+   "what": "Đề nêu một hiện tượng rồi hỏi **hai câu riêng**, ví dụ *Why is this happening? Is it a positive or negative development?*. Mỗi câu hỏi cần một đoạn thân bài. Trả lời một câu là chưa hoàn thành đề.",
+   "structure": {
+    "head": [
+     "Đoạn",
+     "Viết gì",
+     "Độ dài"
+    ],
+    "rows": [
+     [
+      "Introduction",
+      "Viết lại đề (1 câu) và trả lời thẳng câu hỏi (1 câu)",
+      "2–3 câu"
+     ],
+     [
+      "Body 1",
+      "Trả lời câu hỏi thứ nhất",
+      "5–6 câu"
+     ],
+     [
+      "Body 2",
+      "Trả lời câu hỏi thứ hai",
+      "5–6 câu"
+     ],
+     [
+      "Conclusion",
+      "Nhắc lại câu trả lời bằng từ khác, không thêm ý mới",
+      "1–2 câu"
+     ]
+    ]
+   },
+   "steps": [
+    [
+     "Đánh số hai câu hỏi.",
+     "(1) Vì sao người ta đổi việc thường xuyên? (2) Tốt hay xấu?"
+    ],
+    [
+     "Viết câu trả lời một dòng cho mỗi câu.",
+     "(1) Việc làm kém ổn định, người trẻ muốn học thêm. (2) Nhìn chung là tốt."
+    ],
+    [
+     "Đưa cả hai câu trả lời vào mở bài.",
+     "*… for several reasons, and I regard it as a largely positive development.*"
+    ],
+    [
+     "Mỗi đoạn mở đầu bằng câu trả lời trực tiếp.",
+     "*There are two main reasons for this trend.* / *In my opinion, the change is a positive one.*"
+    ]
+   ],
+   "phrases": [
+    [
+     "Trả lời vì sao",
+     "*There are two main reasons for this, This can be explained by*"
+    ],
+    [
+     "Tốt hay xấu",
+     "*I regard this as a positive development, on the whole, a mixed blessing*"
+    ],
+    [
+     "Nối hai phần",
+     "*As for whether this is …, Turning to the second question*"
+    ],
+    [
+     "Giới hạn nhận định",
+     "*at least for, provided that, unless*"
+    ]
+   ],
+   "fixes": [
+    [
+     "This is positive and negative.",
+     "On the whole, I consider this a positive development.",
+     "Cần nghiêng về một phía, có thể kèm điều kiện."
+    ],
+    [
+     "(Body 2 lại tiếp tục nói nguyên nhân)",
+     "In my opinion, this change is a positive one.",
+     "Mỗi đoạn chỉ trả lời một câu hỏi."
+    ],
+    [
+     "People change job many times.",
+     "People change jobs more often than they used to.",
+     "Số nhiều *jobs*; thêm so sánh với quá khứ."
+    ]
+   ],
+   "drills": [
+    [
+     "Viết mở đầu cho đoạn trả lời câu hỏi *Why?*",
+     "There are two main reasons for this trend."
+    ],
+    [
+     "Trả lời *positive or negative?* có điều kiện.",
+     "I regard this as a positive development, provided that workers are protected by law."
+    ],
+    [
+     "Kết hợp hai câu trả lời trong mở bài.",
+     "This is mainly due to new technology, and in my view it is a change for the better."
+    ]
+   ],
+   "sample": "jobs"
+  }
+ ]
+}

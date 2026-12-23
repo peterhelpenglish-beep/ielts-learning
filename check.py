@@ -103,6 +103,26 @@ for skill in ["reading", "listening"]:
             err.append(f"{skill} {t['title']}: needs questions 1 to 40")
         print(f"  {t['title']}: {sum(sizes)} words {sizes}, {len(nums)} questions, {len(kinds)} types")
 
+if os.path.isdir("data/writing"):
+    w = {f: load(f"data/writing/{f}.json") for f in ["lessons", "practice", "tests"]}
+    tasks = {t["id"]: t for t in w["practice"]}
+    types = {l["id"] for l in w["lessons"]["lessons"]}
+    for l in w["lessons"]["lessons"]:
+        if l["sample"] not in tasks:
+            err.append(f"writing lesson {l['id']}: unknown sample {l['sample']}")
+    for i, t in tasks.items():
+        n = words(" ".join(p["t"] for p in t["model"]))
+        if t["type"] not in types or n < {1: 150, 2: 250}[t["task"]]:
+            err.append(f"writing task {i}: unknown type or model answer too short ({n} words)")
+        if t.get("visual", {}).get("src") and not os.path.exists(t["visual"]["src"]):
+            err.append(f"writing task {i}: missing file {t['visual']['src']}")
+        english(f"writing task {i}", {**t, "plan": "", "model": [p["t"] for p in t["model"]]})
+    for t in w["tests"]:
+        for i in t["tasks"]:
+            if i not in tasks:
+                err.append(f"writing {t['title']}: unknown task {i}")
+    print(f"writing: {len(types)} lessons, {len(tasks)} tasks with model answers, {len(w['tests'])} tests")
+
 for folder, _, files in os.walk("."):
     for f in files:
         if f.endswith((".html", ".js", ".css", ".py")) and ".git" not in folder:

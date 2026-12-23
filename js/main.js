@@ -1,6 +1,7 @@
 // Loads the content and shows the page named in the address (#reading, #type-tfng, #test-01 …).
 import { $, $$, app, getJSON, data, SKILLS } from './util.js';
 import { homePage, skillPage, basicsPage, lessonPage, practicePage } from './learn.js';
+import { writingPage, writingPractice, writingTests, writingLesson, writePage, writingTest, stopClock } from './writing.js';
 import { practiceRoom, testsPage, testPage, leaveRoom } from './exam.js';
 
 const loadSkill = async k => {
@@ -14,16 +15,20 @@ const find = (list, id) => {
   }
   return [];
 };
+const WRITING = { '': writingPage, practice: writingPractice, tests: writingTests };
 const PAGES = { '': skillPage, basics: basicsPage, practice: practicePage, tests: testsPage };
 
 async function route() {
   leaveRoom();
+  stopClock();
   const [a, ...rest] = location.hash.slice(1).split('-'), id = rest.join('-');
   let skill = SKILLS[a] && a, x;
-  if (skill && PAGES[id]) PAGES[id](skill);
-  else if (a === 'type' && ([skill, x] = find('lessons', id), x)) lessonPage(skill, x);
+  if (skill === 'writing' && WRITING[id]) WRITING[id]();
+  else if (skill && PAGES[id]) PAGES[id](skill);
+  else if (a === 'type' && ([skill, x] = find('lessons', id), x)) skill === 'writing' ? writingLesson(x) : lessonPage(skill, x);
+  else if (a === 'write' && (x = data.writing.practice.find(t => t.id === id))) { skill = 'writing'; writePage(x); }
   else if (a === 'set' && ([skill, x] = find('practice', rest[0]), x)) practiceRoom(skill, x, x.groups.some(g => g.type === rest[1]) && rest[1]);
-  else if (a === 'test' && ([skill, x] = find('tests', id), x)) await testPage(skill, x);
+  else if (a === 'test' && ([skill, x] = find('tests', id), x)) skill === 'writing' ? writingTest(x) : await testPage(skill, x);
   else homePage();
   $$('#skills a').forEach(l => l.hash === '#' + skill ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
   scrollTo(0, 0);
