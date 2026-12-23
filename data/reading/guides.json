@@ -110,17 +110,17 @@
    }
   ],
   "walk": {
-   "text": "The Halden ferry began running in 1903, when the owner of a timber company needed a way to bring his workers across the river. At first it carried only people. Horses and carts were allowed on board from 1911, after the boat had been replaced by a larger one.\n\nFor most of its history the ferry made a small profit. That changed in 1964, when a road bridge opened two kilometres to the south, and within a year the number of passengers had fallen by half. The council bought the ferry in 1970 and has kept it running ever since. Today it is used mainly by cyclists, who would otherwise have to share the bridge with lorries.",
+   "text": "The Halden ferry began running in 1903, when the owner of a timber company needed a way to bring his workers across the river. At first it carried only people. Horses and carts were allowed on board from 1911, and two years later the boat was replaced by a larger one.\n\nFor most of its history the ferry made a small profit. That changed in 1964, when a road bridge opened two kilometres to the south, and within a year the number of passengers had fallen by half. The council bought the ferry in 1970 and has kept it running ever since. Today it is used mainly by cyclists, who would otherwise have to share the bridge with lorries.",
    "items": [
     {
-     "q": "The first ferry was too small to carry horses.",
+     "q": "Horses were not carried at first because the boat was too small.",
      "a": "NOT GIVEN",
      "think": [
-      "**Chi tiết quyết định:** *too small*. Câu này nêu một **lý do**.",
-      "**Tìm trong bài:** *At first it carried only people. Horses and carts were allowed on board from 1911, after the boat had been replaced by a larger one.*",
-      "**So sánh:** Bài nói ban đầu chỉ chở người, sau khi đổi thuyền lớn hơn thì ngựa được lên. Bài không nói vì sao trước đó ngựa không được lên. Có thể vì thuyền nhỏ, cũng có thể vì luật.",
-      "**Phép thử:** Thuyền đầu tiên quá nhỏ, hoặc không quá nhỏ, đều không trái với bài. Vậy là NOT GIVEN.",
-      "**Bẫy:** Ta tự nối *larger* với *too small* vì nghe hợp lý. Hợp lý không phải là bằng chứng."
+      "**Chi tiết quyết định:** *because the boat was too small*. Câu này nêu một **lý do**.",
+      "**Tìm trong bài:** *At first it carried only people. Horses and carts were allowed on board from 1911, and two years later the boat was replaced by a larger one.*",
+      "**So sánh:** Bài xác nhận lúc đầu không chở ngựa. Nhưng bài không nói vì sao. Hơn nữa, ngựa được lên từ 1911, khi thuyền cũ vẫn còn dùng.",
+      "**Phép thử:** Lý do có thể là thuyền nhỏ, cũng có thể là quy định. Cả hai đều không trái với bài. Vậy là NOT GIVEN.",
+      "**Bẫy:** Thấy *larger* ta dễ tự nối thành *thuyền cũ quá nhỏ nên không chở ngựa*. Hợp lý không phải là bằng chứng."
      ]
     },
     {

@@ -1,0 +1,1309 @@
+{
+ "s-p1": {
+  "know": [
+   {
+    "h": "Giám khảo chấm gì?",
+    "p": "Bốn tiêu chí, mỗi tiêu chí 25%. Không có tiêu chí nào tên là *ý kiến hay* hay *giọng Anh, giọng Mỹ*.",
+    "table": {
+     "head": [
+      "Tiêu chí",
+      "Nghĩa là"
+     ],
+     "rows": [
+      [
+       "Fluency and Coherence",
+       "nói liền mạch, ý nối nhau, không ngừng quá lâu để tìm từ"
+      ],
+      [
+       "Lexical Resource",
+       "từ vựng đủ rộng và dùng đúng chỗ"
+      ],
+      [
+       "Grammatical Range and Accuracy",
+       "có cả câu đơn và câu phức, ít lỗi"
+      ],
+      [
+       "Pronunciation",
+       "người nghe hiểu không cần cố gắng"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Công thức ba nhịp: Trả lời – Thêm – Đóng",
+    "p": "Câu trả lời quá ngắn thì không có gì để chấm. Quá dài thì giám khảo cắt. Ba nhịp là vừa.",
+    "table": {
+     "head": [
+      "Nhịp",
+      "Câu hỏi: *Do you like reading?*"
+     ],
+     "rows": [
+      [
+       "Trả lời",
+       "*I do, yes,*"
+      ],
+      [
+       "Thêm",
+       "*crime stories mostly, because I like guessing how they'll end.*"
+      ],
+      [
+       "Đóng",
+       "*I usually guess wrong.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Nghe thì của câu hỏi, đáp bằng thì đó",
+    "table": {
+     "head": [
+      "Câu hỏi",
+      "Thì cần dùng"
+     ],
+     "rows": [
+      [
+       "*Do you often…?*",
+       "hiện tại đơn"
+      ],
+      [
+       "*Did you … as a child?*",
+       "quá khứ đơn, *used to*"
+      ],
+      [
+       "*Have you ever…?*",
+       "hiện tại hoàn thành, rồi quá khứ đơn khi kể chi tiết"
+      ],
+      [
+       "*Would you like to…?*",
+       "*I'd like to, I'd love to*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Khi chưa nghe rõ hoặc chưa nghĩ ra",
+    "list": [
+     "Chưa nghe rõ: *Sorry, could you say that again?* Không bị trừ điểm.",
+     "Không hiểu từ: *What do you mean by 'leisure'?*",
+     "Cần thời gian: *That's a good question. / Let me think.* Dùng một lần thôi.",
+     "Không có trải nghiệm: nói thật rồi nói về thứ gần nhất: *I've never had a pet, but my sister's got a cat.*"
+    ]
+   }
+  ],
+  "walk": {
+   "text": "Do you like music?",
+   "items": [
+    {
+     "q": "First version: too short",
+     "a": "Yes, I like music. I listen to music every day.",
+     "think": [
+      "Đúng ngữ pháp nhưng không có thông tin mới, và lặp *music* hai lần.",
+      "Giám khảo phải hỏi thêm. Điểm từ vựng và độ trôi chảy đều thấp."
+     ]
+    },
+    {
+     "q": "Add a detail",
+     "a": "Yes, I do. I listen to it on the bus every morning, mostly old rock songs.",
+     "think": [
+      "*Yes, I do* và *it* tránh lặp. Có nơi chốn, thời gian, thể loại."
+     ]
+    },
+    {
+     "q": "Add a reason and close",
+     "a": "Yes, I do. I listen to it on the bus every morning, mostly old rock songs, because they wake me up better than coffee does. My daughter says I've got terrible taste.",
+     "think": [
+      "*Because* tạo câu phức một cách tự nhiên. Câu cuối là chi tiết riêng của bạn, nghe như nói chuyện thật.",
+      "Đọc to và bấm giờ: khoảng 13 giây. Vừa đẹp."
+     ]
+    }
+   ],
+   "end": "Bạn không cần ý tưởng thông minh. Bạn cần **một chi tiết thật** của mình. Chi tiết thật dễ nhớ và dễ nói hơn câu học thuộc."
+  },
+  "try": {
+   "text": "Do you often eat out?",
+   "steps": [
+    {
+     "ask": "Câu nào trả lời thẳng câu hỏi *often*?",
+     "choices": [
+      "*Eating out is popular in my country.*",
+      "*Not very often, maybe twice a month.*"
+     ],
+     "a": 1,
+     "why": "*Often* hỏi tần suất. Câu đầu nói về đất nước, không nói về bạn."
+    },
+    {
+     "ask": "Chọn phần **thêm**:",
+     "choices": [
+      "*because it adds up quickly when you've got a family.*",
+      "*Restaurants are places where people eat.*"
+     ],
+     "a": 0,
+     "why": "Một lý do có thật và riêng. Câu hai ai cũng biết."
+    },
+    {
+     "ask": "Chọn phần **đóng**:",
+     "choices": [
+      "*But if it's somebody's birthday, we always go to the same little noodle place.*",
+      "*That is my answer.*"
+     ],
+     "a": 0,
+     "why": "Ngoại lệ kèm một chi tiết. Không cần thông báo là đã trả lời xong."
+    },
+    {
+     "ask": "Giám khảo hỏi *Did you eat out as a child?* Dùng thì nào?",
+     "choices": [
+      "*We almost never do.*",
+      "*We almost never did. It was a real treat.*"
+     ],
+     "a": 1,
+     "why": "*Did you* → quá khứ."
+    }
+   ]
+  }
+ },
+ "s-person": {
+  "know": [
+   {
+    "h": "Dùng một phút chuẩn bị thế nào?",
+    "p": "Đừng viết câu. Viết **từ khoá**, mỗi dòng của thẻ 2–3 chữ, và dành nhiều chỗ nhất cho câu chuyện.",
+    "table": {
+     "head": [
+      "Dòng trên thẻ",
+      "Ghi"
+     ],
+     "rows": [
+      [
+       "*who*",
+       "chú Tư, xưởng xe"
+      ],
+      [
+       "*what*",
+       "vá lốp"
+      ],
+      [
+       "*how*",
+       "đưa đồ nghề, ngồi thùng, 1 tiếng"
+      ],
+      [
+       "*why useful*",
+       "tự làm + *what first?*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Tả bằng hành động",
+    "p": "Mỗi khi định nói một tính từ, hỏi: *người đó làm gì khiến mình nghĩ vậy?*",
+    "table": {
+     "head": [
+      "Tính từ",
+      "Hành động"
+     ],
+     "rows": [
+      [
+       "*generous*",
+       "*She'd give you her umbrella and walk home in the rain.*"
+      ],
+      [
+       "*patient*",
+       "*He never once took the tools out of my hands.*"
+      ],
+      [
+       "*funny*",
+       "*He can't order a coffee without making the waiter laugh.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Nếu hết ý trước hai phút",
+    "list": [
+     "Quay lại câu chuyện, thêm một chi tiết: *Oh, and I should mention…*",
+     "Nói về hiện tại: *These days we…*",
+     "So sánh: *He's completely different from my father, who…*",
+     "Đừng dừng ở 40 giây. Dưới một phút thì giám khảo có rất ít để chấm."
+    ]
+   }
+  ],
+  "walk": {
+   "text": "Describe a person who has helped you.\nYou should say: who this person is; how you know him or her; how he or she helped you; and explain how you felt about it.",
+   "items": [
+    {
+     "q": "One minute of notes",
+     "a": "",
+     "think": [
+      "**who:** Hoa, đồng nghiệp cũ. **how know:** ngồi bàn cạnh, 2019. **helped:** đêm trước thuyết trình, máy hỏng, cho mượn máy + ở lại tới 11 giờ. **felt:** ngại → biết ơn; giờ mình cũng làm vậy với người mới.",
+      "Chưa tới 30 chữ. Có đủ bốn ý của thẻ, và một chuyện cụ thể."
+     ]
+    },
+    {
+     "q": "Opening",
+     "a": "The person who comes to mind is Hoa, who used to sit at the desk next to mine in my first job.",
+     "think": [
+      "Vào thẳng. Không cần *Today I am going to talk about a person who has helped me*, câu đó chỉ lặp lại đề."
+     ]
+    },
+    {
+     "q": "The story",
+     "a": "The night before my first big presentation, my laptop simply died. It was about seven o'clock, everyone was leaving, and I was close to tears. Hoa already had her coat on. She looked at me, took it off again, and put her own computer on my desk. We rebuilt the whole thing together, and we didn't get out until eleven.",
+     "think": [
+      "Có thời gian, hành động nối nhau. *Took it off again* cho thấy sự tử tế mà không cần chữ *kind*.",
+      "Quá khứ đơn cho hành động chính, quá khứ tiếp diễn cho bối cảnh (*everyone was leaving*)."
+     ]
+    },
+    {
+     "q": "Feelings and meaning",
+     "a": "At first I was embarrassed, to be honest. I hardly knew her. But mostly I felt relieved, and later I was grateful in a way that's lasted. When somebody new joins our team now, I try to be the one who takes the coat off.",
+     "think": [
+      "Ba cảm xúc theo thời gian, không chỉ *I felt very happy*.",
+      "Câu cuối quay lại hình ảnh cái áo khoác, bài nói khép lại gọn."
+     ]
+    }
+   ],
+   "end": "Bài nói này chỉ có **một** sự việc. Kể một việc cho kỹ dễ hơn và hay hơn liệt kê năm việc."
+  },
+  "try": {
+   "text": "Describe an older person you admire.",
+   "steps": [
+    {
+     "ask": "Nên ghi gì vào giấy trong một phút?",
+     "choices": [
+      "Câu mở đầu viết đầy đủ",
+      "Từ khoá cho từng ý, nhiều nhất ở phần câu chuyện"
+     ],
+     "a": 1,
+     "why": "Viết cả câu tốn hết thời gian, và khi nói bạn sẽ đọc thay vì nói."
+    },
+    {
+     "ask": "Câu nào cho thấy *hard-working* mà không dùng từ đó?",
+     "choices": [
+      "*She works very hard every day.*",
+      "*She's seventy-two, and she still opens her shop at five every morning.*"
+     ],
+     "a": 1,
+     "why": "Con số và hành động khiến người nghe tự thấy."
+    },
+    {
+     "ask": "Câu mở nào tốt hơn?",
+     "choices": [
+      "*I'd like to tell you about my neighbour, Mr Binh, who learned to swim at the age of sixty-eight.*",
+      "*There are many older people that I admire in my life.*"
+     ],
+     "a": 0,
+     "why": "Có người thật và một chi tiết khiến người nghe tò mò."
+    },
+    {
+     "ask": "Bạn mới nói 50 giây mà hết ý. Làm gì?",
+     "choices": [
+      "Nói *That's all* và dừng",
+      "Thêm: *I remember one morning when…*"
+     ],
+     "a": 1,
+     "why": "Mở thêm một chuyện nhỏ là cách kéo dài dễ nhất."
+    }
+   ]
+  }
+ },
+ "s-place": {
+  "know": [
+   {
+    "h": "Tả bằng giác quan",
+    "p": "Mỗi giác quan cho bạn một câu. Bốn câu là đủ 20 giây.",
+    "table": {
+     "head": [
+      "Giác quan",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Thấy",
+       "*The walls are covered with old maps.*"
+      ],
+      [
+       "Nghe",
+       "*All you can hear is the clock.*"
+      ],
+      [
+       "Ngửi",
+       "*It smells of coffee and wet coats.*"
+      ],
+      [
+       "Chạm, nhiệt",
+       "*Even in August it's cool in there.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Trình tự tả",
+    "p": "Từ ngoài vào trong, hoặc từ thứ thấy đầu tiên tới thứ phải nhìn kỹ mới thấy. Trình tự giúp bạn không bị lặp và không quên ý.",
+    "table": {
+     "head": [
+      "Cụm nối",
+      "Dùng khi"
+     ],
+     "rows": [
+      [
+       "*From the outside, it looks like…*",
+       "mở đầu"
+      ],
+      [
+       "*When you go in, the first thing you notice is…*",
+       "bước vào"
+      ],
+      [
+       "*If you look more closely, …*",
+       "chi tiết nhỏ"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Hiện tại hay quá khứ?",
+    "list": [
+     "Nơi vẫn còn và bạn vẫn tới: **hiện tại đơn**.",
+     "Chuyến đi đã qua: **quá khứ đơn** cho việc đã làm, **hiện tại** cho nơi đó: *We stayed in a village which **lies** on a lake.*",
+     "Lẫn thì là lỗi hay gặp nhất của thẻ này. Khi luyện, nghe lại và chỉ soi động từ."
+    ]
+   }
+  ],
+  "walk": {
+   "text": "Describe a café or restaurant you like.\nYou should say: where it is; what it looks like; what you usually do there; and explain why you like it.",
+   "items": [
+    {
+     "q": "One minute of notes",
+     "a": "",
+     "think": [
+      "**where:** hẻm sau chợ. **looks:** ngoài như gara; trong: ghế lệch, sách cũ, mèo. **do:** sáng thứ Bảy, cùng một bàn, đọc. **why:** chủ quán nhớ, không ai giục."
+     ]
+    },
+    {
+     "q": "Opening and place",
+     "a": "There's a café behind the central market that most people walk straight past, because from the outside it looks like a garage.",
+     "think": [
+      "Một câu cho cả vị trí lẫn đặc điểm lạ. *Walk straight past* gợi tò mò."
+     ]
+    },
+    {
+     "q": "Take the listener inside",
+     "a": "When you go in, the first thing you notice is that none of the chairs match. There must be thirty of them, all different. The walls are lined with old books, it smells of cinnamon, and there's usually a fat grey cat asleep on the newspapers.",
+     "think": [
+      "Đi từ thứ thấy đầu tiên tới chi tiết nhỏ. Có nhìn, ngửi, và một nhân vật là con mèo."
+     ]
+    },
+    {
+     "q": "Habit and reason",
+     "a": "I'm there most Saturday mornings, always at the table by the window. I order the same thing, and the owner brings it before I've sat down. I suppose that's what I like about it. In most cafés you feel that somebody's waiting for your chair. In this one, I once fell asleep, and they turned the music down.",
+     "think": [
+      "Hiện tại đơn cho thói quen, quá khứ đơn cho một lần cụ thể (*I once fell asleep*).",
+      "Lý do được **chứng minh** bằng một chuyện nhỏ, không phải bằng tính từ *friendly*."
+     ]
+    }
+   ],
+   "end": "Câu cuối cùng, *they turned the music down*, nói lên sự tử tế của quán hơn mọi lời khen."
+  },
+  "try": {
+   "text": "Describe a room in your home that you like.",
+   "steps": [
+    {
+     "ask": "Câu nào dẫn người nghe **vào** căn phòng?",
+     "choices": [
+      "*The room is nice and comfortable.*",
+      "*When you open the door, the first thing you see is a huge window with a mango tree right behind it.*"
+     ],
+     "a": 1,
+     "why": "Có hành động mở cửa, có hình ảnh đầu tiên."
+    },
+    {
+     "ask": "Thêm một giác quan khác thị giác:",
+     "choices": [
+      "*In the morning you can hear the woman next door singing.*",
+      "*The walls are white and the desk is brown.*"
+     ],
+     "a": 0,
+     "why": "Âm thanh. Câu hai vẫn chỉ là nhìn."
+    },
+    {
+     "ask": "Sửa lỗi: *There have a big bookshelf.*",
+     "choices": [
+      "*There is a big bookshelf.*",
+      "*It have a big bookshelf.*"
+     ],
+     "a": 0,
+     "why": "*There is* + danh từ số ít."
+    },
+    {
+     "ask": "Câu nào trả lời *why you like it* tốt nhất?",
+     "choices": [
+      "*Because it is very beautiful.*",
+      "*It's the only place in the flat where nobody asks me for anything.*"
+     ],
+     "a": 1,
+     "why": "Lý do riêng, thật, và hơi hài hước."
+    }
+   ]
+  }
+ },
+ "s-object": {
+  "know": [
+   {
+    "h": "Tả một vật bằng bốn câu",
+    "table": {
+     "head": [
+      "Câu",
+      "Mẫu"
+     ],
+     "rows": [
+      [
+       "Là gì",
+       "*It's a small wooden box.*"
+      ],
+      [
+       "Trông thế nào",
+       "*It's about the size of a book, and the lid is scratched.*"
+      ],
+      [
+       "Từ đâu có",
+       "*It used to belong to my aunt.*"
+      ],
+      [
+       "Dùng làm gì",
+       "*I keep letters in it.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Không biết tên thì tả công dụng",
+    "p": "Kỹ năng này được đánh giá cao, vì nó cho thấy bạn xoay xở được.",
+    "table": {
+     "head": [
+      "Bạn muốn nói",
+      "Nói được"
+     ],
+     "rows": [
+      [
+       "cái mở nắp chai",
+       "*a little metal thing for taking the top off a bottle*"
+      ],
+      [
+       "đồ gọt hoa quả",
+       "*a kind of knife for taking the skin off fruit*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Từ vật tới người",
+    "p": "Đồ vật được nhớ vì người tặng, vì nơi mua, vì lúc dùng. Hỏi: *nếu mất nó, mình mất điều gì ngoài tiền?* Câu trả lời chính là phần *explain why*."
+   }
+  ],
+  "walk": {
+   "text": "Describe something you bought that you are happy with.\nYou should say: what it is; where you bought it; how often you use it; and explain why you are happy with it.",
+   "items": [
+    {
+     "q": "One minute of notes",
+     "a": "",
+     "think": [
+      "**what:** nồi gang xanh, nặng. **where:** chợ đồ cũ, bà bán không biết giá. **often:** 3–4 lần một tuần. **why:** trước không nấu; giờ Chủ nhật bạn tới ăn."
+     ]
+    },
+    {
+     "q": "Describe it",
+     "a": "It's a cooking pot, an old iron one, dark blue on the outside and white inside. It weighs about as much as a small child.",
+     "think": [
+      "Ba nét tả, câu cuối so sánh hài hước cho dễ hình dung."
+     ]
+    },
+    {
+     "q": "Where it came from",
+     "a": "I found it at a second-hand market about three years ago. The woman who was selling it had no idea what it was, and neither had I, really. I just liked the colour. It was only when I got home and looked it up that I realised it was worth ten times what I'd paid.",
+     "think": [
+      "*Neither had I*, *It was only when… that*: cấu trúc tốt, đặt trong một chuyện thật nên không gượng."
+     ]
+    },
+    {
+     "q": "Why it matters",
+     "a": "I use it three or four times a week. But the reason I'm so happy with it isn't the price. Before I had it, I didn't cook. I lived on toast. Then I felt I had to do something with this beautiful pot, so I learned to make one soup, and then another. Now a few friends come round every Sunday, and we eat whatever's in it. So I went out to buy a pot, and I came home with a Sunday tradition.",
+     "think": [
+      "Trả lời *how often* trong một câu, dành thời gian cho *why*.",
+      "*The reason … isn't the price* tạo sự chờ đợi. Câu cuối tóm lại bằng một phép đối."
+     ]
+    }
+   ],
+   "end": "Đồ vật là cái nồi, nhưng bài nói kể về người chủ đã thay đổi. Đó là điều khiến hai phút trôi nhanh."
+  },
+  "try": {
+   "text": "Describe a book that you enjoyed.",
+   "steps": [
+    {
+     "ask": "Câu nào tả sách mà không kể lể cốt truyện?",
+     "choices": [
+      "*First he goes to London, then he meets a woman, then they go to Paris, then…*",
+      "*It's about a man who inherits a lighthouse and has no idea how to run it.*"
+     ],
+     "a": 1,
+     "why": "Một câu tóm ý là đủ. Đề hỏi *vì sao bạn thích*, không hỏi cốt truyện."
+    },
+    {
+     "ask": "*I was given it by a friend.* Câu này dùng cấu trúc gì?",
+     "choices": [
+      "Bị động",
+      "So sánh"
+     ],
+     "a": 0,
+     "why": "*I was given* = ai đó đưa cho tôi. Bị động nghe tự nhiên khi nói về quà."
+    },
+    {
+     "ask": "Chọn câu đúng:",
+     "choices": [
+      "*I have this book for ten years.*",
+      "*I've had this book for ten years.*"
+     ],
+     "a": 1,
+     "why": "Từ quá khứ tới nay → hiện tại hoàn thành."
+    },
+    {
+     "ask": "Câu nào nối từ vật tới người?",
+     "choices": [
+      "*The book has 300 pages.*",
+      "*My friend had written notes in the margins, so reading it was like talking to her.*"
+     ],
+     "a": 1,
+     "why": "Cho thấy vì sao cuốn sách **này** đặc biệt với bạn."
+    }
+   ]
+  }
+ },
+ "s-event": {
+  "know": [
+   {
+    "h": "Ba thì của một câu chuyện",
+    "table": {
+     "head": [
+      "Thì",
+      "Dùng cho",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Quá khứ tiếp diễn",
+       "khung cảnh đang diễn ra",
+       "*It **was raining** and we **were waiting** for the bus.*"
+      ],
+      [
+       "Quá khứ đơn",
+       "các hành động nối nhau",
+       "*A man **came** up and **asked** me for a pen.*"
+      ],
+      [
+       "Quá khứ hoàn thành",
+       "việc xảy ra trước đó",
+       "*I realised I**'d left** my bag on the train.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Cấu trúc bốn nhịp của câu chuyện",
+    "list": [
+     "**Bình thường:** mọi việc đang thế nào.",
+     "**Bỗng nhiên:** chuyện gì phá vỡ sự bình thường.",
+     "**Xử lý:** ai đã làm gì. Đây là phần dài nhất.",
+     "**Sau đó:** kết quả và điều còn lại trong bạn."
+    ]
+   },
+   {
+    "h": "Kể bằng lời thoại",
+    "p": "Một câu nói trực tiếp làm chuyện sống hẳn, lại dễ về ngữ pháp vì không phải đổi thì.",
+    "table": {
+     "head": [
+      "Gián tiếp",
+      "Trực tiếp"
+     ],
+     "rows": [
+      [
+       "*He told me that I should not worry.*",
+       "*He just said, 'Don't worry, it happens to everyone.'*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "Describe a time when you got lost.\nYou should say: where you were; how you got lost; what you did; and explain how you felt.",
+   "items": [
+    {
+     "q": "One minute of notes",
+     "a": "",
+     "think": [
+      "**where:** Kyoto, tối, một mình. **how:** điện thoại hết pin, rẽ vì thấy đèn lồng. **did:** hỏi ông cụ dắt chó; không nói chung tiếng; ông dắt đi 20 phút. **felt:** vui → sợ → ấm lòng."
+     ]
+    },
+    {
+     "q": "Normal",
+     "a": "This was in Kyoto, about five years ago. I was travelling alone, and it was my first evening there. I was walking back to my hotel, feeling rather proud of myself, because I'd managed to order dinner in Japanese.",
+     "think": [
+      "Quá khứ tiếp diễn dựng cảnh. *I'd managed*: việc xảy ra trước.",
+      "Cảm giác *proud* ở đây làm cú ngã sau đó thú vị hơn."
+     ]
+    },
+    {
+     "q": "Suddenly, and what I did",
+     "a": "Then I saw a little street full of paper lanterns, and I turned into it, just to take a photo. Ten minutes later my phone died, and I realised that every street looked exactly the same. I walked in circles for almost an hour. In the end I stopped an old man with a dog and showed him the name of my hotel. He looked at it, looked at me, said one word, 'Come', and walked with me for twenty minutes.",
+     "think": [
+      "*Then, Ten minutes later, In the end*: ba mốc thời gian, người nghe không bị lạc cùng bạn.",
+      "Một từ thoại, *Come*, đủ thấy người đó."
+     ]
+    },
+    {
+     "q": "Feelings and what stayed",
+     "a": "I'd been frightened, I won't pretend I wasn't. But by the time we got there I felt almost sorry that it was over. We hadn't been able to say anything to each other, and yet it's the clearest memory I have of the whole trip. I never did get my photo of the lanterns.",
+     "think": [
+      "Cảm xúc thay đổi: *frightened* → *sorry that it was over*.",
+      "Câu cuối nhắc lại chi tiết đầu câu chuyện."
+     ]
+    }
+   ],
+   "end": "Bốn nhịp giúp bạn không bao giờ bí: nếu đang ở nhịp 2, bạn biết ngay nhịp 3 cần gì."
+  },
+  "try": {
+   "text": "Describe a time when you helped somebody.",
+   "steps": [
+    {
+     "ask": "Sắp xếp: câu nào là nhịp **Bình thường**?",
+     "choices": [
+      "*I was waiting for a lift after work, and I was tired.*",
+      "*A woman suddenly sat down on the floor.*",
+      "*She sent me a card a week later.*"
+     ],
+     "a": 0,
+     "why": "Dựng cảnh bằng quá khứ tiếp diễn."
+    },
+    {
+     "ask": "Chọn câu đúng thì cho nhịp **Bỗng nhiên**:",
+     "choices": [
+      "*Suddenly a woman was sitting down on the floor.*",
+      "*Suddenly a woman sat down on the floor.*"
+     ],
+     "a": 1,
+     "why": "Hành động bất ngờ, xảy ra một lần: quá khứ đơn."
+    },
+    {
+     "ask": "Chọn lời thoại phù hợp:",
+     "choices": [
+      "*I told her that she should breathe slowly.*",
+      "*I said, 'Look at me. Breathe with me.'*"
+     ],
+     "a": 1,
+     "why": "Lời trực tiếp ngắn, đúng tình huống gấp."
+    },
+    {
+     "ask": "Câu nào đúng?",
+     "choices": [
+      "*I was very surprised.*",
+      "*I was very surprising.*"
+     ],
+     "a": 0,
+     "why": "Người cảm thấy: -ed."
+    }
+   ]
+  }
+ },
+ "s-opinion": {
+  "know": [
+   {
+    "h": "Part 1 hỏi về bạn, Part 3 hỏi về mọi người",
+    "table": {
+     "head": [
+      "Part 1",
+      "Part 3"
+     ],
+     "rows": [
+      [
+       "*Do **you** like reading?*",
+       "*Why do **some people** never read?*"
+      ],
+      [
+       "trả lời bằng *I*",
+       "trả lời bằng *people, children, companies, society*"
+      ],
+      [
+       "15–25 giây",
+       "40–60 giây"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Mở rộng câu trả lời bằng ba câu hỏi",
+    "p": "Sau khi nêu ý, tự hỏi: **Vì sao? Ví dụ? Còn trường hợp ngược lại?** Trả lời đủ ba câu là đã có 45 giây."
+   },
+   {
+    "h": "Mức chắc chắn",
+    "p": "Người nói tốt hiếm khi nói *all, always, never*. Họ chỉnh mức độ.",
+    "table": {
+     "head": [
+      "Quá mạnh",
+      "Tự nhiên hơn"
+     ],
+     "rows": [
+      [
+       "*Young people never read.*",
+       "*Young people **tend to** read less than they used to.*"
+      ],
+      [
+       "*Money makes people unhappy.*",
+       "*Money **doesn't necessarily** make people happy.*"
+      ],
+      [
+       "*Everyone knows that…*",
+       "***Most people would agree** that…*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Không có ý kiến thì sao?",
+    "p": "Giám khảo chấm tiếng Anh, không chấm quan điểm. Chọn bên **dễ nói hơn**, hoặc chia trường hợp: *It depends on… If…, then… But if…*"
+   }
+  ],
+  "walk": {
+   "text": "Should museums be free?",
+   "items": [
+    {
+     "q": "Opinion",
+     "a": "I think they should, yes, at least for the people who live in the city.",
+     "think": [
+      "Trả lời thẳng, có giới hạn (*at least for*). Giới hạn cho bạn thứ để nói tiếp."
+     ]
+    },
+    {
+     "q": "Why?",
+     "a": "Local people have already paid for them through their taxes, and if you have to buy a ticket each time, you'll only go once a year. If it's free, you can pop in for twenty minutes to see one painting.",
+     "think": [
+      "Lý do 1: đã đóng thuế. Lý do 2: miễn phí thì tới thường hơn.",
+      "*If it's free, you can…*: câu điều kiện dùng để giải thích."
+     ]
+    },
+    {
+     "q": "Example",
+     "a": "In my city they tried it on Sundays, and you suddenly saw whole families there, with grandparents and everything.",
+     "think": [
+      "Một câu là đủ. Ví dụ nhỏ, có hình ảnh."
+     ]
+    },
+    {
+     "q": "The other side, and close",
+     "a": "Having said that, I wouldn't mind charging tourists. They're only there once, and the money has to come from somewhere.",
+     "think": [
+      "*Having said that* mở mặt khác.",
+      "Tổng cộng khoảng 45 giây. Bốn nhịp, không nhịp nào khó."
+     ]
+    }
+   ],
+   "end": "Khi luyện, hãy đếm trên ngón tay: ý kiến, vì sao, ví dụ, mặt khác. Hết bốn ngón là dừng."
+  },
+  "try": {
+   "text": "Do children spend too much time indoors?",
+   "steps": [
+    {
+     "ask": "Chọn câu mở phù hợp với Part 3:",
+     "choices": [
+      "*I stay indoors a lot.*",
+      "*I'd say many of them do, especially in big cities.*"
+     ],
+     "a": 1,
+     "why": "Nói về trẻ em nói chung, có mức độ (*many of them*, *especially*)."
+    },
+    {
+     "ask": "Chọn câu **vì sao**:",
+     "choices": [
+      "*It isn't only because of screens. Parents worry about traffic, so they'd rather keep them inside.*",
+      "*It is a big problem in our modern society nowadays.*"
+     ],
+     "a": 0,
+     "why": "Có nguyên nhân cụ thể. Câu hai không thêm thông tin."
+    },
+    {
+     "ask": "Chọn câu nói đúng mức:",
+     "choices": [
+      "*All children hate going outside.*",
+      "*Children tend to choose whatever is easiest.*"
+     ],
+     "a": 1,
+     "why": "*Tend to* tránh khẳng định tuyệt đối."
+    },
+    {
+     "ask": "Sửa: *Parents should to let them play outside.*",
+     "choices": [
+      "*Parents should let them play outside.*",
+      "*Parents should letting them play outside.*"
+     ],
+     "a": 0,
+     "why": "*Should* + nguyên mẫu; *let somebody do*."
+    }
+   ]
+  }
+ },
+ "s-compare": {
+  "know": [
+   {
+    "h": "Chọn tiêu chí trước khi nói",
+    "p": "Năm tiêu chí dùng được cho hầu hết câu so sánh: **tiền, thời gian, tiện lợi, quan hệ giữa người với người, sức khoẻ**. Chọn hai."
+   },
+   {
+    "h": "Nói về thay đổi",
+    "table": {
+     "head": [
+      "Ý",
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Trước có, nay không",
+       "*used to*",
+       "*Families **used to** eat together.*"
+      ],
+      [
+       "Đã thay đổi tới nay",
+       "hiện tại hoàn thành",
+       "*Prices **have doubled**.*"
+      ],
+      [
+       "Đang thay đổi",
+       "hiện tại tiếp diễn",
+       "*People **are getting** married later.*"
+      ],
+      [
+       "Không còn",
+       "*not … any more*",
+       "*Nobody writes letters **any more**.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Mẫu so sánh hay",
+    "table": {
+     "head": [
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "*nowhere near as … as*",
+       "*It's **nowhere near as** cheap **as** it was.*"
+      ],
+      [
+       "*the more …, the more …*",
+       "***The more** we own, **the more** we worry.*"
+      ],
+      [
+       "*rather than*",
+       "*They text **rather than** phone.*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "How is the way children play today different from the past?",
+   "items": [
+    {
+     "q": "Pick two criteria",
+     "a": "",
+     "think": [
+      "**Nơi chơi:** ngoài đường → trong nhà. **Chơi với ai:** trẻ cùng xóm → bạn trên mạng hoặc một mình."
+     ]
+    },
+    {
+     "q": "Criterion 1",
+     "a": "I think the biggest difference is where they play. When my parents were children, they were out in the street until somebody shouted that dinner was ready, whereas now most games happen indoors, often on a screen.",
+     "think": [
+      "Hai bên trong **một** câu, nối bằng *whereas*. Có hình ảnh gọi về ăn cơm."
+     ]
+    },
+    {
+     "q": "Criterion 2",
+     "a": "It's also a question of who they play with. In those days you played with whoever lived nearby, older or younger. These days it's more organised. Children go to football on Tuesday and piano on Thursday, always with others of the same age.",
+     "think": [
+      "*In those days / These days* là cặp mốc rõ ràng."
+     ]
+    },
+    {
+     "q": "Close with a balance",
+     "a": "I don't want to say it was all better before. Children are certainly safer now, and some of those computer games are extremely clever. But I do think they've lost a bit of freedom.",
+     "think": [
+      "Thừa nhận mặt tốt của hiện tại rồi mới kết. *They've lost*: hiện tại hoàn thành cho thay đổi tới nay."
+     ]
+    }
+   ],
+   "end": "Mỗi tiêu chí là một cặp *xưa – nay* trọn vẹn. Người nghe không phải nhớ bên này để chờ bên kia."
+  },
+  "try": {
+   "text": "Do older people and younger people travel in different ways?",
+   "steps": [
+    {
+     "ask": "Chọn hai tiêu chí dễ so nhất:",
+     "choices": [
+      "cách đặt chỗ và tốc độ đi",
+      "màu va li và thời tiết"
+     ],
+     "a": 0,
+     "why": "Hai tiêu chí này có khác biệt thật giữa các thế hệ."
+    },
+    {
+     "ask": "Câu nào so hai bên trong một câu?",
+     "choices": [
+      "*Young people book online. Old people are different.*",
+      "*Younger travellers book everything on their phones, whereas my parents still like to talk to a real person.*"
+     ],
+     "a": 1,
+     "why": "*Whereas* nối hai vế rõ ràng, có ví dụ."
+    },
+    {
+     "ask": "Chọn câu đúng:",
+     "choices": [
+      "*Older people are more slower.*",
+      "*Older people tend to travel more slowly.*"
+     ],
+     "a": 1,
+     "why": "Không dùng *more* + *-er*. *Slowly* là trạng từ cho *travel*."
+    },
+    {
+     "ask": "Chọn câu đóng hay:",
+     "choices": [
+      "*But both are looking for the same thing, really, a few days that feel different.*",
+      "*So they are different.*"
+     ],
+     "a": 0,
+     "why": "Chỉ ra điểm chung sau khi nói khác nhau."
+    }
+   ]
+  }
+ },
+ "s-future": {
+  "know": [
+   {
+    "h": "Chuỗi nhân quả ba mắt xích",
+    "p": "Người mới thường nói một nguyên nhân rồi nhảy sang nguyên nhân khác. Hãy đi sâu một chuỗi trước.",
+    "table": {
+     "head": [
+      "Mắt xích",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Việc 1",
+       "*Houses in the centre have become expensive,*"
+      ],
+      [
+       "→ dẫn tới",
+       "*so young families move further out,*"
+      ],
+      [
+       "→ dẫn tới",
+       "*which means they spend two hours a day in the car.*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Thang chắc chắn khi dự đoán",
+    "table": {
+     "head": [
+      "Mức",
+      "Cách nói"
+     ],
+     "rows": [
+      [
+       "Gần như chắc",
+       "*It's bound to happen. / There's no doubt that…*"
+      ],
+      [
+       "Có khả năng",
+       "*It'll probably… / It's likely to…*"
+      ],
+      [
+       "Có thể",
+       "*It might… / There's a chance that…*"
+      ],
+      [
+       "Khó xảy ra",
+       "*I doubt that… / It's unlikely to…*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Câu điều kiện cho đề xuất",
+    "p": "*If* + quá khứ, *would* + nguyên mẫu: nói về điều chưa có. *If buses **were** free, more people **would** use them.* Dùng cho mọi câu *What could be done?*"
+   }
+  ],
+  "walk": {
+   "text": "Why are people sleeping less than before, and what could be done about it?",
+   "items": [
+    {
+     "q": "The main cause, as a chain",
+     "a": "I think it largely comes down to the phone beside the bed. You mean to look at one message, one thing leads to another, and suddenly it's half past midnight.",
+     "think": [
+      "Một chuỗi ba bước, có hình ảnh ai cũng nhận ra. *You* ở đây là *mọi người nói chung*."
+     ]
+    },
+    {
+     "q": "A second cause",
+     "a": "Work plays a part as well. A lot of people can now be reached at any hour, so the day never really ends.",
+     "think": [
+      "*Plays a part as well* thêm nguyên nhân mà không cần *Secondly*. *So* nối kết quả."
+     ]
+    },
+    {
+     "q": "What could be done",
+     "a": "As for what could be done, I'm not sure governments can do much. But companies could. If they simply stopped sending messages after seven in the evening, people would have a couple of hours to slow down.",
+     "think": [
+      "*As for…* báo đã sang câu hỏi thứ hai.",
+      "Đủ ba phần: ai (*companies*), làm gì (*stopped sending*), kết quả (*would have a couple of hours*)."
+     ]
+    },
+    {
+     "q": "How likely?",
+     "a": "Will it happen? In a few countries it already has, so I'd say it's possible. I'm less hopeful about the phones.",
+     "think": [
+      "Tự hỏi rồi tự trả lời để chuyển sang dự đoán. Kết ngắn, có chút hài."
+     ]
+    }
+   ],
+   "end": "Câu hỏi có hai phần thì trả lời đủ hai phần. *As for…* là cách nối đơn giản nhất."
+  },
+  "try": {
+   "text": "Will people still use cash in twenty years?",
+   "steps": [
+    {
+     "ask": "Chọn câu mở có mức chắc chắn phù hợp:",
+     "choices": [
+      "*Cash will be dead.*",
+      "*Very few people will, I expect.*"
+     ],
+     "a": 1,
+     "why": "Dự đoán vừa mức, không tuyệt đối."
+    },
+    {
+     "ask": "Chọn chuỗi giải thích tốt:",
+     "choices": [
+      "*Paying by phone is quick, so shops prefer it, and once shops stop taking cash, everyone has to change.*",
+      "*Phones are good. Cash is bad. Banks are big.*"
+     ],
+     "a": 0,
+     "why": "Ba mắt xích nối nhau bằng *so, and once*."
+    },
+    {
+     "ask": "Sửa: *People will can pay with their face.*",
+     "choices": [
+      "*People will be able to pay with their face.*",
+      "*People can will pay with their face.*"
+     ],
+     "a": 0,
+     "why": "*Will be able to*."
+    },
+    {
+     "ask": "Chọn câu nêu ngoại lệ:",
+     "choices": [
+      "*That said, I can't see my grandmother giving up her purse.*",
+      "*In conclusion, thank you for listening.*"
+     ],
+     "a": 0,
+     "why": "*That said* + một ví dụ cụ thể. Khi nói không cần *In conclusion*."
+    }
+   ]
+  }
+ },
+ "s-sound": {
+  "know": [
+   {
+    "h": "Âm cuối quyết định ngữ pháp",
+    "p": "Khi bỏ âm cuối, người nghe không biết bạn sai ngữ pháp hay sai phát âm, và bạn mất điểm ở cả hai.",
+    "table": {
+     "head": [
+      "Bạn định nói",
+      "Bỏ âm cuối thì nghe như"
+     ],
+     "rows": [
+      [
+       "*He work**s** here.*",
+       "*He work here.* (sai ngôi)"
+      ],
+      [
+       "*I walk**ed** home.*",
+       "*I walk home.* (sai thì)"
+      ],
+      [
+       "*two book**s***",
+       "*two book* (sai số nhiều)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Ba cách đọc -ed",
+    "table": {
+     "head": [
+      "Đọc",
+      "Sau âm",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "/t/",
+       "vô thanh: p, k, f, s, sh, ch",
+       "*stopped, looked, washed*"
+      ],
+      [
+       "/d/",
+       "hữu thanh và nguyên âm",
+       "*played, called, moved*"
+      ],
+      [
+       "/ɪd/",
+       "t, d",
+       "*wanted, needed*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Trọng âm câu: nhấn từ mang tin",
+    "p": "Danh từ, động từ chính, tính từ, từ phủ định được nhấn. *A, the, to, of, was, and* thì lướt nhanh. Đọc thử: *I've BEEN there THREE years NOW.* Nếu mọi từ to như nhau, người nghe mệt."
+   },
+   {
+    "h": "Nối âm",
+    "p": "Phụ âm cuối + nguyên âm đầu thì dính lại.",
+    "table": {
+     "head": [
+      "Viết",
+      "Đọc liền"
+     ],
+     "rows": [
+      [
+       "*pick it up*",
+       "*pi-ki-tup*"
+      ],
+      [
+       "*an hour ago*",
+       "*a-nou-ra-go*"
+      ],
+      [
+       "*not at all*",
+       "*no-ta-tall*"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Trôi chảy không phải là nói nhanh",
+    "p": "Nói vừa phải, dừng **sau một cụm ý** thay vì giữa cụm. Dừng đúng chỗ nghe như đang nghĩ. Dừng giữa chừng nghe như đang tìm từ.",
+    "table": {
+     "head": [
+      "Dừng sai chỗ",
+      "Dừng đúng chỗ"
+     ],
+     "rows": [
+      [
+       "*I went to / the / market with / my mother.*",
+       "*I went to the market / with my mother.*"
+      ]
+     ]
+    }
+   }
+  ],
+  "walk": {
+   "text": "Read this aloud:\nI usually walk to work, because it's only fifteen minutes and I like to look at the shops.",
+   "items": [
+    {
+     "q": "Mark the pauses",
+     "a": "I usually walk to work, / because it's only fifteen minutes / and I like to look at the shops.",
+     "think": [
+      "Ba cụm ý, hai chỗ dừng. Không dừng trong cụm."
+     ]
+    },
+    {
+     "q": "Mark the stress",
+     "a": "I USually WALK to WORK, / because it's only FIFTEEN MINutes / and I LIKE to LOOK at the SHOPS.",
+     "think": [
+      "Từ viết hoa đọc rõ, cao hơn một chút. *To, it's, and, at the* lướt nhẹ.",
+      "*Fifteen* nhấn *-teen* để không bị nghe thành *fifty*."
+     ]
+    },
+    {
+     "q": "Check the endings",
+     "a": "walK, worK, minuteS, likE → /k/, looK, shopS",
+     "think": [
+      "Sáu âm cuối. *Walk* và *work* chỉ khác nguyên âm: *walk* tròn môi, *work* môi thả lỏng. Chữ *l* trong *walk* không đọc."
+     ]
+    },
+    {
+     "q": "Join the words",
+     "a": "it's_only, look_at",
+     "think": [
+      "*It's only* đọc liền thành *it-sonly*, *look at* thành *loo-kat*.",
+      "Thu âm ba lần: lần 1 chú ý chỗ dừng, lần 2 chú ý nhấn, lần 3 đọc tự nhiên. So lần 1 và lần 3."
+     ]
+    }
+   ],
+   "end": "Mỗi ngày chọn **một** thứ để nghe lại trong bản thu của mình: hôm nay chỉ nghe âm cuối, ngày mai chỉ nghe chỗ dừng. Nghe mọi thứ cùng lúc thì không sửa được gì."
+  },
+  "try": {
+   "text": "Read aloud: She worked as a teacher for ten years, and then she opened a bakery.",
+   "steps": [
+    {
+     "ask": "*Worked* đọc -ed thế nào?",
+     "choices": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": 0,
+     "why": "Sau /k/ vô thanh → /t/."
+    },
+    {
+     "ask": "*Opened* đọc -ed thế nào?",
+     "choices": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": 1,
+     "why": "Sau /n/ hữu thanh → /d/. Không đọc thành *open-ned*."
+    },
+    {
+     "ask": "Chỗ dừng tự nhiên nhất:",
+     "choices": [
+      "*She worked as / a teacher for / ten years*",
+      "*She worked as a teacher for ten years, / and then she opened a bakery.*"
+     ],
+     "a": 1,
+     "why": "Dừng giữa hai mệnh đề."
+    },
+    {
+     "ask": "Các từ nên nhấn:",
+     "choices": [
+      "*as, a, for, and, then*",
+      "*worked, teacher, ten, years, opened, bakery*"
+     ],
+     "a": 1,
+     "why": "Từ mang thông tin."
+    },
+    {
+     "ask": "*Worked as a* nối âm thế nào?",
+     "choices": [
+      "*work-tas-sa*",
+      "*worked / as / a*"
+     ],
+     "a": 0,
+     "why": "Phụ âm cuối dính vào nguyên âm đầu của từ sau."
+    }
+   ]
+  }
+ }
+}

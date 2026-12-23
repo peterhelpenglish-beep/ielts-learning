@@ -11,7 +11,7 @@ export const vi = (tag, s, attrs = '') => `<${tag} lang="vi" ${attrs}>${md(s)}</
 export const words = s => s.trim().split(/\s+/).filter(Boolean).length;
 
 const KEY = 'ielts-reading-v1';
-export let store = { lessons: {}, tests: {}, sets: {}, essays: {}, wrong: {}, dictation: {} };
+export let store = { lessons: {}, tests: {}, sets: {}, essays: {}, wrong: {}, dictation: {}, talks: {} };
 try { store = { ...store, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { }
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch { } };
 
@@ -21,7 +21,7 @@ export const getJSON = async f => {
   return r.json();
 };
 export const data = {}; // filled in by main.js: notes, reading, listening, writing
-export const SKILLS = { reading: 'Reading', listening: 'Listening', writing: 'Writing' };
+export const SKILLS = { reading: 'Reading', listening: 'Listening', writing: 'Writing', speaking: 'Speaking' };
 
 export const picture = (src, alt) => `<a class="zoom" href="${esc(src)}" target="_blank" rel="noopener" title="Open the picture on its own"><img class="dia" src="${esc(src)}" alt="${esc(alt)}"></a>`;
 export const clip = src => src ? `<button type="button" class="clip" data-clip="${esc(src)}">Listen</button>` : '';

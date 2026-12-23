@@ -7,7 +7,7 @@ import sys
 KEYS = {"tfng": ["TRUE", "FALSE", "NOT GIVEN"], "ynng": ["YES", "NO", "NOT GIVEN"]}
 VIETNAMESE = re.compile("[ăâđêôơưĂÂĐÊÔƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]")
 EXPLAIN = {"why", "what", "rule", "order", "steps", "errors", "cases", "signals", "tactics", "basics", "hard", "tips", "notes", "analysis",
-           "know", "think", "end", "ask", "choices"}
+           "know", "think", "end", "ask", "choices", "note"}
 err = []
 
 
@@ -128,7 +128,23 @@ if os.path.isdir("data/writing"):
                 err.append(f"writing {t['title']}: unknown task {i}")
     print(f"writing: {len(types)} lessons, {len(tasks)} tasks with model answers, {len(w['tests'])} tests")
 
-for skill in ["reading", "listening", "writing"]:
+s = {f: load(f"data/speaking/{f}.json") for f in ["lessons", "practice", "tests"]}
+kinds, topics = {l["id"] for l in s["lessons"]["lessons"]}, {p["id"]: p for p in s["practice"]}
+for l in s["lessons"]["lessons"]:
+    if topics.get(l["sample"], {}).get("type") != l["id"]:
+        err.append(f"speaking lesson {l['id']}: the sample is not of this type")
+    english(f"speaking lesson {l['id']}", {**l, "structure": "", "phrases": [p[1] for p in l["phrases"]], "fixes": [f[:2] for f in l["fixes"]]})
+for p in s["practice"]:
+    english(f"speaking topic {p['id']}", p)
+    if p["type"] not in kinds or len(topics) != len(s["practice"]):
+        err.append(f"speaking topic {p['id']}: unknown type or repeated id")
+for q in [q for p in s["practice"] for q in p["questions"]] + [q for t in s["tests"] for x in t["parts"] for q in x["questions"]]:
+    for f in [q["audio"], q.get("modelAudio", q["audio"])]:
+        if not os.path.exists(f):
+            err.append(f"speaking: missing file {f}")
+print(f"speaking: {len(kinds)} lessons, {len(topics)} topics, {len(s['tests'])} tests")
+
+for skill in ["reading", "listening", "writing", "speaking"]:
     guides = load(f"data/{skill}/guides.json")
     english(f"{skill} guides", guides)
     for l in load(f"data/{skill}/lessons.json")["lessons"]:

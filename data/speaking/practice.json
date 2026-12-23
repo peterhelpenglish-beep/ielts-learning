@@ -1,0 +1,564 @@
+[
+ {
+  "id": "home",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Your home",
+  "questions": [
+   {
+    "q": "Do you live in a house or a flat?",
+    "model": "I live in a flat, on the fourth floor of quite an old building. It's not very big, but it gets a lot of light, so I'm happy there.",
+    "note": "Trả lời thẳng (*a flat*), thêm một chi tiết, thêm một cảm nhận có lý do.",
+    "audio": "audio/s-home-1q.mp3",
+    "modelAudio": "audio/s-home-1m.mp3"
+   },
+   {
+    "q": "What is your favourite room?",
+    "model": "Definitely the kitchen. It's where everyone ends up in the evening, and we talk while somebody's cooking. The living room's bigger, but we hardly ever use it.",
+    "note": "*Definitely* thay cho *My favourite room is*. So sánh với phòng khách để kéo dài tự nhiên.",
+    "audio": "audio/s-home-2q.mp3",
+    "modelAudio": "audio/s-home-2m.mp3"
+   },
+   {
+    "q": "What would you like to change about your home?",
+    "model": "I'd love to have a balcony. At the moment there's nowhere to sit outside, and in summer you really notice it. Even a tiny one would do.",
+    "note": "*What would you like* → *I'd love to*. Có lý do và một câu kết ngắn.",
+    "audio": "audio/s-home-3q.mp3",
+    "modelAudio": "audio/s-home-3m.mp3"
+   },
+   {
+    "q": "Do you plan to live there for a long time?",
+    "model": "Probably not, no. We're expecting to need more space in a year or two, so we've started looking around. But I'll miss the neighbours.",
+    "note": "*Probably not, no* nghe tự nhiên hơn *No, I don't*. Dùng *we're expecting to*, *we've started*.",
+    "audio": "audio/s-home-4q.mp3",
+    "modelAudio": "audio/s-home-4m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "work",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Work and study",
+  "questions": [
+   {
+    "q": "Do you work or are you a student?",
+    "model": "I work. I'm in marketing, for a small company that sells furniture. I've been there for about three years now.",
+    "note": "Hiện tại hoàn thành (*I've been there for…*) xuất hiện tự nhiên khi nói về công việc.",
+    "audio": "audio/s-work-1q.mp3",
+    "modelAudio": "audio/s-work-1m.mp3"
+   },
+   {
+    "q": "What do you like about your job?",
+    "model": "The variety, I'd say. One day I'm writing something for the website, and the next I'm at a trade fair talking to customers. I'd get bored doing the same thing every day.",
+    "note": "Một từ khoá (*variety*), rồi hai ví dụ cụ thể.",
+    "audio": "audio/s-work-2q.mp3",
+    "modelAudio": "audio/s-work-2m.mp3"
+   },
+   {
+    "q": "Is there anything you don't like about it?",
+    "model": "Well, there are a lot of meetings, and most of them could have been an email! Apart from that, I can't really complain.",
+    "note": "Hài hước nhẹ là được. *Apart from that* đóng câu trả lời gọn.",
+    "audio": "audio/s-work-3q.mp3",
+    "modelAudio": "audio/s-work-3m.mp3"
+   },
+   {
+    "q": "Would you like to do a different job in the future?",
+    "model": "Maybe one day. I've always wanted to run something of my own, a little café perhaps. But I'd need to save up first, so it won't be any time soon.",
+    "note": "Trả lời về tương lai với *I've always wanted to*, *I'd need to*, *it won't be*.",
+    "audio": "audio/s-work-4q.mp3",
+    "modelAudio": "audio/s-work-4m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "food",
+  "part": 1,
+  "type": "s-p1",
+  "title": "Food and cooking",
+  "questions": [
+   {
+    "q": "What kind of food do you like?",
+    "model": "I'm a big fan of anything spicy. I grew up with it, so other food can taste a bit plain to me. If I had to choose one dish, it'd be noodle soup.",
+    "note": "*If I had to choose… it'd be*: câu điều kiện loại 2, dùng được cho mọi câu hỏi về sở thích.",
+    "audio": "audio/s-food-1q.mp3",
+    "modelAudio": "audio/s-food-1m.mp3"
+   },
+   {
+    "q": "Do you often cook at home?",
+    "model": "Not as often as I should. On weekdays I get home late, so we usually have something quick. At weekends I do cook properly, and I quite enjoy it.",
+    "note": "*Not as often as I should*: trả lời tần suất rất tự nhiên. *I do cook* nhấn mạnh sự đối lập.",
+    "audio": "audio/s-food-2q.mp3",
+    "modelAudio": "audio/s-food-2m.mp3"
+   },
+   {
+    "q": "Who taught you to cook?",
+    "model": "My grandmother, mostly. She never measured anything, she'd just say 'a bit more', so it took me years to get her recipes right.",
+    "note": "Dùng quá khứ và *she'd just say* để kể một thói quen.",
+    "audio": "audio/s-food-3q.mp3",
+    "modelAudio": "audio/s-food-3m.mp3"
+   },
+   {
+    "q": "Is there any food you didn't like as a child?",
+    "model": "Yes, mushrooms! I used to hide them under my plate. The funny thing is that I love them now.",
+    "note": "*Used to* cho thói quen cũ. *The funny thing is that* dẫn tới sự thay đổi.",
+    "audio": "audio/s-food-4q.mp3",
+    "modelAudio": "audio/s-food-4m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "weather",
+  "part": 1,
+  "type": "s-sound",
+  "title": "Weather",
+  "questions": [
+   {
+    "q": "What's the weather like where you live?",
+    "model": "It depends on the season. We've really only got two, a dry one and a wet one, and in the wet one it rains every afternoon, almost like clockwork.",
+    "note": "*It depends on* mở câu trả lời khi có nhiều trường hợp. Tập nhấn: *DRY one, WET one*.",
+    "audio": "audio/s-weather-1q.mp3",
+    "modelAudio": "audio/s-weather-1m.mp3"
+   },
+   {
+    "q": "Do you prefer hot or cold weather?",
+    "model": "Cold, without a doubt. You can always put on another jumper, but when it's thirty-eight degrees there's nothing you can do.",
+    "note": "So sánh hai bên để giải thích lựa chọn. Tập nối âm: *put_on_another*.",
+    "audio": "audio/s-weather-2q.mp3",
+    "modelAudio": "audio/s-weather-2m.mp3"
+   },
+   {
+    "q": "Does the weather affect your mood?",
+    "model": "I think it does, yes. After three or four grey days I get a bit quiet, and then the sun comes out and I suddenly want to phone everybody.",
+    "note": "Có ví dụ cụ thể thay vì nói *It affects me a lot*.",
+    "audio": "audio/s-weather-3q.mp3",
+    "modelAudio": "audio/s-weather-3m.mp3"
+   },
+   {
+    "q": "What do you do on rainy days?",
+    "model": "If it's the weekend, I stay in, make a big pot of tea and read. If it's a working day, I just get wet!",
+    "note": "Tách hai trường hợp bằng *If…*. Câu cuối ngắn, xuống giọng để kết.",
+    "audio": "audio/s-weather-4q.mp3",
+    "modelAudio": "audio/s-weather-4m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "phone",
+  "part": 1,
+  "type": "s-sound",
+  "title": "Phones",
+  "questions": [
+   {
+    "q": "How often do you use your phone?",
+    "model": "Far too often. I pick it up without even thinking. I've started leaving it in another room when I'm eating.",
+    "note": "*Far too often* mạnh hơn *very often*. Thêm hành động gần đây với *I've started*.",
+    "audio": "audio/s-phone-1q.mp3",
+    "modelAudio": "audio/s-phone-1m.mp3"
+   },
+   {
+    "q": "What do you use it for most?",
+    "model": "Messages, mainly, and maps, because I've got no sense of direction at all. I don't really play games on it.",
+    "note": "Liệt kê có lý do. Thêm một điều **không** làm để kéo dài.",
+    "audio": "audio/s-phone-2q.mp3",
+    "modelAudio": "audio/s-phone-2m.mp3"
+   },
+   {
+    "q": "Do you prefer calling or sending messages?",
+    "model": "Messages for anything practical, because the other person can answer when it suits them. But if it's important, I'd rather hear their voice.",
+    "note": "Chia theo tình huống thay vì chọn một bên.",
+    "audio": "audio/s-phone-3q.mp3",
+    "modelAudio": "audio/s-phone-3m.mp3"
+   },
+   {
+    "q": "Could you live without your phone for a week?",
+    "model": "I'd like to say yes, but honestly, I doubt it. My bank, my tickets, my calendar, it's all in there. Two days, maybe.",
+    "note": "*I doubt it* là cách nói *không chắc* rất tự nhiên.",
+    "audio": "audio/s-phone-4q.mp3",
+    "modelAudio": "audio/s-phone-4m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "teacher",
+  "part": 2,
+  "type": "s-person",
+  "title": "A person who taught you something",
+  "questions": [
+   {
+    "q": "Describe a person who taught you something useful.",
+    "points": [
+     "who the person is",
+     "what he or she taught you",
+     "how he or she taught you",
+     "and explain why it was useful to you"
+    ],
+    "model": "I'd like to talk about my uncle, who taught me how to repair a bicycle when I was about eleven. He's my mother's younger brother, and at that time he had a small workshop behind his house, full of old wheels and tools.\nWhat I remember best is the way he did it. My bike had a flat tyre, and I'd expected him to fix it for me. Instead he handed me the tools, sat down on a box and said, 'Right, what do you think we should do first?' It took me over an hour. He only spoke when I was about to break something. He never once took the tools out of my hands, although it must have been painful to watch.\nIt's been useful in two ways. The obvious one is that I've never had to pay anybody to mend a tyre. I've even done it by the side of the road in the rain. But the other thing is more important. When something goes wrong now, at work for example, my first thought isn't 'Who can I call?' It's 'What should I do first?', and I can still hear him saying it.\nHe's retired now, but he still has the workshop. I took my own nephew there last summer, and my uncle gave him the tools and sat down on the same box.",
+    "notes": [
+     "Trả lời hai ý đầu của thẻ trong hai câu, có hình ảnh cụ thể.",
+     "Phần dài nhất là **câu chuyện**. Có lời thoại, có chi tiết, dùng *I'd expected*, *it must have been*.",
+     "Ý cuối của thẻ được trả lời bằng hai tầng: ích lợi dễ thấy, và ích lợi sâu hơn.",
+     "Kết bằng hình ảnh quay lại đầu câu chuyện. Không cần nói *That's all*."
+    ],
+    "audio": "audio/s-teacher-1q.mp3",
+    "modelAudio": "audio/s-teacher-1m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "neighbour",
+  "part": 2,
+  "type": "s-person",
+  "title": "An interesting neighbour",
+  "questions": [
+   {
+    "q": "Describe an interesting person who lives near you.",
+    "points": [
+     "who this person is",
+     "how you know him or her",
+     "what this person does",
+     "and explain why you find him or her interesting"
+    ],
+    "model": "The person I've chosen is a woman called Mrs Lan, who lives two doors away from us. She must be nearly eighty, and she's lived in our street longer than anybody else.\nI got to know her in a slightly embarrassing way. I'd locked myself out, it was raining, and she saw me from her window and came down with an umbrella and a cup of tea. We've been friends ever since.\nShe used to be a nurse, but these days she looks after the cats of the neighbourhood. There are eleven of them, and she knows every one by name. She also writes down the weather in a notebook every single morning. She started when she was twenty, so she's got sixty years of it, in a big cupboard in her hall.\nI suppose what makes her interesting is that she notices things. If you ask her about any year, she can tell you when the rains came and what was happening in the street. Most of us are looking at our phones. She's actually looking. I'd like to be a bit more like that when I'm her age, or, to be honest, even now.",
+    "notes": [
+     "Giới thiệu nhanh: ai, ở đâu, một điểm nổi bật.",
+     "Một câu chuyện nhỏ cho ý *how you know her*. *I'd locked myself out*: quá khứ hoàn thành.",
+     "Ba chi tiết lạ và cụ thể đáng nhớ hơn mười tính từ như *kind, nice, friendly*.",
+     "Giải thích *why* bằng một ý (*she notices things*), rồi so sánh với *most of us*."
+    ],
+    "audio": "audio/s-neighbour-1q.mp3",
+    "modelAudio": "audio/s-neighbour-1m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "quiet",
+  "part": 2,
+  "type": "s-place",
+  "title": "A place where you relax",
+  "questions": [
+   {
+    "q": "Describe a place where you go to relax.",
+    "points": [
+     "where it is",
+     "how often you go there",
+     "what you do there",
+     "and explain why it helps you to relax"
+    ],
+    "model": "There's a small lake about twenty minutes from where I live, and that's where I go when I need to clear my head. It isn't famous at all. There's no café, there's no boat hire, just a path around the water and a few wooden benches.\nI try to get there once a week, usually on a Sunday morning, before most people are up. In winter I go less often, because the path turns to mud.\nI don't do very much there, and that's the whole point. I walk round once, which takes about forty minutes, and then I sit on the same bench and drink coffee from a flask. Sometimes there's an old man fishing on the other side. We've never spoken, but we always wave.\nWhy does it work? Partly because there's no signal, so nobody can reach me. But I think it's mostly the sound, or the lack of it. In the city there's always something humming, and you stop hearing it. When I sit by that lake it suddenly goes quiet, and my shoulders come down about ten centimetres. By the time I get home, whatever I was worrying about has usually got a lot smaller.",
+    "notes": [
+     "Tả nơi chốn bằng cả thứ **không có** ở đó, rất hiệu quả.",
+     "Trả lời tần suất, có ngoại lệ.",
+     "Chi tiết người câu cá làm bài nói có hình. Hiện tại đơn cho thói quen.",
+     "Tự đặt câu hỏi *Why does it work?* rồi trả lời: cách chuyển ý tự nhiên và cho mình thời gian nghĩ."
+    ],
+    "audio": "audio/s-quiet-1q.mp3",
+    "modelAudio": "audio/s-quiet-1m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "city",
+  "part": 2,
+  "type": "s-place",
+  "title": "A city you enjoyed visiting",
+  "questions": [
+   {
+    "q": "Describe a city or town that you enjoyed visiting.",
+    "points": [
+     "when you went there",
+     "who you went with",
+     "what you did there",
+     "and explain why you enjoyed it"
+    ],
+    "model": "I'm going to tell you about a town in the mountains, a few hours north of where I live. I went there about four years ago with two friends from university, right after our final exams.\nWe hadn't really planned anything. We got off the bus in thick fog, and we couldn't see the other side of the street. So for the first day we simply walked around and ate. There's a night market where they grill sweet potatoes over charcoal, and I must have had five.\nOn the second morning the fog had gone, and only then did we realise that there was an enormous valley right in front of our hotel. We hired bicycles and went down through the rice fields, which was easy, and then we had to come back up, which wasn't.\nI think I enjoyed it so much because of the timing. We'd been studying for months, and we all knew that we were about to move to different cities. So we weren't in a hurry to see everything. We were just happy to be together. I've been back since then, and it was still lovely, but it wasn't quite the same without them.",
+    "notes": [
+     "Nơi, thời gian, người đi cùng: gọn trong hai câu.",
+     "Kể theo thời gian. *We hadn't planned*, *I must have had five*: ngữ pháp đa dạng mà vẫn tự nhiên.",
+     "Có tương phản và chút hài hước. *Only then did we realise*: đảo ngữ, điểm cộng nếu dùng đúng.",
+     "Lý do sâu hơn *it was beautiful*: thời điểm và con người."
+    ],
+    "audio": "audio/s-city-1q.mp3",
+    "modelAudio": "audio/s-city-1m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "gift",
+  "part": 2,
+  "type": "s-object",
+  "title": "Something you own that is important",
+  "questions": [
+   {
+    "q": "Describe something you own that is important to you.",
+    "points": [
+     "what it is",
+     "how long you have had it",
+     "how you use it",
+     "and explain why it is important to you"
+    ],
+    "model": "I'd like to describe my watch. It's quite plain, with a white face and a brown leather strap, and it isn't worth very much. In fact the strap has cost more than the watch, because I've changed it four times.\nI've had it for about twelve years, but it's much older than that. It belonged to my grandfather. He bought it with his first month's salary, when he was working on the railway, and he gave it to me on the day I left home to go to university.\nI wear it nearly every day. You have to wind it up each morning, and it loses about five minutes a week, so it's not terribly practical. If I need the exact time, I look at my phone.\nAs for why it matters, well, he wasn't a man who talked much about his feelings. When he gave it to me, all he said was, 'Don't be late.' I didn't think much of it then. But he died a couple of years later, and now every morning, when I wind it, I think of him for about ten seconds. I can't imagine a more expensive watch doing that.",
+    "notes": [
+     "Tả vật bằng 2–3 đặc điểm, thêm một chi tiết bất ngờ.",
+     "Hiện tại hoàn thành cho *I've had*, quá khứ cho câu chuyện nguồn gốc.",
+     "Trả lời *how you use it* thật thà, có cả nhược điểm.",
+     "Lời thoại ngắn mang nhiều cảm xúc hơn *It is very meaningful to me*."
+    ],
+    "audio": "audio/s-gift-1q.mp3",
+    "modelAudio": "audio/s-gift-1m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "app",
+  "part": 2,
+  "type": "s-object",
+  "title": "A piece of technology you find useful",
+  "questions": [
+   {
+    "q": "Describe a piece of technology that you find useful.",
+    "points": [
+     "what it is",
+     "when you started using it",
+     "what you use it for",
+     "and explain why it is useful to you"
+    ],
+    "model": "The thing I've chosen is my e-reader. It's a small, flat device, a bit lighter than a paperback, and all it does is show books.\nI got it about five years ago, and I have to admit I didn't want one. I love the smell of real books and all that. But I was travelling a lot for work, and after carrying four novels to an airport and paying extra for my suitcase, I gave in.\nI mainly use it on the bus and in bed. I can change the size of the letters, which is a relief when my eyes are tired, and I can look up a word just by touching it. That's helped my English enormously, because I used to skip the words I didn't know.\nWhat makes it so useful, though, is something it can't do. It doesn't ring, it doesn't show me the news, and nobody can send me a message on it. When I read on my phone, I last about three minutes. With this I can read for an hour. So in a way, it's useful because it's a bit stupid.",
+    "notes": [
+     "*All it does is…*: cách tả đơn giản mà hay.",
+     "Có xung đột nhỏ: ban đầu không thích, sau đó đổi ý.",
+     "Hai công dụng, mỗi công dụng kèm lợi ích.",
+     "Ý bất ngờ ở cuối: có ích vì ít chức năng. Người nghe nhớ câu này."
+    ],
+    "audio": "audio/s-app-1q.mp3",
+    "modelAudio": "audio/s-app-1m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "mistake",
+  "part": 2,
+  "type": "s-event",
+  "title": "A time when you made a mistake",
+  "questions": [
+   {
+    "q": "Describe a time when you made a mistake.",
+    "points": [
+     "when it happened",
+     "what the mistake was",
+     "what happened afterwards",
+     "and explain what you learned from it"
+    ],
+    "model": "This happened about six years ago, in the first month of my first job. I was working for a travel company, and I was so keen to impress everybody that I never asked for help.\nOne afternoon I had to book a coach for a school trip, forty children and three teachers. I sent the email, I was very pleased with myself, and I went home. What I hadn't noticed was that I'd written the wrong month. The coach was booked for the fourth of June, and the trip was on the fourth of May.\nI found out when a teacher phoned me at seven in the morning from the school gate, with forty children behind her. I've never felt so sick in my life. I told my boss straight away, and she didn't shout. She just picked up the phone, called every coach company in the city, and by half past eight they were on their way.\nI learned two things that day. One is very simple: I read every date out loud before I press 'send'. The other is that a mistake gets worse every minute you hide it. If I'd waited, those children would have spent the day in the playground. So now, when I get something wrong, I say so immediately. It's horrible for about a minute, and then somebody helps you.",
+    "notes": [
+     "Bối cảnh + tính cách lúc đó, chuẩn bị cho lỗi.",
+     "Lỗi được nói rõ và cụ thể. *What I hadn't noticed was that…* nhấn mạnh.",
+     "Cao trào có giờ giấc, âm thanh, cảm giác. Câu ngắn xen câu dài tạo nhịp.",
+     "Hai bài học, một nhỏ một lớn. *If I'd waited, … would have*: câu điều kiện loại 3."
+    ],
+    "audio": "audio/s-mistake-1q.mp3",
+    "modelAudio": "audio/s-mistake-1m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "celebration",
+  "part": 2,
+  "type": "s-event",
+  "title": "A celebration you enjoyed",
+  "questions": [
+   {
+    "q": "Describe a celebration that you enjoyed.",
+    "points": [
+     "what was being celebrated",
+     "who was there",
+     "what people did",
+     "and explain why you enjoyed it"
+    ],
+    "model": "I'd like to talk about my grandparents' golden wedding, so fifty years of marriage, which we celebrated the summer before last.\nThere were about sixty of us, all squeezed into my aunt's garden. Some of the relatives had come a very long way, and there were cousins I'd only ever seen in photographs. Everybody had been asked to bring one dish and one story.\nSo we ate, far too much, and then after dinner people stood up one by one and told their stories. My great-uncle told us how my grandfather had cycled thirty kilometres in the rain just to borrow a book from my grandmother, and then given it back the next day without reading it. She was laughing so hard that she had to sit down. Apparently, she'd known all along.\nI've been to more expensive parties, but none of them felt like that one. I think it's because nobody was performing for a camera. We were just listening. And I found out that my grandparents, whom I'd always thought of as old, had once been young and a bit silly. I looked at them differently after that evening, and I still do.",
+    "notes": [
+     "Giải thích luôn cụm *golden wedding* để kéo dài tự nhiên.",
+     "*One dish and one story* là chi tiết khiến người nghe muốn nghe tiếp.",
+     "Phần chính là một câu chuyện trong câu chuyện. Dùng quá khứ hoàn thành để lùi thời gian.",
+     "*Whom I'd always thought of as old*: mệnh đề quan hệ. Kết bằng điều thay đổi ở người nói."
+    ],
+    "audio": "audio/s-celebration-1q.mp3",
+    "modelAudio": "audio/s-celebration-1m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "learning",
+  "part": 3,
+  "type": "s-opinion",
+  "title": "Teaching and learning",
+  "questions": [
+   {
+    "q": "What makes a good teacher?",
+    "model": "I'd say the main thing is patience. Of course teachers need to know their subject, but plenty of people know a subject and can't explain it. A good teacher is willing to say the same thing in three different ways until it makes sense. I had a maths teacher like that, and she's the only reason I passed.",
+    "note": "Ý kiến → thừa nhận ý khác (*Of course*) → giải thích → ví dụ ngắn.",
+    "audio": "audio/s-learning-1q.mp3",
+    "modelAudio": "audio/s-learning-1m.mp3"
+   },
+   {
+    "q": "Is it better to learn from a person or from the internet?",
+    "model": "It depends what you're learning. For something practical, like changing a tap, a video's perfect, because you can stop it and play it again. But for a language or a musical instrument, I think you need somebody who can hear your mistakes. The internet can show you what to do. It can't tell you what you're doing wrong.",
+    "note": "Chia trường hợp với *It depends*. Câu cuối tóm lại bằng một phép đối.",
+    "audio": "audio/s-learning-2q.mp3",
+    "modelAudio": "audio/s-learning-2m.mp3"
+   },
+   {
+    "q": "Should children be allowed to choose what they study?",
+    "model": "To some extent, yes. If a child of fourteen loves art, I can't see the point of forcing her to give it up. That said, I don't think very young children should choose, because they'd drop anything that's difficult, and they don't know yet what they'll need. So perhaps the choice should grow with their age.",
+    "note": "Lập trường có mức độ: *To some extent*. *That said* mở ý ngược lại. Kết bằng giải pháp dung hoà.",
+    "audio": "audio/s-learning-3q.mp3",
+    "modelAudio": "audio/s-learning-3m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "neighbours",
+  "part": 3,
+  "type": "s-opinion",
+  "title": "Neighbours and communities",
+  "questions": [
+   {
+    "q": "Is it important to know your neighbours?",
+    "model": "I think so, yes, even if it's only to say hello. You don't have to be best friends, but there are moments when the person next door is the only one who can help, if you're ill, say, or you've lost your keys. A friend on the other side of the city isn't much use at midnight.",
+    "note": "Ví dụ cụ thể (*ill, lost your keys*) thay cho *in many situations*.",
+    "audio": "audio/s-neighbours-1q.mp3",
+    "modelAudio": "audio/s-neighbours-1m.mp3"
+   },
+   {
+    "q": "Why do some people prefer not to speak to their neighbours?",
+    "model": "Partly it's because they're tired. After ten hours at work, nobody wants a conversation on the stairs. And I suppose some people worry that if they're too friendly, they'll never be left in peace. I can understand that, actually.",
+    "note": "Hai lý do nối bằng *Partly… And I suppose*. Tỏ ra hiểu quan điểm khác.",
+    "audio": "audio/s-neighbours-2q.mp3",
+    "modelAudio": "audio/s-neighbours-2m.mp3"
+   },
+   {
+    "q": "What can a city do to bring people together?",
+    "model": "One idea is to give them something to do side by side. In my area the council turned an empty piece of land into small gardens, and suddenly people who'd never spoken were swapping tomatoes. I think it works better than organising a party, because you don't have to think of anything to say.",
+    "note": "Giải pháp + ví dụ có thật + so sánh với cách khác.",
+    "audio": "audio/s-neighbours-3q.mp3",
+    "modelAudio": "audio/s-neighbours-3m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "cities",
+  "part": 3,
+  "type": "s-compare",
+  "title": "City and country life",
+  "questions": [
+   {
+    "q": "How is life in the city different from life in the countryside?",
+    "model": "The biggest difference is probably the pace. In a city everything's open late and everyone's in a hurry, whereas in the country the day still follows the light. Services are another thing. My cousin lives in a village, and she has to drive forty minutes to see a dentist. On the other hand, she pays a third of what I pay in rent.",
+    "note": "So theo từng tiêu chí: nhịp sống, dịch vụ, giá thuê. *Whereas, On the other hand* nối hai bên.",
+    "audio": "audio/s-cities-1q.mp3",
+    "modelAudio": "audio/s-cities-1m.mp3"
+   },
+   {
+    "q": "Has your home town changed much in recent years?",
+    "model": "Enormously. When I was a child there were rice fields at the end of our road, and now there's a shopping centre. It's far more convenient than it used to be, I can't deny that. But it's noisier too, and I don't recognise most of the faces any more.",
+    "note": "So xưa và nay: *When I was a child… now*; *than it used to be*; *any more*.",
+    "audio": "audio/s-cities-2q.mp3",
+    "modelAudio": "audio/s-cities-2m.mp3"
+   },
+   {
+    "q": "Do young people and older people want different things from a city?",
+    "model": "To a certain extent. Younger people tend to look for jobs and somewhere to go in the evening, while older people care more about quiet streets and a good hospital. But I think both would like places to sit down without having to buy a coffee, and we don't have nearly enough of those.",
+    "note": "*Tend to* tránh nói quá. Sau khi nêu khác nhau, chỉ ra một điểm **giống nhau**.",
+    "audio": "audio/s-cities-3q.mp3",
+    "modelAudio": "audio/s-cities-3m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "shopping",
+  "part": 3,
+  "type": "s-compare",
+  "title": "Shopping then and now",
+  "questions": [
+   {
+    "q": "How have shopping habits changed in the last twenty years?",
+    "model": "Well, the obvious change is that people buy far more online. My parents used to spend every Saturday morning in town, and now they order most things from the sofa. I think we also buy things more often but keep them for less time, clothes especially.",
+    "note": "Một thay đổi dễ thấy, một thay đổi ít người nghĩ tới.",
+    "audio": "audio/s-shopping-1q.mp3",
+    "modelAudio": "audio/s-shopping-1m.mp3"
+   },
+   {
+    "q": "Is shopping online better than going to a shop?",
+    "model": "It's certainly quicker, and you can compare prices in seconds. But you can't touch anything, and I've sent back more shoes than I'd like to admit. So for books or light bulbs, online every time. For something I'm going to wear, I'd still rather go to a shop.",
+    "note": "So sánh hai mặt rồi kết theo loại hàng: câu trả lời rõ và có thật.",
+    "audio": "audio/s-shopping-2q.mp3",
+    "modelAudio": "audio/s-shopping-2m.mp3"
+   },
+   {
+    "q": "Are small shops still important?",
+    "model": "I'd say they're more important than ever, precisely because there are fewer of them. A supermarket's cheaper, but nobody there knows your name. In the little shop near us, the owner keeps a loaf of bread for my grandmother every day. You can't put that on a website.",
+    "note": "*Precisely because* nhấn lý do. Ví dụ nhỏ thay cho *They are good for the community*.",
+    "audio": "audio/s-shopping-3q.mp3",
+    "modelAudio": "audio/s-shopping-3m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "techlife",
+  "part": 3,
+  "type": "s-future",
+  "title": "Technology and the future",
+  "questions": [
+   {
+    "q": "Why do people replace their phones so often?",
+    "model": "I think it's mainly because they're made to feel out of date. A new model comes out every year, and the old one suddenly seems slow, even if there's nothing wrong with it. And the batteries don't help. When it costs nearly as much to repair a phone as to buy one, most people will just buy one.",
+    "note": "Nguyên nhân 1 + nguyên nhân 2 + câu điều kiện *When…, most people will*.",
+    "audio": "audio/s-techlife-1q.mp3",
+    "modelAudio": "audio/s-techlife-1m.mp3"
+   },
+   {
+    "q": "What effect does this have on the environment?",
+    "model": "A pretty serious one, I'm afraid. The metals inside a phone have to be dug out of the ground, and that uses huge amounts of water and energy. And then a lot of old phones end up in a drawer or, worse, in a rubbish dump. As a result, we keep digging for metals that we've already got.",
+    "note": "Chuỗi hậu quả: khai thác → vứt bỏ → *As a result*.",
+    "audio": "audio/s-techlife-2q.mp3",
+    "modelAudio": "audio/s-techlife-2m.mp3"
+   },
+   {
+    "q": "Do you think computers will replace teachers one day?",
+    "model": "I very much doubt it. They'll probably take over some of the routine work, like marking tests, and that would be a good thing. But children don't only go to school for information. They need somebody who notices when they're unhappy. So I imagine the job will change, but it won't disappear.",
+    "note": "Các mức chắc chắn: *I doubt it, will probably, I imagine, won't*.",
+    "audio": "audio/s-techlife-3q.mp3",
+    "modelAudio": "audio/s-techlife-3m.mp3"
+   }
+  ]
+ },
+ {
+  "id": "health",
+  "part": 3,
+  "type": "s-future",
+  "title": "Health and lifestyle",
+  "questions": [
+   {
+    "q": "Why don't people get enough exercise?",
+    "model": "Lack of time is the usual excuse, but I'm not sure it's the real reason. Most of us find time to watch a series. I think it's more that our days are built around sitting. We sit in the car, we sit at work, we sit on the sofa. Unless you plan to move, you simply don't.",
+    "note": "Bác một lý do quen rồi đưa ra lý do của mình. Lặp *we sit* có chủ ý để nhấn.",
+    "audio": "audio/s-health-1q.mp3",
+    "modelAudio": "audio/s-health-1m.mp3"
+   },
+   {
+    "q": "What could governments do about it?",
+    "model": "They could start by making walking pleasant. If there were wide pavements and some shade, a lot of people would walk to the bus instead of driving. It isn't very exciting, but I think it would do more good than another advertisement telling us to join a gym.",
+    "note": "Câu điều kiện loại 2 cho đề xuất: *If there were…, people would…*.",
+    "audio": "audio/s-health-2q.mp3",
+    "modelAudio": "audio/s-health-2m.mp3"
+   },
+   {
+    "q": "How do you think people's diets will change in the future?",
+    "model": "I expect we'll eat less meat, partly because of the price and partly because of the climate. We might even get used to insects, though I can't say I'm looking forward to it. What I hope is that people will start cooking again, because at the moment we're going in the other direction.",
+    "note": "Dự đoán có độ chắc khác nhau: *I expect, might, I hope*.",
+    "audio": "audio/s-health-3q.mp3",
+    "modelAudio": "audio/s-health-3m.mp3"
+   }
+  ]
+ }
+]

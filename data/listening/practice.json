@@ -1823,5 +1823,1794 @@
     ]
    }
   ]
+ },
+ {
+  "id": "cooking",
+  "title": "A cooking course",
+  "topic": "Part 1, everyday conversation",
+  "audio": "audio/p-cooking.mp3",
+  "dur": 121.0,
+  "script": [
+   {
+    "who": "Teacher",
+    "t": "Olive Kitchen, hello.",
+    "at": 0.2
+   },
+   {
+    "who": "Caller",
+    "t": "Hi, I'm calling about the evening course in Italian cooking. Are there still places?",
+    "at": 2.4
+   },
+   {
+    "who": "Teacher",
+    "t": "There are two left, actually. Shall I put you down for one?",
+    "at": 8.4
+   },
+   {
+    "who": "Caller",
+    "t": "Yes, please. My name's Dominic Wexley.",
+    "at": 12.8
+   },
+   {
+    "who": "Teacher",
+    "t": "How do you spell Wexley?",
+    "at": 16.6
+   },
+   {
+    "who": "Caller",
+    "t": "W, E, X, L, E, Y.",
+    "at": 18.7
+   },
+   {
+    "who": "Teacher",
+    "t": "Thank you. Now, the course is on Tuesday evenings. It was going to start on the third of October, but the kitchen's being painted that week, so the first class is on the tenth.",
+    "at": 21.7
+   },
+   {
+    "who": "Caller",
+    "t": "The tenth of October. Fine. What time?",
+    "at": 33.3
+   },
+   {
+    "who": "Teacher",
+    "t": "Half past six until nine.",
+    "at": 37.4
+   },
+   {
+    "who": "Caller",
+    "t": "I finish work at six, so I can just make it. And how long does it last?",
+    "at": 40.0
+   },
+   {
+    "who": "Teacher",
+    "t": "Six weeks. We used to do eight, but people found it hard to come to all of them.",
+    "at": 45.0
+   },
+   {
+    "who": "Caller",
+    "t": "And the price?",
+    "at": 50.8
+   },
+   {
+    "who": "Teacher",
+    "t": "It's a hundred and thirty-five pounds, and that includes all the food. If you've been on one of our courses before, it's a hundred and twenty.",
+    "at": 52.4
+   },
+   {
+    "who": "Caller",
+    "t": "No, it's my first one.",
+    "at": 61.0
+   },
+   {
+    "who": "Teacher",
+    "t": "A hundred and thirty-five, then. Do you have any allergies? Is there anything you can't eat?",
+    "at": 63.3
+   },
+   {
+    "who": "Caller",
+    "t": "I'm fine with most things, but I can't eat nuts.",
+    "at": 70.0
+   },
+   {
+    "who": "Teacher",
+    "t": "No nuts. That's very important, thank you for telling me. And how did you hear about us?",
+    "at": 73.6
+   },
+   {
+    "who": "Caller",
+    "t": "I saw your poster in the library. No, sorry, that was for something else. A friend told me about you.",
+    "at": 80.3
+   },
+   {
+    "who": "Teacher",
+    "t": "That's nice to hear. Now, you don't need to bring any equipment. We've got knives and pans and so on. But everybody brings an apron. And a box, if you'd like to take some food home.",
+    "at": 87.4
+   },
+   {
+    "who": "Caller",
+    "t": "Great. Is there anywhere to park?",
+    "at": 99.7
+   },
+   {
+    "who": "Teacher",
+    "t": "Not in our street, I'm afraid. But the supermarket opposite lets our students use its car park for nothing after six.",
+    "at": 102.7
+   },
+   {
+    "who": "Caller",
+    "t": "That's handy. And who's the teacher?",
+    "at": 110.7
+   },
+   {
+    "who": "Teacher",
+    "t": "Well, it'll be me for the first class. After that it's Paolo, who used to run a restaurant in Rome.",
+    "at": 113.9
+   }
+  ],
+  "groups": [
+   {
+    "type": "form",
+    "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "limit": 2,
+    "layout": {
+     "kind": "notes",
+     "title": "Course booking",
+     "items": [
+      "Name: Dominic {1}",
+      "Course: Italian cooking, Tuesdays",
+      "First class: {2} October",
+      "Length: {3} weeks",
+      "Price: £{4}",
+      "Allergies: {5}",
+      "Heard about us from: a {6}"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "Wexley"
+      ],
+      "ev": "W, E, X, L, E, Y.",
+      "why": "Tên được đánh vần. Chú ý hai chữ E."
+     },
+     {
+      "n": 2,
+      "a": [
+       "10",
+       "10th",
+       "tenth"
+      ],
+      "ev": "so the first class is on the tenth",
+      "why": "Ngày 3 là kế hoạch cũ: “was going to”. Bếp đang sơn nên lùi tới ngày 10."
+     },
+     {
+      "n": 3,
+      "a": [
+       "6",
+       "six"
+      ],
+      "ev": "Six weeks. We used to do eight",
+      "why": "“Used to do eight” là trước đây. Khoá này dài 6 tuần."
+     },
+     {
+      "n": 4,
+      "a": [
+       "135"
+      ],
+      "ev": "A hundred and thirty-five, then.",
+      "why": "120 chỉ dành cho người đã từng học. Dominic học lần đầu."
+     },
+     {
+      "n": 5,
+      "a": [
+       "nuts"
+      ],
+      "ev": "I can't eat nuts",
+      "why": "“Can't eat” ứng với “Allergies” trên đơn."
+     },
+     {
+      "n": 6,
+      "a": [
+       "friend",
+       "a friend"
+      ],
+      "ev": "A friend told me about you.",
+      "why": "“No, sorry” loại tấm áp phích ở thư viện."
+     }
+    ]
+   },
+   {
+    "type": "short",
+    "instruction": "Answer the questions below. Write NO MORE THAN THREE WORDS for each answer.",
+    "limit": 3,
+    "questions": [
+     {
+      "n": 7,
+      "q": "What must every student bring?",
+      "a": [
+       "an apron",
+       "apron"
+      ],
+      "ev": "But everybody brings an apron.",
+      "why": "Dao và chảo đã có sẵn. Chiếc hộp chỉ cần nếu muốn mang đồ ăn về."
+     },
+     {
+      "n": 8,
+      "q": "Where can students park in the evening?",
+      "a": [
+       "the supermarket",
+       "supermarket",
+       "supermarket car park"
+      ],
+      "ev": "the supermarket opposite lets our students use its car park for nothing after six",
+      "why": "Không đỗ được trên phố. Siêu thị đối diện cho đỗ miễn phí sau sáu giờ."
+     },
+     {
+      "n": 9,
+      "q": "What was Paolo's previous business?",
+      "a": [
+       "a restaurant",
+       "restaurant"
+      ],
+      "ev": "who used to run a restaurant in Rome",
+      "why": "“Used to run” = “previous business”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "flat",
+  "title": "Looking for a flat",
+  "topic": "Part 1, everyday conversation",
+  "audio": "audio/p-flat.mp3",
+  "dur": 125.0,
+  "script": [
+   {
+    "who": "Agent",
+    "t": "Good morning, Harbour Homes.",
+    "at": 0.2
+   },
+   {
+    "who": "Customer",
+    "t": "Hello. I'm looking for a flat to rent from the first of next month.",
+    "at": 2.9
+   },
+   {
+    "who": "Agent",
+    "t": "Right. Can I ask how many bedrooms?",
+    "at": 8.1
+   },
+   {
+    "who": "Customer",
+    "t": "Two, if possible. And I can't go above eight hundred and fifty pounds a month.",
+    "at": 12.0
+   },
+   {
+    "who": "Agent",
+    "t": "Let me see. I've got three that might suit you. There's one in Park Road, at seven hundred and ninety. It's on the top floor, and there's no lift, but it's got a lovely big balcony.",
+    "at": 17.5
+   },
+   {
+    "who": "Customer",
+    "t": "That sounds nice. What's the second?",
+    "at": 30.3
+   },
+   {
+    "who": "Agent",
+    "t": "The second's in Mill Street. That's eight hundred and forty. It's just been painted, and it's got a new kitchen. The only thing is that it's above a bakery, so it can be a bit noisy early in the morning.",
+    "at": 33.7
+   },
+   {
+    "who": "Customer",
+    "t": "Hmm. And the third?",
+    "at": 48.0
+   },
+   {
+    "who": "Agent",
+    "t": "That one's in Station Avenue. It's the cheapest, at seven hundred and twenty. It's got a garden, which you share with the family downstairs. The flat's a good size, but the heating is old, so your bills could be high in winter.",
+    "at": 50.7
+   },
+   {
+    "who": "Customer",
+    "t": "I think I'd like to see the first one. When could I do that?",
+    "at": 66.4
+   },
+   {
+    "who": "Agent",
+    "t": "Are you free this afternoon?",
+    "at": 70.8
+   },
+   {
+    "who": "Customer",
+    "t": "I'm at work until five.",
+    "at": 73.5
+   },
+   {
+    "who": "Agent",
+    "t": "I could meet you there at half past five. Or there's tomorrow morning.",
+    "at": 75.9
+   },
+   {
+    "who": "Customer",
+    "t": "Half past five today would be perfect.",
+    "at": 81.6
+   },
+   {
+    "who": "Agent",
+    "t": "Good. Now, if you decide to take it, we'll ask for a letter from your employer. We don't need to see your bank statements any more.",
+    "at": 84.8
+   },
+   {
+    "who": "Customer",
+    "t": "That's easy enough. And could I bring my bicycle inside? I don't like leaving it on the street.",
+    "at": 94.3
+   },
+   {
+    "who": "Agent",
+    "t": "There's a locked room for bikes on the ground floor. You can't keep it in the hall, I'm afraid. The owner's quite strict about that.",
+    "at": 101.1
+   },
+   {
+    "who": "Customer",
+    "t": "That's fine. Is there anything else I should know?",
+    "at": 110.3
+   },
+   {
+    "who": "Agent",
+    "t": "Only that the owner wants somebody for at least a year. Six months isn't long enough for her.",
+    "at": 114.3
+   },
+   {
+    "who": "Customer",
+    "t": "That suits me. I'm planning to stay for two.",
+    "at": 121.1
+   }
+  ],
+  "groups": [
+   {
+    "type": "form",
+    "instruction": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "limit": 2,
+    "layout": {
+     "kind": "table",
+     "title": "Flats to rent",
+     "head": [
+      "Address",
+      "Rent per month",
+      "Good points",
+      "Problems"
+     ],
+     "rows": [
+      [
+       "Park Road",
+       "£{1}",
+       "large {2}",
+       "no lift"
+      ],
+      [
+       "Mill Street",
+       "£840",
+       "painted recently; new {3}",
+       "noise from the {4}"
+      ],
+      [
+       "Station Avenue",
+       "£720",
+       "shared {5}",
+       "old {6}"
+      ]
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "790"
+      ],
+      "ev": "at seven hundred and ninety",
+      "why": "850 là mức tối đa của khách. Giá căn Park Road là 790."
+     },
+     {
+      "n": 2,
+      "a": [
+       "balcony"
+      ],
+      "ev": "it's got a lovely big balcony",
+      "why": "Điểm tốt của căn này. “No lift” là điểm xấu."
+     },
+     {
+      "n": 3,
+      "a": [
+       "kitchen"
+      ],
+      "ev": "it's got a new kitchen",
+      "why": "“New” có sẵn trong bảng."
+     },
+     {
+      "n": 4,
+      "a": [
+       "bakery"
+      ],
+      "ev": "it's above a bakery, so it can be a bit noisy early in the morning",
+      "why": "Tiếng ồn đến từ tiệm bánh ở dưới."
+     },
+     {
+      "n": 5,
+      "a": [
+       "garden"
+      ],
+      "ev": "It's got a garden, which you share with the family downstairs.",
+      "why": "“Share” ứng với “shared”."
+     },
+     {
+      "n": 6,
+      "a": [
+       "heating"
+      ],
+      "ev": "the heating is old, so your bills could be high in winter",
+      "why": "Hệ thống sưởi cũ khiến hoá đơn cao."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "instruction": "Choose the correct letter, A, B or C.",
+    "questions": [
+     {
+      "n": 7,
+      "q": "When will the customer see the flat in Park Road?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "this evening after work"
+       },
+       {
+        "k": "B",
+        "t": "tomorrow morning"
+       },
+       {
+        "k": "C",
+        "t": "this afternoon at two"
+       }
+      ],
+      "a": "A",
+      "ev": "Half past five today would be perfect.",
+      "why": "Buổi chiều chị còn đi làm tới năm giờ; sáng mai là phương án không chọn."
+     },
+     {
+      "n": 8,
+      "q": "What must the customer provide?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "a bank statement"
+       },
+       {
+        "k": "B",
+        "t": "six months' rent"
+       },
+       {
+        "k": "C",
+        "t": "a letter from her employer"
+       }
+      ],
+      "a": "C",
+      "ev": "we'll ask for a letter from your employer",
+      "why": "Sao kê ngân hàng thì “we don't need… any more”."
+     },
+     {
+      "n": 9,
+      "q": "Where can she keep her bicycle?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "in the hall"
+       },
+       {
+        "k": "B",
+        "t": "in a special room"
+       },
+       {
+        "k": "C",
+        "t": "in the street"
+       }
+      ],
+      "a": "B",
+      "ev": "There's a locked room for bikes on the ground floor.",
+      "why": "Không được để ở hành lang, và chị không muốn để ngoài đường."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "campus",
+  "title": "A tour of the campus",
+  "topic": "Part 2, talk for new students",
+  "audio": "audio/p-campus.mp3",
+  "dur": 111.5,
+  "script": [
+   {
+    "who": "Student guide",
+    "t": "Hi, everyone, and welcome to the university. I'm Joe, I'm in my third year here, and I'm going to tell you where things are before we walk round.",
+    "at": 0.2
+   },
+   {
+    "who": "Student guide",
+    "t": "We're at the main gate, at the bottom of your map, looking north. That tall building straight ahead, at the far end, is the library.",
+    "at": 10.7
+   },
+   {
+    "who": "Student guide",
+    "t": "Let's start with the place you'll need first, the student office. That's where you collect your card. Walk up from the gate, and before you get to the crossroads, it's on your left.",
+    "at": 19.3
+   },
+   {
+    "who": "Student guide",
+    "t": "At the crossroads, turn left. If you go all the way to the end of that road, there's a building on your right, and that's the sports centre. It's got a pool, but you have to pay for that.",
+    "at": 30.3
+   },
+   {
+    "who": "Student guide",
+    "t": "Now come back to the crossroads and go the other way, towards the east. The first building on your left is the science block. The last building on your right, right at the end, is the medical centre. I hope you won't need it.",
+    "at": 41.8
+   },
+   {
+    "who": "Student guide",
+    "t": "And if you'd like a coffee, the best one isn't in the main café. It's in the art school, which is the building beside the library, on the east side.",
+    "at": 56.3
+   },
+   {
+    "who": "Student guide",
+    "t": "Now, a few things I wish somebody had told me in my first week. Everybody buys all the books on the list. Don't. The library has most of them, and third-year students sell theirs for almost nothing.",
+    "at": 66.0
+   },
+   {
+    "who": "Student guide",
+    "t": "The other thing is the clubs. There's a fair on Thursday with about a hundred of them. People put their names down for ten and never go to any. Choose one, and actually turn up. That's how I met nearly all my friends.",
+    "at": 80.1
+   },
+   {
+    "who": "Student guide",
+    "t": "Some of you have asked about bikes. The campus is small, so you don't really need one, and a lot of them get stolen. And the food here's all right. You don't have to cook every night, but it's cheaper if you do.",
+    "at": 94.9
+   },
+   {
+    "who": "Student guide",
+    "t": "Right, let's go and find that student office.",
+    "at": 107.8
+   }
+  ],
+  "groups": [
+   {
+    "type": "map",
+    "instruction": "Label the map below. Choose the correct letter, A–H, for each place.",
+    "options": [
+     {
+      "k": "A"
+     },
+     {
+      "k": "B"
+     },
+     {
+      "k": "C"
+     },
+     {
+      "k": "D"
+     },
+     {
+      "k": "E"
+     },
+     {
+      "k": "F"
+     },
+     {
+      "k": "G"
+     },
+     {
+      "k": "H"
+     }
+    ],
+    "img": "img/plan-campus.svg",
+    "alt": "Map of a campus. The main gate is at the bottom and the library at the top. A road runs between them and crosses another road. A and B are left and right of the road below the crossing, C and D are north of the western road, E and F north of the eastern road, G south of its far end, and H is east of the library.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "student office",
+      "a": "A",
+      "ev": "before you get to the crossroads, it's on your left",
+      "why": "Từ cổng đi lên, chưa tới ngã tư, bên trái: ô A."
+     },
+     {
+      "n": 2,
+      "q": "sports centre",
+      "a": "C",
+      "ev": "If you go all the way to the end of that road, there's a building on your right",
+      "why": "Rẽ trái là đi về phía tây, bên phải là phía bắc, cuối đường: ô C."
+     },
+     {
+      "n": 3,
+      "q": "science block",
+      "a": "E",
+      "ev": "The first building on your left is the science block.",
+      "why": "Đi về phía đông, bên trái là phía bắc, toà đầu tiên: ô E."
+     },
+     {
+      "n": 4,
+      "q": "medical centre",
+      "a": "G",
+      "ev": "The last building on your right, right at the end, is the medical centre.",
+      "why": "Đi về phía đông, bên phải là phía nam, cuối đường: ô G."
+     },
+     {
+      "n": 5,
+      "q": "art school",
+      "a": "H",
+      "ev": "the building beside the library, on the east side",
+      "why": "Cạnh thư viện, phía đông: ô H."
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "instruction": "Choose TWO letters, A–E.",
+    "pairs": [
+     {
+      "q": "Which TWO pieces of advice does the guide give?",
+      "options": [
+       {
+        "k": "A",
+        "t": "Buy a bicycle."
+       },
+       {
+        "k": "B",
+        "t": "Avoid buying new books."
+       },
+       {
+        "k": "C",
+        "t": "Join one club and go to it."
+       },
+       {
+        "k": "D",
+        "t": "Cook at home every evening."
+       },
+       {
+        "k": "E",
+        "t": "Try as many clubs as possible."
+       }
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "n": 6,
+      "a": [
+       "B",
+       "C"
+      ],
+      "ev": "The library has most of them, and third-year students sell theirs for almost nothing.",
+      "why": "B: đừng mua hết sách mới; mượn hoặc mua lại rẻ."
+     },
+     {
+      "n": 7,
+      "a": [
+       "B",
+       "C"
+      ],
+      "ev": "Choose one, and actually turn up.",
+      "why": "C: chọn một câu lạc bộ và đến thật. Xe đạp thì “don't really need one”, nấu ăn thì “don't have to”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "town",
+  "title": "A morning in Ashford",
+  "topic": "Part 2, talk for visitors",
+  "audio": "audio/p-town.mp3",
+  "dur": 107.8,
+  "script": [
+   {
+    "who": "Guide",
+    "t": "Good morning, and welcome to Ashford. The coach will wait for us here at the bus station, on the left of your map, and you've got until one o'clock. Let me show you what's worth seeing.",
+    "at": 0.2
+   },
+   {
+    "who": "Guide",
+    "t": "Market Street runs from here to the church, right across the town. You can see the church from here, at the other end. Half way along, you'll come to the square.",
+    "at": 11.5
+   },
+   {
+    "who": "Guide",
+    "t": "The tourist office is the first place to go if you'd like a proper guide book. Walk along Market Street, and it's on your left before the square.",
+    "at": 21.9
+   },
+   {
+    "who": "Guide",
+    "t": "When you get to the square, look to your right, on the south side. That large yellow house is the toy museum. My own children would live there if they could.",
+    "at": 31.4
+   },
+   {
+    "who": "Guide",
+    "t": "Carry on past the square. On your right, before you reach the church, is the glass workshop. You can watch them blowing glass, and they don't mind questions.",
+    "at": 42.0
+   },
+   {
+    "who": "Guide",
+    "t": "And if you'd like to sit in the sun, there's a small public garden just to the north of the church.",
+    "at": 52.4
+   },
+   {
+    "who": "Guide",
+    "t": "Now, about eating. There are four places I can recommend, and they're all quite different. The Copper Pot is where I'd take my mother. It's calm, there's no music, and nobody hurries you.",
+    "at": 58.6
+   },
+   {
+    "who": "Guide",
+    "t": "Nico's does wonderful fish. They don't take bookings, though, and there's usually a queue by twelve, so get there early.",
+    "at": 70.9
+   },
+   {
+    "who": "Guide",
+    "t": "The Old Bank isn't cheap, I must warn you. A main course is around thirty pounds. But the view from the roof is something you'll never forget.",
+    "at": 79.0
+   },
+   {
+    "who": "Guide",
+    "t": "And then there's Lily's, which has just opened. I haven't eaten there myself yet, but it's all vegetables, no meat at all, and people say very good things about it.",
+    "at": 88.7
+   },
+   {
+    "who": "Guide",
+    "t": "Please be back here by five to one. The driver can't wait, because the coach is needed for a school trip this afternoon.",
+    "at": 99.3
+   }
+  ],
+  "groups": [
+   {
+    "type": "map",
+    "instruction": "Label the map below. Choose the correct letter, A–G, for each place.",
+    "options": [
+     {
+      "k": "A"
+     },
+     {
+      "k": "B"
+     },
+     {
+      "k": "C"
+     },
+     {
+      "k": "D"
+     },
+     {
+      "k": "E"
+     },
+     {
+      "k": "F"
+     },
+     {
+      "k": "G"
+     }
+    ],
+    "img": "img/plan-town.svg",
+    "alt": "Map of a town. A street runs from the bus station in the west to the church in the east, with a square half way. A and B are north and south of the street before the square, C and D north and south of the square, E and F north and south of the street after the square, and G is north of the church.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "tourist office",
+      "a": "A",
+      "ev": "it's on your left before the square",
+      "why": "Từ bến xe đi về phía đông, bên trái là phía bắc, trước quảng trường: ô A."
+     },
+     {
+      "n": 2,
+      "q": "toy museum",
+      "a": "D",
+      "ev": "look to your right, on the south side",
+      "why": "Phía nam của quảng trường: ô D."
+     },
+     {
+      "n": 3,
+      "q": "glass workshop",
+      "a": "F",
+      "ev": "On your right, before you reach the church, is the glass workshop.",
+      "why": "Qua quảng trường, bên phải là phía nam, trước nhà thờ: ô F."
+     },
+     {
+      "n": 4,
+      "q": "public garden",
+      "a": "G",
+      "ev": "there's a small public garden just to the north of the church",
+      "why": "Ngay phía bắc nhà thờ: ô G."
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "instruction": "What does the guide say about each restaurant? Choose the correct letter, A–F.",
+    "options": [
+     {
+      "k": "A",
+      "t": "It is expensive."
+     },
+     {
+      "k": "B",
+      "t": "It has live music."
+     },
+     {
+      "k": "C",
+      "t": "It is quiet."
+     },
+     {
+      "k": "D",
+      "t": "It is closed in the morning."
+     },
+     {
+      "k": "E",
+      "t": "It is not possible to reserve a table."
+     },
+     {
+      "k": "F",
+      "t": "It does not serve meat."
+     }
+    ],
+    "questions": [
+     {
+      "n": 5,
+      "q": "The Copper Pot",
+      "a": "C",
+      "ev": "It's calm, there's no music, and nobody hurries you.",
+      "why": "“Calm”, “no music” = yên tĩnh."
+     },
+     {
+      "n": 6,
+      "q": "Nico's",
+      "a": "E",
+      "ev": "They don't take bookings, though, and there's usually a queue by twelve",
+      "why": "“Don't take bookings” = không đặt bàn trước được."
+     },
+     {
+      "n": 7,
+      "q": "The Old Bank",
+      "a": "A",
+      "ev": "A main course is around thirty pounds.",
+      "why": "“Isn't cheap”, 30 bảng một món = đắt."
+     },
+     {
+      "n": 8,
+      "q": "Lily's",
+      "a": "F",
+      "ev": "it's all vegetables, no meat at all",
+      "why": "“No meat at all” = chỉ có món chay."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "placement",
+  "title": "Work experience",
+  "topic": "Part 3, student and tutor",
+  "audio": "audio/p-placement.mp3",
+  "dur": 125.7,
+  "script": [
+   {
+    "who": "Tutor",
+    "t": "Come in, Liam. So, you've finished your four weeks at the newspaper. How was it?",
+    "at": 0.2
+   },
+   {
+    "who": "Liam",
+    "t": "Tiring! But I'm really glad I went. I'd been afraid that I'd spend the whole time making coffee, and in fact they gave me a story to write on my second day.",
+    "at": 6.5
+   },
+   {
+    "who": "Tutor",
+    "t": "That's unusual. Was that the best part?",
+    "at": 16.9
+   },
+   {
+    "who": "Liam",
+    "t": "It was exciting to see my name in print, of course. But what I'll remember is going out with one of the older reporters. She showed me how to talk to people who don't want to talk. You can't learn that from a book.",
+    "at": 20.3
+   },
+   {
+    "who": "Tutor",
+    "t": "No, you can't. And was anything difficult?",
+    "at": 33.2
+   },
+   {
+    "who": "Liam",
+    "t": "I thought it would be the hours, but they were quite normal. And writing quickly, well, we'd practised that here. It was having my work changed. I'd hand in something I was proud of, and it would come back half as long.",
+    "at": 36.8
+   },
+   {
+    "who": "Tutor",
+    "t": "That happens to everybody. Now, for your report you need to say something about the different departments. You spent some time in each, didn't you?",
+    "at": 50.0
+   },
+   {
+    "who": "Liam",
+    "t": "A week in each, yes. I started in the news room. It's so loud! Everyone's shouting across the room, and there are three televisions on all day.",
+    "at": 58.7
+   },
+   {
+    "who": "Tutor",
+    "t": "And after that?",
+    "at": 69.0
+   },
+   {
+    "who": "Liam",
+    "t": "Sport. I don't know much about football, and I thought that would be a problem, but they were the kindest people in the building. They explained everything.",
+    "at": 70.8
+   },
+   {
+    "who": "Tutor",
+    "t": "What about the picture desk?",
+    "at": 80.0
+   },
+   {
+    "who": "Liam",
+    "t": "That was a surprise. There used to be eight people there, and now there are two. They're so busy that they eat lunch at their desks.",
+    "at": 82.3
+   },
+   {
+    "who": "Tutor",
+    "t": "And the last week?",
+    "at": 90.6
+   },
+   {
+    "who": "Liam",
+    "t": "I was in the web team. They were fun, but I felt a bit useless, to be honest. They all use a computer program that I'd never seen before, and nobody had time to teach me.",
+    "at": 92.5
+   },
+   {
+    "who": "Tutor",
+    "t": "That's worth putting in your report. We might be able to offer a short course on it. When can you let me have the first version?",
+    "at": 103.7
+   },
+   {
+    "who": "Liam",
+    "t": "Would the end of next week be all right?",
+    "at": 111.5
+   },
+   {
+    "who": "Tutor",
+    "t": "I'm away then. Let's say the Monday after. And Liam, write to the newspaper and thank them.",
+    "at": 114.4
+   },
+   {
+    "who": "Liam",
+    "t": "I've already done it. They've asked me to come back in the summer.",
+    "at": 121.4
+   }
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "instruction": "Choose the correct letter, A, B or C.",
+    "questions": [
+     {
+      "n": 1,
+      "q": "What did Liam enjoy most?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "seeing his name in the newspaper"
+       },
+       {
+        "k": "B",
+        "t": "writing a story on his second day"
+       },
+       {
+        "k": "C",
+        "t": "learning from an experienced reporter"
+       }
+      ],
+      "a": "C",
+      "ev": "what I'll remember is going out with one of the older reporters",
+      "why": "Thấy tên mình trên báo thì vui, nhưng “But what I'll remember is…” mới là điều đáng nhớ nhất."
+     },
+     {
+      "n": 2,
+      "q": "What did he find difficult?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "working long hours"
+       },
+       {
+        "k": "B",
+        "t": "seeing his articles cut"
+       },
+       {
+        "k": "C",
+        "t": "writing fast"
+       }
+      ],
+      "a": "B",
+      "ev": "It was having my work changed.",
+      "why": "Giờ làm bình thường, viết nhanh đã luyện rồi. Khó nhất là bài bị sửa, cắt còn một nửa."
+     },
+     {
+      "n": 3,
+      "q": "When will Liam hand in the first version of his report?",
+      "opts": [
+       {
+        "k": "A",
+        "t": "on a Monday"
+       },
+       {
+        "k": "B",
+        "t": "at the end of next week"
+       },
+       {
+        "k": "C",
+        "t": "in the summer"
+       }
+      ],
+      "a": "A",
+      "ev": "Let's say the Monday after.",
+      "why": "Cuối tuần sau cô đi vắng, nên lùi sang thứ Hai sau đó."
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "instruction": "What does Liam say about each department? Choose the correct letter, A–F.",
+    "options": [
+     {
+      "k": "A",
+      "t": "The staff were very helpful."
+     },
+     {
+      "k": "B",
+      "t": "He did not have the right skills."
+     },
+     {
+      "k": "C",
+      "t": "He wants to work there in the future."
+     },
+     {
+      "k": "D",
+      "t": "It was noisy."
+     },
+     {
+      "k": "E",
+      "t": "The work was boring."
+     },
+     {
+      "k": "F",
+      "t": "It has become much smaller."
+     }
+    ],
+    "questions": [
+     {
+      "n": 4,
+      "q": "News room",
+      "a": "D",
+      "ev": "It's so loud!",
+      "why": "“Loud”, “shouting”, ba chiếc tivi = ồn."
+     },
+     {
+      "n": 5,
+      "q": "Sport",
+      "a": "A",
+      "ev": "they were the kindest people in the building",
+      "why": "“Kindest”, “explained everything” = nhân viên hay giúp đỡ."
+     },
+     {
+      "n": 6,
+      "q": "Picture desk",
+      "a": "F",
+      "ev": "There used to be eight people there, and now there are two.",
+      "why": "Tám người giảm còn hai = thiếu người."
+     },
+     {
+      "n": 7,
+      "q": "Web team",
+      "a": "B",
+      "ev": "They all use a computer program that I'd never seen before",
+      "why": "Chưa từng thấy phần mềm này = thiếu kỹ năng cần thiết."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bread",
+  "title": "Testing bread",
+  "topic": "Part 3, students talking",
+  "audio": "audio/p-bread.mp3",
+  "dur": 126.7,
+  "script": [
+   {
+    "who": "Ruth",
+    "t": "Nick, shall we plan the food science project? We've got to hand in the outline tomorrow.",
+    "at": 0.2
+   },
+   {
+    "who": "Nick",
+    "t": "Yes. So the question is what keeps bread fresh for longest. How do we begin?",
+    "at": 6.0
+   },
+   {
+    "who": "Ruth",
+    "t": "We need bread that's all the same. If we buy it, we won't know what's in it.",
+    "at": 12.5
+   },
+   {
+    "who": "Nick",
+    "t": "You mean we should bake it ourselves? That's a lot of work.",
+    "at": 17.7
+   },
+   {
+    "who": "Ruth",
+    "t": "It's only four loaves. And that way we control everything. My oven's big enough.",
+    "at": 22.4
+   },
+   {
+    "who": "Nick",
+    "t": "OK, we bake it. Then we let it cool, and cut it into slices.",
+    "at": 28.5
+   },
+   {
+    "who": "Ruth",
+    "t": "Before we do that, we should weigh each loaf. We'll need to know how much water it loses.",
+    "at": 34.0
+   },
+   {
+    "who": "Nick",
+    "t": "Right, weigh, then slice. And then we store the slices in different ways. Paper, plastic, a cloth bag, and what else?",
+    "at": 39.9
+   },
+   {
+    "who": "Ruth",
+    "t": "I thought of the fridge.",
+    "at": 49.5
+   },
+   {
+    "who": "Nick",
+    "t": "Everybody says the fridge makes bread go hard. It would be interesting to see if that's true. Yes, let's include it.",
+    "at": 51.5
+   },
+   {
+    "who": "Ruth",
+    "t": "And every day for a week we check for mould. We could take a photo each time, so we don't have to rely on our memory.",
+    "at": 60.4
+   },
+   {
+    "who": "Nick",
+    "t": "Good idea. And how do we test whether it's still nice to eat? We can't really eat old bread.",
+    "at": 67.9
+   },
+   {
+    "who": "Ruth",
+    "t": "Not if it's got mould on it! But for the first three days we could ask people to taste it. Ten people would do.",
+    "at": 75.3
+   },
+   {
+    "who": "Nick",
+    "t": "Fine. And we put it all in a graph at the end.",
+    "at": 83.0
+   },
+   {
+    "who": "Ruth",
+    "t": "So what could go wrong? I've been thinking about it. It isn't the money, flour costs next to nothing.",
+    "at": 86.9
+   },
+   {
+    "who": "Nick",
+    "t": "No. I'm a bit worried about finding time. We'd have to be in the lab every single day, even at the weekend, and I work on Saturdays.",
+    "at": 94.0
+   },
+   {
+    "who": "Ruth",
+    "t": "I can do the Saturday. What bothers me is the room. It's been so hot in there this week. If the temperature goes up and down, we can't compare the results.",
+    "at": 104.2
+   },
+   {
+    "who": "Nick",
+    "t": "That's a good point. Could we borrow a cupboard in the basement? It's always cool down there.",
+    "at": 114.5
+   },
+   {
+    "who": "Ruth",
+    "t": "I'll ask. The tasting should be easy, people will do anything for free bread.",
+    "at": 121.0
+   }
+  ],
+  "groups": [
+   {
+    "type": "flow",
+    "instruction": "Complete the flow chart below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "limit": 2,
+    "layout": {
+     "kind": "flow",
+     "title": "What keeps bread fresh?",
+     "steps": [
+      "{1} four loaves of bread",
+      "{2} each loaf when it is cool",
+      "Cut the loaves into slices",
+      "Store the slices in paper, plastic, a cloth bag and the {3}",
+      "Take a {4} of the slices every day",
+      "Ask {5} people to taste the bread for three days",
+      "Show the results in a {6}"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "bake"
+      ],
+      "ev": "OK, we bake it.",
+      "why": "Mua sẵn bị loại vì không biết thành phần. Hai bạn chốt tự nướng."
+     },
+     {
+      "n": 2,
+      "a": [
+       "weigh"
+      ],
+      "ev": "Before we do that, we should weigh each loaf.",
+      "why": "“Before we do that” đưa bước cân lên trước bước cắt lát."
+     },
+     {
+      "n": 3,
+      "a": [
+       "fridge"
+      ],
+      "ev": "I thought of the fridge.",
+      "why": "Ba cách đã in sẵn. Cách thứ tư là tủ lạnh, Nick đồng ý: “let's include it”."
+     },
+     {
+      "n": 4,
+      "a": [
+       "photo",
+       "photograph"
+      ],
+      "ev": "We could take a photo each time",
+      "why": "“Every day” ứng với mỗi ngày trên sơ đồ."
+     },
+     {
+      "n": 5,
+      "a": [
+       "10",
+       "ten"
+      ],
+      "ev": "Ten people would do.",
+      "why": "Số người nếm thử. “Three days” là thời gian, không phải số người."
+     },
+     {
+      "n": 6,
+      "a": [
+       "graph"
+      ],
+      "ev": "we put it all in a graph at the end",
+      "why": "“At the end” báo bước cuối."
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "instruction": "Choose TWO letters, A–E.",
+    "pairs": [
+     {
+      "q": "Which TWO problems do the students expect?",
+      "options": [
+       {
+        "k": "A",
+        "t": "finding enough time"
+       },
+       {
+        "k": "B",
+        "t": "the cost of the flour"
+       },
+       {
+        "k": "C",
+        "t": "finding people to taste the bread"
+       },
+       {
+        "k": "D",
+        "t": "changes in temperature"
+       },
+       {
+        "k": "E",
+        "t": "a shortage of equipment"
+       }
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "n": 7,
+      "a": [
+       "A",
+       "D"
+      ],
+      "ev": "We'd have to be in the lab every single day, even at the weekend",
+      "why": "A: phải có mặt mỗi ngày, kể cả cuối tuần = tốn thời gian."
+     },
+     {
+      "n": 8,
+      "a": [
+       "A",
+       "D"
+      ],
+      "ev": "If the temperature goes up and down, we can't compare the results.",
+      "why": "D: nhiệt độ phòng thay đổi. Tiền bột rẻ, tìm người nếm dễ."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "puffin2",
+  "title": "The bird that flies under water",
+  "topic": "Part 4, lecture",
+  "src": {
+   "cite": "Lapsansky AB, Zatz D, Tobalske BW (2020). Alcids ‘fly’ at efficient Strouhal numbers in both air and water but vary stroke velocity and angle. eLife 9: e55774.",
+   "url": "https://doi.org/10.7554/eLife.55774",
+   "lic": "CC BY 4.0"
+  },
+  "audio": "audio/p-puffin.mp3",
+  "dur": 125.5,
+  "script": [
+   {
+    "who": "Lecturer",
+    "t": "In the last lecture we talked about penguins, which swim beautifully but can't fly. Today I'd like to look at some birds that can do both.",
+    "at": 0.2
+   },
+   {
+    "who": "Lecturer",
+    "t": "You all know the puffin, with its bright orange feet. Puffins belong to a group of sea birds called alcids. To catch fish they dive, and under the water they use their wings to push themselves along. Then they come up and fly home. The question is, how can one pair of wings do two such different jobs? Water, remember, is far heavier than air.",
+    "at": 9.4
+   },
+   {
+    "who": "Lecturer",
+    "t": "Three American researchers decided to find out. They went to an aquarium in Alaska, where the birds live in a very large cage built over a tank of sea water. They filmed four different species, in the air and in the tank, and then they measured the wings on the films.",
+    "at": 31.8
+   },
+   {
+    "who": "Lecturer",
+    "t": "What did they find? First, that the birds were as efficient as birds that only fly, and that was true in both places. That was a surprise. It had always been thought that an animal that does two things must do both of them badly.",
+    "at": 48.4
+   },
+   {
+    "who": "Lecturer",
+    "t": "However, they don't move their wings in the same way. Under the water the wings beat about half as fast as they do in the air. Now that may be a problem for the muscles. A muscle, like an engine, works best at one speed. So perhaps the muscles are less efficient some of the time. Or perhaps the birds have two sets of them, rather like the gears on a bicycle. We don't know yet.",
+    "at": 63.2
+   },
+   {
+    "who": "Lecturer",
+    "t": "There's a second difficulty. When a bird dives, it carries air down with it in its feathers, and that air pushes it back up. The effect is strongest near the surface. So if a puffin wants to swim along at the same depth, it has to work to keep itself down. It does this with short, quick movements, and it's the upward movement of the wing that drives the body down.",
+    "at": 86.8
+   },
+   {
+    "who": "Lecturer",
+    "t": "Why does any of this matter? Well, engineers would very much like to build a small robot that can fly to a place, dive, look around under the water, and fly back. At the moment nobody can do it well. The puffin has been doing it for millions of years.",
+    "at": 108.9
+   }
+  ],
+  "groups": [
+   {
+    "type": "notes",
+    "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "layout": {
+     "kind": "notes",
+     "title": "Birds that fly and swim",
+     "items": [
+      "# Alcids",
+      "Dive in order to catch {1}",
+      "# The study",
+      "Birds lived in a cage over a {2} of sea water",
+      "Wing movements were measured on {3}",
+      "# Results",
+      "As efficient as birds that only fly",
+      "Under water, wings move at about {4} the speed",
+      "# Swimming on the level",
+      "Air held in the {5} pushes the bird up",
+      "This effect is strongest near the {6}"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "fish"
+      ],
+      "ev": "To catch fish they dive",
+      "why": "“In order to catch” = “To catch”."
+     },
+     {
+      "n": 2,
+      "a": [
+       "tank"
+      ],
+      "ev": "a very large cage built over a tank of sea water",
+      "why": "“Built over a” đi thẳng tới đáp án."
+     },
+     {
+      "n": 3,
+      "a": [
+       "films",
+       "film"
+      ],
+      "ev": "then they measured the wings on the films",
+      "why": "Họ đo trên phim đã quay, không đo trên chim."
+     },
+     {
+      "n": 4,
+      "a": [
+       "half"
+      ],
+      "ev": "the wings beat about half as fast as they do in the air",
+      "why": "“Half as fast” = tốc độ bằng một nửa."
+     },
+     {
+      "n": 5,
+      "a": [
+       "feathers"
+      ],
+      "ev": "it carries air down with it in its feathers",
+      "why": "“Carries air” = “air is held”. Nơi giữ không khí là lông."
+     },
+     {
+      "n": 6,
+      "a": [
+       "surface"
+      ],
+      "ev": "The effect is strongest near the surface.",
+      "why": "“Strongest” có sẵn trên giấy."
+     }
+    ]
+   },
+   {
+    "type": "sentence",
+    "instruction": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "questions": [
+     {
+      "n": 7,
+      "q": "A muscle is compared with an {}.",
+      "a": [
+       "engine"
+      ],
+      "ev": "A muscle, like an engine, works best at one speed.",
+      "why": "“Like” = “is compared with”. “Bicycle” dùng để so với hai bộ cơ."
+     },
+     {
+      "n": 8,
+      "q": "It is the {} movement of the wing that keeps the bird down.",
+      "a": [
+       "upward"
+      ],
+      "ev": "it's the upward movement of the wing that drives the body down",
+      "why": "Trước “movement” cần tính từ."
+     },
+     {
+      "n": 9,
+      "q": "Engineers would like to build a {} that can fly and dive.",
+      "a": [
+       "robot"
+      ],
+      "ev": "engineers would very much like to build a small robot",
+      "why": "Sau “build a” cần danh từ."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chimp2",
+  "title": "Personality and long life in chimpanzees",
+  "topic": "Part 4, lecture",
+  "src": {
+   "cite": "Altschul DM, Hopkins WD, Herrelko ES et al. (2018). Personality links with lifespan in chimpanzees. eLife 7: e33781.",
+   "url": "https://doi.org/10.7554/eLife.33781",
+   "lic": "CC BY 4.0"
+  },
+  "audio": "audio/p-chimp.mp3",
+  "dur": 148.6,
+  "script": [
+   {
+    "who": "Lecturer",
+    "t": "Good morning. We're continuing our series on animal behaviour, and today's question is a strange one. Does an animal's personality have anything to do with how long it lives?",
+    "at": 0.2
+   },
+   {
+    "who": "Lecturer",
+    "t": "Anyone who works with chimpanzees will tell you that they're all different. Some are bold, some are shy, some are friendly. And there's a good reason why that might matter. An animal that fights a lot may win food and have many young, but it may also die early. A calm animal takes fewer risks. Each of them has a plan, if you like, and either plan can work.",
+    "at": 12.4
+   },
+   {
+    "who": "Lecturer",
+    "t": "To test this idea, a group of scientists needed information about a very large number of animals over a very long time. They found it in the records of zoos, research centres and sanctuaries in five countries. In all, there were five hundred and thirty-eight chimpanzees.",
+    "at": 36.3
+   },
+   {
+    "who": "Lecturer",
+    "t": "At some point in the past, people who knew each animal well had answered a list of questions about its character. That was between seven and twenty-four years before the study. Since then a hundred and eighty-seven of the animals had died. So the scientists could look back and ask, what were the ones who lived longest like?",
+    "at": 55.5
+   },
+   {
+    "who": "Lecturer",
+    "t": "For males the answer was clear. The friendly ones, the ones who worked well with others and seldom attacked anybody, lived longer. For females the picture was less certain. There seemed to be a weak link with curiosity, by which I mean the wish to explore new things. But chimpanzees grow less curious as they get older, so that may simply be a matter of age.",
+    "at": 76.7
+   },
+   {
+    "who": "Lecturer",
+    "t": "And there was one result that nobody had expected. Being sociable made no difference at all, even though in gorillas it does seem to go with a long life.",
+    "at": 100.8
+   },
+   {
+    "who": "Lecturer",
+    "t": "Let's compare that with human beings. In our own species, the people who live longest tend to be careful and well organised, and we think that's because they look after their health. But the careful chimpanzees didn't live any longer than the others. Why not? Well, remember where these animals were living. In the forest, a careful chimpanzee might eat plants that work as medicine. In a zoo it can't. Its food and its health are looked after by somebody else.",
+    "at": 111.1
+   },
+   {
+    "who": "Lecturer",
+    "t": "So the lesson is that a characteristic isn't good or bad in itself. It depends on where you live.",
+    "at": 141.5
+   }
+  ],
+  "groups": [
+   {
+    "type": "notes",
+    "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "layout": {
+     "kind": "notes",
+     "title": "Personality and length of life",
+     "items": [
+      "# The idea",
+      "Aggressive animals may get more {1} but die earlier",
+      "Calm animals take fewer {2}",
+      "# The study",
+      "Information came from {3} kept in five countries",
+      "People had answered a list of {4} about each animal",
+      "# Results",
+      "Males: friendly animals lived longer",
+      "Females: weak link with curiosity, perhaps because of {5}",
+      "Being sociable had no effect, unlike in {6}"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "food"
+      ],
+      "ev": "An animal that fights a lot may win food and have many young",
+      "why": "“Fights a lot” = “aggressive”. Thứ giành được là thức ăn."
+     },
+     {
+      "n": 2,
+      "a": [
+       "risks"
+      ],
+      "ev": "A calm animal takes fewer risks.",
+      "why": "“Fewer” có sẵn, sau đó cần danh từ số nhiều."
+     },
+     {
+      "n": 3,
+      "a": [
+       "records"
+      ],
+      "ev": "They found it in the records of zoos, research centres and sanctuaries in five countries.",
+      "why": "“Found it in” = nguồn thông tin."
+     },
+     {
+      "n": 4,
+      "a": [
+       "questions"
+      ],
+      "ev": "people who knew each animal well had answered a list of questions about its character",
+      "why": "“A list of” có sẵn trên giấy."
+     },
+     {
+      "n": 5,
+      "a": [
+       "age"
+      ],
+      "ev": "so that may simply be a matter of age",
+      "why": "“A matter of age” = do tuổi tác."
+     },
+     {
+      "n": 6,
+      "a": [
+       "gorillas"
+      ],
+      "ev": "even though in gorillas it does seem to go with a long life",
+      "why": "“Unlike”: tinh tinh khác với khỉ đột."
+     }
+    ]
+   },
+   {
+    "type": "short",
+    "instruction": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+    "limit": 3,
+    "questions": [
+     {
+      "n": 7,
+      "q": "How many chimpanzees were in the study?",
+      "a": [
+       "538"
+      ],
+      "ev": "In all, there were five hundred and thirty-eight chimpanzees.",
+      "why": "187 là số con đã chết."
+     },
+     {
+      "n": 8,
+      "q": "What do careful people look after?",
+      "a": [
+       "their health",
+       "health"
+      ],
+      "ev": "we think that's because they look after their health",
+      "why": "“Look after” có nguyên trong câu hỏi."
+     },
+     {
+      "n": 9,
+      "q": "What might a careful chimpanzee in the forest eat as medicine?",
+      "a": [
+       "plants"
+      ],
+      "ev": "a careful chimpanzee might eat plants that work as medicine",
+      "why": "“Work as medicine” = “as medicine”."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wool",
+  "title": "From sheep to scarf",
+  "topic": "Part 2, factory tour",
+  "audio": "audio/p-wool.mp3",
+  "dur": 125.8,
+  "script": [
+   {
+    "who": "Guide",
+    "t": "Welcome to the wool mill, ladies and gentlemen. This building is a hundred and sixty years old, and most of the machines you'll see are nearly as old as that. I'm going to follow the wool from the sheep to the scarf, so stay close, because it gets loud.",
+    "at": 0.2
+   },
+   {
+    "who": "Guide",
+    "t": "The wool comes to us in the summer, when the farmers cut it. The first job is to sort it by hand. The softest wool comes from the shoulders. The wool from the legs is too rough for clothes, so that goes to a company that makes carpets.",
+    "at": 17.9
+   },
+   {
+    "who": "Guide",
+    "t": "Then we wash it. You'd be amazed how dirty a sheep is! We use warm water and soap, never hot water, because hot water makes the wool shrink. What comes off the wool, by the way, is a kind of oil, and we sell that to people who make hand cream.",
+    "at": 34.4
+   },
+   {
+    "who": "Guide",
+    "t": "Once it's dry, the wool goes through this machine here, which has thousands of small metal teeth. It works like a comb. It pulls all the hairs in the same direction.",
+    "at": 52.0
+   },
+   {
+    "who": "Guide",
+    "t": "After that we spin it, which means that we twist it into a long thread. In the old days a woman at home could make about a hundred metres in an hour. This machine makes that in a few seconds.",
+    "at": 64.3
+   },
+   {
+    "who": "Guide",
+    "t": "Now for the colour. Most mills colour the finished cloth. We do it earlier, while it's still thread, because the colour lasts longer. All our colours were made from plants until about nineteen hundred. The yellow, for example, came from onions.",
+    "at": 78.2
+   },
+   {
+    "who": "Guide",
+    "t": "Next, the thread goes upstairs to be made into cloth. It takes about two hours to make one scarf. And the last step is my favourite. We brush the cloth to make it soft. For that we don't use a machine at all. We use the dried heads of a wild flower, because nobody's ever found anything better.",
+    "at": 95.9
+   },
+   {
+    "who": "Guide",
+    "t": "If you'd like to buy something, the shop is on the ground floor. Everything in it was made in this room.",
+    "at": 117.9
+   }
+  ],
+  "groups": [
+   {
+    "type": "flow",
+    "instruction": "Complete the flow chart below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "layout": {
+     "kind": "flow",
+     "title": "Making a woollen scarf",
+     "steps": [
+      "Sort the wool by {1}",
+      "Wash it in warm water and {2}",
+      "Pull the hairs straight using metal {3}",
+      "Spin the wool into {4}",
+      "Add colour",
+      "Make the cloth",
+      "{5} the cloth to make it soft"
+     ]
+    },
+    "questions": [
+     {
+      "n": 1,
+      "a": [
+       "hand"
+      ],
+      "ev": "The first job is to sort it by hand.",
+      "why": "“By” + “hand” có sẵn giới từ trên giấy."
+     },
+     {
+      "n": 2,
+      "a": [
+       "soap"
+      ],
+      "ev": "We use warm water and soap, never hot water",
+      "why": "Nước nóng bị loại vì làm len co lại."
+     },
+     {
+      "n": 3,
+      "a": [
+       "teeth"
+      ],
+      "ev": "which has thousands of small metal teeth",
+      "why": "“Metal” có sẵn trên giấy."
+     },
+     {
+      "n": 4,
+      "a": [
+       "thread"
+      ],
+      "ev": "we twist it into a long thread",
+      "why": "“Spin” được giải thích ngay: xoắn thành sợi dài."
+     },
+     {
+      "n": 5,
+      "a": [
+       "brush"
+      ],
+      "ev": "We brush the cloth to make it soft.",
+      "why": "Đầu dòng cần động từ. “The last step” báo bước cuối."
+     }
+    ]
+   },
+   {
+    "type": "sentence",
+    "instruction": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+    "limit": 1,
+    "questions": [
+     {
+      "n": 6,
+      "q": "Wool from the legs of the sheep is used to make {}.",
+      "a": [
+       "carpets"
+      ],
+      "ev": "that goes to a company that makes carpets",
+      "why": "“Too rough for clothes” loại quần áo."
+     },
+     {
+      "n": 7,
+      "q": "The oil from the wool is sold for use in hand {}.",
+      "a": [
+       "cream"
+      ],
+      "ev": "we sell that to people who make hand cream",
+      "why": "“Hand” đã in sẵn, chỉ điền “cream”."
+     },
+     {
+      "n": 8,
+      "q": "In the past, yellow was made from {}.",
+      "a": [
+       "onions"
+      ],
+      "ev": "The yellow, for example, came from onions.",
+      "why": "“Came from” = “was made from”."
+     }
+    ]
+   }
+  ]
  }
 ]

@@ -24,6 +24,11 @@
    "4 phần, 40 câu, 24 phút. Đề thi thật dài khoảng 30 phút vì có nhiều khoảng lặng hơn. Nên dùng tai nghe.",
    "Mỗi phần có một bản ghi, chỉ phát một lần. Nghe xong phần nào thì sang phần đó, phần tiếp theo không tự phát.",
    "Câu trả lời và chỗ nghe dở tự lưu. Hết giờ bài tự nộp, sau đó bạn xem được lời thoại và giải thích từng câu."
+  ],
+  "speaking": [
+   "Đủ ba phần, khoảng 11–14 phút. Câu hỏi chỉ đọc bằng giọng nói, như phòng thi; bấm Show the question nếu nghe không ra.",
+   "Part 2 có một phút chuẩn bị và tối đa hai phút nói.",
+   "Trang không chấm điểm. Cuối bài bạn nghe lại mọi câu trả lời và tự kiểm theo danh sách."
   ]
  },
  "band": "Mỗi đề thi thật có bảng quy đổi hơi khác nhau, nên đây chỉ là con số tham khảo.",
@@ -106,5 +111,22 @@
    ]
   }
  },
- "dictation": "Nghe từng lượt nói rồi điền từ còn thiếu. Câu ngắn thì chép cả câu. Đây là cách nhanh nhất để tai nhận ra từ mà mắt đã biết. Nghe tối đa ba lần trước khi bấm Check."
+ "dictation": "Nghe từng lượt nói rồi điền từ còn thiếu. Câu ngắn thì chép cả câu. Đây là cách nhanh nhất để tai nhận ra từ mà mắt đã biết. Nghe tối đa ba lần trước khi bấm Check.",
+ "speaking": "Học cách trả lời từng loại câu hỏi, nghe câu trả lời mẫu, ghi âm rồi nghe lại giọng của mình.",
+ "speak": {
+  "practice": "Nghe câu hỏi, ghi âm câu trả lời, rồi mới mở bài mẫu. Bản ghi chỉ nằm trên máy của bạn và mất khi rời trang.",
+  "again": "Mỗi chủ đề nên nói hai lần: lần đầu không xem mẫu, lần hai sau khi đã nghe mẫu và chọn hai cụm từ muốn dùng.",
+  "short": "Hơi ngắn. Thử thêm một lý do hoặc một ví dụ cụ thể rồi ghi lại.",
+  "long": "Hơi dài. Ở phần này giám khảo có thể cắt lời. Giữ một ý chính và một ví dụ.",
+  "good": "Độ dài vừa đúng. Bây giờ nghe lại và chỉ soi một thứ: âm cuối, thì của động từ, hoặc chỗ dừng.",
+  "after": "Muốn được góp ý kỹ hơn: bật chức năng nhập bằng giọng nói trên điện thoại, nói lại câu trả lời để có bản chữ, rồi nhờ giáo viên hoặc Claude nhận xét. Từ nào điện thoại ghi sai thường là từ bạn phát âm chưa rõ.",
+  "checks": [
+   "Tôi trả lời thẳng câu hỏi ngay câu đầu.",
+   "Tôi có ít nhất một lý do hoặc ví dụ cụ thể.",
+   "Tôi dùng đúng thì của câu hỏi.",
+   "Tôi đọc rõ âm cuối -s, -ed.",
+   "Tôi dừng giữa các cụm ý, không dừng giữa cụm.",
+   "Độ dài nằm trong khoảng gợi ý."
+  ]
+ }
 }

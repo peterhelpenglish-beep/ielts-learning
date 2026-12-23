@@ -22,7 +22,7 @@ export function homePage() {
   });
 }
 const skillLinks = k => {
-  const d = data[k], total = k === 'writing' ? `${d.practice.length - d.tests.flatMap(t => t.tasks).length} tasks` : `${d.practice.flatMap(p => p.groups).flatMap(g => g.questions).length} questions`;
+  const d = data[k], total = k === 'writing' ? `${d.practice.length - d.tests.flatMap(t => t.tasks).length} tasks` : k === 'speaking' ? `${d.practice.length} topics` : `${d.practice.flatMap(p => p.groups).flatMap(g => g.questions).length} questions`;
   return `<ul class="sets"><li><a href="#${k}"><span>Learn</span><span class="st">${d.lessons.length} lessons</span></a></li>
     <li><a href="#${k}-practice"><span>Practice</span><span class="st">${total}</span></a></li>
     <li><a href="#${k}-tests"><span>Mock tests</span><span class="st">${d.tests.length} full tests</span></a></li></ul>`;

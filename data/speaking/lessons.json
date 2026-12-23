@@ -1,0 +1,755 @@
+{
+ "basics": {
+  "title": "Foundations of IELTS Speaking",
+  "blocks": [
+   {
+    "h": "Cấu trúc bài thi",
+    "table": {
+     "head": [
+      "Phần",
+      "Thời gian",
+      "Nội dung"
+     ],
+     "rows": [
+      [
+       "Part 1",
+       "4–5 phút",
+       "câu hỏi ngắn về bạn"
+      ],
+      [
+       "Part 2",
+       "3–4 phút",
+       "1 phút chuẩn bị, nói 1–2 phút theo thẻ đề, rồi một hai câu hỏi nhỏ"
+      ],
+      [
+       "Part 3",
+       "4–5 phút",
+       "thảo luận các câu hỏi rộng hơn, cùng chủ đề với Part 2"
+      ]
+     ]
+    },
+    "list": [
+     "Tổng cộng 11–14 phút, nói trực tiếp với giám khảo và được ghi âm.",
+     "Giám khảo có thể cắt lời bạn khi hết giờ. Đó là quy trình, không phải bạn nói dở."
+    ]
+   },
+   {
+    "h": "Bốn tiêu chí, mỗi tiêu chí 25%",
+    "table": {
+     "head": [
+      "Tiêu chí",
+      "Để lên điểm"
+     ],
+     "rows": [
+      [
+       "Fluency and Coherence",
+       "nói liền theo cụm, nối ý bằng *because, so, that said*"
+      ],
+      [
+       "Lexical Resource",
+       "dùng cụm từ đúng cảnh, biết nói vòng khi quên từ"
+      ],
+      [
+       "Grammatical Range and Accuracy",
+       "xen câu đơn với câu phức, chia đúng thì"
+      ],
+      [
+       "Pronunciation",
+       "rõ âm cuối, nhấn đúng từ"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Điều không cần lo",
+    "list": [
+     "Giọng Việt không bị trừ điểm nếu người nghe hiểu dễ dàng.",
+     "Ý kiến đúng hay sai không quan trọng. Nói thật thì dễ nói hơn.",
+     "Xin nghe lại câu hỏi không bị trừ điểm.",
+     "Sửa một lỗi giữa câu là bình thường. Sửa mọi lỗi thì mất trôi chảy."
+    ]
+   },
+   {
+    "h": "Điều làm mất điểm nhanh nhất",
+    "list": [
+     "Học thuộc câu trả lời. Giám khảo nhận ra ngay vì nhịp nói đổi, và họ sẽ đổi câu hỏi.",
+     "Trả lời một chữ ở Part 1, hoặc dừng trước một phút ở Part 2.",
+     "Cố dùng từ *cao cấp* mà mình chưa chắc nghĩa."
+    ]
+   },
+   {
+    "h": "Cách luyện với trang này",
+    "steps": [
+     "Bấm **Listen** để nghe câu hỏi, rồi bấm **Record** và trả lời ngay, không viết trước.",
+     "Nghe lại bản thu của mình. Chỉ soi **một** thứ mỗi lần: âm cuối, thì, hoặc độ dài.",
+     "Mở câu trả lời mẫu, nghe và ghi lại hai cụm từ bạn muốn dùng.",
+     "Thu lại lần hai mà không nhìn mẫu. Lần hai luôn tốt hơn, và đó là lúc bạn tiến bộ.",
+     "Bản thu nằm trên máy của bạn, không gửi đi đâu, và mất khi rời trang. Muốn giữ thì bấm **Save**."
+    ]
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "s-p1",
+   "group": "Part 1: about you",
+   "title": "Everyday questions",
+   "what": "Giám khảo hỏi 8–12 câu ngắn về bạn trong 4–5 phút: nhà cửa, công việc, sở thích, thói quen. Mỗi câu trả lời dài **2–3 câu**, khoảng 15–25 giây.",
+   "structure": {
+    "head": [
+     "Phần",
+     "Làm gì",
+     "Ví dụ"
+    ],
+    "rows": [
+     [
+      "Trả lời",
+      "trả lời thẳng câu hỏi",
+      "*I live in a flat.*"
+     ],
+     [
+      "Thêm",
+      "một lý do hoặc một chi tiết",
+      "*It's not very big, but it gets a lot of light,*"
+     ],
+     [
+      "Đóng",
+      "một cảm nhận hoặc ngoại lệ",
+      "*so I'm happy there.*"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Tần suất",
+     "*all the time, now and then, hardly ever, not as often as I should*"
+    ],
+    [
+     "Sở thích",
+     "*I'm a big fan of, I'm not that keen on, I can't stand*"
+    ],
+    [
+     "Thói quen cũ",
+     "*I used to, when I was a child I would*"
+    ],
+    [
+     "Kéo dài",
+     "*mainly because, especially when, apart from that*"
+    ],
+    [
+     "Không chắc",
+     "*I've never really thought about it, but I suppose…*"
+    ]
+   ],
+   "fixes": [
+    [
+     "Yes. / No.",
+     "Yes, I do, mainly at weekends, because that's when I have time.",
+     "Câu một chữ không cho giám khảo thấy tiếng Anh của bạn."
+    ],
+    [
+     "I very like coffee.",
+     "I really like coffee. / I like coffee very much.",
+     "*Very* không đứng trước động từ."
+    ],
+    [
+     "My hobby is listen to music.",
+     "My hobby is listening to music.",
+     "Sau *is* dùng V-ing."
+    ]
+   ],
+   "sample": "home"
+  },
+  {
+   "id": "s-person",
+   "group": "Part 2: speak for two minutes",
+   "title": "Describe a person",
+   "what": "Bạn nhận một thẻ đề, có **1 phút chuẩn bị** và nói **1–2 phút** không bị ngắt. Với thẻ tả người, người nghe cần thấy được người đó, qua việc họ làm, không phải qua danh sách tính từ.",
+   "structure": {
+    "head": [
+     "Phần",
+     "Thời lượng",
+     "Nói gì"
+    ],
+    "rows": [
+     [
+      "Mở",
+      "15 giây",
+      "chọn ai, cái gì, và vì sao nó đáng kể"
+     ],
+     [
+      "Bối cảnh",
+      "25 giây",
+      "khi nào, ở đâu, quen thế nào"
+     ],
+     [
+      "Câu chuyện",
+      "50 giây",
+      "**một** lần cụ thể, có hành động và lời nói"
+     ],
+     [
+      "Ý nghĩa",
+      "30 giây",
+      "trả lời gạch đầu dòng cuối: *explain why*"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Ngoại hình",
+     "*in his forties, quite tall, she's got short grey hair*"
+    ],
+    [
+     "Tính cách",
+     "*easy to talk to, a bit stubborn, always the first to help*"
+    ],
+    [
+     "Quan hệ",
+     "*we've known each other since, I got to know her through*"
+    ],
+    [
+     "Kể lại",
+     "*I remember one time when, what struck me was*"
+    ],
+    [
+     "Ảnh hưởng",
+     "*thanks to him, I still think of what she said*"
+    ]
+   ],
+   "fixes": [
+    [
+     "She is kind, friendly, nice and beautiful.",
+     "She's the kind of person who notices when you're tired and makes you tea.",
+     "Một hành động nói nhiều hơn bốn tính từ."
+    ],
+    [
+     "He likes to help people, he help me many times.",
+     "He likes helping people. He's helped me many times.",
+     "Ngôi thứ ba số ít có -s; kinh nghiệm tới nay dùng hiện tại hoàn thành."
+    ],
+    [
+     "He is look like my father.",
+     "He looks like my father.",
+     "*Look* là động từ, không đi với *is*."
+    ]
+   ],
+   "sample": "teacher"
+  },
+  {
+   "id": "s-place",
+   "group": "Part 2: speak for two minutes",
+   "title": "Describe a place",
+   "what": "Thẻ tả nơi chốn: một thành phố, một căn phòng, một nơi yên tĩnh. Đừng đọc như sách hướng dẫn du lịch. Dẫn người nghe **đi vào** nơi đó: thấy gì, nghe gì, ngửi thấy gì.",
+   "structure": {
+    "head": [
+     "Phần",
+     "Thời lượng",
+     "Nói gì"
+    ],
+    "rows": [
+     [
+      "Mở",
+      "15 giây",
+      "chọn ai, cái gì, và vì sao nó đáng kể"
+     ],
+     [
+      "Bối cảnh",
+      "25 giây",
+      "khi nào, ở đâu, quen thế nào"
+     ],
+     [
+      "Câu chuyện",
+      "50 giây",
+      "**một** lần cụ thể, có hành động và lời nói"
+     ],
+     [
+      "Ý nghĩa",
+      "30 giây",
+      "trả lời gạch đầu dòng cuối: *explain why*"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Vị trí",
+     "*about twenty minutes from, right in the middle of, on the edge of*"
+    ],
+    [
+     "Tả",
+     "*it's surrounded by, there's hardly any, what you notice first is*"
+    ],
+    [
+     "Cảm giác",
+     "*it smells of, you can hear, it feels like*"
+    ],
+    [
+     "Thói quen",
+     "*I tend to go there when, I usually end up…*"
+    ],
+    [
+     "So sánh",
+     "*it's nothing like, compared with the city*"
+    ]
+   ],
+   "fixes": [
+    [
+     "There have many trees.",
+     "There are many trees.",
+     "*There is, there are*; không dùng *there have*."
+    ],
+    [
+     "The place is very beautiful and very nice.",
+     "What I like is that you can hear the river from every room.",
+     "Thay lời khen chung bằng một điều cụ thể."
+    ],
+    [
+     "I went to there last year.",
+     "I went there last year.",
+     "*There* không đi với *to*."
+    ]
+   ],
+   "sample": "quiet"
+  },
+  {
+   "id": "s-object",
+   "group": "Part 2: speak for two minutes",
+   "title": "Describe an object",
+   "what": "Thẻ về một đồ vật: món quà, công nghệ, thứ bạn hay dùng. Bản thân đồ vật chỉ đủ nói 30 giây. Phần còn lại là **câu chuyện gắn với nó** và **vì sao nó quan trọng**.",
+   "structure": {
+    "head": [
+     "Phần",
+     "Thời lượng",
+     "Nói gì"
+    ],
+    "rows": [
+     [
+      "Mở",
+      "15 giây",
+      "chọn ai, cái gì, và vì sao nó đáng kể"
+     ],
+     [
+      "Bối cảnh",
+      "25 giây",
+      "khi nào, ở đâu, quen thế nào"
+     ],
+     [
+      "Câu chuyện",
+      "50 giây",
+      "**một** lần cụ thể, có hành động và lời nói"
+     ],
+     [
+      "Ý nghĩa",
+      "30 giây",
+      "trả lời gạch đầu dòng cuối: *explain why*"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Tả",
+     "*it's made of, about the size of, it's got*"
+    ],
+    [
+     "Nguồn gốc",
+     "*it used to belong to, I was given it by, I came across it*"
+    ],
+    [
+     "Công dụng",
+     "*I mainly use it for, it comes in handy when*"
+    ],
+    [
+     "Giá trị",
+     "*it isn't worth much, but; I'd be lost without it*"
+    ],
+    [
+     "Khi không biết từ",
+     "*it's a kind of, it's a thing you use to*"
+    ]
+   ],
+   "fixes": [
+    [
+     "It is made by wood.",
+     "It is made of wood.",
+     "*Made of* + vật liệu; *made by* + người làm."
+    ],
+    [
+     "My father gave me it is a gift.",
+     "My father gave it to me as a gift.",
+     "*Give something to somebody*; *as a gift* = như một món quà."
+    ],
+    [
+     "I have it for five years.",
+     "I've had it for five years.",
+     "Kéo dài tới nay: hiện tại hoàn thành."
+    ]
+   ],
+   "sample": "gift"
+  },
+  {
+   "id": "s-event",
+   "group": "Part 2: speak for two minutes",
+   "title": "Describe an event or experience",
+   "what": "Thẻ về một lần: chuyến đi, lỗi lầm, lễ mừng, lần đầu làm việc gì. Đây là thẻ dễ nói dài nhất, vì sự việc có sẵn mở đầu, diễn biến và kết thúc.",
+   "structure": {
+    "head": [
+     "Phần",
+     "Thời lượng",
+     "Nói gì"
+    ],
+    "rows": [
+     [
+      "Mở",
+      "15 giây",
+      "chọn ai, cái gì, và vì sao nó đáng kể"
+     ],
+     [
+      "Bối cảnh",
+      "25 giây",
+      "khi nào, ở đâu, quen thế nào"
+     ],
+     [
+      "Câu chuyện",
+      "50 giây",
+      "**một** lần cụ thể, có hành động và lời nói"
+     ],
+     [
+      "Ý nghĩa",
+      "30 giây",
+      "trả lời gạch đầu dòng cuối: *explain why*"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Mở",
+     "*This happened about…, I was … at the time*"
+    ],
+    [
+     "Bối cảnh",
+     "*I'd just started, we were on our way to*"
+    ],
+    [
+     "Diễn biến",
+     "*suddenly, before I knew it, that's when*"
+    ],
+    [
+     "Cao trào",
+     "*I've never felt so…, I couldn't believe my eyes*"
+    ],
+    [
+     "Bài học",
+     "*looking back, if I'd known, it taught me that*"
+    ]
+   ],
+   "fixes": [
+    [
+     "Last year I go to Da Nang.",
+     "Last year I went to Da Nang.",
+     "Chuyện đã qua dùng quá khứ đơn suốt câu chuyện."
+    ],
+    [
+     "I was very exciting.",
+     "I was very excited.",
+     "Người thấy -ed; sự việc gây ra cảm xúc -ing: *It was exciting*."
+    ],
+    [
+     "When I arrived, the train left.",
+     "When I arrived, the train had left.",
+     "Việc xảy ra trước dùng quá khứ hoàn thành."
+    ]
+   ],
+   "sample": "mistake"
+  },
+  {
+   "id": "s-opinion",
+   "group": "Part 3: discuss ideas",
+   "title": "Give and support an opinion",
+   "what": "Part 3 kéo dài 4–5 phút, câu hỏi rộng và trừu tượng hơn, về xã hội chứ không về bạn. Mỗi câu trả lời khoảng **40–60 giây**: ý kiến, lý do, ví dụ, và một câu đóng.",
+   "structure": {
+    "head": [
+     "Nhịp",
+     "Làm gì",
+     "Ví dụ"
+    ],
+    "rows": [
+     [
+      "Ý kiến",
+      "trả lời thẳng",
+      "*I'd say the main thing is patience.*"
+     ],
+     [
+      "Vì sao",
+      "giải thích",
+      "*Plenty of people know a subject and can't explain it.*"
+     ],
+     [
+      "Ví dụ",
+      "một trường hợp",
+      "*I had a maths teacher like that,*"
+     ],
+     [
+      "Đóng",
+      "kết hoặc giới hạn",
+      "*and she's the only reason I passed.*"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Nêu ý",
+     "*I'd say that, as I see it, I'm fairly sure that*"
+    ],
+    [
+     "Đồng ý một phần",
+     "*to some extent, up to a point*"
+    ],
+    [
+     "Nêu mặt khác",
+     "*that said, having said that, on the other hand*"
+    ],
+    [
+     "Tránh nói quá",
+     "*tend to, in many cases, not necessarily*"
+    ],
+    [
+     "Cần thời gian",
+     "*I haven't thought about that before, but…*"
+    ]
+   ],
+   "fixes": [
+    [
+     "According to me, …",
+     "In my opinion, … / I think …",
+     "*According to* chỉ dùng cho nguồn khác: *according to the news*."
+    ],
+    [
+     "People should to study.",
+     "People should study.",
+     "*Should* + động từ nguyên mẫu, không có *to*."
+    ],
+    [
+     "I am agree with this idea.",
+     "I agree with this idea.",
+     "*Agree* là động từ, không đi với *am*."
+    ]
+   ],
+   "sample": "learning"
+  },
+  {
+   "id": "s-compare",
+   "group": "Part 3: discuss ideas",
+   "title": "Compare, and talk about change",
+   "what": "Nhiều câu Part 3 yêu cầu so sánh: xưa và nay, thành phố và nông thôn, trẻ và già. Đừng tả bên A xong rồi mới tả bên B. So **từng tiêu chí** một.",
+   "structure": {
+    "head": [
+     "Bước",
+     "Làm gì",
+     "Ví dụ"
+    ],
+    "rows": [
+     [
+      "Khác nhau lớn nhất",
+      "nêu tiêu chí 1",
+      "*The biggest difference is probably the pace.*"
+     ],
+     [
+      "So hai bên",
+      "dùng từ nối đối lập",
+      "*In a city everyone's in a hurry, whereas…*"
+     ],
+     [
+      "Tiêu chí 2",
+      "thêm một khía cạnh",
+      "*Services are another thing.*"
+     ],
+     [
+      "Đóng",
+      "điểm giống, hoặc kết luận",
+      "*But both would like…*"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Mức chênh",
+     "*far more, slightly less, nowhere near as … as*"
+    ],
+    [
+     "Đối lập",
+     "*whereas, while, on the other hand*"
+    ],
+    [
+     "Xưa và nay",
+     "*used to, in the past, these days, any more*"
+    ],
+    [
+     "Đang thay đổi",
+     "*more and more, it's becoming easier to*"
+    ],
+    [
+     "Giống nhau",
+     "*in both cases, just as … as, neither … nor*"
+    ]
+   ],
+   "fixes": [
+    [
+     "Life is more easier now.",
+     "Life is easier now.",
+     "Không dùng *more* với tính từ đã có -er."
+    ],
+    [
+     "In the past, people use to write letters.",
+     "In the past, people used to write letters.",
+     "*Used to* có -d trong câu khẳng định."
+    ],
+    [
+     "City is different with village.",
+     "Cities are different from villages.",
+     "*Different from*; nói chung thì dùng số nhiều."
+    ]
+   ],
+   "sample": "cities"
+  },
+  {
+   "id": "s-future",
+   "group": "Part 3: discuss ideas",
+   "title": "Causes, results and predictions",
+   "what": "Nhóm câu hỏi *Why…?, What effect…?, What can be done?, How will … change?* đòi bạn nói thành **chuỗi**: việc này dẫn tới việc kia. Nói mạch lạc quan trọng hơn nói nhiều ý.",
+   "structure": {
+    "head": [
+     "Loại câu hỏi",
+     "Khung trả lời"
+    ],
+    "rows": [
+     [
+      "*Why…?*",
+      "nguyên nhân chính → giải thích → nguyên nhân phụ"
+     ],
+     [
+      "*What effect…?*",
+      "kết quả trực tiếp → kết quả tiếp theo → ai bị ảnh hưởng"
+     ],
+     [
+      "*What can be done?*",
+      "ai làm → làm gì → kết quả"
+     ],
+     [
+      "*What will happen?*",
+      "dự đoán → lý do → mức chắc chắn"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Nguyên nhân",
+     "*it's largely because, one reason is that, it comes down to*"
+    ],
+    [
+     "Kết quả",
+     "*as a result, which means that, that leads to*"
+    ],
+    [
+     "Đề xuất",
+     "*they could start by, it would help if, if there were…*"
+    ],
+    [
+     "Dự đoán",
+     "*I expect, it's likely that, I doubt that, might*"
+    ],
+    [
+     "Mức chắc",
+     "*definitely, probably, possibly, I can't see that happening*"
+    ]
+   ],
+   "fixes": [
+    [
+     "In the future, people will can work anywhere.",
+     "In the future, people will be able to work anywhere.",
+     "Sau *will* không dùng *can*, dùng *be able to*."
+    ],
+    [
+     "Because of people are busy, …",
+     "Because people are busy, … / Because of their work, …",
+     "*Because* + mệnh đề; *because of* + danh từ."
+    ],
+    [
+     "It effects our health.",
+     "It affects our health. / It has an effect on our health.",
+     "*Affect* là động từ, *effect* là danh từ."
+    ]
+   ],
+   "sample": "techlife"
+  },
+  {
+   "id": "s-sound",
+   "group": "Delivery",
+   "title": "Fluency and pronunciation",
+   "what": "Phát âm chiếm 25% điểm. Mục tiêu là **người nghe hiểu dễ dàng**, không phải nói giống người Anh. Với người Việt, bốn thứ đáng luyện nhất là âm cuối, trọng âm từ, trọng âm câu và nối âm.",
+   "structure": {
+    "head": [
+     "Ưu tiên",
+     "Vì sao",
+     "Luyện thế nào"
+    ],
+    "rows": [
+     [
+      "Âm cuối",
+      "*rice, right, ride* khác nghĩa nhau; nuốt âm cuối là mất cả -s, -ed",
+      "đọc cặp từ, thu âm, nghe lại"
+     ],
+     [
+      "Trọng âm từ",
+      "nhấn sai thì người nghe không nhận ra từ",
+      "học từ mới kèm dấu nhấn"
+     ],
+     [
+      "Trọng âm câu",
+      "cho biết đâu là thông tin quan trọng",
+      "gạch chân từ khoá rồi đọc"
+     ],
+     [
+      "Nối âm",
+      "giúp nói liền, đỡ ngắt quãng",
+      "đọc theo cụm, không theo từng từ"
+     ]
+    ]
+   },
+   "phrases": [
+    [
+     "Câu giờ",
+     "*well, let me think, how can I put it*"
+    ],
+    [
+     "Tự sửa",
+     "*sorry, I mean…, or rather*"
+    ],
+    [
+     "Diễn đạt lại",
+     "*in other words, what I'm trying to say is*"
+    ],
+    [
+     "Nối ý",
+     "*anyway, so, the thing is*"
+    ]
+   ],
+   "fixes": [
+    [
+     "(speaking without final sounds) I li(ke) ri(ce).",
+     "I like rice. /laɪk raɪs/",
+     "Bật âm /k/ và /s/ ở cuối. Âm cuối ngắn và nhẹ, nhưng phải có."
+    ],
+    [
+     "comfortable (four beats)",
+     "COMF-ta-ble (three beats)",
+     "Nhiều từ có âm bị nuốt: *chocolate, vegetable, interesting*."
+    ],
+    [
+     "Um… er… um…",
+     "Well, let me think.",
+     "Một cụm từ ngắn cho bạn cùng khoảng thời gian mà nghe trôi chảy hơn."
+    ]
+   ],
+   "sample": "weather"
+  }
+ ]
+}
