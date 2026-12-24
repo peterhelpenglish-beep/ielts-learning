@@ -28,7 +28,7 @@ Trang **Progress** cho biết mức thành thạo của từng dạng, nhắc l�
 | `data/<kỹ năng>/guides.json` | phần giảng sâu của từng bài học: `know`, `walk`, `try` |
 | `data/<kỹ năng>/practice.json` | ngân hàng luyện tập |
 | `data/reading/grammar.json` | ngữ pháp để đọc: chủ ngữ, động từ, ý chính |
-| `data/writing/ideas.json` | ngân hàng ý tưởng Task 2: chủ đề, 5 trục, lợi – hại – giải pháp |
+| `data/writing/ideas.json` | ngân hàng ý tưởng Task 2: chủ đề, 5 trục, mỗi ô hai ý (lợi – hại – giải pháp), đề luyện, dẫn chứng có nguồn, cụm từ |
 | `data/speaking/vocabulary.json` | collocation theo chủ đề, câu mẫu, bài kiểm tra |
 | `data/<kỹ năng>/tests.json` | danh sách đề; mỗi đề Reading, Listening nằm trong một tệp riêng cạnh đó |
 | `audio/`, `img/` | bản ghi Listening và Speaking, hình và bản đồ |

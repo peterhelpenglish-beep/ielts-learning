@@ -186,13 +186,18 @@ for u in grammar["units"]:
 for t in ideas["topics"]:
     if len(t["rows"]) != len(ideas["axes"]) or any(set(r) != {"pro", "con", "fix"} for r in t["rows"]) or not set(t["tasks"]) <= set(tasks):
         err.append(f"ideas {t['id']}: a row is incomplete or a task is unknown")
+    for p in t["prompts"]:
+        if any(n >= len(t["rows"][i][k]) for i, k, n in p["use"]):
+            err.append(f"ideas {t['id']}: a question points to an idea that does not exist")
+    if not all(f["url"].startswith("https://") and f["src"] and f["note"] for f in t["evidence"]):
+        err.append(f"ideas {t['id']}: evidence without a source or a note")
 for t in vocabulary["topics"]:
     if not set(t["sets"]) <= set(topics):
         err.append(f"vocabulary {t['id']}: unknown speaking topic")
     for x in t["items"]:
         if x["gap"] not in x["eg"] or x["gap"] in x["other"] or not os.path.exists(x["audio"]):
             err.append(f"vocabulary {t['id']}, {x['c']}: gap, choices or audio is wrong")
-print(f"extras: {len(grammar['units'])} grammar lessons, {len(ideas['topics'])} idea topics, {len(vocabulary['topics'])} vocabulary topics")
+print(f"extras: {len(grammar['units'])} grammar lessons, {sum(len(c) for t in ideas['topics'] for r in t['rows'] for c in r.values())} ideas in {len(ideas['topics'])} topics, {len(vocabulary['topics'])} vocabulary topics")
 
 for folder, _, files in os.walk("."):
     for f in files:

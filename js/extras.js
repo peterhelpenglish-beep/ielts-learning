@@ -96,13 +96,13 @@ export function vocabularyPage(id) {
 const COLS = { pro: 'Benefits', con: 'Drawbacks', fix: 'Solutions' };
 const chain = c => `<span class="chain">${c.map(t => `<span>${esc(t)}</span>`).join(' <i aria-hidden="true">→</i> ')}</span>`;
 const idea = (x, k) => `<div class="idea ${k}"><small>${COLS[k]}</small><b>${esc(x.idea)}</b>${vi('span', x.note)}${chain(x.chain)}</div>`;
-const question = (t, p) => `<div class="ask1"><p class="txt">${esc(p.q)}</p><details class="show"><summary>Show ideas</summary><div class="cells">${p.use.map(([i, k]) => idea(t.rows[i][k], k)).join('')}</div>${vi('p', p.plan, 'class="takeaway"')}</details></div>`;
+const question = (t, p) => `<div class="ask1"><p class="txt">${esc(p.q)}</p><details class="show"><summary>Show ideas</summary><div class="cells">${p.use.map(([i, k, n]) => idea(t.rows[i][k][n], k)).join('')}</div>${vi('p', p.plan, 'class="takeaway"')}</details></div>`;
 
 export function ideasList() {
   const d = data.writing.ideas, m = d.demo, all = d.topics.flatMap(t => t.prompts.map(p => [t, p]));
   page('writing', 'ideas', d.title, part('From question to ideas in five minutes', `<ol>${d.steps.map(t => vi('li', t)).join('')}</ol>`) +
     part('From a chain to a paragraph', `<div class="eg"><b>Question</b><p>${esc(m.q)}</p><b>Idea</b><p>${esc(m.idea)}: ${chain(m.chain)}</p><b>Paragraph</b><p class="txt">${esc(m.par)}</p></div>${vi('p', m.note, 'class="takeaway"')}`) +
-    part('Topics', `<ul class="sets">${d.topics.map(t => `<li><a href="#ideas-${t.id}"><span>${esc(t.title)}</span><span class="st">${t.rows.length * 3} ideas</span></a></li>`).join('')}</ul>`) +
+    part('Topics', `<ul class="sets">${d.topics.map(t => `<li><a href="#ideas-${t.id}"><span>${esc(t.title)}</span><span class="st">${t.rows.length * 6} ideas</span></a></li>`).join('')}</ul>`) +
     part('Test yourself', `${vi('p', data.notes.ideas.test)}<p class="row startrow"><button type="button" class="btn" data-any>Give me a question</button></p><div class="any" role="status"></div>`) +
     part('Tips', list(d.tips)));
   $('[data-any]').onclick = e => {
@@ -120,13 +120,16 @@ export function ideasPage(id) {
   const tasks = t.tasks.map(k => data.writing.practice.find(p => p.id === k)).filter(p => !data.writing.tests.some(x => x.tasks.includes(p.id)));
   page('writing', 'ideas', t.title, `${vi('p', t.frame, 'class="lead"')}
     <div class="filter row" role="group" aria-label="Show">${[['', 'All'], ...Object.entries(COLS)].map(([k, n]) => `<button type="button" data-col="${k}" aria-pressed="${!k}">${n}</button>`).join('')}</div>
-    <div class="axes">${t.rows.map((r, i) => `<section><h2>${esc(d.axes[i])}</h2><div class="cells">${Object.keys(COLS).map(k => idea(r[k], k)).join('')}</div></section>`).join('')}</div>` +
+    <div class="axes">${t.rows.map((r, i) => `<section><h2>${esc(d.axes[i])}</h2><div class="cells">${Object.keys(COLS).map(k => `<div class="stack ${k}">${r[k].map(x => idea(x, k)).join('')}</div>`).join('')}</div></section>`).join('')}</div>` +
     part('Try these questions', `${vi('p', data.notes.ideas.test)}${t.prompts.map(p => question(t, p)).join('')}`) +
+    part('Evidence and examples', `${list(d.how)}<ul class="facts">${t.evidence.map(f => `<li><p class="txt">${esc(f.fact)}</p>${vi('p', f.note)}<a class="keep" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.src)}</a></li>`).join('')}</ul>`) +
+    part('Useful language', `<ul class="vocab">${t.words.map(w => `<li><div><b>${esc(w.phrase)}</b>${vi('span', w.note)}</div></li>`).join('')}</ul>`) +
     (tasks.length ? part('Write about it', `<ul class="sets">${tasks.map(p => `<li><a href="#write-${p.id}"><span>${esc(p.title)}</span></a></li>`).join('')}</ul>`) : '') + around(d.topics, t, 'ideas'), d.title);
-  $('.filter').onclick = e => {
-    const c = e.target.dataset.col;
-    if (c == null) return;
+  // On a phone all three columns at once would be a very long page.
+  const show = c => {
     $('.axes').dataset.only = c;
-    $$('.filter button').forEach(b => b.setAttribute('aria-pressed', b === e.target));
+    $$('.filter button').forEach(b => b.setAttribute('aria-pressed', b.dataset.col === c));
   };
+  $('.filter').onclick = e => { if (e.target.dataset.col != null) show(e.target.dataset.col); };
+  if (matchMedia('(max-width: 759px)').matches) show('pro');
 }
