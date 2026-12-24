@@ -2,12 +2,14 @@
  "title": "Grammar for Reading",
  "how": [
   "Nhiều khi bạn biết hết từ mà vẫn hiểu sai câu, vì **gắn nhầm** ai làm gì. Mục này chỉ dạy phần ngữ pháp giúp bạn đọc đúng, không dạy để viết.",
-  "Mỗi bài: đọc cách làm, xem câu mẫu, rồi bấm vào chủ ngữ và động từ trong câu.",
-  "Làm theo thứ tự. Bài 1–6 tìm khung câu, bài 7–8 dùng khung đó để tìm ý chính."
+  "Mỗi bài: đọc cách làm, xem câu mẫu, rồi làm phần *Practice*.",
+  "**Chọn level:** chưa chắc thì làm thử *Practice* của bài cuối Level 1 (*Long subjects*). Đúng ngay từ lần đầu 5/6 câu trở lên thì sang Level 2, cứ thế với bài cuối Level 2 (*Comparisons*).",
+  "Trong một level, học lần lượt từ trên xuống. Band ghi ở mỗi level chỉ để bạn ước lượng."
  ],
  "units": [
   {
    "id": "core",
+   "level": 1,
    "title": "Find the subject and the verb",
    "what": "Mọi câu tiếng Anh, dài tới đâu, cũng xây trên một khung nhỏ: **ai hoặc cái gì** (chủ ngữ, S) và **làm gì hoặc thế nào** (động từ, V). Tìm được S và V là bạn đã hiểu khoảng nửa câu, vì phần còn lại chỉ trả lời thêm: ở đâu, khi nào, thế nào, vì sao.",
    "steps": [
@@ -144,7 +146,289 @@
    ]
   },
   {
+   "id": "tense",
+   "level": 1,
+   "title": "When does it happen?",
+   "what": "Động từ không chỉ nói **làm gì** mà còn nói **khi nào**: đã xong, còn đúng tới nay, hay chưa xảy ra. Nhiều câu True/False/Not Given chỉ khác bài đọc ở đúng chỗ này: bài nói *trước đây có*, nhận định nói *bây giờ có*.",
+   "steps": [
+    "Tìm động từ chính và lấy **cả cụm**: *has grown*, *had left*, *is being built*.",
+    "Hỏi: việc này đã xong, đang diễn ra, hay chưa xảy ra?",
+    "Tìm từ chỉ thời gian đi kèm: *since, until, by, no longer, still, next*.",
+    "So với nhận định: có cùng thời điểm không?"
+   ],
+   "egs": [
+    {
+     "parts": [
+      "The village",
+      "used to have",
+      "three schools."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "*Used to* nghĩa là trước đây có, **nay không còn như vậy**. Nhận định *The village has three schools* là sai."
+    },
+    {
+     "parts": [
+      "When the doctor arrived,",
+      "the patient",
+      "had recovered."
+     ],
+     "s": 1,
+     "v": 2,
+     "note": "*Had recovered* xảy ra **trước** *arrived*. Bác sĩ tới thì người bệnh đã khỏi rồi."
+    }
+   ],
+   "table": {
+    "head": [
+     "Dạng động từ",
+     "Cho biết"
+    ],
+    "rows": [
+     [
+      "*opened, was, went*",
+      "đã xong trong quá khứ"
+     ],
+     [
+      "*has grown, have used*",
+      "bắt đầu từ trước và còn liên quan tới nay"
+     ],
+     [
+      "*is growing, is being built*",
+      "đang diễn ra, chưa xong"
+     ],
+     [
+      "*had left*",
+      "xảy ra trước một việc khác trong quá khứ"
+     ],
+     [
+      "*will, is expected to, plans to*",
+      "chưa xảy ra"
+     ],
+     [
+      "*used to*",
+      "trước có, nay không còn"
+     ]
+    ]
+   },
+   "tips": [
+    "*Since 1950* nghĩa là từ 1950 **tới nay**. *Until 1950* nghĩa là tới 1950 **thì thôi**.",
+    "Các từ *still, no longer, once, now, so far* quyết định đúng sai. Thấy là gạch chân.",
+    "*Is expected to, is planned* chỉ là dự định. Đừng hiểu thành việc đã xong."
+   ],
+   "ex": [
+    {
+     "text": "The factory has employed local people since 1950.",
+     "q": "Does the factory employ local people now?",
+     "pick": [
+      "Yes",
+      "No",
+      "The text does not say."
+     ],
+     "a": 0,
+     "why": "*Has employed… since 1950*: bắt đầu từ 1950 và kéo dài tới nay."
+    },
+    {
+     "text": "The river used to flood every spring.",
+     "q": "What is true now?",
+     "pick": [
+      "It no longer floods every spring.",
+      "It still floods every spring.",
+      "It floods more often."
+     ],
+     "a": 0,
+     "why": "*Used to* báo rằng chuyện đó là của trước đây."
+    },
+    {
+     "text": "When the ship reached the island, the storm had already destroyed the harbour.",
+     "q": "What happened first?",
+     "pick": [
+      "The ship reached the island.",
+      "The storm destroyed the harbour.",
+      "Both happened at the same time."
+     ],
+     "a": 1,
+     "why": "*Had destroyed* xảy ra trước *reached*, dù đứng sau trong câu."
+    },
+    {
+     "text": "A second tunnel is being built under the lake.",
+     "q": "Which sentence is true?",
+     "pick": [
+      "People are building the tunnel now.",
+      "The tunnel is finished.",
+      "Nobody has started the tunnel."
+     ],
+     "a": 0,
+     "why": "*Is being built*: đang được xây, chưa xong."
+    },
+    {
+     "text": "The new hospital is expected to open next spring.",
+     "q": "Which sentence is true?",
+     "pick": [
+      "The hospital has opened.",
+      "The hospital opened last spring.",
+      "The hospital has not opened yet."
+     ],
+     "a": 2,
+     "why": "*Is expected to* là dự kiến. *Next spring* còn ở phía trước."
+    },
+    {
+     "text": "The museum was the largest in the country until 1998.",
+     "q": "“The museum is the largest in the country.” Is this statement true?",
+     "pick": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "a": 1,
+     "why": "*Until 1998*: từ sau 1998 không còn lớn nhất. Nhận định nói về hiện tại nên trái với bài."
+    }
+   ]
+  },
+  {
+   "id": "refer",
+   "level": 1,
+   "title": "What it, they and this stand for",
+   "what": "Tác giả ít khi lặp lại một danh từ. Họ thay nó bằng *it, they, this, such, the former*. Mỗi lần gặp các từ này, bạn phải biết nó **thay cho cái gì**. Đoán sai một chỗ là hiểu sai cả mấy câu sau.",
+   "steps": [
+    "Nhìn từ thay thế: số ít (*it, this*) hay số nhiều (*they, these*)?",
+    "Nhìn **ngược lại** câu trước, tìm danh từ cùng số.",
+    "Đặt danh từ đó vào chỗ từ thay thế và đọc lại. Hợp nghĩa mới nhận.",
+    "Với *this, that* đứng một mình: thử lấy **cả ý** của câu trước."
+   ],
+   "egs": [
+    {
+     "parts": [
+      "Farmers bought the new machines,",
+      "but",
+      "they",
+      "broke",
+      "within a year."
+     ],
+     "s": 2,
+     "v": 3,
+     "note": "*Farmers* và *machines* đều số nhiều. Đặt thử: thứ bị hỏng phải là *machines*."
+    },
+    {
+     "parts": [
+      "The council closed the road.",
+      "This",
+      "angered",
+      "the shopkeepers."
+     ],
+     "s": 1,
+     "v": 2,
+     "note": "*This* không thay cho *the road*. Nó thay cho cả việc **đóng con đường**."
+    }
+   ],
+   "table": {
+    "head": [
+     "Từ",
+     "Thay cho"
+    ],
+    "rows": [
+     [
+      "*it*",
+      "một vật hoặc một việc"
+     ],
+     [
+      "*they, them, their*",
+      "nhiều người hoặc nhiều vật"
+     ],
+     [
+      "*this, that*",
+      "thường là cả ý của câu trước"
+     ],
+     [
+      "*this method, such problems*",
+      "điều vừa nói, gọi bằng tên khác"
+     ],
+     [
+      "*the former, the latter*",
+      "cái thứ nhất, cái thứ hai"
+     ],
+     [
+      "*one, ones*",
+      "cùng loại vật đó, nhưng là cái khác"
+     ]
+    ]
+   },
+   "tips": [
+    "*This* + danh từ (*this change, this idea*) là món quà: danh từ đó tóm tắt giúp bạn câu trước.",
+    "Dạng *Matching information* hay có đáp án nằm ở câu chỉ có *it* hoặc *they*, không có từ khoá.",
+    "Khi chép đáp án điền từ, chép **danh từ thật**, không chép *it* hay *they*."
+   ],
+   "ex": [
+    {
+     "text": "Paper was rare in the town because it had to be carried over the mountains.",
+     "q": "What does “it” stand for?",
+     "pick": [
+      "the town",
+      "paper",
+      "the mountains"
+     ],
+     "a": 1,
+     "why": "Thứ phải chở qua núi là *paper*. Thị trấn không chở đi được, còn *mountains* là số nhiều."
+    },
+    {
+     "text": "Bats and owls both hunt at night. The former use sound to find food, while the latter depend on their eyes.",
+     "q": "Which animals depend on their eyes?",
+     "pick": [
+      "owls",
+      "bats",
+      "both"
+     ],
+     "a": 0,
+     "why": "*The latter* là cái nhắc sau: *owls*. *The former* là *bats*."
+    },
+    {
+     "text": "The dam cut the town's electricity bill in half. This persuaded other towns to build their own.",
+     "q": "What does “This” stand for?",
+     "pick": [
+      "the town",
+      "the electricity",
+      "the fact that the bill fell by half"
+     ],
+     "a": 2,
+     "why": "*This* đứng một mình, thay cho cả ý câu trước: hoá đơn giảm một nửa."
+    },
+    {
+     "text": "Many parents gave their children a story to read to keep them quiet during the journey.",
+     "q": "Who does “them” stand for?",
+     "pick": [
+      "the parents",
+      "the children",
+      "the stories"
+     ],
+     "a": 1,
+     "why": "Người cần giữ yên lặng là *the children*. *A story* là số ít nên không hợp với *them*."
+    },
+    {
+     "text": "Early maps showed rivers in red and roads in blue. Later ones used the opposite colours.",
+     "q": "What does “ones” stand for?",
+     "pick": [
+      "maps",
+      "rivers",
+      "colours"
+     ],
+     "a": 0,
+     "why": "*Later ones* đối với *Early maps*: các bản đồ về sau."
+    },
+    {
+     "text": "In dry years the villagers stored rain in stone tanks. This simple technique is now used in other countries.",
+     "q": "What is “this simple technique”?",
+     "pick": [
+      "storing rain in stone tanks",
+      "living in a village",
+      "measuring dry years"
+     ],
+     "a": 0,
+     "why": "*Technique* gọi tên lại việc vừa kể: trữ nước mưa trong bể đá."
+    }
+   ]
+  },
+  {
    "id": "long",
+   "level": 1,
    "title": "Long subjects",
    "what": "Trong bài học thuật, chủ ngữ hay dài cả dòng. Nhưng trong đó chỉ có **một danh từ đầu** là chủ ngữ thật. Phần đi sau (*of…, in…, with…, between…*) chỉ nói rõ thêm về nó.",
    "steps": [
@@ -288,6 +572,7 @@
   },
   {
    "id": "which",
+   "level": 2,
    "title": "Clauses that describe a noun",
    "what": "Tác giả thường chen cả một câu nhỏ vào giữa để tả một danh từ: *who, which, that, where*. Câu nhỏ đó có động từ riêng, nên một câu dài có thể có hai, ba động từ. Việc của bạn là tìm **động từ của câu lớn**.",
    "steps": [
@@ -434,6 +719,7 @@
   },
   {
    "id": "two",
+   "level": 2,
    "title": "Two clauses: which one matters more?",
    "what": "Nhiều câu có hai vế, mỗi vế có S và V riêng. Từ nối cho biết vế nào là **ý chính**, vế nào là **nền**. Vế đi sau *although, because, when, if, while* là nền. Vế không có từ nối là ý chính.",
    "steps": [
@@ -575,7 +861,281 @@
    ]
   },
   {
+   "id": "passive",
+   "level": 2,
+   "title": "Who does what to whom?",
+   "what": "Ở câu bị động (*was built, is known, were given*), chủ ngữ **không làm** việc đó mà **chịu** việc đó. Bài đọc hay đổi chủ động thành bị động để kiểm tra bạn có biết ai làm gì.",
+   "steps": [
+    "Tìm *be* + động từ dạng ba: *was sold, are made, has been found*.",
+    "Người làm nằm sau *by*. Không có *by* thì bài không nói ai làm.",
+    "Đổi lại câu chủ động trong đầu: *ai* + *làm* + *cái gì*.",
+    "So với câu hỏi: vai có bị đảo không?"
+   ],
+   "egs": [
+    {
+     "parts": [
+      "The bridge",
+      "was designed",
+      "by a local teacher."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "Người thiết kế là *a local teacher*. Đổi lại: *A local teacher designed the bridge*."
+    },
+    {
+     "parts": [
+      "The workers",
+      "were taught",
+      "to read",
+      "by their children."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "Ai dạy? *Their children*. Nhận định *The workers taught their children* là FALSE."
+    }
+   ],
+   "table": {
+    "head": [
+     "Câu",
+     "Ai làm"
+    ],
+    "rows": [
+     [
+      "*Ross **influenced** Lee.*",
+      "Ross"
+     ],
+     [
+      "*Ross **was influenced by** Lee.*",
+      "Lee"
+     ],
+     [
+      "*The letters **were lost**.*",
+      "bài không nói"
+     ],
+     [
+      "*The road **is being repaired**.*",
+      "bài không nói"
+     ]
+    ]
+   },
+   "tips": [
+    "Thấy *by* + người thì khoanh ngay. Nhưng *by 1990, by train, by hand* thì không phải người làm.",
+    "*Be known for, be based on, be made of* là bị động nhưng hiểu như tính từ.",
+    "Hai tên người trong cùng một câu là chỗ người ra đề thích đảo vai nhất."
+   ],
+   "ex": [
+    {
+     "text": "Marta was introduced to painting by her neighbour.",
+     "q": "Which sentence means the same?",
+     "pick": [
+      "Marta taught her neighbour to paint.",
+      "The neighbour introduced Marta to painting.",
+      "Marta painted her neighbour."
+     ],
+     "a": 1,
+     "why": "Sau *by* là người làm: *her neighbour*. Marta là người được giới thiệu."
+    },
+    {
+     "text": "The first maps of the coast were drawn by fishermen, not by the navy.",
+     "q": "Who made the maps?",
+     "pick": [
+      "the navy",
+      "fishermen",
+      "The text does not say."
+     ],
+     "a": 1,
+     "why": "*Drawn by fishermen, not by the navy*. *Navy* là bẫy vì đứng gần cuối câu."
+    },
+    {
+     "text": "The report was criticised for its lack of evidence.",
+     "q": "Who criticised the report?",
+     "pick": [
+      "the people who wrote it",
+      "scientists",
+      "The text does not say."
+     ],
+     "a": 2,
+     "why": "Không có *by*. Bài chỉ nói báo cáo bị phê bình **vì** thiếu bằng chứng."
+    },
+    {
+     "text": "Chen's ideas were strongly shaped by the work of Dr Alba.",
+     "q": "Which sentence is true?",
+     "pick": [
+      "Chen influenced Alba.",
+      "Alba influenced Chen.",
+      "They worked together."
+     ],
+     "a": 1,
+     "why": "*Shaped by the work of Dr Alba*: Alba tác động tới Chen. Bài không nói họ làm chung."
+    },
+    {
+     "text": "By 1950 most of the forest had been cut down.",
+     "q": "What does “by 1950” tell us?",
+     "pick": [
+      "who cut down the forest",
+      "when it had happened",
+      "why it happened"
+     ],
+     "a": 1,
+     "why": "*By* + năm chỉ thời điểm: *tới năm 1950*. Không phải người làm."
+    },
+    {
+     "text": "Visitors are advised by the guides to wear warm clothes.",
+     "q": "Which sentence means the same?",
+     "pick": [
+      "The guides tell visitors to wear warm clothes.",
+      "Visitors tell the guides to wear warm clothes.",
+      "The guides wear warm clothes."
+     ],
+     "a": 0,
+     "why": "Người khuyên là *the guides*. Người được khuyên là *visitors*."
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "level": 2,
+   "title": "Comparisons: what is compared with what?",
+   "what": "Câu so sánh nào cũng có ba phần: **vật A, vật B và điểm so sánh**. Người ra đề thường giữ nguyên hai vật nhưng đổi chiều hơn kém, hoặc đổi điểm so sánh.",
+   "steps": [
+    "Tìm dấu hiệu: *than, as… as, compared with, unlike, twice*.",
+    "Ghi ra A là gì, B là gì.",
+    "Hỏi: so về **điểm gì**? Giá, tuổi, số lượng, tốc độ?",
+    "Viết nhanh bên lề: A > B, A < B hoặc A = B. Rồi mới đọc nhận định."
+   ],
+   "egs": [
+    {
+     "parts": [
+      "The second test",
+      "was",
+      "far less accurate",
+      "than the first."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "*Less* lật chiều: lần thử thứ hai **kém** chính xác hơn. Viết: lần 2 < lần 1."
+    },
+    {
+     "parts": [
+      "Women in the study",
+      "slept",
+      "slightly longer",
+      "than men."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "A là phụ nữ, B là nam giới, điểm so sánh là thời gian ngủ. *Slightly*: chỉ hơn một chút."
+    }
+   ],
+   "table": {
+    "head": [
+     "Câu",
+     "Nghĩa"
+    ],
+    "rows": [
+     [
+      "*A is cheaper than B*",
+      "A < B về giá"
+     ],
+     [
+      "*A is not as big as B*",
+      "A < B về cỡ"
+     ],
+     [
+      "*A is as old as B*",
+      "A = B về tuổi"
+     ],
+     [
+      "*No other tower is as tall as A*",
+      "A cao nhất"
+     ],
+     [
+      "*A costs twice as much as B*",
+      "giá A = 2 × giá B"
+     ],
+     [
+      "*The more A, the less B*",
+      "A tăng thì B giảm"
+     ]
+    ]
+   },
+   "tips": [
+    "*Less, fewer, not as… as* là chỗ dễ đọc ngược nhất. Đọc chậm lại.",
+    "Bài chỉ nói *A tăng* mà không nhắc tới B thì mọi so sánh A với B là **Not Given**.",
+    "*Up to 50%* là nhiều nhất 50%. *At least 50%* là ít nhất 50%. *Almost* là chưa tới."
+   ],
+   "ex": [
+    {
+     "text": "Cycling to the office is not as quick as taking the train.",
+     "q": "Which is quicker?",
+     "pick": [
+      "cycling",
+      "the train",
+      "They are the same."
+     ],
+     "a": 1,
+     "why": "*Not as quick as*: đạp xe chậm hơn, nên tàu nhanh hơn."
+    },
+    {
+     "text": "No other building in the city is as old as the fish market.",
+     "q": "Which sentence means the same?",
+     "pick": [
+      "The fish market is the oldest building in the city.",
+      "Some buildings are older than the fish market.",
+      "The fish market is the newest building in the city."
+     ],
+     "a": 0,
+     "why": "Không toà nhà nào khác cổ bằng, vậy chợ cá là cổ nhất."
+    },
+    {
+     "text": "The northern route costs twice as much as the southern one.",
+     "q": "The southern route costs 10 dollars. How much is the northern one?",
+     "pick": [
+      "5 dollars",
+      "12 dollars",
+      "20 dollars"
+     ],
+     "a": 2,
+     "why": "A là *northern*, B là *southern*. A = 2 × B = 20."
+    },
+    {
+     "text": "The more often the students slept badly, the fewer words they remembered.",
+     "q": "Which sentence is true?",
+     "pick": [
+      "Poor sleep went with a weaker memory.",
+      "Poor sleep went with a better memory.",
+      "Sleep made no difference."
+     ],
+     "a": 0,
+     "why": "*The more… the fewer…*: ngủ kém tăng thì số từ nhớ được giảm."
+    },
+    {
+     "text": "Sales of printed books rose by a tenth last year.",
+     "q": "“Printed books sold better than e-books last year.” Is this statement true?",
+     "pick": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "a": 2,
+     "why": "Bài chỉ nói sách in tăng, không nhắc tới sách điện tử nên không so được."
+    },
+    {
+     "text": "Tea was cheaper than coffee but less popular.",
+     "q": "Which sentence means the same?",
+     "pick": [
+      "Coffee was more expensive and more popular.",
+      "Tea was more expensive and more popular.",
+      "Coffee was cheaper and less popular."
+     ],
+     "a": 0,
+     "why": "Có hai điểm so sánh: giá và độ ưa chuộng. Trà thấp hơn ở cả hai, nên cà phê cao hơn ở cả hai."
+    }
+   ]
+  },
+  {
    "id": "odd",
+   "level": 3,
    "title": "Subjects that look unusual",
    "what": "Không phải chủ ngữ nào cũng là một danh từ. Nó có thể là một việc (*Learning a language*), một câu nhỏ (*What surprised them*), hoặc đứng **sau** động từ (*There are…*, *Among the ruins was…*).",
    "steps": [
@@ -717,138 +1277,147 @@
    ]
   },
   {
-   "id": "passive",
-   "title": "Who does what to whom?",
-   "what": "Ở câu bị động (*was built, is known, were given*), chủ ngữ **không làm** việc đó mà **chịu** việc đó. Bài đọc hay đổi chủ động thành bị động để kiểm tra bạn có biết ai làm gì.",
+   "id": "sure",
+   "level": 3,
+   "title": "How sure is the writer?",
+   "what": "Bài học thuật ít khi nói chắc tuyệt đối. Tác giả dùng *may, tend to, is likely to, suggests* để nói đúng mức họ biết. Câu hỏi khó thường đổi đúng mức này: bài nói **có thể**, nhận định nói **chắc chắn**.",
    "steps": [
-    "Tìm *be* + động từ dạng ba: *was sold, are made, has been found*.",
-    "Người làm nằm sau *by*. Không có *by* thì bài không nói ai làm.",
-    "Đổi lại câu chủ động trong đầu: *ai* + *làm* + *cái gì*.",
-    "So với câu hỏi: vai có bị đảo không?"
+    "Khoanh từ chỉ mức chắc chắn: *may, probably, seems, proves*.",
+    "Xếp mức: chắc chắn, thường là vậy, có thể, khó xảy ra.",
+    "Hỏi **ai nói**: tác giả, hay *critics, supporters, some historians*?",
+    "So mức đó với nhận định hoặc với lựa chọn đáp án."
    ],
    "egs": [
     {
      "parts": [
-      "The bridge",
-      "was designed",
-      "by a local teacher."
+      "The disease",
+      "may have come",
+      "from farm animals."
      ],
      "s": 0,
      "v": 1,
-     "note": "Người thiết kế là *a local teacher*. Đổi lại: *A local teacher designed the bridge*."
+     "note": "*May have come*: một khả năng về quá khứ. Chưa ai khẳng định."
     },
     {
      "parts": [
-      "The workers",
-      "were taught",
-      "to read",
-      "by their children."
+      "Supporters of the plan",
+      "claim",
+      "that it will create jobs."
      ],
      "s": 0,
      "v": 1,
-     "note": "Ai dạy? *Their children*. Nhận định *The workers taught their children* là FALSE."
+     "note": "*It will create jobs* là lời của người ủng hộ. Tác giả chưa nói mình đồng ý."
     }
    ],
    "table": {
     "head": [
-     "Câu",
-     "Ai làm"
+     "Từ trong bài",
+     "Mức chắc chắn"
     ],
     "rows": [
      [
-      "*Ross **influenced** Lee.*",
-      "Ross"
+      "*proves, shows, is, always*",
+      "chắc chắn"
      ],
      [
-      "*Ross **was influenced by** Lee.*",
-      "Lee"
+      "*is likely to, probably, tends to*",
+      "thường là vậy, có ngoại lệ"
      ],
      [
-      "*The letters **were lost**.*",
-      "bài không nói"
+      "*suggests, seems, appears*",
+      "có dấu hiệu, chưa kết luận"
      ],
      [
-      "*The road **is being repaired**.*",
-      "bài không nói"
+      "*may, might, could*",
+      "có thể"
+     ],
+     [
+      "*is unlikely to, it is doubtful*",
+      "khó xảy ra"
+     ],
+     [
+      "*claims, argues, believes*",
+      "ý của người được nhắc tới"
      ]
     ]
    },
    "tips": [
-    "Thấy *by* + người thì khoanh ngay. Nhưng *by 1990, by train, by hand* thì không phải người làm.",
-    "*Be known for, be based on, be made of* là bị động nhưng hiểu như tính từ.",
-    "Hai tên người trong cùng một câu là chỗ người ra đề thích đảo vai nhất."
+    "Nhận định có *all, always, never, only* mà bài viết *most, often, tend to* thì mức đã bị đổi.",
+    "*Claim* thường cho thấy tác giả giữ khoảng cách. Đọc tiếp xem có *but, however* không.",
+    "Với Yes/No/Not Given, chỉ tính ý của **tác giả**, không tính ý của người được trích."
    ],
    "ex": [
     {
-     "text": "Marta was introduced to painting by her neighbour.",
-     "q": "Which sentence means the same?",
+     "text": "The paintings may be the work of a single artist.",
+     "q": "“One artist made all the paintings.” Is this statement true?",
      "pick": [
-      "Marta taught her neighbour to paint.",
-      "The neighbour introduced Marta to painting.",
-      "Marta painted her neighbour."
-     ],
-     "a": 1,
-     "why": "Sau *by* là người làm: *her neighbour*. Marta là người được giới thiệu."
-    },
-    {
-     "text": "The first maps of the coast were drawn by fishermen, not by the navy.",
-     "q": "Who made the maps?",
-     "pick": [
-      "the navy",
-      "fishermen",
-      "The text does not say."
-     ],
-     "a": 1,
-     "why": "*Drawn by fishermen, not by the navy*. *Navy* là bẫy vì đứng gần cuối câu."
-    },
-    {
-     "text": "The report was criticised for its lack of evidence.",
-     "q": "Who criticised the report?",
-     "pick": [
-      "the people who wrote it",
-      "scientists",
-      "The text does not say."
+      "True",
+      "False",
+      "Not Given"
      ],
      "a": 2,
-     "why": "Không có *by*. Bài chỉ nói báo cáo bị phê bình **vì** thiếu bằng chứng."
+     "why": "*May be* chỉ là khả năng. Bài không khẳng định, cũng không bác bỏ."
     },
     {
-     "text": "Chen's ideas were strongly shaped by the work of Dr Alba.",
-     "q": "Which sentence is true?",
-     "pick": [
-      "Chen influenced Alba.",
-      "Alba influenced Chen.",
-      "They worked together."
-     ],
-     "a": 1,
-     "why": "*Shaped by the work of Dr Alba*: Alba tác động tới Chen. Bài không nói họ làm chung."
-    },
-    {
-     "text": "By 1950 most of the forest had been cut down.",
-     "q": "What does “by 1950” tell us?",
-     "pick": [
-      "who cut down the forest",
-      "when it had happened",
-      "why it happened"
-     ],
-     "a": 1,
-     "why": "*By* + năm chỉ thời điểm: *tới năm 1950*. Không phải người làm."
-    },
-    {
-     "text": "Visitors are advised by the guides to wear warm clothes.",
+     "text": "Children who read every day tend to write better.",
      "q": "Which sentence means the same?",
      "pick": [
-      "The guides tell visitors to wear warm clothes.",
-      "Visitors tell the guides to wear warm clothes.",
-      "The guides wear warm clothes."
+      "Every child who reads daily writes well.",
+      "Children who read daily usually write better.",
+      "Reading daily has no effect on writing."
+     ],
+     "a": 1,
+     "why": "*Tend to* = *usually*: thường là vậy, không phải tất cả."
+    },
+    {
+     "text": "Critics claim that the bridge is unsafe, but engineers have found no evidence of this.",
+     "q": "What do we know for certain?",
+     "pick": [
+      "Some people say that the bridge is unsafe.",
+      "The bridge is unsafe.",
+      "Engineers have closed the bridge."
      ],
      "a": 0,
-     "why": "Người khuyên là *the guides*. Người được khuyên là *visitors*."
+     "why": "*Claim* cho biết đó là lời của người chỉ trích. Điều chắc chắn chỉ là **có người nói vậy**."
+    },
+    {
+     "text": "It is highly unlikely that people ever lived on the island.",
+     "q": "What does the writer think?",
+     "pick": [
+      "People probably never lived there.",
+      "People certainly lived there.",
+      "The writer gives no opinion."
+     ],
+     "a": 0,
+     "why": "*Highly unlikely*: rất khó có chuyện đó. Tác giả nghiêng về *không có người ở*."
+    },
+    {
+     "text": "The results suggest a link between noise and poor sleep, although more research is needed.",
+     "q": "How sure is the writer?",
+     "pick": [
+      "completely sure",
+      "fairly confident, but not certain",
+      "sure that there is no link"
+     ],
+     "a": 1,
+     "why": "*Suggest* và *more research is needed* cùng cho thấy: có dấu hiệu, chưa kết luận."
+    },
+    {
+     "text": "Some historians believe that the wall was built to keep animals in. Others argue that it marked a border.",
+     "q": "“The wall was built to mark a border.” Is this statement true?",
+     "pick": [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "a": 2,
+     "why": "Đây là một trong hai ý kiến. Bài không nói ý kiến nào đúng."
     }
    ]
   },
   {
    "id": "main",
+   "level": 3,
    "title": "The main idea of a long sentence",
    "what": "Câu dài thường là **một ý chính** cộng với hoàn cảnh, ví dụ, so sánh. Rút câu về S + V + phần cần thiết, bạn có thể đọc nhanh mà vẫn hiểu đúng. Đây cũng là cách làm *Matching headings* và *Summary*.",
    "steps": [
@@ -974,6 +1543,7 @@
   },
   {
    "id": "para",
+   "level": 3,
    "title": "The main idea of a paragraph",
    "what": "Một đoạn thường nói **một điều**, rồi các câu khác giải thích, chứng minh cho điều đó. Tìm được câu nêu điều đó, gọi là **câu chủ đề**, là tìm được ý chính.",
    "steps": [
@@ -1070,6 +1640,20 @@
      "why": "*Was once… Then… within a century*: đoạn kể một sự thay đổi. Tiêu đề phải có cả trước và sau."
     }
    ]
+  }
+ ],
+ "levels": [
+  {
+   "title": "Foundation",
+   "note": "Khoảng B1, band 4–5. Dành cho bạn đọc hiểu từng từ mà không chắc **ai làm gì, khi nào**."
+  },
+  {
+   "title": "Intermediate",
+   "note": "Khoảng B2, band 5.5–6.5. Dành cho bạn đọc câu ngắn thì ổn, nhưng **lạc trong câu có nhiều vế**."
+  },
+  {
+   "title": "Advanced",
+   "note": "Khoảng C1, band 7 trở lên. Dành cho bạn đã theo được câu dài và muốn **đọc đúng sắc thái, nắm ý chính nhanh**."
   }
  ]
 }

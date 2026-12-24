@@ -4,6 +4,7 @@
   "**Collocation** là những từ hay đi cùng nhau. Người bản ngữ nói *heavy rain*, không nói *strong rain*. Đúng cặp từ thì câu nghe tự nhiên ngay, dù từ rất dễ.",
   "Học cả cụm, đừng học từ lẻ. Ghi *make a mistake*, đừng ghi *mistake = lỗi*.",
   "Với mỗi cụm: nghe câu mẫu, nói lại, rồi **đổi thành chuyện của mình**. Cụm bạn đã dùng để kể chuyện mình là cụm nhớ lâu.",
+  "Mỗi chủ đề có 20 cụm. Học **mỗi ngày 5 cụm**, ngày thứ năm làm phần *Check yourself* cho cả chủ đề.",
   "Khi thi, chỉ cần 2–3 cụm đúng chỗ trong một câu trả lời. Nhồi quá nhiều nghe như học thuộc."
  ],
  "topics": [
@@ -126,6 +127,116 @@
       "took"
      ],
      "audio": "audio/v-home-10.mp3"
+    },
+    {
+     "c": "share a flat with",
+     "note": "ở chung căn hộ với",
+     "eg": "I share a flat with two classmates.",
+     "gap": "share",
+     "other": [
+      "divide",
+      "join"
+     ],
+     "audio": "audio/v-home-11.mp3"
+    },
+    {
+     "c": "pay the rent",
+     "note": "trả tiền thuê nhà",
+     "eg": "I pay the rent at the start of each month.",
+     "gap": "pay",
+     "other": [
+      "give",
+      "spend"
+     ],
+     "audio": "audio/v-home-12.mp3"
+    },
+    {
+     "c": "be born and raised",
+     "note": "sinh ra và lớn lên",
+     "eg": "I was born and raised in a small town.",
+     "gap": "born",
+     "other": [
+      "birth",
+      "borne"
+     ],
+     "audio": "audio/v-home-13.mp3"
+    },
+    {
+     "c": "settle in",
+     "note": "ổn định ở nơi mới",
+     "eg": "It took us a few weeks to settle in.",
+     "gap": "settle in",
+     "other": [
+      "settle on",
+      "sit in"
+     ],
+     "audio": "audio/v-home-14.mp3"
+    },
+    {
+     "c": "a spacious living room",
+     "note": "phòng khách rộng rãi",
+     "eg": "We've got a spacious living room with big windows.",
+     "gap": "spacious",
+     "other": [
+      "space",
+      "spaced"
+     ],
+     "audio": "audio/v-home-15.mp3"
+    },
+    {
+     "c": "do up a room",
+     "note": "sửa sang phòng",
+     "eg": "We did up my bedroom last summer.",
+     "gap": "did up",
+     "other": [
+      "did on",
+      "took up"
+     ],
+     "audio": "audio/v-home-16.mp3"
+    },
+    {
+     "c": "a short walk from",
+     "note": "cách một quãng đi bộ ngắn",
+     "eg": "The station is a short walk from my house.",
+     "gap": "short",
+     "other": [
+      "small",
+      "low"
+     ],
+     "audio": "audio/v-home-17.mp3"
+    },
+    {
+     "c": "live on my own",
+     "note": "sống một mình",
+     "eg": "I've lived on my own since college.",
+     "gap": "on",
+     "other": [
+      "by",
+      "with"
+     ],
+     "audio": "audio/v-home-18.mp3"
+    },
+    {
+     "c": "tidy up",
+     "note": "dọn dẹp",
+     "eg": "I tidy up my room every weekend.",
+     "gap": "tidy up",
+     "other": [
+      "tidy in",
+      "clear on"
+     ],
+     "audio": "audio/v-home-19.mp3"
+    },
+    {
+     "c": "bring back memories",
+     "note": "gợi lại kỷ niệm",
+     "eg": "That street always brings back memories.",
+     "gap": "brings back",
+     "other": [
+      "gives back",
+      "takes up"
+     ],
+     "audio": "audio/v-home-20.mp3"
     }
    ]
   },
@@ -247,6 +358,116 @@
       "meaning"
      ],
      "audio": "audio/v-work-10.mp3"
+    },
+    {
+     "c": "run my own business",
+     "note": "tự kinh doanh",
+     "eg": "I'd like to run my own business one day.",
+     "gap": "run",
+     "other": [
+      "make",
+      "drive"
+     ],
+     "audio": "audio/v-work-11.mp3"
+    },
+    {
+     "c": "work overtime",
+     "note": "làm thêm giờ",
+     "eg": "We had to work overtime before the launch.",
+     "gap": "work",
+     "other": [
+      "make",
+      "go"
+     ],
+     "audio": "audio/v-work-12.mp3"
+    },
+    {
+     "c": "sit an exam",
+     "note": "dự thi",
+     "eg": "I'm sitting two exams in June.",
+     "gap": "sitting",
+     "other": [
+      "making",
+      "giving"
+     ],
+     "audio": "audio/v-work-13.mp3"
+    },
+    {
+     "c": "hand in an assignment",
+     "note": "nộp bài",
+     "eg": "I handed in my assignment a day late.",
+     "gap": "handed in",
+     "other": [
+      "handed on",
+      "gave out"
+     ],
+     "audio": "audio/v-work-14.mp3"
+    },
+    {
+     "c": "earn a good salary",
+     "note": "có lương cao",
+     "eg": "Engineers earn a good salary here.",
+     "gap": "earn",
+     "other": [
+      "win",
+      "do"
+     ],
+     "audio": "audio/v-work-15.mp3"
+    },
+    {
+     "c": "have a day off",
+     "note": "có một ngày nghỉ",
+     "eg": "I have a day off tomorrow.",
+     "gap": "have",
+     "other": [
+      "make",
+      "do"
+     ],
+     "audio": "audio/v-work-16.mp3"
+    },
+    {
+     "c": "work as a team",
+     "note": "làm việc theo nhóm",
+     "eg": "We work as a team on most projects.",
+     "gap": "work",
+     "other": [
+      "do",
+      "make"
+     ],
+     "audio": "audio/v-work-17.mp3"
+    },
+    {
+     "c": "job satisfaction",
+     "note": "sự hài lòng trong công việc",
+     "eg": "For me, job satisfaction matters more than money.",
+     "gap": "satisfaction",
+     "other": [
+      "satisfied",
+      "satisfying"
+     ],
+     "audio": "audio/v-work-18.mp3"
+    },
+    {
+     "c": "career prospects",
+     "note": "triển vọng nghề nghiệp",
+     "eg": "The course offers good career prospects.",
+     "gap": "prospects",
+     "other": [
+      "futures",
+      "hopes"
+     ],
+     "audio": "audio/v-work-19.mp3"
+    },
+    {
+     "c": "fall behind with",
+     "note": "bị chậm tiến độ",
+     "eg": "I fell behind with my coursework.",
+     "gap": "fell behind",
+     "other": [
+      "fell back",
+      "went below"
+     ],
+     "audio": "audio/v-work-20.mp3"
     }
    ]
   },
@@ -369,6 +590,116 @@
       "do"
      ],
      "audio": "audio/v-free-10.mp3"
+    },
+    {
+     "c": "be into something",
+     "note": "mê cái gì",
+     "eg": "I'm really into photography at the moment.",
+     "gap": "into",
+     "other": [
+      "onto",
+      "inside"
+     ],
+     "audio": "audio/v-free-11.mp3"
+    },
+    {
+     "c": "spend hours doing",
+     "note": "dành hàng giờ để",
+     "eg": "I can spend hours playing chess.",
+     "gap": "spend",
+     "other": [
+      "take",
+      "pay"
+     ],
+     "audio": "audio/v-free-12.mp3"
+    },
+    {
+     "c": "listen to music",
+     "note": "nghe nhạc",
+     "eg": "I listen to music while I cook.",
+     "gap": "listen to",
+     "other": [
+      "listen",
+      "hear to"
+     ],
+     "audio": "audio/v-free-13.mp3"
+    },
+    {
+     "c": "go for a run",
+     "note": "đi chạy bộ",
+     "eg": "I go for a run before breakfast.",
+     "gap": "go for",
+     "other": [
+      "go to",
+      "do for"
+     ],
+     "audio": "audio/v-free-14.mp3"
+    },
+    {
+     "c": "a live performance",
+     "note": "buổi diễn trực tiếp",
+     "eg": "Nothing beats a live performance.",
+     "gap": "live",
+     "other": [
+      "living",
+      "alive"
+     ],
+     "audio": "audio/v-free-15.mp3"
+    },
+    {
+     "c": "join a club",
+     "note": "tham gia câu lạc bộ",
+     "eg": "I joined a chess club at school.",
+     "gap": "joined",
+     "other": [
+      "connected",
+      "attended to"
+     ],
+     "audio": "audio/v-free-16.mp3"
+    },
+    {
+     "c": "get bored with",
+     "note": "thấy chán",
+     "eg": "I soon got bored with the game.",
+     "gap": "got",
+     "other": [
+      "made",
+      "had"
+     ],
+     "audio": "audio/v-free-17.mp3"
+    },
+    {
+     "c": "read for pleasure",
+     "note": "đọc để giải trí",
+     "eg": "I still read for pleasure every night.",
+     "gap": "for",
+     "other": [
+      "with",
+      "by"
+     ],
+     "audio": "audio/v-free-18.mp3"
+    },
+    {
+     "c": "a catchy tune",
+     "note": "giai điệu dễ nhớ",
+     "eg": "That song has a very catchy tune.",
+     "gap": "catchy",
+     "other": [
+      "catching",
+      "caught"
+     ],
+     "audio": "audio/v-free-19.mp3"
+    },
+    {
+     "c": "have time to myself",
+     "note": "có thời gian cho riêng mình",
+     "eg": "On Sundays I have some time to myself.",
+     "gap": "have",
+     "other": [
+      "am",
+      "do"
+     ],
+     "audio": "audio/v-free-20.mp3"
     }
    ]
   },
@@ -489,6 +820,116 @@
       "special"
      ],
      "audio": "audio/v-food-10.mp3"
+    },
+    {
+     "c": "try new dishes",
+     "note": "thử món mới",
+     "eg": "I love trying new dishes when I travel.",
+     "gap": "trying",
+     "other": [
+      "proving",
+      "attempting"
+     ],
+     "audio": "audio/v-food-11.mp3"
+    },
+    {
+     "c": "set the table",
+     "note": "dọn bàn ăn",
+     "eg": "My brother sets the table before dinner.",
+     "gap": "sets",
+     "other": [
+      "puts",
+      "makes"
+     ],
+     "audio": "audio/v-food-12.mp3"
+    },
+    {
+     "c": "a light meal",
+     "note": "bữa ăn nhẹ",
+     "eg": "I prefer a light meal in the evening.",
+     "gap": "light",
+     "other": [
+      "slim",
+      "soft"
+     ],
+     "audio": "audio/v-food-13.mp3"
+    },
+    {
+     "c": "be allergic to",
+     "note": "dị ứng với",
+     "eg": "My sister is allergic to nuts.",
+     "gap": "allergic to",
+     "other": [
+      "allergic with",
+      "allergy to"
+     ],
+     "audio": "audio/v-food-14.mp3"
+    },
+    {
+     "c": "make from scratch",
+     "note": "tự làm từ đầu",
+     "eg": "She makes her bread from scratch.",
+     "gap": "from",
+     "other": [
+      "by",
+      "with"
+     ],
+     "audio": "audio/v-food-15.mp3"
+    },
+    {
+     "c": "a wide range of",
+     "note": "rất nhiều loại",
+     "eg": "The market sells a wide range of fruit.",
+     "gap": "wide",
+     "other": [
+      "long",
+      "tall"
+     ],
+     "audio": "audio/v-food-16.mp3"
+    },
+    {
+     "c": "order a takeaway",
+     "note": "gọi đồ ăn về nhà",
+     "eg": "On Fridays we order a takeaway.",
+     "gap": "order",
+     "other": [
+      "ask",
+      "command"
+     ],
+     "audio": "audio/v-food-17.mp3"
+    },
+    {
+     "c": "have a snack",
+     "note": "ăn vặt",
+     "eg": "I usually have a snack around four.",
+     "gap": "have",
+     "other": [
+      "do",
+      "play"
+     ],
+     "audio": "audio/v-food-18.mp3"
+    },
+    {
+     "c": "go off",
+     "note": "bị hỏng, bị ôi",
+     "eg": "The milk goes off quickly in summer.",
+     "gap": "goes off",
+     "other": [
+      "goes out",
+      "goes down"
+     ],
+     "audio": "audio/v-food-19.mp3"
+    },
+    {
+     "c": "mouth-watering",
+     "note": "ngon đến chảy nước miếng",
+     "eg": "The street food there is mouth-watering.",
+     "gap": "mouth-watering",
+     "other": [
+      "mouth-wetting",
+      "water-mouthing"
+     ],
+     "audio": "audio/v-food-20.mp3"
     }
    ]
   },
@@ -610,6 +1051,116 @@
       "deserving"
      ],
      "audio": "audio/v-travel-10.mp3"
+    },
+    {
+     "c": "pack a suitcase",
+     "note": "xếp va li",
+     "eg": "I always pack my suitcase the night before.",
+     "gap": "pack",
+     "other": [
+      "fold",
+      "load"
+     ],
+     "audio": "audio/v-travel-11.mp3"
+    },
+    {
+     "c": "catch a train",
+     "note": "bắt tàu",
+     "eg": "We caught an early train to the coast.",
+     "gap": "caught",
+     "other": [
+      "held",
+      "grabbed"
+     ],
+     "audio": "audio/v-travel-12.mp3"
+    },
+    {
+     "c": "miss a flight",
+     "note": "lỡ chuyến bay",
+     "eg": "I nearly missed my flight.",
+     "gap": "missed",
+     "other": [
+      "lost",
+      "failed"
+     ],
+     "audio": "audio/v-travel-13.mp3"
+    },
+    {
+     "c": "go sightseeing",
+     "note": "đi tham quan",
+     "eg": "We went sightseeing on the first day.",
+     "gap": "went",
+     "other": [
+      "made",
+      "visited"
+     ],
+     "audio": "audio/v-travel-14.mp3"
+    },
+    {
+     "c": "a breathtaking view",
+     "note": "cảnh đẹp đến nín thở",
+     "eg": "There's a breathtaking view from the top.",
+     "gap": "breathtaking",
+     "other": [
+      "breathing",
+      "breathless"
+     ],
+     "audio": "audio/v-travel-15.mp3"
+    },
+    {
+     "c": "set off early",
+     "note": "khởi hành sớm",
+     "eg": "We set off early to avoid the heat.",
+     "gap": "set off",
+     "other": [
+      "set up",
+      "put off"
+     ],
+     "audio": "audio/v-travel-16.mp3"
+    },
+    {
+     "c": "a guided tour",
+     "note": "chuyến tham quan có hướng dẫn",
+     "eg": "We took a guided tour of the castle.",
+     "gap": "guided",
+     "other": [
+      "guiding",
+      "guide"
+     ],
+     "audio": "audio/v-travel-17.mp3"
+    },
+    {
+     "c": "soak up the atmosphere",
+     "note": "tận hưởng không khí",
+     "eg": "I sat in the square and soaked up the atmosphere.",
+     "gap": "soaked up",
+     "other": [
+      "soaked out",
+      "washed up"
+     ],
+     "audio": "audio/v-travel-18.mp3"
+    },
+    {
+     "c": "in the middle of nowhere",
+     "note": "ở nơi hẻo lánh",
+     "eg": "The cabin is in the middle of nowhere.",
+     "gap": "middle",
+     "other": [
+      "centre",
+      "heart"
+     ],
+     "audio": "audio/v-travel-19.mp3"
+    },
+    {
+     "c": "get lost",
+     "note": "bị lạc",
+     "eg": "We got lost in the narrow streets.",
+     "gap": "got",
+     "other": [
+      "made",
+      "went"
+     ],
+     "audio": "audio/v-travel-20.mp3"
     }
    ]
   },
@@ -731,6 +1282,116 @@
       "broke out"
      ],
      "audio": "audio/v-people-10.mp3"
+    },
+    {
+     "c": "be close to",
+     "note": "thân thiết với",
+     "eg": "I'm very close to my grandmother.",
+     "gap": "close",
+     "other": [
+      "closed",
+      "closely"
+     ],
+     "audio": "audio/v-people-11.mp3"
+    },
+    {
+     "c": "bring someone up",
+     "note": "nuôi dạy ai",
+     "eg": "My grandparents brought me up.",
+     "gap": "brought me up",
+     "other": [
+      "grew me up",
+      "took me up"
+     ],
+     "audio": "audio/v-people-12.mp3"
+    },
+    {
+     "c": "take after",
+     "note": "giống (người trong nhà)",
+     "eg": "I take after my father; we're both very patient.",
+     "gap": "take after",
+     "other": [
+      "look after",
+      "take over"
+     ],
+     "audio": "audio/v-people-13.mp3"
+    },
+    {
+     "c": "give advice",
+     "note": "cho lời khuyên",
+     "eg": "She always gives me good advice.",
+     "gap": "gives",
+     "other": [
+      "says",
+      "makes"
+     ],
+     "audio": "audio/v-people-14.mp3"
+    },
+    {
+     "c": "have a chat",
+     "note": "trò chuyện",
+     "eg": "We have a chat over coffee every week.",
+     "gap": "have",
+     "other": [
+      "make",
+      "say"
+     ],
+     "audio": "audio/v-people-15.mp3"
+    },
+    {
+     "c": "make friends",
+     "note": "kết bạn",
+     "eg": "It's easy to make friends at a club.",
+     "gap": "make",
+     "other": [
+      "do",
+      "take"
+     ],
+     "audio": "audio/v-people-16.mp3"
+    },
+    {
+     "c": "a good listener",
+     "note": "người biết lắng nghe",
+     "eg": "He's a good listener.",
+     "gap": "listener",
+     "other": [
+      "hearer",
+      "listening"
+     ],
+     "audio": "audio/v-people-17.mp3"
+    },
+    {
+     "c": "go through a hard time",
+     "note": "trải qua lúc khó khăn",
+     "eg": "She helped me when I was going through a hard time.",
+     "gap": "going through",
+     "other": [
+      "going across",
+      "passing by"
+     ],
+     "audio": "audio/v-people-18.mp3"
+    },
+    {
+     "c": "have an argument",
+     "note": "cãi nhau",
+     "eg": "We rarely have an argument.",
+     "gap": "have",
+     "other": [
+      "do",
+      "take"
+     ],
+     "audio": "audio/v-people-19.mp3"
+    },
+    {
+     "c": "an old friend",
+     "note": "bạn lâu năm",
+     "eg": "He's an old friend from primary school.",
+     "gap": "old",
+     "other": [
+      "aged",
+      "ancient"
+     ],
+     "audio": "audio/v-people-20.mp3"
     }
    ]
   },
@@ -852,6 +1513,116 @@
       "sharp-edge"
      ],
      "audio": "audio/v-tech-10.mp3"
+    },
+    {
+     "c": "set up an account",
+     "note": "tạo tài khoản",
+     "eg": "It takes a minute to set up an account.",
+     "gap": "set up",
+     "other": [
+      "put up",
+      "set on"
+     ],
+     "audio": "audio/v-tech-11.mp3"
+    },
+    {
+     "c": "look up a word",
+     "note": "tra từ",
+     "eg": "I look up new words on my phone.",
+     "gap": "look up",
+     "other": [
+      "look out",
+      "see up"
+     ],
+     "audio": "audio/v-tech-12.mp3"
+    },
+    {
+     "c": "have a video call",
+     "note": "gọi video",
+     "eg": "We have a video call every Sunday.",
+     "gap": "have",
+     "other": [
+      "say",
+      "speak"
+     ],
+     "audio": "audio/v-tech-13.mp3"
+    },
+    {
+     "c": "go viral",
+     "note": "lan truyền rất nhanh trên mạng",
+     "eg": "The clip went viral in a day.",
+     "gap": "went",
+     "other": [
+      "came",
+      "made"
+     ],
+     "audio": "audio/v-tech-14.mp3"
+    },
+    {
+     "c": "be addicted to",
+     "note": "nghiện",
+     "eg": "I think I'm addicted to my phone.",
+     "gap": "addicted to",
+     "other": [
+      "addicted with",
+      "addiction to"
+     ],
+     "audio": "audio/v-tech-15.mp3"
+    },
+    {
+     "c": "up to date",
+     "note": "được cập nhật",
+     "eg": "The map isn't up to date.",
+     "gap": "up to date",
+     "other": [
+      "up to day",
+      "on to date"
+     ],
+     "audio": "audio/v-tech-16.mp3"
+    },
+    {
+     "c": "keep crashing",
+     "note": "cứ bị treo máy",
+     "eg": "My laptop keeps crashing.",
+     "gap": "keeps",
+     "other": [
+      "holds",
+      "stays"
+     ],
+     "audio": "audio/v-tech-17.mp3"
+    },
+    {
+     "c": "a strong password",
+     "note": "mật khẩu mạnh",
+     "eg": "You need a strong password.",
+     "gap": "strong",
+     "other": [
+      "heavy",
+      "hard"
+     ],
+     "audio": "audio/v-tech-18.mp3"
+    },
+    {
+     "c": "back up my files",
+     "note": "sao lưu dữ liệu",
+     "eg": "I back up my photos once a month.",
+     "gap": "back up",
+     "other": [
+      "back off",
+      "turn up"
+     ],
+     "audio": "audio/v-tech-19.mp3"
+    },
+    {
+     "c": "charge my phone",
+     "note": "sạc điện thoại",
+     "eg": "I forgot to charge my phone last night.",
+     "gap": "charge",
+     "other": [
+      "fill",
+      "load"
+     ],
+     "audio": "audio/v-tech-20.mp3"
     }
    ]
   },
@@ -972,6 +1743,116 @@
       "small"
      ],
      "audio": "audio/v-health-10.mp3"
+    },
+    {
+     "c": "put on weight",
+     "note": "tăng cân",
+     "eg": "I put on weight over the winter.",
+     "gap": "put on",
+     "other": [
+      "put in",
+      "took up"
+     ],
+     "audio": "audio/v-health-11.mp3"
+    },
+    {
+     "c": "be in good shape",
+     "note": "có thể trạng tốt",
+     "eg": "She's in good shape for her age.",
+     "gap": "in",
+     "other": [
+      "on",
+      "at"
+     ],
+     "audio": "audio/v-health-12.mp3"
+    },
+    {
+     "c": "see a doctor",
+     "note": "đi khám bác sĩ",
+     "eg": "You should see a doctor about that cough.",
+     "gap": "see",
+     "other": [
+      "look",
+      "watch"
+     ],
+     "audio": "audio/v-health-13.mp3"
+    },
+    {
+     "c": "get over a cold",
+     "note": "khỏi cảm",
+     "eg": "It took me a week to get over the cold.",
+     "gap": "get over",
+     "other": [
+      "get out",
+      "go over"
+     ],
+     "audio": "audio/v-health-14.mp3"
+    },
+    {
+     "c": "under the weather",
+     "note": "không được khoẻ",
+     "eg": "I'm feeling a bit under the weather today.",
+     "gap": "under",
+     "other": [
+      "below",
+      "beneath"
+     ],
+     "audio": "audio/v-health-15.mp3"
+    },
+    {
+     "c": "give up smoking",
+     "note": "bỏ thuốc lá",
+     "eg": "My uncle gave up smoking last year.",
+     "gap": "gave up",
+     "other": [
+      "gave off",
+      "let up"
+     ],
+     "audio": "audio/v-health-16.mp3"
+    },
+    {
+     "c": "warm up",
+     "note": "khởi động",
+     "eg": "We always warm up before a match.",
+     "gap": "warm up",
+     "other": [
+      "warm on",
+      "heat in"
+     ],
+     "audio": "audio/v-health-17.mp3"
+    },
+    {
+     "c": "be good for you",
+     "note": "tốt cho sức khoẻ",
+     "eg": "Swimming is good for you.",
+     "gap": "good for",
+     "other": [
+      "well for",
+      "good in"
+     ],
+     "audio": "audio/v-health-18.mp3"
+    },
+    {
+     "c": "team spirit",
+     "note": "tinh thần đồng đội",
+     "eg": "Football teaches you team spirit.",
+     "gap": "spirit",
+     "other": [
+      "ghost",
+      "mind"
+     ],
+     "audio": "audio/v-health-19.mp3"
+    },
+    {
+     "c": "have a check-up",
+     "note": "đi khám tổng quát",
+     "eg": "I have a check-up every year.",
+     "gap": "have",
+     "other": [
+      "make",
+      "play"
+     ],
+     "audio": "audio/v-health-20.mp3"
     }
    ]
   },
@@ -1092,6 +1973,116 @@
       "strong"
      ],
      "audio": "audio/v-city-10.mp3"
+    },
+    {
+     "c": "within easy reach",
+     "note": "dễ đi tới",
+     "eg": "The beach is within easy reach of the hotel.",
+     "gap": "easy",
+     "other": [
+      "simple",
+      "light"
+     ],
+     "audio": "audio/v-city-11.mp3"
+    },
+    {
+     "c": "go by bus",
+     "note": "đi bằng xe buýt",
+     "eg": "I usually go by bus.",
+     "gap": "by",
+     "other": [
+      "on",
+      "with"
+     ],
+     "audio": "audio/v-city-12.mp3"
+    },
+    {
+     "c": "a pedestrian area",
+     "note": "khu phố đi bộ",
+     "eg": "The square is now a pedestrian area.",
+     "gap": "pedestrian",
+     "other": [
+      "walker",
+      "footing"
+     ],
+     "audio": "audio/v-city-13.mp3"
+    },
+    {
+     "c": "a parking space",
+     "note": "chỗ đỗ xe",
+     "eg": "It's hard to find a parking space.",
+     "gap": "parking",
+     "other": [
+      "park",
+      "parked"
+     ],
+     "audio": "audio/v-city-14.mp3"
+    },
+    {
+     "c": "air pollution",
+     "note": "ô nhiễm không khí",
+     "eg": "Air pollution is worse in winter.",
+     "gap": "pollution",
+     "other": [
+      "polluted",
+      "polluting"
+     ],
+     "audio": "audio/v-city-15.mp3"
+    },
+    {
+     "c": "in the city centre",
+     "note": "ở trung tâm thành phố",
+     "eg": "My office is in the city centre.",
+     "gap": "in",
+     "other": [
+      "on",
+      "to"
+     ],
+     "audio": "audio/v-city-16.mp3"
+    },
+    {
+     "c": "a residential area",
+     "note": "khu dân cư",
+     "eg": "It's a quiet residential area.",
+     "gap": "residential",
+     "other": [
+      "resident",
+      "residence"
+     ],
+     "audio": "audio/v-city-17.mp3"
+    },
+    {
+     "c": "knock down",
+     "note": "phá dỡ",
+     "eg": "They knocked down the old cinema.",
+     "gap": "knocked down",
+     "other": [
+      "knocked out",
+      "broke off"
+     ],
+     "audio": "audio/v-city-18.mp3"
+    },
+    {
+     "c": "a lively atmosphere",
+     "note": "không khí sôi động",
+     "eg": "The square has a lively atmosphere at night.",
+     "gap": "lively",
+     "other": [
+      "alive",
+      "live"
+     ],
+     "audio": "audio/v-city-19.mp3"
+    },
+    {
+     "c": "a bit run-down",
+     "note": "hơi xuống cấp",
+     "eg": "Some of the buildings are a bit run-down.",
+     "gap": "run-down",
+     "other": [
+      "fall-down",
+      "run-out"
+     ],
+     "audio": "audio/v-city-20.mp3"
     }
    ]
   },
@@ -1212,6 +2203,116 @@
       "take"
      ],
      "audio": "audio/v-shopping-10.mp3"
+    },
+    {
+     "c": "get a refund",
+     "note": "được hoàn tiền",
+     "eg": "I took it back and got a refund.",
+     "gap": "got",
+     "other": [
+      "did",
+      "made"
+     ],
+     "audio": "audio/v-shopping-11.mp3"
+    },
+    {
+     "c": "try on",
+     "note": "mặc thử",
+     "eg": "Can I try on this jacket?",
+     "gap": "try on",
+     "other": [
+      "try in",
+      "prove on"
+     ],
+     "audio": "audio/v-shopping-12.mp3"
+    },
+    {
+     "c": "can't afford",
+     "note": "không đủ tiền mua",
+     "eg": "I can't afford a new laptop.",
+     "gap": "afford",
+     "other": [
+      "pay",
+      "spend"
+     ],
+     "audio": "audio/v-shopping-13.mp3"
+    },
+    {
+     "c": "shop online",
+     "note": "mua hàng trên mạng",
+     "eg": "I mostly shop online.",
+     "gap": "online",
+     "other": [
+      "in line",
+      "on the line"
+     ],
+     "audio": "audio/v-shopping-14.mp3"
+    },
+    {
+     "c": "do the shopping",
+     "note": "đi chợ, đi mua đồ",
+     "eg": "My dad does the shopping on Saturdays.",
+     "gap": "does",
+     "other": [
+      "makes",
+      "goes"
+     ],
+     "audio": "audio/v-shopping-15.mp3"
+    },
+    {
+     "c": "wear casual clothes",
+     "note": "mặc đồ thoải mái",
+     "eg": "I wear casual clothes to work.",
+     "gap": "wear",
+     "other": [
+      "carry",
+      "dress"
+     ],
+     "audio": "audio/v-shopping-16.mp3"
+    },
+    {
+     "c": "go out of fashion",
+     "note": "lỗi mốt",
+     "eg": "Plain white shirts never go out of fashion.",
+     "gap": "out of",
+     "other": [
+      "away",
+      "off from"
+     ],
+     "audio": "audio/v-shopping-17.mp3"
+    },
+    {
+     "c": "suit someone",
+     "note": "hợp với ai",
+     "eg": "That colour really suits you.",
+     "gap": "suits",
+     "other": [
+      "matches to",
+      "agrees"
+     ],
+     "audio": "audio/v-shopping-18.mp3"
+    },
+    {
+     "c": "be short of money",
+     "note": "thiếu tiền",
+     "eg": "I'm a bit short of money this month.",
+     "gap": "short",
+     "other": [
+      "low",
+      "little"
+     ],
+     "audio": "audio/v-shopping-19.mp3"
+    },
+    {
+     "c": "cost a fortune",
+     "note": "rất đắt",
+     "eg": "The tickets cost a fortune.",
+     "gap": "cost",
+     "other": [
+      "paid",
+      "spent"
+     ],
+     "audio": "audio/v-shopping-20.mp3"
     }
    ]
   },
@@ -1334,6 +2435,116 @@
       "deep"
      ],
      "audio": "audio/v-learning-10.mp3"
+    },
+    {
+     "c": "pass an exam",
+     "note": "thi đỗ",
+     "eg": "I passed the exam on my second try.",
+     "gap": "passed",
+     "other": [
+      "succeeded",
+      "won"
+     ],
+     "audio": "audio/v-learning-11.mp3"
+    },
+    {
+     "c": "do research",
+     "note": "tìm hiểu, nghiên cứu",
+     "eg": "I did some research before choosing a course.",
+     "gap": "did",
+     "other": [
+      "made",
+      "took"
+     ],
+     "audio": "audio/v-learning-12.mp3"
+    },
+    {
+     "c": "pick up a language",
+     "note": "học được ngôn ngữ một cách tự nhiên",
+     "eg": "She picked up Spanish while travelling.",
+     "gap": "picked up",
+     "other": [
+      "picked on",
+      "took off"
+     ],
+     "audio": "audio/v-learning-13.mp3"
+    },
+    {
+     "c": "slip my mind",
+     "note": "quên mất",
+     "eg": "Her birthday completely slipped my mind.",
+     "gap": "slipped",
+     "other": [
+      "fell",
+      "dropped"
+     ],
+     "audio": "audio/v-learning-14.mp3"
+    },
+    {
+     "c": "have a good memory",
+     "note": "có trí nhớ tốt",
+     "eg": "I have a good memory for faces.",
+     "gap": "have",
+     "other": [
+      "am",
+      "do"
+     ],
+     "audio": "audio/v-learning-15.mp3"
+    },
+    {
+     "c": "make progress",
+     "note": "tiến bộ",
+     "eg": "I'm making good progress with my English.",
+     "gap": "making",
+     "other": [
+      "doing",
+      "going"
+     ],
+     "audio": "audio/v-learning-16.mp3"
+    },
+    {
+     "c": "put into practice",
+     "note": "đem ra áp dụng",
+     "eg": "You have to put new words into practice.",
+     "gap": "put",
+     "other": [
+      "make",
+      "do"
+     ],
+     "audio": "audio/v-learning-17.mp3"
+    },
+    {
+     "c": "revise for a test",
+     "note": "ôn thi",
+     "eg": "I was up late revising for a test.",
+     "gap": "revising for",
+     "other": [
+      "revising",
+      "learning to"
+     ],
+     "audio": "audio/v-learning-18.mp3"
+    },
+    {
+     "c": "ask for help",
+     "note": "nhờ giúp đỡ",
+     "eg": "Don't be afraid to ask for help.",
+     "gap": "ask for",
+     "other": [
+      "ask",
+      "ask to"
+     ],
+     "audio": "audio/v-learning-19.mp3"
+    },
+    {
+     "c": "learn the basics",
+     "note": "học những điều cơ bản",
+     "eg": "It took me a month to learn the basics.",
+     "gap": "basics",
+     "other": [
+      "basic",
+      "basis"
+     ],
+     "audio": "audio/v-learning-20.mp3"
     }
    ]
   },
@@ -1459,6 +2670,116 @@
       "dropped"
      ],
      "audio": "audio/v-time-10.mp3"
+    },
+    {
+     "c": "pass the time",
+     "note": "làm gì đó cho hết giờ",
+     "eg": "We played cards to pass the time.",
+     "gap": "pass",
+     "other": [
+      "cross",
+      "go"
+     ],
+     "audio": "audio/v-time-11.mp3"
+    },
+    {
+     "c": "be running late",
+     "note": "đang bị trễ",
+     "eg": "Sorry, I'm running late.",
+     "gap": "running",
+     "other": [
+      "doing",
+      "making"
+     ],
+     "audio": "audio/v-time-12.mp3"
+    },
+    {
+     "c": "on time",
+     "note": "đúng giờ",
+     "eg": "The bus is never on time.",
+     "gap": "on",
+     "other": [
+      "at",
+      "by"
+     ],
+     "audio": "audio/v-time-13.mp3"
+    },
+    {
+     "c": "freezing cold",
+     "note": "lạnh cóng",
+     "eg": "It's freezing cold in January.",
+     "gap": "freezing",
+     "other": [
+      "frozen",
+      "freeze"
+     ],
+     "audio": "audio/v-time-14.mp3"
+    },
+    {
+     "c": "clear skies",
+     "note": "trời quang",
+     "eg": "We had clear skies all week.",
+     "gap": "clear",
+     "other": [
+      "clean",
+      "empty"
+     ],
+     "audio": "audio/v-time-15.mp3"
+    },
+    {
+     "c": "stand in a queue",
+     "note": "xếp hàng",
+     "eg": "We stood in a queue for an hour.",
+     "gap": "stood in",
+     "other": [
+      "stood at",
+      "stayed on"
+     ],
+     "audio": "audio/v-time-16.mp3"
+    },
+    {
+     "c": "celebrate a birthday",
+     "note": "mừng sinh nhật",
+     "eg": "We celebrated her birthday by the lake.",
+     "gap": "celebrated",
+     "other": [
+      "celebration",
+      "partied"
+     ],
+     "audio": "audio/v-time-17.mp3"
+    },
+    {
+     "c": "exchange gifts",
+     "note": "tặng quà cho nhau",
+     "eg": "We exchange gifts at New Year.",
+     "gap": "exchange",
+     "other": [
+      "change",
+      "turn"
+     ],
+     "audio": "audio/v-time-18.mp3"
+    },
+    {
+     "c": "on special occasions",
+     "note": "vào dịp đặc biệt",
+     "eg": "I only wear it on special occasions.",
+     "gap": "special",
+     "other": [
+      "especially",
+      "specially"
+     ],
+     "audio": "audio/v-time-19.mp3"
+    },
+    {
+     "c": "get soaked",
+     "note": "bị ướt sũng",
+     "eg": "I left my umbrella at home and got soaked.",
+     "gap": "got",
+     "other": [
+      "made",
+      "took"
+     ],
+     "audio": "audio/v-time-20.mp3"
     }
    ]
   }

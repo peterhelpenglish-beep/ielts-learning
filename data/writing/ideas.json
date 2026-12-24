@@ -552,6 +552,54 @@
     {
      "phrase": "bridge the digital divide",
      "note": "thu hẹp khoảng cách số"
+    },
+    {
+     "phrase": "make everyday life easier",
+     "note": "giúp cuộc sống hằng ngày dễ hơn"
+    },
+    {
+     "phrase": "artificial intelligence",
+     "note": "trí tuệ nhân tạo"
+    },
+    {
+     "phrase": "store large amounts of data",
+     "note": "lưu trữ lượng lớn dữ liệu"
+    },
+    {
+     "phrase": "keep pace with change",
+     "note": "theo kịp thay đổi"
+    },
+    {
+     "phrase": "become obsolete",
+     "note": "trở nên lỗi thời"
+    },
+    {
+     "phrase": "spread false information",
+     "note": "lan truyền tin sai"
+    },
+    {
+     "phrase": "digital devices",
+     "note": "thiết bị số"
+    },
+    {
+     "phrase": "be addicted to social media",
+     "note": "nghiện mạng xã hội"
+    },
+    {
+     "phrase": "raise privacy concerns",
+     "note": "gây lo ngại về quyền riêng tư"
+    },
+    {
+     "phrase": "improve efficiency",
+     "note": "nâng cao hiệu quả"
+    },
+    {
+     "phrase": "develop digital skills",
+     "note": "phát triển kỹ năng số"
+    },
+    {
+     "phrase": "online communication",
+     "note": "giao tiếp qua mạng"
     }
    ]
   },
@@ -1084,6 +1132,54 @@
     {
      "phrase": "equal access to education",
      "note": "tiếp cận giáo dục bình đẳng"
+    },
+    {
+     "phrase": "compulsory education",
+     "note": "giáo dục bắt buộc"
+    },
+    {
+     "phrase": "pursue higher education",
+     "note": "theo học bậc đại học"
+    },
+    {
+     "phrase": "practical skills",
+     "note": "kỹ năng thực tế"
+    },
+    {
+     "phrase": "learn at their own pace",
+     "note": "học theo tốc độ của mình"
+    },
+    {
+     "phrase": "a broad curriculum",
+     "note": "chương trình học rộng"
+    },
+    {
+     "phrase": "extracurricular activities",
+     "note": "hoạt động ngoại khoá"
+    },
+    {
+     "phrase": "academic pressure",
+     "note": "áp lực học tập"
+    },
+    {
+     "phrase": "gain a qualification",
+     "note": "lấy được bằng cấp"
+    },
+    {
+     "phrase": "state-funded schools",
+     "note": "trường do nhà nước chi trả"
+    },
+    {
+     "phrase": "foster creativity",
+     "note": "nuôi dưỡng sự sáng tạo"
+    },
+    {
+     "phrase": "prepare students for the workplace",
+     "note": "chuẩn bị cho học sinh đi làm"
+    },
+    {
+     "phrase": "a lack of discipline",
+     "note": "thiếu kỷ luật"
     }
    ]
   },
@@ -1609,6 +1705,54 @@
     {
      "phrase": "dispose of waste",
      "note": "xử lý rác thải"
+    },
+    {
+     "phrase": "fossil fuels",
+     "note": "nhiên liệu hoá thạch"
+    },
+    {
+     "phrase": "endangered species",
+     "note": "loài có nguy cơ tuyệt chủng"
+    },
+    {
+     "phrase": "cause irreversible damage",
+     "note": "gây thiệt hại không thể khắc phục"
+    },
+    {
+     "phrase": "cut down forests",
+     "note": "chặt phá rừng"
+    },
+    {
+     "phrase": "a carbon footprint",
+     "note": "lượng khí thải của một người hay tổ chức"
+    },
+    {
+     "phrase": "rising sea levels",
+     "note": "mực nước biển dâng"
+    },
+    {
+     "phrase": "run out of natural resources",
+     "note": "cạn kiệt tài nguyên"
+    },
+    {
+     "phrase": "impose a tax on",
+     "note": "đánh thuế lên"
+    },
+    {
+     "phrase": "a throwaway culture",
+     "note": "thói quen dùng rồi vứt"
+    },
+    {
+     "phrase": "conserve water",
+     "note": "tiết kiệm nước"
+    },
+    {
+     "phrase": "long-term consequences",
+     "note": "hậu quả lâu dài"
+    },
+    {
+     "phrase": "protect wildlife",
+     "note": "bảo vệ động vật hoang dã"
     }
    ]
   },
@@ -2129,6 +2273,54 @@
     {
      "phrase": "put pressure on hospitals",
      "note": "gây áp lực lên bệnh viện"
+    },
+    {
+     "phrase": "take regular exercise",
+     "note": "tập thể dục đều đặn"
+    },
+    {
+     "phrase": "processed food",
+     "note": "thực phẩm chế biến sẵn"
+    },
+    {
+     "phrase": "be at risk of heart disease",
+     "note": "có nguy cơ mắc bệnh tim"
+    },
+    {
+     "phrase": "mental well-being",
+     "note": "sức khoẻ tinh thần"
+    },
+    {
+     "phrase": "promote healthy eating",
+     "note": "khuyến khích ăn uống lành mạnh"
+    },
+    {
+     "phrase": "receive medical treatment",
+     "note": "được điều trị y tế"
+    },
+    {
+     "phrase": "the spread of disease",
+     "note": "sự lây lan của bệnh"
+    },
+    {
+     "phrase": "unhealthy habits",
+     "note": "thói quen không lành mạnh"
+    },
+    {
+     "phrase": "childhood obesity",
+     "note": "béo phì ở trẻ em"
+    },
+    {
+     "phrase": "free health care",
+     "note": "chăm sóc y tế miễn phí"
+    },
+    {
+     "phrase": "take responsibility for their health",
+     "note": "tự chịu trách nhiệm về sức khoẻ"
+    },
+    {
+     "phrase": "have serious side effects",
+     "note": "có tác dụng phụ nghiêm trọng"
     }
    ]
   },
@@ -2651,6 +2843,54 @@
     {
      "phrase": "be made redundant",
      "note": "bị cắt giảm việc làm"
+    },
+    {
+     "phrase": "full-time employment",
+     "note": "việc làm toàn thời gian"
+    },
+    {
+     "phrase": "flexible working hours",
+     "note": "giờ làm linh hoạt"
+    },
+    {
+     "phrase": "gain work experience",
+     "note": "tích luỹ kinh nghiệm làm việc"
+    },
+    {
+     "phrase": "the job market",
+     "note": "thị trường lao động"
+    },
+    {
+     "phrase": "suffer from stress",
+     "note": "bị căng thẳng"
+    },
+    {
+     "phrase": "a high unemployment rate",
+     "note": "tỷ lệ thất nghiệp cao"
+    },
+    {
+     "phrase": "climb the career ladder",
+     "note": "thăng tiến trong nghề"
+    },
+    {
+     "phrase": "work long hours",
+     "note": "làm việc nhiều giờ"
+    },
+    {
+     "phrase": "be self-employed",
+     "note": "tự làm chủ"
+    },
+    {
+     "phrase": "meet the needs of employers",
+     "note": "đáp ứng nhu cầu của nhà tuyển dụng"
+    },
+    {
+     "phrase": "change careers",
+     "note": "chuyển nghề"
+    },
+    {
+     "phrase": "a skilled worker",
+     "note": "người lao động có tay nghề"
     }
    ]
   },
@@ -3177,6 +3417,54 @@
     {
      "phrase": "gender equality",
      "note": "bình đẳng giới"
+    },
+    {
+     "phrase": "the generation gap",
+     "note": "khoảng cách thế hệ"
+    },
+    {
+     "phrase": "live independently",
+     "note": "sống tự lập"
+    },
+    {
+     "phrase": "a declining population",
+     "note": "dân số suy giảm"
+    },
+    {
+     "phrase": "raise children",
+     "note": "nuôi dạy con"
+    },
+    {
+     "phrase": "single-person households",
+     "note": "hộ gia đình một người"
+    },
+    {
+     "phrase": "traditional family values",
+     "note": "giá trị gia đình truyền thống"
+    },
+    {
+     "phrase": "support people in need",
+     "note": "giúp đỡ người khó khăn"
+    },
+    {
+     "phrase": "do voluntary work",
+     "note": "làm việc tình nguyện"
+    },
+    {
+     "phrase": "play an active role in society",
+     "note": "đóng vai trò tích cực trong xã hội"
+    },
+    {
+     "phrase": "social norms",
+     "note": "chuẩn mực xã hội"
+    },
+    {
+     "phrase": "the gap between rich and poor",
+     "note": "khoảng cách giàu nghèo"
+    },
+    {
+     "phrase": "a burden on the state",
+     "note": "gánh nặng cho nhà nước"
     }
    ]
   },
@@ -3715,6 +4003,54 @@
     {
      "phrase": "commute to work",
      "note": "đi làm hằng ngày"
+    },
+    {
+     "phrase": "rapid urbanisation",
+     "note": "đô thị hoá nhanh"
+    },
+    {
+     "phrase": "rural areas",
+     "note": "khu vực nông thôn"
+    },
+    {
+     "phrase": "improve infrastructure",
+     "note": "cải thiện hạ tầng"
+    },
+    {
+     "phrase": "ease the pressure on roads",
+     "note": "giảm áp lực lên đường sá"
+    },
+    {
+     "phrase": "rely on private cars",
+     "note": "phụ thuộc vào ô tô riêng"
+    },
+    {
+     "phrase": "build cycle lanes",
+     "note": "xây làn đường cho xe đạp"
+    },
+    {
+     "phrase": "move in search of work",
+     "note": "chuyển đi để tìm việc"
+    },
+    {
+     "phrase": "a shortage of housing",
+     "note": "tình trạng thiếu nhà ở"
+    },
+    {
+     "phrase": "quality of life",
+     "note": "chất lượng cuộc sống"
+    },
+    {
+     "phrase": "noise pollution",
+     "note": "ô nhiễm tiếng ồn"
+    },
+    {
+     "phrase": "public facilities",
+     "note": "tiện ích công cộng"
+    },
+    {
+     "phrase": "reduce the number of vehicles",
+     "note": "giảm số lượng xe"
     }
    ]
   },
@@ -4234,6 +4570,54 @@
     {
      "phrase": "crack down on crime",
      "note": "mạnh tay trấn áp tội phạm"
+    },
+    {
+     "phrase": "break the law",
+     "note": "vi phạm pháp luật"
+    },
+    {
+     "phrase": "serve a sentence",
+     "note": "thi hành án"
+    },
+    {
+     "phrase": "be released from prison",
+     "note": "được ra tù"
+    },
+    {
+     "phrase": "violent crime",
+     "note": "tội phạm bạo lực"
+    },
+    {
+     "phrase": "the root causes of crime",
+     "note": "nguyên nhân gốc rễ của tội phạm"
+    },
+    {
+     "phrase": "feel safe on the streets",
+     "note": "thấy an toàn khi ra đường"
+    },
+    {
+     "phrase": "punish offenders",
+     "note": "trừng phạt người phạm tội"
+    },
+    {
+     "phrase": "rehabilitate prisoners",
+     "note": "giúp tù nhân làm lại cuộc đời"
+    },
+    {
+     "phrase": "a harsh punishment",
+     "note": "hình phạt nặng"
+    },
+    {
+     "phrase": "prevent crime",
+     "note": "phòng ngừa tội phạm"
+    },
+    {
+     "phrase": "a victim of crime",
+     "note": "nạn nhân của tội phạm"
+    },
+    {
+     "phrase": "return to society",
+     "note": "tái hoà nhập xã hội"
     }
    ]
   },
@@ -4761,6 +5145,54 @@
     {
      "phrase": "cross-cultural understanding",
      "note": "hiểu biết giữa các nền văn hoá"
+    },
+    {
+     "phrase": "a multicultural society",
+     "note": "xã hội đa văn hoá"
+    },
+    {
+     "phrase": "adopt a Western lifestyle",
+     "note": "theo lối sống phương Tây"
+    },
+    {
+     "phrase": "a common language",
+     "note": "ngôn ngữ chung"
+    },
+    {
+     "phrase": "lose cultural identity",
+     "note": "đánh mất bản sắc văn hoá"
+    },
+    {
+     "phrase": "free trade",
+     "note": "thương mại tự do"
+    },
+    {
+     "phrase": "mass tourism",
+     "note": "du lịch đại trà"
+    },
+    {
+     "phrase": "boost the local economy",
+     "note": "thúc đẩy kinh tế địa phương"
+    },
+    {
+     "phrase": "imported goods",
+     "note": "hàng nhập khẩu"
+    },
+    {
+     "phrase": "live and work abroad",
+     "note": "sống và làm việc ở nước ngoài"
+    },
+    {
+     "phrase": "minority languages",
+     "note": "ngôn ngữ thiểu số"
+    },
+    {
+     "phrase": "share ideas across borders",
+     "note": "chia sẻ ý tưởng xuyên biên giới"
+    },
+    {
+     "phrase": "become increasingly similar",
+     "note": "ngày càng giống nhau"
     }
    ]
   }

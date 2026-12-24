@@ -55,14 +55,16 @@ function exercise(root, items, key) {
 }
 
 /* Grammar */
+const level = (l, i) => `Level ${i + 1}: ${esc(l.title)}`;
 export function grammarList() {
   const d = data.reading.grammar;
-  page('reading', 'grammar', d.title, part('How to use this section', list(d.how)) + part('Lessons', rows(d.units, 'grammar', x => `${x.ex.length} exercises`)));
+  page('reading', 'grammar', d.title, part('How to use this section', list(d.how)) + d.levels.map((l, i) =>
+    part(level(l, i), vi('p', l.note) + rows(d.units.filter(u => u.level === i + 1), 'grammar', x => `${x.ex.length} exercises`))).join(''));
 }
 export function grammarPage(id) {
   const d = data.reading.grammar, x = d.units.find(u => u.id === id);
   if (!x) return grammarList();
-  page('reading', 'grammar', x.title, part('What it is', vi('p', x.what)) +
+  page('reading', 'grammar', x.title, `<p class="lead">${level(d.levels[x.level - 1], x.level - 1)}</p>` + part('What it is', vi('p', x.what)) +
     part('How to do it', `<ol>${x.steps.map(t => vi('li', t)).join('')}</ol>`) +
     (x.egs.length ? part('Examples', x.egs.map(g => `<div class="eg">${roles(g)}${vi('p', g.note)}</div>`).join('')) : '') +
     part('At a glance', table(x.table)) + part('Tips', list(x.tips)) + part('Practice', '<div class="try"></div>') + around(d.units, x, 'grammar'), d.title);

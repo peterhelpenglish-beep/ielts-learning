@@ -27,7 +27,7 @@ Trang **Progress** cho biết mức thành thạo của từng dạng, nhắc l�
 | `data/<kỹ năng>/strategy.json` | trang chiến lược cả bài thi, và với mỗi bài học: các biến thể, bẫy, kế hoạch giờ, cách xử lý khi bí, mẹo, lịch luyện, danh sách soát |
 | `data/<kỹ năng>/guides.json` | phần giảng sâu của từng bài học: `know`, `walk`, `try` |
 | `data/<kỹ năng>/practice.json` | ngân hàng luyện tập |
-| `data/reading/grammar.json` | ngữ pháp để đọc: chủ ngữ, động từ, ý chính |
+| `data/reading/grammar.json` | ngữ pháp để đọc, chia 3 level: Foundation, Intermediate, Advanced |
 | `data/writing/ideas.json` | ngân hàng ý tưởng Task 2: chủ đề, 5 trục, mỗi ô hai ý (lợi – hại – giải pháp), đề luyện, dẫn chứng có nguồn, cụm từ |
 | `data/speaking/vocabulary.json` | collocation theo chủ đề, câu mẫu, bài kiểm tra |
 | `data/<kỹ năng>/tests.json` | danh sách đề; mỗi đề Reading, Listening nằm trong một tệp riêng cạnh đó |

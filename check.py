@@ -183,6 +183,8 @@ for u in grammar["units"]:
     for x in u["ex"]:
         if not (x["s"] != x["v"] and max(x["s"], x["v"]) < len(x["parts"]) if "parts" in x else 0 <= x["a"] < len(x["pick"])):
             err.append(f"grammar {u['id']}: an exercise has no valid answer")
+if [u["level"] for u in grammar["units"]] != sorted(u["level"] for u in grammar["units"]) or {u["level"] for u in grammar["units"]} != set(range(1, len(grammar["levels"]) + 1)):
+    err.append("grammar: the lessons are not in order of level")
 for t in ideas["topics"]:
     if len(t["rows"]) != len(ideas["axes"]) or any(set(r) != {"pro", "con", "fix"} for r in t["rows"]) or not set(t["tasks"]) <= set(tasks):
         err.append(f"ideas {t['id']}: a row is incomplete or a task is unknown")
@@ -197,7 +199,7 @@ for t in vocabulary["topics"]:
     for x in t["items"]:
         if x["gap"] not in x["eg"] or x["gap"] in x["other"] or not os.path.exists(x["audio"]):
             err.append(f"vocabulary {t['id']}, {x['c']}: gap, choices or audio is wrong")
-print(f"extras: {len(grammar['units'])} grammar lessons, {sum(len(c) for t in ideas['topics'] for r in t['rows'] for c in r.values())} ideas in {len(ideas['topics'])} topics, {len(vocabulary['topics'])} vocabulary topics")
+print(f"extras: {len(grammar['units'])} grammar lessons, {sum(len(c) for t in ideas['topics'] for r in t['rows'] for c in r.values())} ideas in {len(ideas['topics'])} topics, {sum(len(t['items']) for t in vocabulary['topics'])} collocations in {len(vocabulary['topics'])} vocabulary topics")
 
 for folder, _, files in os.walk("."):
     for f in files:
