@@ -1,6 +1,6 @@
 // Speaking: lessons, question practice with a recorder, and full mock interviews.
-import { $, $$, app, esc, vi, store, save, data, table, clip, footer } from './util.js';
-import { subnav, shell, startLinks } from './learn.js';
+import { $, $$, app, esc, vi, store, save, data, table, clip, footer, lessonRow } from './util.js';
+import { subnav, shell, startHTML } from './learn.js';
 import { knowHTML, walkHTML, mountTry, stagesHTML, mountStages, kindsPart, strategyParts } from './guide.js';
 import { player } from './listening.js';
 import { clock } from './progress.js';
@@ -17,10 +17,10 @@ const modelHTML = (q, id, i) => `${clip(q.modelAudio)}<div class="model">${q.mod
 export function speakingPage() {
   const d = data.speaking, groups = [...new Set(d.lessons.map(l => l.group))];
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>Speaking</h1>${vi('p', data.notes.speaking, 'class="lead"')}${subnav('speaking', '')}
-    <p class="row startrow">${startLinks('speaking')}</p>
-    <div class="kinds two">${groups.map(g => `<div><h2>${esc(g)}</h2><ul>${d.lessons.filter(l => l.group === g).map(l => {
+    ${startHTML('speaking', l => ofType(l).some(p => store.talks[p.id]?.n))}
+    <div class="kinds two">${groups.map(g => `<div><h2>${esc(g)}</h2><ul class="rows">${d.lessons.filter(l => l.group === g).map(l => {
       const all = ofType(l), n = all.filter(p => store.talks[p.id]?.n).length;
-      return `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b><span class="st ${n === all.length ? 'full' : n ? 'has' : ''}">${n ? `${n}/${all.length} topics answered` : 'Not started'}</span></a></li>`;
+      return lessonRow(`#type-${l.id}`, l.title, n === all.length ? 'full' : n ? 'has' : '', n ? `${n}/${all.length} topics answered` : 'Not started');
     }).join('')}</ul></div>`).join('')}</div></div></section>${footer()}`;
 }
 export function speakingPractice() {
@@ -29,7 +29,7 @@ export function speakingPractice() {
 }
 export function speakingTests() {
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>Speaking mock tests</h1>${vi('p', data.notes.start.speaking.join(' '), 'class="lead"')}${subnav('speaking', '-tests')}${data.speaking.tests.map(t =>
-    `<div class="testrow"><div><h2>${esc(t.title)}</h2><p>${esc(t.about)}</p><p><b>${store.talks[t.id]?.n ? 'Finished' : 'Not started'}</b></p></div><a class="btn" href="#test-${t.id}">Open test</a></div>`).join('')}</div></section>${footer()}`;
+    `<div class="testrow"><div><h2>${esc(t.title)}</h2><p>${esc(t.about)}</p><p><b>${store.talks[t.id]?.n ? 'Finished' : 'Not started'}</b></p></div><a class="btn line" href="#test-${t.id}">Open test</a></div>`).join('')}</div></section>${footer()}`;
 }
 
 export function speakingLesson(l) {

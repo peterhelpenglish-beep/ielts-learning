@@ -52,6 +52,9 @@ export function mountStages(root, id) {
   const show = i => {
     $$('.panel', root).forEach((p, j) => { p.hidden = j !== i; });
     $$('[role=tab]', root).forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; });
+    s.seen = (s.seen || 0) | 1 << i;
+    $$('[role=tab]', root).forEach((b, j) => b.classList.toggle('seen', !!(s.seen & 1 << j)));
+    save();
     $('.nav2', root).hidden = i < 3;
     dispatchEvent(new Event('resize')); // charts drawn while hidden have no width
   };

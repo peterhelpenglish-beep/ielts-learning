@@ -1,19 +1,18 @@
 // Home, skill overview, foundations, lessons and the practice list.
-import { $, $$, app, back, esc, md, vi, words, store, save, data, SKILLS, table, clip, picture, footer } from './util.js';
+import { $, $$, app, back, esc, md, vi, words, store, save, data, SKILLS, table, clip, picture, footer, icon, lessonRow } from './util.js';
 import { knowHTML, walkHTML, mountTry, stagesHTML, mountStages, kindsPart, strategyParts } from './guide.js';
-import { level, levelTag, nextHTML, recordMistakes } from './progress.js';
+import { level, nextHTML, recordMistakes } from './progress.js';
 import { isRight, eachQ, lessonOf, setsOf, passageHTML, groupHTML, onAnswer, showEvidence } from './quiz.js';
 
 export function homePage() {
-  const n = data.notes;
+  const n = data.notes, begun = [store.lessons, store.sets, store.tests].some(x => Object.keys(x).length);
   app.innerHTML = `<section class="hero"><div class="wrap"><div><h1>IELTS Practice</h1>${vi('p', n.home, 'class="lead"')}</div>
-    <div class="demo"><p class="txt" id="dt">Tea came to the town in 1890, when a merchant opened a small shop by the river.</p>
+    ${begun ? nextHTML() : `<div class="demo"><p class="txt" id="dt">Tea came to the town in 1890, when a merchant opened a small shop by the river.</p>
     <p class="q">Tea was first sold in the town in the twentieth century.</p>
     <div class="picks">${['TRUE', 'FALSE', 'NOT GIVEN'].map(k => `<button type="button" data-k="${k}">${k}</button>`).join('')}</div>
-    ${vi('p', n.demo.start, 'class="say" role="status"')}</div></div></section>
-    ${[store.lessons, store.sets, store.tests].some(x => Object.keys(x).length) ? `<section class="sect cont"><div class="wrap">${nextHTML()}<p class="row startrow"><a href="#progress">See your progress</a></p></div></section>` : ''}
-    <section class="sect"><div class="wrap skills">${Object.entries(SKILLS).map(([k, t]) => `<article><h2>${t}</h2>${vi('p', n[k])}${skillLinks(k)}</article>`).join('')}</div></section>${footer()}`;
-  $('.demo').addEventListener('click', e => {
+    ${vi('p', n.demo.start, 'class="say" role="status"')}</div>`}</div></section>
+    <section class="sect"><div class="wrap skills">${Object.entries(SKILLS).map(([k, t]) => `<article><h2>${icon(k)}${t}</h2>${vi('p', n[k])}${skillLinks(k)}</article>`).join('')}</div></section>${footer()}`;
+  $('.demo')?.addEventListener('click', e => {
     const k = e.target.dataset.k;
     if (!k) return;
     $$('.demo button').forEach(b => b.className = b.dataset.k === 'FALSE' ? 'good' : b.dataset.k === k ? 'bad' : '');
@@ -31,15 +30,21 @@ const skillLinks = k => {
 export const subnav = (skill, on) => `<nav class="sub" aria-label="${SKILLS[skill]}">${[['', 'Learn'], ['-practice', 'Practice'], ...(skill === 'listening' ? [['-dictation', 'Dictation']] : skill === 'speaking' ? [['-sounds', 'Pronunciation']] : []), ['-tests', 'Mock tests']].map(([s, t]) =>
   `<a href="#${skill}${s}" ${s === on ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
 
-export const startLinks = skill => `<a class="btn line" href="#${skill}-basics">Read this first: foundations</a><a class="btn line" href="#${skill}-strategy">Strategy for the whole test</a>`;
+// The top of a skill page: where to go next, then the two general guides.
+export function startHTML(skill, isDone) {
+  const all = data[skill].lessons, next = all.find(l => !isDone(l)), n = all.filter(isDone).length;
+  return `${next ? `<div class="next"><div><h2>${n ? 'Next' : 'First'} lesson: ${esc(next.title)}</h2><p class="st">${n} of ${all.length} lessons practised</p><i class="meter" style="--w:${100 * n / all.length}%"></i></div><a class="btn" href="#type-${next.id}">Open lesson</a></div>` : ''}
+    <p class="row pair"><a class="btn line" href="#${skill}-basics">Foundations</a><a class="btn line" href="#${skill}-strategy">Test strategy</a></p>`;
+}
 
 export function skillPage(skill) {
   const d = data[skill], groups = [...new Set(d.lessons.map(l => l.group))];
-  const next = d.lessons.find(l => store.lessons[l.id]?.best == null);
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>${SKILLS[skill]}</h1>${vi('p', data.notes[skill], 'class="lead"')}${subnav(skill, '')}
-    <p class="row startrow">${startLinks(skill)}${next ? `<a class="btn" href="#type-${next.id}">Next lesson: ${esc(next.title)}</a>` : ''}</p>
-    <div class="kinds">${groups.map(gr => `<div><h2>${esc(gr)}</h2><ul>${d.lessons.filter(l => l.group === gr).map(l =>
-      `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b>${levelTag(level(skill, l))}</a></li>`).join('')}</ul></div>`).join('')}</div></div></section>${footer()}`;
+    ${startHTML(skill, l => store.lessons[l.id]?.best != null)}
+    <div class="kinds">${groups.map(gr => `<div><h2>${esc(gr)}</h2><ul class="rows">${d.lessons.filter(l => l.group === gr).map(l => {
+      const v = level(skill, l);
+      return lessonRow(`#type-${l.id}`, l.title, v.name === 'Mastered' ? 'full' : v.name === 'Not started' ? '' : 'has', v.name + (v.pct == null ? '' : `, ${v.pct}% right`));
+    }).join('')}</ul></div>`).join('')}</div></div></section>${footer()}`;
 }
 
 export const basicsPage = skill => guidePage(skill, 'basics');
@@ -51,8 +56,11 @@ function guidePage(skill, key) {
     <div class="row nav2"><a class="btn" href="#type-${data[skill].lessons[0].id}">First lesson: ${esc(data[skill].lessons[0].title)}</a></div>`);
 }
 // Lesson pages share a side list of all lessons (wide screens only).
-export const shell = (skill, id, body) => `<div class="wrap shell"><nav class="side" aria-label="Lessons"><a href="#${skill}-basics" ${id === 'basics' ? 'aria-current="page"' : ''}>Foundations</a><a href="#${skill}-strategy" ${id === 'strategy' ? 'aria-current="page"' : ''}>Whole-test strategy</a>${data[skill].lessons.map(l =>
-  `<a href="#type-${l.id}" ${l.id === id ? 'aria-current="page"' : ''}>${esc(l.title)}</a>`).join('')}</nav><article class="lesson">${body}</article></div>`;
+export function shell(skill, id, body) {
+  const at = data[skill].lessons.findIndex(l => l.id === id);
+  return `<div class="wrap shell"><nav class="side" aria-label="Lessons"><a href="#${skill}-basics" ${id === 'basics' ? 'aria-current="page"' : ''}>Foundations</a><a href="#${skill}-strategy" ${id === 'strategy' ? 'aria-current="page"' : ''}>Test strategy</a>${data[skill].lessons.map(l =>
+  `<a href="#type-${l.id}" ${l.id === id ? 'aria-current="page"' : ''}>${esc(l.title)}</a>`).join('')}</nav><article class="lesson"><p class="crumb"><a href="#${skill}">${SKILLS[skill]}</a>${at < 0 ? '' : `<span>Lesson ${at + 1} of ${data[skill].lessons.length}</span>`}</p>${body}</article></div>`;
+}
 
 export const setLink = (p, type, label) => {
   const n = p.groups.find(g => g.type === type).questions.length, d = store.sets[p.id]?.done[type];

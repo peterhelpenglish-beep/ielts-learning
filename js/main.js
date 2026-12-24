@@ -1,12 +1,12 @@
 // Loads the content and shows the page named in the address (#reading, #type-tfng, #test-01 …).
-import { $, $$, app, getJSON, data, SKILLS } from './util.js';
+import { $, $$, app, getJSON, data, SKILLS, icon } from './util.js';
 import { homePage, skillPage, basicsPage, strategyPage, lessonPage, practicePage } from './learn.js';
 import { writingPage, writingPractice, writingTests, writingLesson, writePage, writingTest, stopClock } from './writing.js';
 import { speakingPage, speakingPractice, speakingTests, speakingLesson, speakPage, speakingTest, leaveTalk } from './speaking.js';
 import { soundsPage, shadowPage } from './voice.js';
 import { player } from './listening.js';
 import { dictationList, dictationPage } from './dictation.js';
-import { progressPage, reviewPage } from './progress.js';
+import { progressPage, reviewPage, dueCount } from './progress.js';
 import { practiceRoom, testsPage, testPage, leaveRoom } from './exam.js';
 
 const loadSkill = async k => {
@@ -25,7 +25,16 @@ const sound = skill => skill === 'listening' ? player : undefined;
 const WRITING = { '': writingPage, practice: writingPractice, tests: writingTests }, SPEAKING = { '': speakingPage, practice: speakingPractice, tests: speakingTests, sounds: soundsPage };
 const PAGES = { '': skillPage, basics: basicsPage, strategy: strategyPage, practice: practicePage, tests: testsPage };
 
-async function route() {
+// Going back returns to the same place on the page; a new page starts at the top.
+history.scrollRestoration = 'manual';
+const places = {};
+let here, entries = 0;
+addEventListener('scroll', () => { places[here] = scrollY; }, { passive: true });
+
+async function route(e) {
+  if (!history.state?.k) history.replaceState({ k: `${Date.now()}.${++entries}` }, '');
+  here = history.state.k;
+  const place = places[here] || 0;
   leaveRoom();
   stopClock();
   leaveTalk();
@@ -47,12 +56,18 @@ async function route() {
   else if (a === 'test' && ([skill, x] = find('tests', id), x)) skill === 'writing' ? writingTest(x) : skill === 'speaking' ? speakingTest(x) : await testPage(skill, x, sound(skill));
   else homePage();
   $$('#skills a').forEach(l => l.hash === '#' + (skill || a) ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
-  scrollTo(0, 0);
+  const n = dueCount(), badge = $('#skills [href="#progress"] small');
+  badge.hidden = !n; badge.textContent = n; badge.setAttribute('aria-label', `${n} to review`);
+  const h = $('h1', app);
+  document.title = a && h ? `${h.textContent} | IELTS Practice` : 'IELTS Practice';
+  scrollTo(0, place);
+  if (e && h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } // tells screen readers that the page changed
 }
 
 try {
   [data.notes] = await Promise.all([getJSON('data/notes.vi.json'), ...Object.keys(SKILLS).map(loadSkill)]);
-  $('#skills').innerHTML = Object.entries(SKILLS).map(([k, t]) => `<a href="#${k}">${t}</a>`).join('') + '<a href="#progress" class="wide">Progress</a>';
+  $('#skills').innerHTML = Object.entries(SKILLS).map(([k, t]) => `<a href="#${k}">${icon(k)}${t}</a>`).join('') + `<a href="#progress">${icon('progress')}Progress<small hidden></small></a>`;
+  $('.skip').onclick = e => { e.preventDefault(); app.focus(); };
   addEventListener('hashchange', route);
   await route();
 } catch (e) {

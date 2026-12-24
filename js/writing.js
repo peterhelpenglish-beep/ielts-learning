@@ -1,6 +1,6 @@
 // Writing: lessons with annotated model answers, a timed editor and simple form checks.
-import { $, $$, app, esc, vi, words, store, save, data, table, footer } from './util.js';
-import { subnav, shell, startLinks } from './learn.js';
+import { $, $$, app, esc, vi, words, store, save, data, table, footer, lessonRow } from './util.js';
+import { subnav, shell, startHTML } from './learn.js';
 import { knowHTML, walkHTML, mountTry, stagesHTML, mountStages, kindsPart, strategyParts } from './guide.js';
 import { visualHTML, drawPlots } from './visual.js';
 
@@ -14,10 +14,10 @@ const taskLink = t => `<li><a href="#write-${t.id}"><span>${esc(t.title)}</span>
 export function writingPage() {
   const d = data.writing, groups = [...new Set(d.lessons.map(l => l.group))];
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>Writing</h1>${vi('p', data.notes.writing, 'class="lead"')}${subnav('writing', '')}
-    <p class="row startrow">${startLinks('writing')}</p>
-    <div class="kinds two">${groups.map(g => `<div><h2>${esc(g)}</h2><ul>${d.lessons.filter(l => l.group === g).map(l => {
+    ${startHTML('writing', l => extra(l).some(t => store.essays[t.id]?.done))}
+    <div class="kinds two">${groups.map(g => `<div><h2>${esc(g)}</h2><ul class="rows">${d.lessons.filter(l => l.group === g).map(l => {
       const n = extra(l).filter(t => store.essays[t.id]?.done).length;
-      return `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b><span class="st ${n ? 'full' : ''}">${n ? 'Essay written' : 'Not started'}</span></a></li>`;
+      return lessonRow(`#type-${l.id}`, l.title, n ? 'full' : '', n ? 'Essay written' : 'Not started');
     }).join('')}</ul></div>`).join('')}</div></div></section>${footer()}`;
 }
 export function writingPractice() {
@@ -27,7 +27,7 @@ export function writingPractice() {
 }
 export function writingTests() {
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>Writing mock tests</h1>${vi('p', data.notes.start.writing.join(' '), 'class="lead"')}${subnav('writing', '-tests')}${data.writing.tests.map(t =>
-    `<div class="testrow"><div><h2>${esc(t.title)}</h2><p>${esc(t.about)}</p><p><b>${store.tests[t.id]?.done ? 'Finished' : store.tests[t.id] ? 'In progress' : 'Not started'}</b></p></div><a class="btn" href="#test-${t.id}">Open test</a></div>`).join('')}</div></section>${footer()}`;
+    `<div class="testrow"><div><h2>${esc(t.title)}</h2><p>${esc(t.about)}</p><p><b>${store.tests[t.id]?.done ? 'Finished' : store.tests[t.id] ? 'In progress' : 'Not started'}</b></p></div><a class="btn line" href="#test-${t.id}">Open test</a></div>`).join('')}</div></section>${footer()}`;
 }
 
 const modelHTML = t => `<div class="model">${t.model.map(p => `<div><p class="par">${esc(p.t)}</p>${vi('p', p.note, 'class="note"')}</div>`).join('')}</div>

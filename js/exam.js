@@ -30,7 +30,7 @@ export function room(skill, bar, foot) {
 export function practiceRoom(skill, p, type, player) {
   const groups = p.groups.filter(g => !type || g.type === type);
   const s = store.sets[p.id] ??= { ans: {}, done: {} };
-  const { el, read, ask, pane } = room(skill, `<a href="${type ? '#type-' + lessonOf(skill, type).id : `#${skill}-practice`}">Exit</a><b class="ttl">${esc(p.title)}</b>`, '');
+  const { el, read, ask, pane } = room(skill, `<a href="${type ? '#type-' + lessonOf(skill, type).id : `#${skill}-practice`}">Exit</a><h1 class="ttl">${esc(p.title)}</h1>`, '');
   let from = Date.now();
   const revealed = () => groups.every(g => s.done[g.type]);
   const source = ev => { read.innerHTML = player ? player.transcript(p, ev, revealed()) : passageHTML(p, ev); };
@@ -73,7 +73,7 @@ export function testsPage(skill) {
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>${SKILLS[skill]} mock tests</h1>${vi('p', data.notes.tests, 'class="lead"')}${subnav(skill, '-tests')}${data[skill].tests.map(t => {
     const s = store.tests[t.id];
     const note = !s ? 'Not started' : s.done ? `Last score: ${s.right}/${s.total}` : `In progress: ${Object.values(s.ans).filter(Boolean).length} answered`;
-    return `<div class="testrow"><div><h2>${esc(t.title)}</h2><p>${esc(t.about)}</p><p><b>${note}</b></p></div><a class="btn" href="#test-${t.id}">${!s ? 'Open test' : s.done ? 'See results' : 'Continue'}</a></div>`;
+    return `<div class="testrow"><div><h2>${esc(t.title)}</h2><p>${esc(t.about)}</p><p><b>${note}</b></p></div><a class="btn ${s && !s.done ? '' : 'line'}" href="#test-${t.id}">${!s ? 'Open test' : s.done ? 'See results' : 'Continue'}</a></div>`;
   }).join('')}</div></section>${footer()}`;
 }
 

@@ -1,5 +1,5 @@
 // Mastery: which question types are secure, which mistakes are due for review, and what to do next.
-import { $, app, esc, vi, store, save, getJSON, data, back, SKILLS, table, footer } from './util.js';
+import { $, app, esc, vi, store, save, getJSON, data, back, SKILLS, table, footer, icon, lessonRow } from './util.js';
 import { isRight, lessonOf, setsOf, passageHTML, groupHTML, onAnswer, showEvidence } from './quiz.js';
 import { room, band } from './exam.js';
 
@@ -17,6 +17,8 @@ export function recordMistakes(skill, src, groups, ans) {
 const mistakes = () => Object.entries(store.wrong);
 const due = () => mistakes().filter(([, w]) => w.due <= Date.now());
 
+export const dueCount = () => due().length;
+
 export function level(skill, l) {
   const type = l.type || l.id, own = store.lessons[l.id], all = setsOf(skill, type);
   const scores = all.map(p => store.sets[p.id]?.done[type]).filter(Boolean);
@@ -27,7 +29,6 @@ export function level(skill, l) {
   const name = pct == null ? (own?.step ? 'Learning' : 'Not started') : exercises < 3 ? 'Learning' : pct < 80 ? 'Practising' : 'Mastered';
   return { name, pct, exercises, all: all.length + 1 };
 }
-export const levelTag = v => `<span class="st ${v.name === 'Mastered' ? 'full' : v.name === 'Not started' ? '' : 'has'}">${v.name}${v.pct == null ? '' : `, ${v.pct}% right`}</span>`;
 
 const quizSkills = () => Object.keys(SKILLS).filter(k => data[k].practice[0].groups);
 export function nextStep() {
@@ -48,17 +49,23 @@ export function nextStep() {
 }
 export const nextHTML = () => { const x = nextStep(); return `<div class="next"><div><h2>Next step</h2>${vi('p', data.notes.next[x.why])}</div><a class="btn" href="${x.href}">${esc(x.text)}</a></div>`; };
 
+const quizRow = (k, l) => {
+  const v = level(k, l);
+  return { w: v.pct ?? 0, state: v.name === 'Mastered' ? 'full' : v.name === 'Not started' ? '' : 'has', note: `${v.pct == null ? '' : `${v.name}, ${v.pct}% right. `}${v.exercises} of ${v.all} exercises` };
+};
+const openRow = (k, l) => {
+  const all = data[k].practice.filter(p => p.type === l.id), did = all.filter(p => k === 'writing' ? store.essays[p.id]?.done : store.talks[p.id]?.n).length;
+  return { w: 100 * did / all.length, state: did === all.length ? 'full' : did ? 'has' : '', note: `${did} of ${all.length} ${k === 'writing' ? 'essays written' : 'topics answered'}` };
+};
 export function progressPage() {
   const n = data.notes, waiting = mistakes().length, now = due().length;
   const tests = quizSkills().flatMap(k => data[k].tests.map(t => ({ k, t, s: store.tests[t.id] }))).filter(x => x.s?.done);
   app.innerHTML = `<section class="sect"><div class="wrap"><h1>Your progress</h1>${nextHTML()}
-    <div class="kinds prog">${quizSkills().map(k => `<div><h2>${SKILLS[k]}</h2><ul>${data[k].lessons.map(l => {
-      const v = level(k, l);
-      return `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b>${levelTag(v)}<i style="--w:${v.pct ?? 0}%"></i><span class="st">${v.exercises} of ${v.all} exercises</span></a></li>`;
-    }).join('')}</ul></div>`).join('')}${['writing', 'speaking'].map(k => `<div><h2>${SKILLS[k]}</h2><ul>${data[k].lessons.map(l => {
-      const all = data[k].practice.filter(p => p.type === l.id), did = all.filter(p => k === 'writing' ? store.essays[p.id]?.done : store.talks[p.id]?.n).length;
-      return `<li><a href="#type-${l.id}"><b>${esc(l.title)}</b><i style="--w:${100 * did / all.length}%"></i><span class="st">${did} of ${all.length} ${k === 'writing' ? 'essays written' : 'topics answered'}</span></a></li>`;
-    }).join('')}</ul></div>`).join('')}</div>
+    <div class="prog">${Object.keys(SKILLS).map(k => {
+      const rows = data[k].lessons.map(l => ({ l, ...(quizSkills().includes(k) ? quizRow(k, l) : openRow(k, l)) })), full = rows.filter(r => r.state === 'full').length;
+      return `<details ${rows.some(r => r.state) ? 'open' : ''}><summary>${icon(k)}<h2>${SKILLS[k]}</h2><span class="st">${full} of ${rows.length} ${quizSkills().includes(k) ? 'mastered' : 'finished'}</span><i class="meter" style="--w:${rows.reduce((t, r) => t + r.w, 0) / rows.length}%"></i></summary>
+        <ul class="rows">${rows.map(r => lessonRow(`#type-${r.l.id}`, r.l.title, r.state, r.note, r.w)).join('')}</ul></details>`;
+    }).join('')}</div>
     ${vi('p', n.levels, 'class="lead"')}
     <section class="part"><h2>Mistakes to review</h2>${vi('p', n.mistakes)}<p class="row startrow"><b>${now} due now, ${waiting - now} later</b>${waiting ? `<a class="btn ${now ? '' : 'line'}" href="#review">${now ? 'Review now' : 'Review early'}</a>` : ''}</p></section>
     <section class="part"><h2>Mock test results</h2>${tests.length ? `<table class="tbl"><thead><tr><th>Test</th><th>Score</th><th>Estimated band</th></tr></thead><tbody>${tests.map(x => `<tr><td>${SKILLS[x.k]}: ${esc(x.t.title)}</td><td>${x.s.right}/${x.s.total}</td><td>${band(x.k, x.s.right)}</td></tr>`).join('')}</tbody></table>` : '<p>No test finished yet.</p>'}</section>
