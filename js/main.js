@@ -4,15 +4,17 @@ import { homePage, skillPage, basicsPage, strategyPage, lessonPage, practicePage
 import { writingPage, writingPractice, writingTests, writingLesson, writePage, writingTest, stopClock } from './writing.js';
 import { speakingPage, speakingPractice, speakingTests, speakingLesson, speakPage, speakingTest, leaveTalk } from './speaking.js';
 import { soundsPage, shadowPage } from './voice.js';
+import { grammarList, grammarPage, vocabularyList, vocabularyPage, ideasList, ideasPage } from './extras.js';
 import { player } from './listening.js';
 import { dictationList, dictationPage } from './dictation.js';
 import { progressPage, reviewPage, dueCount } from './progress.js';
 import { practiceRoom, testsPage, testPage, leaveRoom } from './exam.js';
 
+const EXTRA = { reading: ['grammar'], writing: ['ideas'], speaking: ['sounds', 'vocabulary'] };
 const loadSkill = async k => {
   const [l, practice, tests, guides, strategy] = await Promise.all(['lessons', 'practice', 'tests', 'guides', 'strategy'].map(f => getJSON(`data/${k}/${f}.json`)));
   data[k] = { ...l, practice, tests, guides, strategy };
-  if (k === 'speaking') data[k].sounds = await getJSON('data/speaking/sounds.json');
+  await Promise.all((EXTRA[k] || []).map(async f => { data[k][f] = await getJSON(`data/${k}/${f}.json`); }));
 };
 const find = (list, id) => {
   for (const k of Object.keys(SKILLS)) {
@@ -22,7 +24,8 @@ const find = (list, id) => {
   return [];
 };
 const sound = skill => skill === 'listening' ? player : undefined;
-const WRITING = { '': writingPage, practice: writingPractice, tests: writingTests }, SPEAKING = { '': speakingPage, practice: speakingPractice, tests: speakingTests, sounds: soundsPage };
+const WRITING = { '': writingPage, practice: writingPractice, tests: writingTests, ideas: ideasList }, SPEAKING = { '': speakingPage, practice: speakingPractice, tests: speakingTests, sounds: soundsPage, vocabulary: vocabularyList };
+const UNITS = { grammar: ['reading', grammarPage], vocabulary: ['speaking', vocabularyPage], ideas: ['writing', ideasPage] };
 const PAGES = { '': skillPage, basics: basicsPage, strategy: strategyPage, practice: practicePage, tests: testsPage };
 
 // Going back returns to the same place on the page; a new page starts at the top.
@@ -47,6 +50,8 @@ async function route(e) {
   else if (a === 'dictation') { skill = 'listening'; dictationPage(id); }
   else if (skill === 'writing' && WRITING[id]) WRITING[id]();
   else if (skill === 'speaking' && SPEAKING[id]) SPEAKING[id]();
+  else if (skill === 'reading' && id === 'grammar') grammarList();
+  else if (UNITS[a]) { skill = UNITS[a][0]; UNITS[a][1](id); }
   else if (skill && PAGES[id]) PAGES[id](skill);
   else if (a === 'type' && ([skill, x] = find('lessons', id), x)) skill === 'writing' ? writingLesson(x) : skill === 'speaking' ? speakingLesson(x) : lessonPage(skill, x, sound(skill));
   else if (a === 'write' && (x = data.writing.practice.find(t => t.id === id))) { skill = 'writing'; writePage(x); }

@@ -41,6 +41,77 @@
    ]
   },
   {
+   "h": "Mỗi câu hỏi: 3 bước tìm, 1 bước quyết định",
+   "p": "Nhiều câu sai đến từ việc **phán đoán khi chưa tìm đúng chỗ**. Hãy tách hai việc: bước 1–3 chỉ đi tìm, bước 4 mới quyết định.",
+   "table": {
+    "head": [
+     "Bước",
+     "Làm gì",
+     "Xong khi"
+    ],
+    "rows": [
+     [
+      "1 Từ khoá",
+      "chọn từ khó thay nhất để dò, và chi tiết quyết định đúng sai",
+      "có 1–2 từ trong đầu"
+     ],
+     [
+      "2 Đoạn",
+      "dò lướt, tìm đoạn chứa thông tin",
+      "chỉ được đoạn nào"
+     ],
+     [
+      "3 Câu",
+      "đọc kỹ đoạn đó, tìm đúng câu, đọc thêm câu trước và câu sau",
+      "chỉ được câu nào"
+     ],
+     [
+      "4 Quyết định",
+      "so câu đó với câu hỏi, chọn đáp án",
+      "nói được vì sao"
+     ]
+    ]
+   },
+   "list": [
+    "Ở bước 1–3, **không tự hỏi đúng hay sai**. Nghĩ sớm thì bạn sẽ đi tìm câu ủng hộ điều mình đoán.",
+    "Gợi ý chia giờ cho một câu 60–90 giây: hai phần ba để tìm, một phần ba để quyết định.",
+    "Chưa chỉ được câu ở bước 3 thì chưa sang bước 4. Riêng *True/False/Not Given*: đã tìm đúng đoạn mà không câu nào nói tới chi tiết đó, bước 4 cho ra NOT GIVEN.",
+    "Câu ở bước 3 dài và rối: tìm chủ ngữ và động từ trước, xem mục Grammar.",
+    "Làm sai thì xem sai ở bước nào. Sai ở 1–3: luyện dò. Sai ở 4: luyện so ý và ngữ pháp."
+   ]
+  },
+  {
+   "h": "Bước 4 ở từng dạng",
+   "table": {
+    "head": [
+     "Dạng",
+     "Quyết định bằng câu hỏi"
+    ],
+    "rows": [
+     [
+      "True/False/Not Given",
+      "bài nói giống, nói ngược, hay không nói?"
+     ],
+     [
+      "Yes/No/Not Given",
+      "tác giả có nghĩ thế không?"
+     ],
+     [
+      "Multiple choice",
+      "ý nào khớp cả câu, không chỉ một từ?"
+     ],
+     [
+      "Matching",
+      "đúng loại thông tin và đúng người chưa?"
+     ],
+     [
+      "Điền từ",
+      "đúng ngữ pháp, đúng số từ chưa?"
+     ]
+    ]
+   }
+  },
+  {
    "h": "Thứ tự làm trong một bài đọc",
    "list": [
     "Các dạng theo thứ tự bài nên làm liền nhau, vì bạn chỉ đi qua bài một lần.",

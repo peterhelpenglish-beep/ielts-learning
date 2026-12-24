@@ -1,5 +1,6 @@
 // Speaking: lessons, question practice with a recorder, and full mock interviews.
 import { $, $$, app, esc, vi, store, save, data, table, clip, footer, lessonRow } from './util.js';
+import { vocabularyFor } from './extras.js';
 import { subnav, shell, startHTML } from './learn.js';
 import { knowHTML, walkHTML, mountTry, stagesHTML, mountStages, kindsPart, strategyParts } from './guide.js';
 import { player } from './listening.js';
@@ -85,7 +86,7 @@ function talk(id, title, list, exit, test) {
   const ask = i => {
     clearInterval(tick);
     const q = list[i], [min, max] = AIM[q.part];
-    app.innerHTML = `<section class="sect talk"><div class="wrap"><p><a href="${exit}">Exit</a></p><h1>${esc(title)}</h1><p class="lead">${heading(i)}</p>
+    app.innerHTML = `<section class="sect talk"><div class="wrap"><p class="row"><a class="keep" href="${exit}">Exit</a>${test ? '' : vocabularyFor(id)}</p><h1>${esc(title)}</h1><p class="lead">${heading(i)}</p>
       <div class="cue ${q.points ? 'card' : ''}">${test && !q.points ? `<details><summary>Show the question</summary><p class="qtext">${esc(q.q)}</p></details>` : `<p class="qtext">${esc(q.q)}</p>${points(q)}`}</div>
       <p class="row">${clip(q.audio)}</p>
       ${q.points ? `<label class="edlabel" for="notes">Notes</label><textarea id="notes" placeholder="Key words only"></textarea><p class="row"><button class="btn line" type="button" data-prep>Start one minute of preparation</button></p>` : ''}

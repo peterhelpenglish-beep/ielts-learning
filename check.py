@@ -8,7 +8,7 @@ KEYS = {"tfng": ["TRUE", "FALSE", "NOT GIVEN"], "ynng": ["YES", "NO", "NOT GIVEN
 VIETNAMESE = re.compile("[ăâđêôơưĂÂĐÊÔƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]")
 EXPLAIN = {"why", "what", "rule", "order", "steps", "errors", "cases", "signals", "tactics", "basics", "hard", "tips", "notes", "analysis",
            "know", "think", "end", "ask", "choices", "note",
-           "blocks", "kinds", "trap", "wrong", "out", "plan", "stuck", "train", "checklist"}
+           "blocks", "frame", "how", "table", "kinds", "trap", "wrong", "out", "plan", "stuck", "train", "checklist"}
 err = []
 
 
@@ -175,6 +175,24 @@ for skill in ["reading", "listening", "writing", "speaking"]:
     for k, x in plan["lessons"].items():
         if any(len(x[f]) < 3 for f in ["kinds", "traps", "plan", "stuck", "tips", "train", "checklist"]):
             err.append(f"{skill} strategy {k}: missing or too thin")
+
+grammar, ideas, vocabulary = load("data/reading/grammar.json"), load("data/writing/ideas.json"), load("data/speaking/vocabulary.json")
+for name, x in [("grammar", grammar), ("ideas", ideas), ("vocabulary", vocabulary)]:
+    english(name, x)
+for u in grammar["units"]:
+    for x in u["ex"]:
+        if not (x["s"] != x["v"] and max(x["s"], x["v"]) < len(x["parts"]) if "parts" in x else 0 <= x["a"] < len(x["pick"])):
+            err.append(f"grammar {u['id']}: an exercise has no valid answer")
+for t in ideas["topics"]:
+    if len(t["rows"]) != len(ideas["axes"]) or any(set(r) != {"pro", "con", "fix"} for r in t["rows"]) or not set(t["tasks"]) <= set(tasks):
+        err.append(f"ideas {t['id']}: a row is incomplete or a task is unknown")
+for t in vocabulary["topics"]:
+    if not set(t["sets"]) <= set(topics):
+        err.append(f"vocabulary {t['id']}: unknown speaking topic")
+    for x in t["items"]:
+        if x["gap"] not in x["eg"] or x["gap"] in x["other"] or not os.path.exists(x["audio"]):
+            err.append(f"vocabulary {t['id']}, {x['c']}: gap, choices or audio is wrong")
+print(f"extras: {len(grammar['units'])} grammar lessons, {len(ideas['topics'])} idea topics, {len(vocabulary['topics'])} vocabulary topics")
 
 for folder, _, files in os.walk("."):
     for f in files:

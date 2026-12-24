@@ -1,0 +1,1075 @@
+{
+ "title": "Grammar for Reading",
+ "how": [
+  "Nhiều khi bạn biết hết từ mà vẫn hiểu sai câu, vì **gắn nhầm** ai làm gì. Mục này chỉ dạy phần ngữ pháp giúp bạn đọc đúng, không dạy để viết.",
+  "Mỗi bài: đọc cách làm, xem câu mẫu, rồi bấm vào chủ ngữ và động từ trong câu.",
+  "Làm theo thứ tự. Bài 1–6 tìm khung câu, bài 7–8 dùng khung đó để tìm ý chính."
+ ],
+ "units": [
+  {
+   "id": "core",
+   "title": "Find the subject and the verb",
+   "what": "Mọi câu tiếng Anh, dài tới đâu, cũng xây trên một khung nhỏ: **ai hoặc cái gì** (chủ ngữ, S) và **làm gì hoặc thế nào** (động từ, V). Tìm được S và V là bạn đã hiểu khoảng nửa câu, vì phần còn lại chỉ trả lời thêm: ở đâu, khi nào, thế nào, vì sao.",
+   "steps": [
+    "**Tìm động từ trước.** Tìm từ đã chia thì: *is, was, has, went, grows, can see*. Động từ dễ thấy hơn chủ ngữ.",
+    "**Hỏi *ai?* hoặc *cái gì?* trước động từ đó.** Câu trả lời là chủ ngữ.",
+    "**Đọc riêng S + V.** Nghe có thành câu không? Có là đúng.",
+    "**Đọc lại cả câu,** gắn các phần phụ vào khung."
+   ],
+   "egs": [
+    {
+     "parts": [
+      "In the early years,",
+      "the villagers",
+      "carried",
+      "their water",
+      "from the river."
+     ],
+     "s": 1,
+     "v": 2,
+     "note": "Động từ chia thì: *carried*. Ai mang? *The villagers*. *In the early years* chỉ thời gian, đứng đầu câu nhưng không phải chủ ngữ."
+    },
+    {
+     "parts": [
+      "The new library",
+      "has attracted",
+      "thousands of visitors",
+      "since May."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "*Has attracted* là một động từ gồm hai từ. Luôn lấy cả cụm: *has + V3, is + V-ing, can + V*."
+    }
+   ],
+   "table": {
+    "head": [
+     "Thấy",
+     "Nó là"
+    ],
+    "rows": [
+     [
+      "*was, went, has grown, can see*",
+      "động từ chính"
+     ],
+     [
+      "*to see, seeing*",
+      "chưa chắc là động từ chính, vì chưa chia thì"
+     ],
+     [
+      "*In 1990, At first, Near the port,*",
+      "phần mở đầu, chủ ngữ ở sau dấu phẩy"
+     ]
+    ]
+   },
+   "tips": [
+    "*To* + động từ và *-ing* đứng một mình **không** làm động từ chính.",
+    "Chủ ngữ của câu bắt đầu bằng *In, On, At, After* thường nằm ngay sau dấu phẩy."
+   ],
+   "ex": [
+    {
+     "parts": [
+      "During the winter,",
+      "the birds",
+      "move",
+      "to warmer countries",
+      "in the south."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "The birds move.",
+     "why": "Động từ chia thì là *move*. Cái gì di chuyển? *The birds*. *During the winter* chỉ thời gian."
+    },
+    {
+     "parts": [
+      "The museum",
+      "opened",
+      "its doors",
+      "to the public",
+      "in 1902."
+     ],
+     "s": 0,
+     "v": 1,
+     "core": "The museum opened its doors.",
+     "why": "*Opened* là động từ quá khứ. Cái gì mở? *The museum*."
+    },
+    {
+     "parts": [
+      "At the end of the valley,",
+      "a small factory",
+      "produces",
+      "glass bottles."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "A small factory produces glass bottles.",
+     "why": "*At the end of the valley* chỉ nơi chốn. Chủ ngữ đứng sau dấu phẩy."
+    },
+    {
+     "parts": [
+      "Scientists",
+      "have studied",
+      "the lake",
+      "for more than fifty years."
+     ],
+     "s": 0,
+     "v": 1,
+     "core": "Scientists have studied the lake.",
+     "why": "Động từ là cả cụm *have studied*."
+    },
+    {
+     "parts": [
+      "To save money,",
+      "the council",
+      "closed",
+      "two of the swimming pools."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "The council closed two pools.",
+     "why": "*To save money* chỉ mục đích. *Save* đứng sau *to* nên không phải động từ chính."
+    },
+    {
+     "parts": [
+      "Every morning",
+      "the bakers",
+      "must start",
+      "work",
+      "before four o'clock."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "The bakers must start work.",
+     "why": "*Must start* là một cụm động từ. Ai phải bắt đầu? *The bakers*."
+    }
+   ]
+  },
+  {
+   "id": "long",
+   "title": "Long subjects",
+   "what": "Trong bài học thuật, chủ ngữ hay dài cả dòng. Nhưng trong đó chỉ có **một danh từ đầu** là chủ ngữ thật. Phần đi sau (*of…, in…, with…, between…*) chỉ nói rõ thêm về nó.",
+   "steps": [
+    "Tìm động từ chính.",
+    "Nhìn ngược về đầu câu, tìm **danh từ đầu tiên không đứng sau giới từ**.",
+    "Đặt trong ngoặc các cụm *of, in, on, at, for, from, with, between*.",
+    "Đọc danh từ đầu + động từ."
+   ],
+   "egs": [
+    {
+     "parts": [
+      "The cost",
+      "of heating large public buildings",
+      "in winter",
+      "has doubled."
+     ],
+     "s": 0,
+     "v": 3,
+     "note": "Cái gì tăng gấp đôi? *The cost*, không phải *buildings* hay *winter*. Danh từ đứng ngay trước động từ thường là bẫy."
+    },
+    {
+     "parts": [
+      "The difference",
+      "between the two groups",
+      "was",
+      "surprisingly small."
+     ],
+     "s": 0,
+     "v": 2,
+     "note": "*Groups* số nhiều nhưng động từ là *was*. Dạng số ít của động từ cho biết chủ ngữ là *difference*."
+    }
+   ],
+   "table": {
+    "head": [
+     "Giới từ mở phần phụ",
+     "Ví dụ"
+    ],
+    "rows": [
+     [
+      "*of*",
+      "*the price **of** bread*"
+     ],
+     [
+      "*in, on, at, near*",
+      "*the shops **in** the old town*"
+     ],
+     [
+      "*between, among*",
+      "*the link **between** sleep and memory*"
+     ],
+     [
+      "*with, without*",
+      "*a house **with** no windows*"
+     ]
+    ]
+   },
+   "tips": [
+    "Danh từ **đứng sau giới từ không bao giờ là chủ ngữ** của câu.",
+    "Động từ số ít hay số nhiều chỉ cho bạn danh từ nào là chủ ngữ.",
+    "Với True/False/Not Given, nhầm danh từ đầu là nhầm luôn *cái gì* tăng, *ai* làm."
+   ],
+   "ex": [
+    {
+     "parts": [
+      "The number",
+      "of visitors",
+      "to the island",
+      "fell",
+      "sharply",
+      "after the war."
+     ],
+     "s": 0,
+     "v": 3,
+     "core": "The number fell.",
+     "why": "Giảm là *số lượng*, không phải *hòn đảo*. *Visitors, island* đều đứng sau giới từ."
+    },
+    {
+     "parts": [
+      "The main reason",
+      "for the delay",
+      "was",
+      "a lack of clean water."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "The main reason was a lack of water.",
+     "why": "*Delay* đứng sau *for* nên không phải chủ ngữ."
+    },
+    {
+     "parts": [
+      "Workers",
+      "in the oldest part of the mine",
+      "suffered",
+      "from the heat."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "Workers suffered.",
+     "why": "Ai chịu nóng? *Workers*. *Mine* đứng sau *of*."
+    },
+    {
+     "parts": [
+      "The design",
+      "of the first machines",
+      "owed",
+      "much",
+      "to the bicycle."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "The design owed much to the bicycle.",
+     "why": "*Machines* đứng sau *of*. Cái chịu ảnh hưởng của xe đạp là *thiết kế*."
+    },
+    {
+     "parts": [
+      "A study",
+      "of forty schools",
+      "in three countries",
+      "found",
+      "no clear benefit."
+     ],
+     "s": 0,
+     "v": 3,
+     "core": "A study found no clear benefit.",
+     "why": "*Schools, countries* đều đứng sau giới từ. *Found* cần chủ ngữ *a study*."
+    },
+    {
+     "parts": [
+      "Changes",
+      "in the price of cotton",
+      "affect",
+      "farmers",
+      "all over the world."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "Changes affect farmers.",
+     "why": "*Affect* không có *-s* nên chủ ngữ số nhiều: *changes*, không phải *price* hay *cotton*."
+    }
+   ]
+  },
+  {
+   "id": "which",
+   "title": "Clauses that describe a noun",
+   "what": "Tác giả thường chen cả một câu nhỏ vào giữa để tả một danh từ: *who, which, that, where*. Câu nhỏ đó có động từ riêng, nên một câu dài có thể có hai, ba động từ. Việc của bạn là tìm **động từ của câu lớn**.",
+   "steps": [
+    "Tìm *who, which, that, where, whose*. Đó là chỗ câu nhỏ bắt đầu.",
+    "Câu nhỏ có động từ riêng. Bỏ qua động từ đó.",
+    "Động từ chia thì **tiếp theo** thường là động từ chính.",
+    "Đọc câu khi đã bỏ câu nhỏ. Phải còn nguyên một câu đúng."
+   ],
+   "egs": [
+    {
+     "parts": [
+      "The engineer",
+      "who designed the bridge",
+      "died",
+      "before it opened."
+     ],
+     "s": 0,
+     "v": 2,
+     "note": "*Designed* nằm trong câu nhỏ *who…*. Bỏ câu nhỏ đi: *The engineer died*."
+    },
+    {
+     "parts": [
+      "The tools",
+      "found near the river",
+      "are",
+      "over two thousand years old."
+     ],
+     "s": 0,
+     "v": 2,
+     "note": "Câu nhỏ rút gọn: *found* = *which were found*. Không có *were* đứng trước, nên nó không phải động từ chính."
+    },
+    {
+     "parts": [
+      "People",
+      "living close to the airport",
+      "sleep",
+      "less."
+     ],
+     "s": 0,
+     "v": 2,
+     "note": "*Living* = *who live*. Dạng *-ing* không có *is, are* thì không phải động từ chính."
+    }
+   ],
+   "table": {
+    "head": [
+     "Dạng đầy đủ",
+     "Dạng rút gọn"
+    ],
+    "rows": [
+     [
+      "*people **who live** here*",
+      "*people **living** here*"
+     ],
+     [
+      "*tools **which were found***",
+      "*tools **found***"
+     ],
+     [
+      "*a man **who was called** Ross*",
+      "*a man **called** Ross*"
+     ]
+    ]
+   },
+   "tips": [
+    "Từ *that* sau một danh từ thường mở câu nhỏ. Từ *that* sau *say, think, show* thì mở nội dung chính.",
+    "Hai dấu phẩy ôm một cụm: phần giữa bỏ được.",
+    "Từ đuôi *-ed* khó nhất. Thử thêm *which was* vào trước: hợp nghĩa thì đó là phần tả."
+   ],
+   "ex": [
+    {
+     "parts": [
+      "The house",
+      "that the family built",
+      "stands",
+      "on a steep hill."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "The house stands on a hill.",
+     "why": "*Built* thuộc câu nhỏ *that the family built*. Cái gì đứng trên đồi? *The house*."
+    },
+    {
+     "parts": [
+      "Children",
+      "who sleep badly",
+      "find",
+      "it harder",
+      "to concentrate."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "Children find it harder to concentrate.",
+     "why": "*Sleep* thuộc câu nhỏ *who…*. Động từ chính là *find*."
+    },
+    {
+     "parts": [
+      "The paper",
+      "used in the first books",
+      "came",
+      "from old clothes."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "The paper came from old clothes.",
+     "why": "*Used* = *which was used*. Động từ chính là *came*."
+    },
+    {
+     "parts": [
+      "Farmers",
+      "growing rice in this area",
+      "depend",
+      "on the spring rain."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "Farmers depend on the rain.",
+     "why": "*Growing* = *who grow*. Không có *are* nên không phải động từ chính."
+    },
+    {
+     "parts": [
+      "The theory,",
+      "which was first published in 1910,",
+      "remains",
+      "popular today."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "The theory remains popular.",
+     "why": "Phần giữa hai dấu phẩy bỏ được. Còn lại: *The theory remains popular today*."
+    },
+    {
+     "parts": [
+      "The animals",
+      "kept in larger spaces",
+      "lived",
+      "longer."
+     ],
+     "s": 0,
+     "v": 2,
+     "core": "The animals lived longer.",
+     "why": "*Kept* = *which were kept*. *Lived* là động từ chính."
+    }
+   ]
+  },
+  {
+   "id": "two",
+   "title": "Two clauses: which one matters more?",
+   "what": "Nhiều câu có hai vế, mỗi vế có S và V riêng. Từ nối cho biết vế nào là **ý chính**, vế nào là **nền**. Vế đi sau *although, because, when, if, while* là nền. Vế không có từ nối là ý chính.",
+   "steps": [
+    "Tìm từ nối: *although, while, because, when, if, since, after*.",
+    "Vế có từ nối là nền: hoàn cảnh, lý do hoặc nhượng bộ.",
+    "Tìm S và V của vế **không có** từ nối.",
+    "Với *but, yet, however*: ý sau từ nối thường nặng hơn."
+   ],
+   "egs": [
+    {
+     "parts": [
+      "Although the plan was cheap,",
+      "few people",
+      "supported",
+      "it."
+     ],
+     "s": 1,
+     "v": 2,
+     "note": "Vế *although* là nền. Ý chính: ít người ủng hộ. Người ra đề hay lấy *cheap* làm bẫy."
+    },
+    {
+     "parts": [
+      "Because the soil was poor,",
+      "the farmers",
+      "turned",
+      "to fishing."
+     ],
+     "s": 1,
+     "v": 2,
+     "note": "*Because* cho lý do. Ý chính là việc chuyển sang đánh cá."
+    }
+   ],
+   "table": {
+    "head": [
+     "Từ nối",
+     "Vế đi sau nó là"
+    ],
+    "rows": [
+     [
+      "*although, though, even though*",
+      "điều tác giả thừa nhận, không phải kết luận"
+     ],
+     [
+      "*while, whereas*",
+      "vế để so sánh"
+     ],
+     [
+      "*because, since, as*",
+      "lý do"
+     ],
+     [
+      "*if, unless*",
+      "điều kiện, chưa chắc xảy ra"
+     ],
+     [
+      "*but, yet, however*",
+      "ý được nhấn, hãy đọc kỹ"
+     ]
+    ]
+   },
+   "tips": [
+    "*Since* có hai nghĩa: *từ khi* và *bởi vì*. Nhìn thì của động từ và ý câu để biết.",
+    "*Despite, in spite of* đi với danh từ, không có động từ chia thì phía sau. Chúng cũng mở phần nền.",
+    "Câu hỏi về **ý tác giả** gần như luôn hỏi vế chính, không hỏi vế *although*."
+   ],
+   "ex": [
+    {
+     "parts": [
+      "Although the first tests failed,",
+      "the team",
+      "continued",
+      "its work."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "The team continued its work.",
+     "why": "*Failed* nằm trong vế *although*. Ý chính: nhóm vẫn làm tiếp."
+    },
+    {
+     "parts": [
+      "When the railway arrived,",
+      "the village",
+      "grew",
+      "quickly."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "The village grew quickly.",
+     "why": "Vế *when* chỉ thời điểm. Ý chính: ngôi làng lớn nhanh."
+    },
+    {
+     "parts": [
+      "The company",
+      "moved",
+      "its factory",
+      "because land was cheaper there."
+     ],
+     "s": 0,
+     "v": 1,
+     "core": "The company moved its factory.",
+     "why": "*Was* thuộc vế *because*. Ý chính đứng trước."
+    },
+    {
+     "parts": [
+      "While many readers enjoyed the book,",
+      "critics",
+      "attacked",
+      "its style."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "Critics attacked its style.",
+     "why": "*While* ở đây để đối lập. Vế chính nói về các nhà phê bình."
+    },
+    {
+     "parts": [
+      "If the ice melts,",
+      "sea levels",
+      "will rise",
+      "around the world."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "Sea levels will rise.",
+     "why": "Vế *if* là điều kiện. *Will rise* là động từ chính."
+    },
+    {
+     "parts": [
+      "Despite its high price,",
+      "the machine",
+      "sold",
+      "well."
+     ],
+     "s": 1,
+     "v": 2,
+     "core": "The machine sold well.",
+     "why": "*Despite its high price* không có động từ. Khung câu: *The machine sold*."
+    }
+   ]
+  },
+  {
+   "id": "odd",
+   "title": "Subjects that look unusual",
+   "what": "Không phải chủ ngữ nào cũng là một danh từ. Nó có thể là một việc (*Learning a language*), một câu nhỏ (*What surprised them*), hoặc đứng **sau** động từ (*There are…*, *Among the ruins was…*).",
+   "steps": [
+    "Vẫn tìm động từ chia thì trước.",
+    "Hỏi *cái gì?* trước động từ. Câu trả lời có thể là cả một cụm dài.",
+    "Nếu câu mở bằng *There* hoặc bằng nơi chốn mà động từ đến ngay, tìm chủ ngữ **ở sau** động từ.",
+    "Với *It is… that/to…*, ý thật nằm sau *that* hoặc *to*."
+   ],
+   "egs": [
+    {
+     "parts": [
+      "Learning a second language",
+      "improves",
+      "memory."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "Cả cụm *Learning a second language* là chủ ngữ: một việc."
+    },
+    {
+     "parts": [
+      "What surprised the doctors",
+      "was",
+      "the speed of the recovery."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "*What surprised the doctors* = *điều làm bác sĩ ngạc nhiên*. *Surprised* thuộc câu nhỏ, *was* là động từ chính."
+    },
+    {
+     "parts": [
+      "Under the floor",
+      "lay",
+      "a box of gold coins."
+     ],
+     "s": 2,
+     "v": 1,
+     "note": "Nơi chốn đứng đầu, động từ đến ngay. Cái gì nằm đó? *A box of gold coins*, ở sau động từ."
+    }
+   ],
+   "table": {
+    "head": [
+     "Dạng",
+     "Hiểu là"
+    ],
+    "rows": [
+     [
+      "*Doing X is…*",
+      "việc làm X thì…"
+     ],
+     [
+      "*What they found was…*",
+      "điều họ tìm thấy là…"
+     ],
+     [
+      "*There were three reasons*",
+      "có ba lý do, S là *three reasons*"
+     ],
+     [
+      "*It is clear that prices fell*",
+      "ý thật: *prices fell*"
+     ]
+    ]
+   },
+   "tips": [
+    "*It* đầu câu thường không chỉ vật nào. Đọc tiếp tới *that* hoặc *to*.",
+    "Chủ ngữ dạng *-ing* luôn đi với động từ số ít.",
+    "Sau *Not only, Never, Rarely* đứng đầu câu, trật tự đảo như câu hỏi: *Rarely do they…*"
+   ],
+   "ex": [
+    {
+     "parts": [
+      "Walking to school",
+      "gives",
+      "children",
+      "more energy."
+     ],
+     "s": 0,
+     "v": 1,
+     "core": "Walking gives children more energy.",
+     "why": "Chủ ngữ là một việc: *Walking to school*."
+    },
+    {
+     "parts": [
+      "What the visitors remember",
+      "is",
+      "the silence."
+     ],
+     "s": 0,
+     "v": 1,
+     "core": "What they remember is the silence.",
+     "why": "*Remember* thuộc câu nhỏ *What…*. Động từ chính là *is*."
+    },
+    {
+     "parts": [
+      "There",
+      "are",
+      "several explanations",
+      "for this result."
+     ],
+     "s": 2,
+     "v": 1,
+     "core": "Several explanations exist.",
+     "why": "*There* không phải chủ ngữ. Có cái gì? *Several explanations*."
+    },
+    {
+     "parts": [
+      "Near the entrance",
+      "stands",
+      "a statue of the founder."
+     ],
+     "s": 2,
+     "v": 1,
+     "core": "A statue stands near the entrance.",
+     "why": "*Entrance* đứng sau *near*. Cái đứng đó là *a statue*, ở sau động từ."
+    },
+    {
+     "parts": [
+      "Building a dam",
+      "changes",
+      "the life of the whole river."
+     ],
+     "s": 0,
+     "v": 1,
+     "core": "Building a dam changes the river.",
+     "why": "Việc xây đập làm thay đổi con sông. Động từ số ít *changes* đi với một việc."
+    },
+    {
+     "parts": [
+      "Whether the plan will work",
+      "depends",
+      "on the weather."
+     ],
+     "s": 0,
+     "v": 1,
+     "core": "It depends on the weather.",
+     "why": "Cả câu nhỏ *Whether…* là chủ ngữ. *Will work* nằm trong đó, động từ chính là *depends*."
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "title": "Who does what to whom?",
+   "what": "Ở câu bị động (*was built, is known, were given*), chủ ngữ **không làm** việc đó mà **chịu** việc đó. Bài đọc hay đổi chủ động thành bị động để kiểm tra bạn có biết ai làm gì.",
+   "steps": [
+    "Tìm *be* + động từ dạng ba: *was sold, are made, has been found*.",
+    "Người làm nằm sau *by*. Không có *by* thì bài không nói ai làm.",
+    "Đổi lại câu chủ động trong đầu: *ai* + *làm* + *cái gì*.",
+    "So với câu hỏi: vai có bị đảo không?"
+   ],
+   "egs": [
+    {
+     "parts": [
+      "The bridge",
+      "was designed",
+      "by a local teacher."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "Người thiết kế là *a local teacher*. Đổi lại: *A local teacher designed the bridge*."
+    },
+    {
+     "parts": [
+      "The workers",
+      "were taught",
+      "to read",
+      "by their children."
+     ],
+     "s": 0,
+     "v": 1,
+     "note": "Ai dạy? *Their children*. Nhận định *The workers taught their children* là FALSE."
+    }
+   ],
+   "table": {
+    "head": [
+     "Câu",
+     "Ai làm"
+    ],
+    "rows": [
+     [
+      "*Ross **influenced** Lee.*",
+      "Ross"
+     ],
+     [
+      "*Ross **was influenced by** Lee.*",
+      "Lee"
+     ],
+     [
+      "*The letters **were lost**.*",
+      "bài không nói"
+     ],
+     [
+      "*The road **is being repaired**.*",
+      "bài không nói"
+     ]
+    ]
+   },
+   "tips": [
+    "Thấy *by* + người thì khoanh ngay. Nhưng *by 1990, by train, by hand* thì không phải người làm.",
+    "*Be known for, be based on, be made of* là bị động nhưng hiểu như tính từ.",
+    "Hai tên người trong cùng một câu là chỗ người ra đề thích đảo vai nhất."
+   ],
+   "ex": [
+    {
+     "text": "Marta was introduced to painting by her neighbour.",
+     "q": "Which sentence means the same?",
+     "pick": [
+      "Marta taught her neighbour to paint.",
+      "The neighbour introduced Marta to painting.",
+      "Marta painted her neighbour."
+     ],
+     "a": 1,
+     "why": "Sau *by* là người làm: *her neighbour*. Marta là người được giới thiệu."
+    },
+    {
+     "text": "The first maps of the coast were drawn by fishermen, not by the navy.",
+     "q": "Who made the maps?",
+     "pick": [
+      "the navy",
+      "fishermen",
+      "The text does not say."
+     ],
+     "a": 1,
+     "why": "*Drawn by fishermen, not by the navy*. *Navy* là bẫy vì đứng gần cuối câu."
+    },
+    {
+     "text": "The report was criticised for its lack of evidence.",
+     "q": "Who criticised the report?",
+     "pick": [
+      "the people who wrote it",
+      "scientists",
+      "The text does not say."
+     ],
+     "a": 2,
+     "why": "Không có *by*. Bài chỉ nói báo cáo bị phê bình **vì** thiếu bằng chứng."
+    },
+    {
+     "text": "Chen's ideas were strongly shaped by the work of Dr Alba.",
+     "q": "Which sentence is true?",
+     "pick": [
+      "Chen influenced Alba.",
+      "Alba influenced Chen.",
+      "They worked together."
+     ],
+     "a": 1,
+     "why": "*Shaped by the work of Dr Alba*: Alba tác động tới Chen. Bài không nói họ làm chung."
+    },
+    {
+     "text": "By 1950 most of the forest had been cut down.",
+     "q": "What does “by 1950” tell us?",
+     "pick": [
+      "who cut down the forest",
+      "when it had happened",
+      "why it happened"
+     ],
+     "a": 1,
+     "why": "*By* + năm chỉ thời điểm: *tới năm 1950*. Không phải người làm."
+    },
+    {
+     "text": "Visitors are advised by the guides to wear warm clothes.",
+     "q": "Which sentence means the same?",
+     "pick": [
+      "The guides tell visitors to wear warm clothes.",
+      "Visitors tell the guides to wear warm clothes.",
+      "The guides wear warm clothes."
+     ],
+     "a": 0,
+     "why": "Người khuyên là *the guides*. Người được khuyên là *visitors*."
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "title": "The main idea of a long sentence",
+   "what": "Câu dài thường là **một ý chính** cộng với hoàn cảnh, ví dụ, so sánh. Rút câu về S + V + phần cần thiết, bạn có thể đọc nhanh mà vẫn hiểu đúng. Đây cũng là cách làm *Matching headings* và *Summary*.",
+   "steps": [
+    "Gạch ngoặc phần mở đầu, cụm giới từ, câu nhỏ *who, which*.",
+    "Bỏ vế *although, while, despite*.",
+    "Đọc phần còn lại: S + V + tân ngữ.",
+    "Nói lại bằng một câu tiếng Việt dưới 12 chữ."
+   ],
+   "egs": [
+    {
+     "parts": [
+      "Despite years of careful research,",
+      "the origin of the disease",
+      "remains",
+      "unknown."
+     ],
+     "s": 1,
+     "v": 2,
+     "note": "Còn lại: *The origin remains unknown*. Tiếng Việt: *Chưa biết bệnh từ đâu ra*. Ý chính không phải là *đã nghiên cứu nhiều năm*."
+    }
+   ],
+   "table": {
+    "head": [
+     "Phần trong câu",
+     "Giữ hay bỏ"
+    ],
+    "rows": [
+     [
+      "S + V + tân ngữ",
+      "giữ"
+     ],
+     [
+      "sau *but, yet, however*",
+      "giữ, thường là ý chính"
+     ],
+     [
+      "*for example, such as…*",
+      "bỏ"
+     ],
+     [
+      "*although…, while…*",
+      "bỏ"
+     ],
+     [
+      "*not, hardly, few, only*",
+      "**luôn giữ**, vì đổi nghĩa cả câu"
+     ]
+    ]
+   },
+   "tips": [
+    "Từ nhỏ có thể lật nghĩa: *not, no longer, rarely, only, except*. Không bao giờ bỏ chúng.",
+    "Ví dụ trong câu là để chứng minh. Đừng lấy ví dụ làm ý chính.",
+    "Nếu câu tóm của bạn cần tới chữ *và* hai lần, bạn đang giữ quá nhiều."
+   ],
+   "ex": [
+    {
+     "text": "Although bees are usually praised for making honey, their real value to farmers lies in carrying pollen from one plant to another.",
+     "q": "What is the main idea?",
+     "pick": [
+      "Bees are praised for making honey.",
+      "Bees matter to farmers because they carry pollen.",
+      "Farmers sell honey."
+     ],
+     "a": 1,
+     "why": "Bỏ vế *although*. Khung còn lại: *their real value lies in carrying pollen*."
+    },
+    {
+     "text": "The town, which had once been the largest port in the region, now depends almost entirely on tourism.",
+     "q": "What is the main idea?",
+     "pick": [
+      "The town used to be a large port.",
+      "The town now lives on tourism.",
+      "Tourists like old ports."
+     ],
+     "a": 1,
+     "why": "Phần giữa hai dấu phẩy là phần tả. Khung: *The town now depends on tourism*."
+    },
+    {
+     "text": "Contrary to what most parents believe, playing alone for an hour a day rarely harms a child and often helps the imagination to develop.",
+     "q": "What is the main idea?",
+     "pick": [
+      "Playing alone is usually good for children.",
+      "Parents should never let children play alone.",
+      "Children need an hour of play."
+     ],
+     "a": 0,
+     "why": "*Contrary to* nghĩa là *trái với*. Giữ lại *rarely harms*: hiếm khi gây hại."
+    },
+    {
+     "text": "Of the many reasons given for the closure of the mine, including falling prices and old equipment, only the lack of water was mentioned by the owners themselves.",
+     "q": "What is the main idea?",
+     "pick": [
+      "The mine had old equipment.",
+      "Prices were falling.",
+      "The owners gave one reason: a lack of water."
+     ],
+     "a": 2,
+     "why": "*Only* là từ quyết định. Phần *including…* chỉ là ví dụ."
+    },
+    {
+     "text": "It was not until the 1960s, when cheap electricity reached the mountain villages, that people there began to use refrigerators.",
+     "q": "What is the main idea?",
+     "pick": [
+      "Mountain villages got refrigerators late.",
+      "Electricity was expensive in the 1960s.",
+      "Refrigerators were invented in the 1960s."
+     ],
+     "a": 0,
+     "why": "*It was not until… that…* nghĩa là *mãi tới… mới*. Ý chính: dùng tủ lạnh muộn."
+    },
+    {
+     "text": "While the new road has shortened journeys, the noise it brings has driven many families out of the area.",
+     "q": "What is the main idea?",
+     "pick": [
+      "Journeys are shorter.",
+      "The road has made some families leave.",
+      "Families asked for a new road."
+     ],
+     "a": 1,
+     "why": "Vế *while* là nền. Khung: *the noise has driven many families out*."
+    }
+   ]
+  },
+  {
+   "id": "para",
+   "title": "The main idea of a paragraph",
+   "what": "Một đoạn thường nói **một điều**, rồi các câu khác giải thích, chứng minh cho điều đó. Tìm được câu nêu điều đó, gọi là **câu chủ đề**, là tìm được ý chính.",
+   "steps": [
+    "Đọc câu đầu và câu cuối. Câu nào nói *chung* hơn?",
+    "Tìm *but, however, yet*. Ý chính hay nằm ngay sau chúng.",
+    "Hỏi: các câu còn lại đang chứng minh cho câu nào?",
+    "Thử bỏ từng câu. Bỏ câu nào mà đoạn mất nghĩa thì đó là câu chủ đề.",
+    "Không có câu chủ đề: hỏi mọi ví dụ có điểm gì chung."
+   ],
+   "egs": [],
+   "table": {
+    "head": [
+     "Câu chủ đề nằm ở",
+     "Dấu hiệu"
+    ],
+    "rows": [
+     [
+      "câu đầu",
+      "câu chung chung, sau đó là *for example, one reason*"
+     ],
+     [
+      "câu hai",
+      "câu đầu nêu điều nhiều người nghĩ, rồi *however*"
+     ],
+     [
+      "câu cuối",
+      "*so, in short, all this shows*"
+     ],
+     [
+      "không có",
+      "nhiều ví dụ cùng loại, bạn tự đặt tên chung"
+     ]
+    ]
+   },
+   "tips": [
+    "Ý lặp lại bằng nhiều từ khác nhau gần như chắc chắn là ý chính.",
+    "Con số, tên riêng, năm hầu như luôn là chi tiết.",
+    "Đoạn mở bằng câu hỏi thì ý chính là **câu trả lời**."
+   ],
+   "ex": [
+    {
+     "text": "Most people think of deserts as empty. In fact, they are full of life. Insects hide under stones during the day, plants store water in thick leaves, and foxes come out to hunt when the sun goes down.",
+     "q": "What is the main idea?",
+     "pick": [
+      "Deserts are empty.",
+      "Many living things survive in deserts.",
+      "Foxes hunt at night."
+     ],
+     "a": 1,
+     "why": "*In fact* lật lại câu đầu. Côn trùng, cây, cáo đều là ví dụ cho *full of life*."
+    },
+    {
+     "text": "In 1880 a letter from the capital took nine days to reach the coast. Ten years later the railway had cut this to one. Shopkeepers could order goods on Monday and sell them by Wednesday, and newspapers were read on the day they were printed.",
+     "q": "What is the main idea?",
+     "pick": [
+      "How letters were written",
+      "How the railway sped up life on the coast",
+      "Why shopkeepers sold newspapers"
+     ],
+     "a": 1,
+     "why": "Không có câu chủ đề rõ. Thư, hàng hoá, báo đều **nhanh hơn** nhờ đường sắt."
+    },
+    {
+     "text": "Why do some songs stay in our heads for days? It is not because they are good. Researchers found that the songs people could not forget were simple, fairly fast, and had one unexpected jump in the tune.",
+     "q": "What is the main idea?",
+     "pick": [
+      "Good songs are hard to forget.",
+      "Certain features make a song hard to forget.",
+      "Researchers prefer simple songs."
+     ],
+     "a": 1,
+     "why": "Đoạn mở bằng câu hỏi, ý chính là câu trả lời: ba đặc điểm của giai điệu."
+    },
+    {
+     "text": "The new park has a lake, two playgrounds and four hundred trees. It cost less than planned and opened a month early. Yet on most days it is almost deserted, because the only way to reach it is by car.",
+     "q": "What is the main idea?",
+     "pick": [
+      "The park was cheap to build.",
+      "The park is attractive but hard to reach, so few people use it.",
+      "The park needs more trees."
+     ],
+     "a": 1,
+     "why": "*Yet* đánh dấu ý chính. Các câu trước là nền, để thấy điều bất ngờ."
+    },
+    {
+     "text": "Glass was once a luxury. Only churches and palaces had windows, and a single cup might cost a month's wages. Then a new way of blowing glass was discovered, and within a century ordinary families were drinking from it.",
+     "q": "What is the main idea?",
+     "pick": [
+      "Glass changed from a luxury to an everyday material.",
+      "Churches had expensive windows.",
+      "How to blow glass"
+     ],
+     "a": 0,
+     "why": "*Was once… Then… within a century*: đoạn kể một sự thay đổi. Tiêu đề phải có cả trước và sau."
+    }
+   ]
+  }
+ ]
+}

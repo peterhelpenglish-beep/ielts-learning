@@ -17,6 +17,7 @@
   ],
   "writing": [
    "Hai bài viết trong 60 phút: Task 1 ít nhất 150 từ, Task 2 ít nhất 250 từ.",
+   "Chọn trước một cách chia giờ: 20 – 35 – 5 phút, hoặc 15 – 40 – 5 phút. Xem mục Test strategy.",
    "Bài viết tự lưu trên trình duyệt này.",
    "Khi kết thúc, bạn xem được dàn ý, bài mẫu và kết quả soát hình thức. Trang không chấm band cho bài viết."
   ],
@@ -150,7 +151,8 @@
    "according": "Nói về ý mình: in my opinion, I think. According to dùng cho nguồn khác.",
    "modal": "Sau should, must, can, will là động từ nguyên mẫu, không có to.",
    "since": "Việc kéo dài tới nay dùng hiện tại hoàn thành: I have had it for five years, I have lived here for ten years."
-  }
+  },
+  "use": "Chọn một chủ đề và dùng **hai** cụm vừa học trong câu trả lời. Dùng để kể chuyện thật của bạn, đừng chỉ thay từ vào câu mẫu."
  },
  "strategy": {
   "plan": [
@@ -165,5 +167,8 @@
    "Giai đoạn",
    "Việc cần làm"
   ]
+ },
+ "ideas": {
+  "test": "Tự nghĩ trong 2 phút trước, ghi ra hai ý và chuỗi của mỗi ý. Sau đó mới mở gợi ý để so."
  }
 }

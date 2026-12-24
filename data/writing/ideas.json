@@ -1,0 +1,2138 @@
+{
+ "axes": [
+  "Work and economy",
+  "Education",
+  "Health",
+  "Relationships",
+  "Cost and equality"
+ ],
+ "title": "Idea bank for Task 2",
+ "steps": [
+  "**Gọi tên chủ đề.** Đề nói về công nghệ, giáo dục hay thành phố? Có thể là hai chủ đề cùng lúc.",
+  "**Nhìn câu hỏi để chọn cột.** *Agree or disagree, discuss*: cột lợi và hại. *Advantages*: lợi và hại. *Problems, causes, solutions*: hại và giải pháp.",
+  "**Chạy qua năm trục:** công việc, giáo dục, sức khoẻ, quan hệ, chi phí và công bằng. Dừng ở hai trục bạn kể tiếp được nhanh nhất.",
+  "**Kiểm tra với đề.** Ý có trả lời đúng câu hỏi không? Đề nói về *trẻ em* thì ví dụ phải là trẻ em.",
+  "**Viết chuỗi thành câu.** Mỗi mũi tên là một câu hoặc một mệnh đề. Thêm một ví dụ cụ thể."
+ ],
+ "demo": {
+  "q": "Children spend more and more time on screens. What problems does this cause?",
+  "idea": "sedentary lifestyle",
+  "chain": [
+   "Long hours on screens",
+   "less exercise",
+   "obesity and heart disease"
+  ],
+  "par": "The most serious problem is that children move far less than they used to. A child who spends three hours a day on a tablet has little time left for football or cycling. As a result, many put on weight at an early age, and this raises their risk of heart disease later in life.",
+  "note": "Câu 1 nêu ý. Câu 2 là mũi tên thứ nhất, kèm ví dụ cụ thể. Câu 3 là mũi tên thứ hai, nối bằng *as a result*. Chuỗi ba bước cho ra một đoạn, không cần thêm ý mới."
+ },
+ "tips": [
+  "Mỗi thân bài chỉ cần **một hoặc hai** ý, nhưng kể đủ chuỗi. Năm ý kể tên thua một ý giải thích kỹ.",
+  "Học **chuỗi**, đừng học thuộc câu. Đề đổi một chữ là câu thuộc lòng thành lạc đề.",
+  "Cùng một ý dùng được cho nhiều chủ đề: *cheaper services, less stress, fewer opportunities*.",
+  "Mỗi tuần chọn một chủ đề, che cột chuỗi, tự kể lại từ tên ý."
+ ],
+ "topics": [
+  {
+   "id": "technology",
+   "title": "Technology",
+   "frame": "Lợi, hại là của **việc dùng công nghệ**: máy tự động, điện thoại, mạng, AI.",
+   "tasks": [
+    "online",
+    "handwriting"
+   ],
+   "rows": [
+    {
+     "pro": {
+      "idea": "boost productivity",
+      "note": "tăng năng suất",
+      "chain": [
+       "Automation handles repetitive tasks",
+       "fewer errors and faster processing",
+       "employees focus on complex work",
+       "higher output"
+      ]
+     },
+     "con": {
+      "idea": "job losses",
+      "note": "mất việc làm",
+      "chain": [
+       "Machines work faster and more cheaply",
+       "companies cut staff to save costs",
+       "low-skilled workers become unemployed"
+      ]
+     },
+     "fix": {
+      "idea": "retraining programmes",
+      "note": "chương trình đào tạo lại",
+      "chain": [
+       "Governments and companies fund IT and technical courses",
+       "workers gain new skills",
+       "they move into jobs that machines cannot easily do",
+       "lower unemployment"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "access to information",
+      "note": "tiếp cận thông tin",
+      "chain": [
+       "Online libraries and courses",
+       "learning anytime, anywhere",
+       "students study at their own pace and widen their knowledge"
+      ]
+     },
+     "con": {
+      "idea": "distraction",
+      "note": "mất tập trung",
+      "chain": [
+       "Constant notifications",
+       "shorter attention span",
+       "poorer academic performance"
+      ]
+     },
+     "fix": {
+      "idea": "digital literacy lessons",
+      "note": "dạy kỹ năng dùng công nghệ",
+      "chain": [
+       "Schools teach students to manage notifications and use devices purposefully",
+       "better self-control",
+       "improved concentration and results"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "better diagnosis",
+      "note": "chẩn đoán tốt hơn",
+      "chain": [
+       "AI tools analyse medical images",
+       "diseases are detected earlier and more accurately",
+       "timely treatment",
+       "higher survival rates"
+      ]
+     },
+     "con": {
+      "idea": "sedentary lifestyle",
+      "note": "lối sống ít vận động",
+      "chain": [
+       "Long hours on screens",
+       "less exercise",
+       "obesity and heart disease"
+      ]
+     },
+     "fix": {
+      "idea": "limit screen time",
+      "note": "giới hạn giờ dùng màn hình",
+      "chain": [
+       "Parents set daily limits and encourage outdoor activities",
+       "children spend less time sitting",
+       "more exercise",
+       "lower risk of obesity"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "stay connected",
+      "note": "giữ liên lạc",
+      "chain": [
+       "Video calls and messaging apps",
+       "cheap, instant communication",
+       "people maintain relationships despite long distances"
+      ]
+     },
+     "con": {
+      "idea": "less face-to-face contact",
+      "note": "ít gặp mặt trực tiếp",
+      "chain": [
+       "People rely on messaging",
+       "fewer real conversations",
+       "weaker bonds"
+      ]
+     },
+     "fix": {
+      "idea": "tech-free family time",
+      "note": "giờ gia đình không điện thoại",
+      "chain": [
+       "Families put phones away during meals",
+       "more genuine conversations",
+       "members understand each other better",
+       "stronger bonds"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "cheaper services",
+      "note": "dịch vụ rẻ hơn",
+      "chain": [
+       "Automation and online platforms",
+       "lower operating costs",
+       "competition brings prices down",
+       "services become more affordable"
+      ]
+     },
+     "con": {
+      "idea": "digital divide",
+      "note": "khoảng cách số",
+      "chain": [
+       "Poor or rural households lack devices and internet",
+       "fewer learning and job opportunities",
+       "wider inequality"
+      ]
+     },
+     "fix": {
+      "idea": "subsidised internet access",
+      "note": "trợ giá internet",
+      "chain": [
+       "Governments lower internet fees and provide devices for poor households",
+       "more people can study and work online",
+       "narrower inequality gap"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "Some people believe that technology has made our lives more complicated. To what extent do you agree or disagree?",
+     "kind": "opinion",
+     "use": [
+      [
+       1,
+       "con"
+      ],
+      [
+       3,
+       "con"
+      ],
+      [
+       0,
+       "pro"
+      ]
+     ],
+     "plan": "Đồng ý một phần: đoạn 1 nói phức tạp hơn trong đời sống riêng (mất tập trung, ít gặp mặt); đoạn 2 nói công việc thì đơn giản hơn nhờ tự động hoá."
+    },
+    {
+     "q": "Machines are replacing people in many workplaces. Do the advantages of this outweigh the disadvantages?",
+     "kind": "advantages",
+     "use": [
+      [
+       0,
+       "pro"
+      ],
+      [
+       4,
+       "pro"
+      ],
+      [
+       0,
+       "con"
+      ],
+      [
+       0,
+       "fix"
+      ]
+     ],
+     "plan": "Đoạn 1: mất việc ở nhóm tay nghề thấp. Đoạn 2: năng suất và giá rẻ lợi hơn về lâu dài, **miễn là** có đào tạo lại."
+    },
+    {
+     "q": "Children spend more and more time on screens. What problems does this cause, and what can be done about it?",
+     "kind": "problem",
+     "use": [
+      [
+       2,
+       "con"
+      ],
+      [
+       1,
+       "con"
+      ],
+      [
+       2,
+       "fix"
+      ],
+      [
+       1,
+       "fix"
+      ]
+     ],
+     "plan": "Ghép cặp: ít vận động với giới hạn giờ; mất tập trung với bài học dùng công nghệ ở trường."
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "title": "Education",
+   "frame": "Lợi là của **việc học hành tốt hơn**; hại là vấn đề của **cách dạy và học hiện nay**.",
+   "tasks": [
+    "cooking",
+    "m2b",
+    "handwriting"
+   ],
+   "rows": [
+    {
+     "pro": {
+      "idea": "a skilled workforce",
+      "note": "lực lượng lao động có tay nghề",
+      "chain": [
+       "More people finish vocational or university courses",
+       "companies find qualified staff more easily",
+       "they expand and invest",
+       "stronger economic growth"
+      ]
+     },
+     "con": {
+      "idea": "a skills mismatch",
+      "note": "học không khớp với việc làm",
+      "chain": [
+       "Courses focus on theory",
+       "graduates lack practical experience",
+       "employers are unwilling to hire them",
+       "graduate unemployment"
+      ]
+     },
+     "fix": {
+      "idea": "work placements",
+      "note": "thực tập tại nơi làm việc",
+      "chain": [
+       "Universities arrange placements with local firms",
+       "students use their knowledge on real tasks",
+       "they graduate with experience",
+       "an easier move into work"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "critical thinking",
+      "note": "tư duy phản biện",
+      "chain": [
+       "Class debates and projects",
+       "students question what they read",
+       "they judge information more carefully",
+       "better decisions in adult life"
+      ]
+     },
+     "con": {
+      "idea": "exam pressure",
+      "note": "áp lực thi cử",
+      "chain": [
+       "Schools are judged by exam results",
+       "teachers train pupils for the test",
+       "pupils memorise rather than understand",
+       "knowledge is soon forgotten"
+      ]
+     },
+     "fix": {
+      "idea": "continuous assessment",
+      "note": "đánh giá trong suốt quá trình",
+      "chain": [
+       "Projects and presentations count towards the final mark",
+       "less depends on one exam",
+       "pupils study steadily",
+       "deeper understanding"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "healthier habits",
+      "note": "thói quen lành mạnh hơn",
+      "chain": [
+       "Schools teach nutrition and cooking",
+       "young people know what is in their food",
+       "they choose balanced meals",
+       "fewer weight problems later"
+      ]
+     },
+     "con": {
+      "idea": "stress and lack of sleep",
+      "note": "căng thẳng, thiếu ngủ",
+      "chain": [
+       "Heavy homework and extra classes",
+       "children go to bed late",
+       "they are tired and anxious",
+       "poorer health and concentration"
+      ]
+     },
+     "fix": {
+      "idea": "a lighter timetable",
+      "note": "giảm tải lịch học",
+      "chain": [
+       "Schools limit homework and protect time for sport",
+       "pupils rest and move more",
+       "lower stress",
+       "better focus in class"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "social skills",
+      "note": "kỹ năng giao tiếp xã hội",
+      "chain": [
+       "Group work in mixed classes",
+       "children learn to listen and compromise",
+       "they get on with different people",
+       "smoother relationships as adults"
+      ]
+     },
+     "con": {
+      "idea": "family tension",
+      "note": "căng thẳng trong gia đình",
+      "chain": [
+       "Parents expect top marks",
+       "every conversation is about results",
+       "children hide their problems",
+       "less trust at home"
+      ]
+     },
+     "fix": {
+      "idea": "parent workshops",
+      "note": "buổi hướng dẫn phụ huynh",
+      "chain": [
+       "Schools explain how to support learning without pressure",
+       "parents praise effort, not only marks",
+       "children talk more openly",
+       "closer families"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "social mobility",
+      "note": "cơ hội đổi đời",
+      "chain": [
+       "Free, good schooling",
+       "children from poor families gain qualifications",
+       "they enter better-paid jobs",
+       "the gap between rich and poor narrows"
+      ]
+     },
+     "con": {
+      "idea": "unequal access",
+      "note": "cơ hội học không đều",
+      "chain": [
+       "Private tutors and good schools are expensive",
+       "wealthy children pull ahead",
+       "poorer children fall behind",
+       "disadvantage is passed on"
+      ]
+     },
+     "fix": {
+      "idea": "scholarships and rural funding",
+      "note": "học bổng, đầu tư cho vùng quê",
+      "chain": [
+       "Governments pay fees and send trained teachers to rural schools",
+       "talented children can stay in education",
+       "fairer opportunities"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "Some people think that schools should teach practical skills rather than academic subjects. To what extent do you agree or disagree?",
+     "kind": "opinion",
+     "use": [
+      [
+       0,
+       "con"
+      ],
+      [
+       2,
+       "pro"
+      ],
+      [
+       1,
+       "pro"
+      ]
+     ],
+     "plan": "Đồng ý một phần: đoạn 1 vì sao cần kỹ năng thực tế (việc làm, sức khoẻ); đoạn 2 vì sao môn học thuật vẫn cần (tư duy phản biện)."
+    },
+    {
+     "q": "Some people believe that university education should be free, while others think that students should pay. Discuss both views and give your own opinion.",
+     "kind": "discuss",
+     "use": [
+      [
+       4,
+       "pro"
+      ],
+      [
+       0,
+       "pro"
+      ],
+      [
+       4,
+       "con"
+      ],
+      [
+       4,
+       "fix"
+      ]
+     ],
+     "plan": "Phe miễn phí: cơ hội đổi đời, lao động có tay nghề. Phe thu phí: ngân sách có hạn. Ý của bạn: thu phí nhưng có học bổng cho người nghèo."
+    },
+    {
+     "q": "Many students suffer from stress at school. What are the causes, and how can this be solved?",
+     "kind": "problem",
+     "use": [
+      [
+       1,
+       "con"
+      ],
+      [
+       3,
+       "con"
+      ],
+      [
+       1,
+       "fix"
+      ],
+      [
+       3,
+       "fix"
+      ]
+     ],
+     "plan": "Ghép cặp: thi cử với đánh giá quá trình; kỳ vọng của cha mẹ với buổi hướng dẫn phụ huynh."
+    }
+   ]
+  },
+  {
+   "id": "environment",
+   "title": "Environment",
+   "frame": "Lợi là của **việc bảo vệ môi trường**; hại là hậu quả của **ô nhiễm và khai thác quá mức**.",
+   "tasks": [
+    "waste"
+   ],
+   "rows": [
+    {
+     "pro": {
+      "idea": "green jobs",
+      "note": "việc làm xanh",
+      "chain": [
+       "Investment in solar and wind power",
+       "new factories and maintenance work",
+       "jobs for local people",
+       "a more stable economy"
+      ]
+     },
+     "con": {
+      "idea": "damage to farming and tourism",
+      "note": "thiệt hại cho nông nghiệp, du lịch",
+      "chain": [
+       "Polluted rivers and extreme weather",
+       "poorer harvests and empty beaches",
+       "farmers and hotels lose income",
+       "weaker local economies"
+      ]
+     },
+     "fix": {
+      "idea": "green taxes",
+      "note": "thuế môi trường",
+      "chain": [
+       "Governments charge factories for the pollution they cause",
+       "clean equipment becomes the cheaper choice",
+       "companies change their methods",
+       "lower emissions"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "awareness from an early age",
+      "note": "ý thức từ nhỏ",
+      "chain": [
+       "Children plant trees and sort waste at school",
+       "they see the results themselves",
+       "they carry the habit home",
+       "greener families"
+      ]
+     },
+     "con": {
+      "idea": "lack of knowledge",
+      "note": "thiếu hiểu biết",
+      "chain": [
+       "People do not know what can be recycled",
+       "everything goes into one bin",
+       "more rubbish is buried or burnt",
+       "soil and air pollution"
+      ]
+     },
+     "fix": {
+      "idea": "clear labels and campaigns",
+      "note": "nhãn rõ ràng và chiến dịch truyền thông",
+      "chain": [
+       "Packaging shows how to recycle each part",
+       "people sort their waste correctly",
+       "more material is reused",
+       "less landfill"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "cleaner air",
+      "note": "không khí sạch hơn",
+      "chain": [
+       "Fewer cars and cleaner factories",
+       "less smoke in the air",
+       "fewer cases of asthma and lung disease",
+       "longer, healthier lives"
+      ]
+     },
+     "con": {
+      "idea": "breathing and water problems",
+      "note": "bệnh hô hấp, nước bẩn",
+      "chain": [
+       "Factories release smoke and chemicals",
+       "people breathe and drink them every day",
+       "serious illness",
+       "hospitals under pressure"
+      ]
+     },
+     "fix": {
+      "idea": "strict limits on emissions",
+      "note": "giới hạn khí thải chặt chẽ",
+      "chain": [
+       "Governments set limits and inspect factories",
+       "companies install filters",
+       "fewer harmful substances reach the public",
+       "better health"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "shared local projects",
+      "note": "hoạt động chung của khu phố",
+      "chain": [
+       "Neighbours clean a park or grow vegetables together",
+       "they meet regularly",
+       "they begin to trust and help each other",
+       "a closer community"
+      ]
+     },
+     "con": {
+      "idea": "conflict over resources",
+      "note": "tranh chấp tài nguyên",
+      "chain": [
+       "Water and land become scarce",
+       "villages compete for what is left",
+       "disputes break out",
+       "some families are forced to move"
+      ]
+     },
+     "fix": {
+      "idea": "shared management",
+      "note": "cùng nhau quản lý",
+      "chain": [
+       "Local people agree on rules for water and forests",
+       "everyone receives a fair amount",
+       "fewer disputes",
+       "resources last longer"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "long-term savings",
+      "note": "tiết kiệm lâu dài",
+      "chain": [
+       "Homes with insulation and solar panels",
+       "less energy is bought",
+       "lower monthly bills",
+       "families have more to spend on other needs"
+      ]
+     },
+     "con": {
+      "idea": "the poor suffer most",
+      "note": "người nghèo chịu thiệt nhất",
+      "chain": [
+       "Cheap housing stands near factories and rivers that flood",
+       "poor families lose their homes or health",
+       "they cannot afford to move",
+       "deeper poverty"
+      ]
+     },
+     "fix": {
+      "idea": "subsidies for green choices",
+      "note": "trợ giá cho lựa chọn xanh",
+      "chain": [
+       "Governments lower the price of buses, solar panels and efficient machines",
+       "ordinary families can afford them",
+       "everybody can take part, not only the rich"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "Some people say that individuals can do nothing about environmental problems, and that only governments and large companies can make a difference. To what extent do you agree or disagree?",
+     "kind": "opinion",
+     "use": [
+      [
+       0,
+       "fix"
+      ],
+      [
+       2,
+       "fix"
+      ],
+      [
+       1,
+       "pro"
+      ],
+      [
+       3,
+       "pro"
+      ]
+     ],
+     "plan": "Đồng ý phần lớn: đoạn 1 luật và thuế thay đổi được cả ngành; đoạn 2 nhưng thói quen cá nhân vẫn có tác dụng khi nhiều người cùng làm."
+    },
+    {
+     "q": "People throw away more and more rubbish. Why is this happening, and what can be done about it?",
+     "kind": "problem",
+     "use": [
+      [
+       1,
+       "con"
+      ],
+      [
+       1,
+       "fix"
+      ],
+      [
+       0,
+       "fix"
+      ]
+     ],
+     "plan": "Tự thêm một nguyên nhân về bao bì và đồ dùng một lần, rồi ghép với nhãn rõ ràng và thuế môi trường."
+    },
+    {
+     "q": "Protecting the environment often costs money and jobs. Do the advantages of strict environmental laws outweigh the disadvantages?",
+     "kind": "advantages",
+     "use": [
+      [
+       2,
+       "pro"
+      ],
+      [
+       0,
+       "pro"
+      ],
+      [
+       4,
+       "pro"
+      ],
+      [
+       0,
+       "con"
+      ]
+     ],
+     "plan": "Đoạn 1: chi phí ban đầu cho nhà máy. Đoạn 2: sức khoẻ, việc làm xanh, tiết kiệm lâu dài nặng hơn vì kéo dài nhiều năm."
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Health",
+   "frame": "Lợi là của **lối sống khoẻ và y tế tốt**; hại là hậu quả của **sức khoẻ kém**.",
+   "tasks": [
+    "cooking"
+   ],
+   "rows": [
+    {
+     "pro": {
+      "idea": "fewer sick days",
+      "note": "ít ngày nghỉ ốm",
+      "chain": [
+       "Employees exercise and eat well",
+       "they fall ill less often",
+       "teams are not short of staff",
+       "higher output"
+      ]
+     },
+     "con": {
+      "idea": "a burden on the economy",
+      "note": "gánh nặng cho nền kinh tế",
+      "chain": [
+       "More people develop long-term illness",
+       "they leave work early",
+       "fewer taxpayers and higher medical costs",
+       "less money for other services"
+      ]
+     },
+     "fix": {
+      "idea": "health programmes at work",
+      "note": "chương trình sức khoẻ ở nơi làm việc",
+      "chain": [
+       "Companies offer check-ups and time for exercise",
+       "problems are found early",
+       "fewer long absences",
+       "lower costs for everyone"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "better concentration",
+      "note": "tập trung tốt hơn",
+      "chain": [
+       "Regular sport and breakfast",
+       "pupils have more energy",
+       "they listen and remember more",
+       "better results"
+      ]
+     },
+     "con": {
+      "idea": "confusing health advice",
+      "note": "lời khuyên sức khoẻ sai lệch",
+      "chain": [
+       "Anyone can publish advice online",
+       "people follow diets that are not proven",
+       "they delay seeing a doctor",
+       "worse health"
+      ]
+     },
+     "fix": {
+      "idea": "health lessons at school",
+      "note": "bài học sức khoẻ ở trường",
+      "chain": [
+       "Children learn to read food labels and check sources",
+       "they make informed choices",
+       "habits that last into adulthood"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "a longer, more active life",
+      "note": "sống lâu và năng động hơn",
+      "chain": [
+       "People walk, cycle and eat fresh food",
+       "lower risk of heart disease",
+       "they stay independent in old age",
+       "better quality of life"
+      ]
+     },
+     "con": {
+      "idea": "obesity",
+      "note": "béo phì",
+      "chain": [
+       "Fast food is cheap and easy to find",
+       "people eat too much fat and sugar",
+       "they gain weight",
+       "diabetes and heart disease"
+      ]
+     },
+     "fix": {
+      "idea": "a sugar tax",
+      "note": "thuế đường",
+      "chain": [
+       "Governments tax sugary drinks",
+       "prices go up",
+       "people buy less and producers cut sugar",
+       "lower rates of obesity"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "friendships through sport",
+      "note": "tình bạn qua thể thao",
+      "chain": [
+       "People join a running club or a football team",
+       "they meet every week",
+       "shared goals bring them together",
+       "less loneliness"
+      ]
+     },
+     "con": {
+      "idea": "strain on families",
+      "note": "áp lực lên gia đình",
+      "chain": [
+       "One member needs constant care",
+       "others give up work or free time",
+       "tiredness and arguments",
+       "weaker family life"
+      ]
+     },
+     "fix": {
+      "idea": "support for carers",
+      "note": "hỗ trợ người chăm sóc",
+      "chain": [
+       "Local services send nurses or offer day care",
+       "relatives can rest and work",
+       "less stress at home",
+       "better care for the patient"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "prevention is cheaper",
+      "note": "phòng bệnh rẻ hơn chữa bệnh",
+      "chain": [
+       "Vaccines and check-ups stop illness early",
+       "fewer expensive operations",
+       "hospitals can treat more people",
+       "better value for public money"
+      ]
+     },
+     "con": {
+      "idea": "unequal treatment",
+      "note": "chữa trị không công bằng",
+      "chain": [
+       "Private hospitals charge high fees",
+       "poor patients wait for months",
+       "their condition gets worse",
+       "a wider health gap"
+      ]
+     },
+     "fix": {
+      "idea": "free basic care",
+      "note": "khám chữa bệnh cơ bản miễn phí",
+      "chain": [
+       "Governments pay for basic care from taxes",
+       "everyone can see a doctor early",
+       "fewer serious cases",
+       "a fairer society"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "Some people think that governments should spend more on preventing illness than on treating it. To what extent do you agree or disagree?",
+     "kind": "opinion",
+     "use": [
+      [
+       4,
+       "pro"
+      ],
+      [
+       2,
+       "pro"
+      ],
+      [
+       0,
+       "con"
+      ]
+     ],
+     "plan": "Đồng ý: đoạn 1 phòng bệnh rẻ hơn; đoạn 2 người dân sống khoẻ, làm việc lâu hơn. Thêm một câu: vẫn phải chữa cho người đang bệnh."
+    },
+    {
+     "q": "In many countries people are becoming overweight. What are the causes, and what solutions can you suggest?",
+     "kind": "problem",
+     "use": [
+      [
+       2,
+       "con"
+      ],
+      [
+       2,
+       "fix"
+      ],
+      [
+       1,
+       "fix"
+      ]
+     ],
+     "plan": "Nguyên nhân: đồ ăn nhanh rẻ, và ít vận động (lấy ý *sedentary lifestyle* ở chủ đề Technology). Giải pháp: thuế đường, bài học sức khoẻ."
+    },
+    {
+     "q": "Some people believe that health care should be free for everyone, while others think that people should pay for it themselves. Discuss both views and give your own opinion.",
+     "kind": "discuss",
+     "use": [
+      [
+       4,
+       "fix"
+      ],
+      [
+       4,
+       "con"
+      ],
+      [
+       0,
+       "con"
+      ]
+     ],
+     "plan": "Phe miễn phí: công bằng, chữa sớm. Phe trả tiền: gánh nặng ngân sách. Ý của bạn: cơ bản miễn phí, dịch vụ thêm thì trả tiền."
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work",
+   "frame": "Lợi là của **cách làm việc mới**: linh hoạt, ở nhà, đổi việc; hại là của **làm quá nhiều và thiếu ổn định**.",
+   "tasks": [
+    "office",
+    "jobs"
+   ],
+   "rows": [
+    {
+     "pro": {
+      "idea": "flexible hours",
+      "note": "giờ làm linh hoạt",
+      "chain": [
+       "Employees choose when to work",
+       "they do difficult tasks when they feel most alert",
+       "fewer mistakes",
+       "better results for the company"
+      ]
+     },
+     "con": {
+      "idea": "job insecurity",
+      "note": "việc làm bấp bênh",
+      "chain": [
+       "Firms hire people on short contracts",
+       "workers do not know if they will be paid next month",
+       "they avoid spending",
+       "weaker demand for local shops"
+      ]
+     },
+     "fix": {
+      "idea": "stable contracts",
+      "note": "hợp đồng ổn định",
+      "chain": [
+       "The law limits the use of short contracts",
+       "workers can plan ahead",
+       "they stay longer and learn more",
+       "a more loyal, skilled team"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "learning on the job",
+      "note": "học ngay trong công việc",
+      "chain": [
+       "People move between different roles",
+       "they meet new tasks and methods",
+       "they build a wide range of skills",
+       "they adapt easily to change"
+      ]
+     },
+     "con": {
+      "idea": "outdated skills",
+      "note": "kỹ năng lỗi thời",
+      "chain": [
+       "People stop learning after university",
+       "their industry changes",
+       "younger staff replace them",
+       "they struggle to find a new job"
+      ]
+     },
+     "fix": {
+      "idea": "paid training time",
+      "note": "thời gian học được trả lương",
+      "chain": [
+       "Employers give staff a few hours a month to study",
+       "skills stay up to date",
+       "people can move up inside the company",
+       "less need to hire outsiders"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "less travelling, less stress",
+      "note": "bớt đi lại, bớt căng thẳng",
+      "chain": [
+       "People work from home",
+       "no long journey every day",
+       "more time to sleep and exercise",
+       "better physical and mental health"
+      ]
+     },
+     "con": {
+      "idea": "burnout",
+      "note": "kiệt sức vì công việc",
+      "chain": [
+       "Emails arrive at all hours",
+       "staff never really rest",
+       "they become exhausted",
+       "mistakes and long absences"
+      ]
+     },
+     "fix": {
+      "idea": "the right to switch off",
+      "note": "quyền ngắt kết nối sau giờ làm",
+      "chain": [
+       "Companies ban messages after working hours",
+       "evenings belong to the employee",
+       "real rest",
+       "more energy the next day"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "more time with family",
+      "note": "nhiều thời gian cho gia đình",
+      "chain": [
+       "Parents have flexible hours",
+       "they can collect children and eat together",
+       "they know what is happening in their children's lives",
+       "closer families"
+      ]
+     },
+     "con": {
+      "idea": "isolation",
+      "note": "cô lập",
+      "chain": [
+       "People work alone at home",
+       "no casual chats with colleagues",
+       "problems are not shared",
+       "loneliness and weaker teamwork"
+      ]
+     },
+     "fix": {
+      "idea": "a mix of home and office",
+      "note": "kết hợp ở nhà và văn phòng",
+      "chain": [
+       "Teams meet two days a week",
+       "new staff get to know their colleagues",
+       "they still save travel time on other days",
+       "a good balance"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "jobs for more people",
+      "note": "cơ hội việc làm cho nhiều người hơn",
+      "chain": [
+       "Remote work needs only a computer",
+       "people with disabilities or in small towns can apply",
+       "a wider choice of staff",
+       "a fairer job market"
+      ]
+     },
+     "con": {
+      "idea": "a wide pay gap",
+      "note": "chênh lệch thu nhập lớn",
+      "chain": [
+       "Managers earn many times more than ordinary staff",
+       "people feel their effort is not valued",
+       "low motivation",
+       "strikes and resentment"
+      ]
+     },
+     "fix": {
+      "idea": "a fair minimum wage",
+      "note": "lương tối thiểu hợp lý",
+      "chain": [
+       "Governments raise the minimum wage with prices",
+       "low earners can cover basic needs",
+       "less poverty",
+       "more spending in local shops"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "Some people think that job satisfaction is more important than a high salary. Discuss both views and give your own opinion.",
+     "kind": "discuss",
+     "use": [
+      [
+       4,
+       "fix"
+      ],
+      [
+       2,
+       "con"
+      ],
+      [
+       1,
+       "pro"
+      ]
+     ],
+     "plan": "Phe lương: phải trả đủ nhu cầu cơ bản. Phe hài lòng: tránh kiệt sức, được học. Ý của bạn: sau khi đủ sống thì sự hài lòng quan trọng hơn."
+    },
+    {
+     "q": "Many people work longer hours than in the past. What problems does this cause, and what can be done?",
+     "kind": "problem",
+     "use": [
+      [
+       2,
+       "con"
+      ],
+      [
+       3,
+       "pro"
+      ],
+      [
+       2,
+       "fix"
+      ]
+     ],
+     "plan": "*Problems*: kiệt sức, và mất thời gian cho gia đình (lấy ý *more time with family* nói ngược lại). Giải pháp: quyền ngắt kết nối."
+    },
+    {
+     "q": "More and more people work from home. Is this a positive or negative development?",
+     "kind": "advantages",
+     "use": [
+      [
+       2,
+       "pro"
+      ],
+      [
+       3,
+       "pro"
+      ],
+      [
+       3,
+       "con"
+      ],
+      [
+       3,
+       "fix"
+      ]
+     ],
+     "plan": "Đoạn 1: nguy cơ cô lập, nhưng sửa được bằng cách kết hợp. Đoạn 2: sức khoẻ và gia đình được lợi. Kết: tích cực."
+    }
+   ]
+  },
+  {
+   "id": "society",
+   "title": "Society",
+   "frame": "Lợi, hại là của **những thay đổi trong xã hội**: dân số già, sống một mình, gia đình nhỏ.",
+   "tasks": [
+    "alone"
+   ],
+   "rows": [
+    {
+     "pro": {
+      "idea": "experienced older workers",
+      "note": "người lao động lớn tuổi giàu kinh nghiệm",
+      "chain": [
+       "People stay healthy and work longer",
+       "they pass on their knowledge",
+       "younger staff learn faster",
+       "companies avoid costly mistakes"
+      ]
+     },
+     "con": {
+      "idea": "a shrinking workforce",
+      "note": "lực lượng lao động thu hẹp",
+      "chain": [
+       "Fewer babies are born",
+       "fewer young people enter work",
+       "companies cannot fill jobs",
+       "slower growth"
+      ]
+     },
+     "fix": {
+      "idea": "a later, flexible retirement",
+      "note": "nghỉ hưu muộn và linh hoạt",
+      "chain": [
+       "Older people may work part-time",
+       "they keep earning and paying tax",
+       "less pressure on pensions",
+       "their skills are not lost"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "learning between generations",
+      "note": "học hỏi giữa các thế hệ",
+      "chain": [
+       "Grandparents help to raise children",
+       "children hear family stories and practical advice",
+       "they respect older people",
+       "traditions survive"
+      ]
+     },
+     "con": {
+      "idea": "generation gap",
+      "note": "khoảng cách thế hệ",
+      "chain": [
+       "Young and old use different media",
+       "they share fewer interests",
+       "each side misjudges the other",
+       "less understanding"
+      ]
+     },
+     "fix": {
+      "idea": "volunteer programmes",
+      "note": "chương trình tình nguyện",
+      "chain": [
+       "Students visit care homes and teach phone skills",
+       "both groups learn something",
+       "stereotypes disappear",
+       "more respect"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "independence",
+      "note": "sự độc lập",
+      "chain": [
+       "People live alone and manage a home",
+       "they learn to cook, plan and solve problems",
+       "more confidence",
+       "a stronger sense of responsibility"
+      ]
+     },
+     "con": {
+      "idea": "loneliness",
+      "note": "cô đơn",
+      "chain": [
+       "Older people live far from their children",
+       "days pass without a conversation",
+       "sadness and poor sleep",
+       "physical illness"
+      ]
+     },
+     "fix": {
+      "idea": "community centres",
+      "note": "trung tâm sinh hoạt cộng đồng",
+      "chain": [
+       "Councils open places for shared meals and classes",
+       "people have a reason to go out",
+       "regular contact",
+       "better mental health"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "equal roles at home",
+      "note": "bình đẳng trong gia đình",
+      "chain": [
+       "Both parents work and share the housework",
+       "children see equal treatment",
+       "they expect the same later",
+       "fairer relationships"
+      ]
+     },
+     "con": {
+      "idea": "weaker neighbourhoods",
+      "note": "tình làng nghĩa xóm phai nhạt",
+      "chain": [
+       "People move often and work long hours",
+       "they do not know the family next door",
+       "nobody helps in an emergency",
+       "less trust"
+      ]
+     },
+     "fix": {
+      "idea": "local events",
+      "note": "hoạt động chung của khu dân cư",
+      "chain": [
+       "Streets organise markets and sports days",
+       "neighbours meet face to face",
+       "they learn each other's names",
+       "safer, friendlier areas"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "more choice in life",
+      "note": "nhiều lựa chọn sống hơn",
+      "chain": [
+       "Marriage and children are no longer expected by a certain age",
+       "people can study or change career",
+       "they choose a life that suits them",
+       "greater satisfaction"
+      ]
+     },
+     "con": {
+      "idea": "rising cost of care",
+      "note": "chi phí chăm sóc tăng",
+      "chain": [
+       "More people live past eighty",
+       "they need medicine and care for longer",
+       "higher taxes for a small working population",
+       "tension between generations"
+      ]
+     },
+     "fix": {
+      "idea": "shared funding",
+      "note": "chia sẻ chi phí",
+      "chain": [
+       "Workers, employers and the state all pay into a care fund",
+       "no single group carries the cost",
+       "basic care for everyone",
+       "a more secure old age"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "In many countries the proportion of older people is increasing. Do the advantages of this outweigh the disadvantages?",
+     "kind": "advantages",
+     "use": [
+      [
+       0,
+       "pro"
+      ],
+      [
+       1,
+       "pro"
+      ],
+      [
+       0,
+       "con"
+      ],
+      [
+       4,
+       "con"
+      ]
+     ],
+     "plan": "Đoạn 1: kinh nghiệm và sự gắn kết gia đình. Đoạn 2: thiếu lao động, chi phí chăm sóc. Chọn một phía và nói vì sao nặng hơn."
+    },
+    {
+     "q": "People in cities often do not know their neighbours. Why is this, and how can it be changed?",
+     "kind": "problem",
+     "use": [
+      [
+       3,
+       "con"
+      ],
+      [
+       3,
+       "fix"
+      ],
+      [
+       2,
+       "fix"
+      ]
+     ],
+     "plan": "Nguyên nhân: hay chuyển nhà, làm nhiều giờ. Giải pháp: hoạt động khu phố, trung tâm sinh hoạt chung."
+    },
+    {
+     "q": "Some people think that young people should be required to do unpaid work in the community. To what extent do you agree or disagree?",
+     "kind": "opinion",
+     "use": [
+      [
+       1,
+       "fix"
+      ],
+      [
+       1,
+       "con"
+      ],
+      [
+       2,
+       "pro"
+      ]
+     ],
+     "plan": "Đồng ý một phần: lợi cho hiểu biết giữa các thế hệ và tính trách nhiệm; nhưng nên khuyến khích thay vì bắt buộc."
+    }
+   ]
+  },
+  {
+   "id": "cities",
+   "title": "Cities and transport",
+   "frame": "Lợi là của **thành phố và giao thông công cộng**; hại là của **đông đúc và quá nhiều xe riêng**.",
+   "tasks": [
+    "buses",
+    "village2",
+    "m1b"
+   ],
+   "rows": [
+    {
+     "pro": {
+      "idea": "more job opportunities",
+      "note": "nhiều cơ hội việc làm hơn",
+      "chain": [
+       "Companies gather in large cities",
+       "people can choose between many employers",
+       "they find work that fits their skills",
+       "higher incomes"
+      ]
+     },
+     "con": {
+      "idea": "time lost in traffic",
+      "note": "mất thời gian vì kẹt xe",
+      "chain": [
+       "Too many cars use the same roads",
+       "workers and goods arrive late",
+       "businesses pay more for every delivery",
+       "lower productivity"
+      ]
+     },
+     "fix": {
+      "idea": "a congestion charge",
+      "note": "phí vào khu trung tâm",
+      "chain": [
+       "Drivers pay to enter the centre",
+       "some switch to buses or trains",
+       "fewer cars at busy times",
+       "faster journeys for everyone"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "better schools and libraries",
+      "note": "trường học, thư viện tốt hơn",
+      "chain": [
+       "Cities have more students and money",
+       "they can offer specialist courses, museums and libraries",
+       "young people discover new interests",
+       "wider choices later"
+      ]
+     },
+     "con": {
+      "idea": "rural schools close",
+      "note": "trường ở quê đóng cửa",
+      "chain": [
+       "Families move to the city",
+       "village classes shrink",
+       "schools close",
+       "the remaining children travel far or give up"
+      ]
+     },
+     "fix": {
+      "idea": "investment in small towns",
+      "note": "đầu tư cho thị trấn nhỏ",
+      "chain": [
+       "Governments build colleges and fast internet outside big cities",
+       "young people can study near home",
+       "fewer leave",
+       "more balanced growth"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "walking and cycling",
+      "note": "đi bộ, đi xe đạp",
+      "chain": [
+       "Safe paths and good public transport",
+       "people walk to the station every day",
+       "exercise becomes part of the routine",
+       "better health"
+      ]
+     },
+     "con": {
+      "idea": "noise and dirty air",
+      "note": "tiếng ồn, không khí bẩn",
+      "chain": [
+       "Heavy traffic runs day and night",
+       "people sleep badly and breathe smoke",
+       "stress and lung disease",
+       "lower quality of life"
+      ]
+     },
+     "fix": {
+      "idea": "parks and car-free streets",
+      "note": "công viên và phố không ô tô",
+      "chain": [
+       "Councils turn some roads into green spaces",
+       "cleaner air and room to exercise",
+       "people relax outdoors",
+       "better physical and mental health"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "a mix of cultures",
+      "note": "giao thoa văn hoá",
+      "chain": [
+       "People from many places live side by side",
+       "they share food, music and festivals",
+       "they learn about each other",
+       "more tolerance"
+      ]
+     },
+     "con": {
+      "idea": "crowded but lonely",
+      "note": "đông đúc mà cô đơn",
+      "chain": [
+       "People live in small flats and rush to work",
+       "they have no time to talk",
+       "neighbours stay strangers",
+       "loneliness"
+      ]
+     },
+     "fix": {
+      "idea": "shared public spaces",
+      "note": "không gian chung",
+      "chain": [
+       "New housing includes gardens and playgrounds",
+       "residents meet without planning to",
+       "friendships begin",
+       "a safer community"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "cheap travel for all",
+      "note": "đi lại rẻ cho mọi người",
+      "chain": [
+       "Governments keep bus and train fares low",
+       "people without a car can reach work and school",
+       "they save money",
+       "fairer chances"
+      ]
+     },
+     "con": {
+      "idea": "high rents",
+      "note": "tiền thuê nhà cao",
+      "chain": [
+       "Demand for housing grows faster than supply",
+       "rents rise",
+       "low earners move to distant areas",
+       "long journeys and less free time"
+      ]
+     },
+     "fix": {
+      "idea": "affordable housing",
+      "note": "nhà ở giá hợp lý",
+      "chain": [
+       "Builders must include cheaper flats in every project",
+       "nurses, teachers and cleaners can live near work",
+       "shorter journeys",
+       "mixed neighbourhoods"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "Some people think that building more roads is the best way to reduce traffic. To what extent do you agree or disagree?",
+     "kind": "opinion",
+     "use": [
+      [
+       0,
+       "con"
+      ],
+      [
+       0,
+       "fix"
+      ],
+      [
+       4,
+       "pro"
+      ]
+     ],
+     "plan": "Không đồng ý: đoạn 1 thêm đường thì thêm xe; đoạn 2 phí vào trung tâm và vé rẻ giải quyết gốc. *Best way* là chỗ để phản bác."
+    },
+    {
+     "q": "More and more people are moving to large cities. What problems does this cause, and how can they be solved?",
+     "kind": "problem",
+     "use": [
+      [
+       4,
+       "con"
+      ],
+      [
+       0,
+       "con"
+      ],
+      [
+       4,
+       "fix"
+      ],
+      [
+       0,
+       "fix"
+      ]
+     ],
+     "plan": "Ghép cặp: tiền thuê cao với nhà giá hợp lý; kẹt xe với phí vào trung tâm."
+    },
+    {
+     "q": "Some people prefer to live in a big city, while others prefer the countryside. Discuss both views and give your own opinion.",
+     "kind": "discuss",
+     "use": [
+      [
+       0,
+       "pro"
+      ],
+      [
+       1,
+       "pro"
+      ],
+      [
+       2,
+       "con"
+      ],
+      [
+       3,
+       "con"
+      ]
+     ],
+     "plan": "Phe thành phố: việc làm, trường học. Phe nông thôn: yên tĩnh, không khí sạch (nói ngược ý *noise and dirty air*). Ý của bạn: theo giai đoạn cuộc đời."
+    }
+   ]
+  },
+  {
+   "id": "crime",
+   "title": "Crime",
+   "frame": "Lợi là của **phòng chống tội phạm hiệu quả**; hại là hậu quả của **tội phạm và nhà tù**.",
+   "tasks": [],
+   "rows": [
+    {
+     "pro": {
+      "idea": "safe streets attract business",
+      "note": "an toàn thu hút kinh doanh",
+      "chain": [
+       "Crime falls in an area",
+       "shops stay open later and tourists return",
+       "new jobs appear",
+       "a stronger local economy"
+      ]
+     },
+     "con": {
+      "idea": "hard to find work after prison",
+      "note": "khó tìm việc sau khi ra tù",
+      "chain": [
+       "Employers check criminal records",
+       "former prisoners are refused",
+       "they have no income",
+       "many commit crime again"
+      ]
+     },
+     "fix": {
+      "idea": "job training in prison",
+      "note": "dạy nghề trong tù",
+      "chain": [
+       "Prisoners learn cooking, building or computer skills",
+       "they leave with a certificate",
+       "employers give them a chance",
+       "fewer return to crime"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "school keeps children off the streets",
+      "note": "trường học giữ trẻ khỏi đường phố",
+      "chain": [
+       "Free clubs run after school",
+       "teenagers have something to do and adults to talk to",
+       "less time with gangs",
+       "fewer young offenders"
+      ]
+     },
+     "con": {
+      "idea": "leaving school early",
+      "note": "bỏ học sớm",
+      "chain": [
+       "Teenagers drop out without qualifications",
+       "they cannot find steady work",
+       "crime looks like quick money",
+       "a criminal record at a young age"
+      ]
+     },
+     "fix": {
+      "idea": "early support",
+      "note": "hỗ trợ từ sớm",
+      "chain": [
+       "Teachers notice pupils who often miss class",
+       "counsellors work with the family",
+       "the child stays in school",
+       "lower risk of crime"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "peace of mind",
+      "note": "yên tâm",
+      "chain": [
+       "People feel safe in their area",
+       "they walk and exercise outdoors",
+       "less anxiety",
+       "better mental health"
+      ]
+     },
+     "con": {
+      "idea": "lasting trauma",
+      "note": "sang chấn lâu dài",
+      "chain": [
+       "Victims relive the event",
+       "they sleep badly and avoid going out",
+       "they lose contact with friends",
+       "long-term anxiety"
+      ]
+     },
+     "fix": {
+      "idea": "help for victims",
+      "note": "hỗ trợ nạn nhân",
+      "chain": [
+       "The state offers free counselling and legal advice",
+       "victims are not left alone",
+       "they recover sooner",
+       "more people report crime"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "trust in the police",
+      "note": "tin tưởng cảnh sát",
+      "chain": [
+       "Officers walk the same streets every day",
+       "residents know them by name",
+       "people share information",
+       "crimes are solved faster"
+      ]
+     },
+     "con": {
+      "idea": "broken families",
+      "note": "gia đình tan vỡ",
+      "chain": [
+       "A parent goes to prison",
+       "children lose support and income",
+       "they feel ashamed and angry",
+       "a higher risk of trouble at school"
+      ]
+     },
+     "fix": {
+      "idea": "community service",
+      "note": "lao động công ích",
+      "chain": [
+       "Minor offenders clean parks instead of going to prison",
+       "they keep their job and family",
+       "they repay the community",
+       "fewer repeat offences"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "less spending on prisons",
+      "note": "bớt tiền cho nhà tù",
+      "chain": [
+       "Prevention reduces the number of offenders",
+       "fewer prisons are needed",
+       "public money goes to schools and hospitals",
+       "wider benefits"
+      ]
+     },
+     "con": {
+      "idea": "poverty pushes people to steal",
+      "note": "nghèo đói dẫn tới trộm cắp",
+      "chain": [
+       "Families cannot pay for food or rent",
+       "some members steal to survive",
+       "they are punished but remain poor",
+       "the cycle continues"
+      ]
+     },
+     "fix": {
+      "idea": "tackle poverty first",
+      "note": "giải quyết nghèo đói trước",
+      "chain": [
+       "Governments offer housing support and jobs for young people",
+       "basic needs are met",
+       "less reason to steal",
+       "lower crime"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "Some people believe that longer prison sentences are the best way to reduce crime. To what extent do you agree or disagree?",
+     "kind": "opinion",
+     "use": [
+      [
+       0,
+       "con"
+      ],
+      [
+       0,
+       "fix"
+      ],
+      [
+       4,
+       "fix"
+      ]
+     ],
+     "plan": "Không đồng ý: đoạn 1 tù lâu làm khó tìm việc, dễ tái phạm; đoạn 2 dạy nghề và giảm nghèo hiệu quả hơn. Nhượng bộ: tội nghiêm trọng vẫn cần án dài."
+    },
+    {
+     "q": "In many countries more young people are committing crimes. What are the causes, and what can be done?",
+     "kind": "problem",
+     "use": [
+      [
+       1,
+       "con"
+      ],
+      [
+       4,
+       "con"
+      ],
+      [
+       1,
+       "fix"
+      ],
+      [
+       1,
+       "pro"
+      ]
+     ],
+     "plan": "Ghép cặp: bỏ học với hỗ trợ sớm; không có việc gì làm với câu lạc bộ sau giờ học."
+    },
+    {
+     "q": "Some people think that all criminals should go to prison, while others believe that there are better ways to deal with minor crimes. Discuss both views and give your own opinion.",
+     "kind": "discuss",
+     "use": [
+      [
+       2,
+       "pro"
+      ],
+      [
+       3,
+       "fix"
+      ],
+      [
+       3,
+       "con"
+      ]
+     ],
+     "plan": "Phe nhà tù: người dân yên tâm. Phe kia: lao động công ích giữ được gia đình và công việc. Ý của bạn: tuỳ mức độ tội."
+    }
+   ]
+  },
+  {
+   "id": "globalisation",
+   "title": "Globalisation and culture",
+   "frame": "Lợi, hại là của **thương mại, du lịch, di cư và văn hoá toàn cầu**.",
+   "tasks": [
+    "entry",
+    "m2b"
+   ],
+   "rows": [
+    {
+     "pro": {
+      "idea": "larger markets",
+      "note": "thị trường lớn hơn",
+      "chain": [
+       "Companies sell to many countries",
+       "they produce more and hire more people",
+       "experience and profits grow",
+       "higher national income"
+      ]
+     },
+     "con": {
+      "idea": "local shops cannot compete",
+      "note": "cửa hàng địa phương không cạnh tranh nổi",
+      "chain": [
+       "International chains buy in huge quantities",
+       "their prices are lower",
+       "customers leave small shops",
+       "family businesses close"
+      ]
+     },
+     "fix": {
+      "idea": "support for local producers",
+      "note": "hỗ trợ nhà sản xuất địa phương",
+      "chain": [
+       "Governments offer low-interest loans and help small firms sell online",
+       "they reach new customers",
+       "traditional trades survive",
+       "more varied choice"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "studying abroad",
+      "note": "du học",
+      "chain": [
+       "Students join universities in other countries",
+       "they learn a language and new ways of thinking",
+       "they return with useful skills",
+       "their own country benefits"
+      ]
+     },
+     "con": {
+      "idea": "loss of local languages",
+      "note": "mất tiếng địa phương",
+      "chain": [
+       "English opens the door to better jobs",
+       "parents stop using their own language with children",
+       "fewer speakers in each generation",
+       "stories and knowledge disappear"
+      ]
+     },
+     "fix": {
+      "idea": "teach in two languages",
+      "note": "dạy bằng hai ngôn ngữ",
+      "chain": [
+       "Schools use the local language beside English",
+       "children become fluent in both",
+       "they can work abroad and still talk to grandparents",
+       "the language survives"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "shared medical research",
+      "note": "chia sẻ nghiên cứu y học",
+      "chain": [
+       "Scientists in many countries exchange data",
+       "new drugs are tested faster",
+       "treatments reach more patients",
+       "lives are saved"
+      ]
+     },
+     "con": {
+      "idea": "disease spreads faster",
+      "note": "dịch bệnh lan nhanh hơn",
+      "chain": [
+       "Millions of people fly every week",
+       "a new virus travels between cities in hours",
+       "health systems are not ready",
+       "many people fall ill"
+      ]
+     },
+     "fix": {
+      "idea": "international cooperation",
+      "note": "hợp tác quốc tế",
+      "chain": [
+       "Countries report outbreaks quickly and share supplies",
+       "others can prepare",
+       "the disease is controlled earlier",
+       "fewer deaths"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "understanding between cultures",
+      "note": "hiểu biết giữa các nền văn hoá",
+      "chain": [
+       "People travel, watch foreign films and work in mixed teams",
+       "they see that habits differ for good reasons",
+       "fewer stereotypes",
+       "easier cooperation"
+      ]
+     },
+     "con": {
+      "idea": "loss of traditions",
+      "note": "mai một truyền thống",
+      "chain": [
+       "Young people follow the same films, food and fashion everywhere",
+       "local festivals lose visitors",
+       "older people stop organising them",
+       "customs die out"
+      ]
+     },
+     "fix": {
+      "idea": "museums and living traditions",
+      "note": "bảo tàng và truyền thống sống",
+      "chain": [
+       "Governments fund museums, craft classes and festivals",
+       "young people take part, not only watch",
+       "they feel proud of their roots",
+       "traditions continue"
+      ]
+     }
+    },
+    {
+     "pro": {
+      "idea": "cheaper goods",
+      "note": "hàng hoá rẻ hơn",
+      "chain": [
+       "Products are made where costs are lowest",
+       "more competition",
+       "lower prices in shops",
+       "families can afford more"
+      ]
+     },
+     "con": {
+      "idea": "low pay in poor countries",
+      "note": "lương thấp ở nước nghèo",
+      "chain": [
+       "Large companies look for the cheapest workers",
+       "factories offer low wages and poor conditions",
+       "most of the profit goes abroad",
+       "a wider gap between countries"
+      ]
+     },
+     "fix": {
+      "idea": "fair trade rules",
+      "note": "quy định thương mại công bằng",
+      "chain": [
+       "Companies must check the conditions in their suppliers' factories",
+       "workers are paid properly and work safely",
+       "families escape poverty",
+       "fairer growth"
+      ]
+     }
+    }
+   ],
+   "prompts": [
+    {
+     "q": "Some people think that international tourism does more harm than good to local cultures. To what extent do you agree or disagree?",
+     "kind": "opinion",
+     "use": [
+      [
+       3,
+       "con"
+      ],
+      [
+       3,
+       "pro"
+      ],
+      [
+       3,
+       "fix"
+      ]
+     ],
+     "plan": "Đồng ý một phần: truyền thống có thể mai một, nhưng du lịch cũng đem tiền để giữ bảo tàng, lễ hội."
+    },
+    {
+     "q": "Large international companies are replacing small local businesses. Do the advantages of this outweigh the disadvantages?",
+     "kind": "advantages",
+     "use": [
+      [
+       4,
+       "pro"
+      ],
+      [
+       0,
+       "pro"
+      ],
+      [
+       0,
+       "con"
+      ],
+      [
+       0,
+       "fix"
+      ]
+     ],
+     "plan": "Đoạn 1: giá rẻ, nhiều việc làm. Đoạn 2: cửa hàng gia đình đóng cửa, mất sự đa dạng. Chọn phía theo *bao lâu* và *bao nhiêu người*."
+    },
+    {
+     "q": "Many languages are disappearing. Why is this happening, and what can be done to stop it?",
+     "kind": "problem",
+     "use": [
+      [
+       1,
+       "con"
+      ],
+      [
+       1,
+       "fix"
+      ],
+      [
+       3,
+       "fix"
+      ]
+     ],
+     "plan": "Nguyên nhân: tiếng Anh gắn với việc làm, và cha mẹ không nói với con. Giải pháp: dạy hai ngôn ngữ, lễ hội và lớp nghề."
+    }
+   ]
+  }
+ ]
+}

@@ -6,7 +6,8 @@
    "p": "Người chấm không tìm ý tưởng xuất sắc. Họ tìm bài **trả lời đúng câu hỏi, dễ theo dõi, ít lỗi**. Bài đơn giản mà rõ được điểm cao hơn bài tham từ khó."
   },
   {
-   "h": "Chia giờ",
+   "h": "Chia giờ cách A (20, 35, 5 phút)",
+   "p": "Cách an toàn, hợp khi bạn chưa viết Task 1 nhanh.",
    "table": {
     "head": [
      "Đồng hồ",
@@ -34,6 +35,96 @@
    "list": [
     "Task 2 nặng gấp đôi Task 1. Quá phút 22 thì dừng Task 1 dù chưa ưng.",
     "Có thể làm Task 2 trước nếu bạn hay thiếu giờ. Hãy thử cả hai cách khi luyện rồi giữ một."
+   ]
+  },
+  {
+   "h": "Chia giờ cách B (15, 40, còn lại)",
+   "p": "Task 1 **tối đa 15 phút**, Task 2 **tối đa 40 phút**, còn lại để đọc và sửa cả hai bài. So với cách A, bạn chuyển 5 phút từ Task 1 sang Task 2, bài nặng điểm gấp đôi.",
+   "table": {
+    "head": [
+     "Phút",
+     "Đồng hồ còn",
+     "Việc"
+    ],
+    "rows": [
+     [
+      "0–2",
+      "60:00",
+      "Task 1: tìm hai đặc điểm lớn nhất"
+     ],
+     [
+      "2–5",
+      "58:00",
+      "mở bài và overview"
+     ],
+     [
+      "5–15",
+      "55:00",
+      "hai đoạn thân bài, rồi **dừng**"
+     ],
+     [
+      "15–22",
+      "45:00",
+      "Task 2: chọn chủ đề, chạy 5 trục, lập dàn ý"
+     ],
+     [
+      "22–50",
+      "38:00",
+      "viết mở bài và hai thân bài"
+     ],
+     [
+      "50–55",
+      "10:00",
+      "kết bài, rồi **dừng**"
+     ],
+     [
+      "55–60",
+      "5:00",
+      "đọc lại, sửa bài"
+     ]
+    ]
+   },
+   "list": [
+    "*Tối đa* nghĩa là hết giờ thì chuyển, kể cả đang dở câu. Phần dở để dành cho lúc sửa bài.",
+    "Task 1 vẫn phải đủ **150 từ và có overview**. Thiếu giờ thì bớt số liệu phụ, không bớt overview.",
+    "Chỉ dùng cách này khi thi thử đã ba lần viết xong Task 1 trong 15 phút. Chưa được thì giữ cách A.",
+    "Luyện riêng: mở một đề Task 1, bấm *Start 15 minutes*."
+   ]
+  },
+  {
+   "h": "Chọn cách nào?",
+   "table": {
+    "head": [
+     "Nếu bạn",
+     "Chọn"
+    ],
+    "rows": [
+     [
+      "hay bỏ dở Task 2, hoặc thiếu ý",
+      "cách B, kèm ngân hàng ý tưởng"
+     ],
+     [
+      "chưa quen tả biểu đồ, hay thiếu overview",
+      "cách A"
+     ],
+     [
+      "viết nhanh nhưng nhiều lỗi *s*, thì, mạo từ",
+      "cách B, giữ chặt phần sửa bài"
+     ]
+    ]
+   },
+   "list": [
+    "Thử mỗi cách hai lần khi luyện, so số từ và số lỗi, rồi giữ **một** cách tới ngày thi."
+   ]
+  },
+  {
+   "h": "5 phút sửa bài: sửa gì trước",
+   "steps": [
+    "Kết bài và lập trường của Task 2: có chưa, có khớp mở bài không?",
+    "Overview của Task 1: có chưa?",
+    "Động từ: thì, *s* ngôi thứ ba.",
+    "Danh từ: số nhiều, mạo từ.",
+    "Lỗi gõ. Đừng viết lại cả câu ở phút cuối."
    ]
   },
   {

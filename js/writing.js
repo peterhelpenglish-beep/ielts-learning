@@ -2,6 +2,7 @@
 import { $, $$, app, esc, vi, words, store, save, data, table, footer, lessonRow } from './util.js';
 import { subnav, shell, startHTML } from './learn.js';
 import { knowHTML, walkHTML, mountTry, stagesHTML, mountStages, kindsPart, strategyParts } from './guide.js';
+import { ideasFor } from './extras.js';
 import { visualHTML, drawPlots } from './visual.js';
 
 const MIN = { 1: 150, 2: 250 }, MINUTES = { 1: 20, 2: 40 };
@@ -113,12 +114,12 @@ function clock(el, end, onEnd) {
 
 export function writePage(t) {
   const e = store.essays[t.id] ??= { text: '' }, l = data.writing.lessons.find(x => x.id === t.type);
-  app.innerHTML = `<div class="wrap writer"><header><p><a href="#type-${l.id}">${esc(l.title)}</a></p><h1>${esc(t.title)}</h1></header><div class="cols"><div>${promptHTML(t)}</div>
-    <div class="desk"><p class="timer">${e.done ? '' : `<button class="btn line" type="button" data-time>Start ${MINUTES[t.task]}-minute timer</button><span id="clock"></span>`}</p>${editorHTML(t)}
+  app.innerHTML = `<div class="wrap writer"><header><p><a href="#type-${l.id}">${esc(l.title)}</a></p><h1>${esc(t.title)}</h1></header><div class="cols"><div>${promptHTML(t)}${ideasFor(t.id)}</div>
+    <div class="desk"><p class="timer">${e.done ? '' : `${(t.task === 1 ? [20, 15] : [40]).map(n => `<button class="btn line" type="button" data-time="${n}">Start ${n} minutes</button>`).join('')}<span id="clock"></span>`}</p>${editorHTML(t)}
     <p class="row">${e.done ? '<button class="btn line" type="button" data-edit>Edit again</button>' : '<button class="btn" type="button" data-finish>Finish</button>'}</p>${e.done ? '' : vi('p', data.notes.editor, 'class="hint"')}</div></div>
     ${e.done ? reviewHTML(t) : ''}</div>`;
   drawPlots();
-  $('[data-time]')?.addEventListener('click', ev => { ev.target.hidden = true; clock($('#clock'), Date.now() + MINUTES[t.task] * 60000); });
+  $$('[data-time]').forEach(b => { b.onclick = () => { $$('[data-time]').forEach(x => { x.hidden = true; }); clock($('#clock'), Date.now() + b.dataset.time * 60000); }; });
   $('[data-finish]')?.addEventListener('click', () => { stopClock(); e.done = true; save(); writePage(t); $('.writer .part').scrollIntoView({ behavior: 'smooth' }); });
   $('[data-edit]')?.addEventListener('click', () => { e.done = false; save(); writePage(t); });
 }

@@ -166,20 +166,20 @@
    },
    "steps": [
     [
-     "Tìm chi tiết quyết định đúng sai: con số, thời gian, so sánh, *all, only, always*.",
+     "**Tìm 1.** Đọc nhận định, chọn từ khoá để dò và chi tiết quyết định đúng sai: con số, thời gian, *all, only, always*.",
      "Chi tiết quyết định là *the same time every day*."
     ],
     [
-     "Tìm câu trong bài nói về chi tiết đó.",
+     "**Tìm 2.** Dò từ khoá, tìm đúng **đoạn** chứa thông tin.",
+     "Đoạn nói về giờ mở cửa: *opens*."
+    ],
+    [
+     "**Tìm 3.** Trong đoạn đó, tìm đúng **câu** nói về chi tiết quyết định. Chưa phán đoán gì.",
      "*At weekends it opens an hour later.*"
     ],
     [
-     "So sánh hai ý.",
-     "Cuối tuần mở muộn hơn một giờ, vậy giờ mở cửa không giống nhau."
-    ],
-    [
-     "Chọn đáp án theo bảng trên.",
-     "Bài nói điều trái với nhận định, nên chọn FALSE."
+     "**Quyết định.** Đặt câu đó cạnh nhận định, so ý rồi mới chọn đáp án.",
+     "Cuối tuần mở muộn hơn một giờ, vậy giờ mở cửa không giống nhau. Bài nói điều trái với nhận định, nên chọn FALSE."
     ]
    ],
    "signals": {

@@ -30,11 +30,14 @@ const skillLinks = k => {
 export const subnav = (skill, on) => `<nav class="sub" aria-label="${SKILLS[skill]}">${[['', 'Learn'], ['-practice', 'Practice'], ...(skill === 'listening' ? [['-dictation', 'Dictation']] : skill === 'speaking' ? [['-sounds', 'Pronunciation']] : []), ['-tests', 'Mock tests']].map(([s, t]) =>
   `<a href="#${skill}${s}" ${s === on ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
 
-// The top of a skill page: where to go next, then the two general guides.
+// What a skill has beside its lessons.
+const MORE = { reading: ['grammar', 'Grammar'], writing: ['ideas', 'Idea bank'], speaking: ['vocabulary', 'Vocabulary'] };
+
+// The top of a skill page: where to go next, then the general guides.
 export function startHTML(skill, isDone) {
   const all = data[skill].lessons, next = all.find(l => !isDone(l)), n = all.filter(isDone).length;
   return `${next ? `<div class="next"><div><h2>${n ? 'Next' : 'First'} lesson: ${esc(next.title)}</h2><p class="st">${n} of ${all.length} lessons practised</p><i class="meter" style="--w:${100 * n / all.length}%"></i></div><a class="btn" href="#type-${next.id}">Open lesson</a></div>` : ''}
-    <p class="row pair"><a class="btn line" href="#${skill}-basics">Foundations</a><a class="btn line" href="#${skill}-strategy">Test strategy</a></p>`;
+    <p class="row pair"><a class="btn line" href="#${skill}-basics">Foundations</a><a class="btn line" href="#${skill}-strategy">Test strategy</a>${MORE[skill] ? `<a class="btn line" href="#${skill}-${MORE[skill][0]}">${MORE[skill][1]}</a>` : ''}</p>`;
 }
 
 export function skillPage(skill) {
@@ -56,10 +59,10 @@ function guidePage(skill, key) {
     <div class="row nav2"><a class="btn" href="#type-${data[skill].lessons[0].id}">First lesson: ${esc(data[skill].lessons[0].title)}</a></div>`);
 }
 // Lesson pages share a side list of all lessons (wide screens only).
-export function shell(skill, id, body) {
+export function shell(skill, id, body, up) {
   const at = data[skill].lessons.findIndex(l => l.id === id);
-  return `<div class="wrap shell"><nav class="side" aria-label="Lessons"><a href="#${skill}-basics" ${id === 'basics' ? 'aria-current="page"' : ''}>Foundations</a><a href="#${skill}-strategy" ${id === 'strategy' ? 'aria-current="page"' : ''}>Test strategy</a>${data[skill].lessons.map(l =>
-  `<a href="#type-${l.id}" ${l.id === id ? 'aria-current="page"' : ''}>${esc(l.title)}</a>`).join('')}</nav><article class="lesson"><p class="crumb"><a href="#${skill}">${SKILLS[skill]}</a>${at < 0 ? '' : `<span>Lesson ${at + 1} of ${data[skill].lessons.length}</span>`}</p>${body}</article></div>`;
+  return `<div class="wrap shell"><nav class="side" aria-label="Lessons"><a href="#${skill}-basics" ${id === 'basics' ? 'aria-current="page"' : ''}>Foundations</a><a href="#${skill}-strategy" ${id === 'strategy' ? 'aria-current="page"' : ''}>Test strategy</a>${MORE[skill] ? `<a href="#${skill}-${MORE[skill][0]}" ${id === MORE[skill][0] ? 'aria-current="page"' : ''}>${MORE[skill][1]}</a>` : ''}${data[skill].lessons.map(l =>
+  `<a href="#type-${l.id}" ${l.id === id ? 'aria-current="page"' : ''}>${esc(l.title)}</a>`).join('')}</nav><article class="lesson"><p class="crumb"><a href="#${skill}${up ? '-' + id : ''}" ${up ? 'class="up"' : ''}>${up ? esc(up) : SKILLS[skill]}</a>${at < 0 ? '' : `<span>Lesson ${at + 1} of ${data[skill].lessons.length}</span>`}</p>${body}</article></div>`;
 }
 
 export const setLink = (p, type, label) => {
